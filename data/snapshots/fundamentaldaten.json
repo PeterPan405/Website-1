@@ -1,5 +1,5 @@
 {
-  "abgerufenAm": "2026-11-21T14:35:17.290Z",
+  "abgerufenAm": "2026-11-28T15:30:06.582Z",
   "quelle": {
     "label": "US-Börsenaufsicht SEC, XBRL-Pflichtmeldungen",
     "url": "https://www.sec.gov/edgar/sec-api-documentation",
@@ -61,7 +61,7 @@
     "2330.TW": {
       "waehrung": "TWD",
       "eigenkapital": 7043227430000,
-      "aktien": 25932370067
+      "aktien": 25932364970
     },
     "2357.TW": {
       "waehrung": "TWD",
@@ -253,8 +253,8 @@
       "umsatz": 11019707000,
       "gewinn": 2267342000,
       "cashflow": 4812202000,
-      "eigenkapital": 33550897000,
-      "aktien": 484565465
+      "eigenkapital": 33908669000,
+      "aktien": 482676413
     },
     "ADM": {
       "umsatz": 24956000000,
@@ -274,7 +274,7 @@
       "umsatz": 7206000000,
       "gewinn": 1124000000,
       "cashflow": 2452000000,
-      "eigenkapital": 3383000000,
+      "eigenkapital": 3819000000,
       "aktien": 209000000
     },
     "ADYEN.AS": {
@@ -615,11 +615,11 @@
       "aktien": 2312454501
     },
     "BDX": {
-      "umsatz": 21840000000,
+      "umsatz": 18544000000,
       "gewinn": 1678000000,
-      "cashflow": 3430000000,
-      "eigenkapital": 24416000000,
-      "aktien": 272386800
+      "cashflow": 2773000000,
+      "eigenkapital": 24682000000,
+      "aktien": 271102845
     },
     "BESI.AS": {
       "waehrung": "EUR",
@@ -981,8 +981,8 @@
       "umsatz": 321332819000,
       "gewinn": 1554169000,
       "cashflow": 3875120000,
-      "eigenkapital": 3050958000,
-      "aktien": 190827165
+      "eigenkapital": 3486988000,
+      "aktien": 190379777
     },
     "COST": {
       "umsatz": 275235000000,
@@ -1032,7 +1032,7 @@
     "CRWD": {
       "gewinn": -161165000,
       "cashflow": 1612349000,
-      "eigenkapital": 5101724000,
+      "eigenkapital": 5912138000,
       "aktien": 1023934842
     },
     "CS.PA": {
@@ -2113,7 +2113,7 @@
       "umsatz": 86286000000,
       "gewinn": 6654000000,
       "cashflow": 9864000000,
-      "eigenkapital": -7437000000,
+      "eigenkapital": -6408000000,
       "aktien": 561054019
     },
     "LPP.WA": {
@@ -3401,7 +3401,7 @@
       "umsatz": 104780000000,
       "gewinn": 3705000000,
       "cashflow": 6562000000,
-      "eigenkapital": 17843000000,
+      "eigenkapital": 18367000000,
       "aktien": 454296736
     },
     "TIT.MI": {
@@ -3731,8 +3731,8 @@
       "umsatz": 9552000000,
       "gewinn": 693000000,
       "cashflow": 2939000000,
-      "eigenkapital": 6460000000,
-      "aktien": 249464000
+      "eigenkapital": 6275000000,
+      "aktien": 246440000
     },
     "WDC": {
       "umsatz": 9520000000,
