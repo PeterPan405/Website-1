@@ -44,6 +44,14 @@ on:
         description: 'Zusätzliche YouTube-Kennungen, mit Komma getrennt'
         type: string
         default: ''
+      # 29.11.2026: Der Podcast ist eingestellt (Betreiber: „Alte Folgen alle
+      # löschen“). Mit `alle` wird jede Folge von YouTube gelöscht, Register
+      # und Momentaufnahme werden geleert, der Feed hat danach keine Folge
+      # mehr, und die MP3-Dateien auf dem Server werden entfernt.
+      alle:
+        description: 'ALLE Folgen löschen (YouTube, Register, Feed, MP3 auf dem Server) – endgültig'
+        type: boolean
+        default: false
 
 concurrency:
   group: podcast-zuruecknehmen
@@ -70,6 +78,7 @@ jobs:
         env:
           DATUM: ${{ inputs.datum }}
           VIDEOS: ${{ inputs.videos }}
+          ALLE: ${{ inputs.alle && 'ja' || '' }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
@@ -103,7 +112,7 @@ jobs:
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/podcast-eigener-feed.json
+          git add data/podcast-eigener-feed.json data/snapshots/podcast.json
           git commit -m "Podcast: Folge zurueckgenommen"
           git push
           neu=$(git rev-parse HEAD)
@@ -140,6 +149,7 @@ jobs:
           SSH_KEY: ${{ secrets.HOSTINGER_SSH_KEY }}
           SSH_PORT: '65002'
           ZIELPFAD: domains/iminvests.de/public_html
+          ALLE: ${{ inputs.alle && 'ja' || '' }}
         run: |
           if [ -z "$SSH_KEY" ] || [ -z "$HOST" ] || [ -z "$USER" ]; then
             echo "::error::Keine SSH-Zugangsdaten – der Feed bleibt unverändert."
@@ -207,8 +217,19 @@ jobs:
             ssh -p "$SSH_PORT" -i ~/.ssh/id_deploy "$USER@$HOST" \
               "mkdir -p '$ZIELPFAD/podcast-audio' \
                && cp ~/podcast-audio/feed.xml '$ZIELPFAD/podcast-audio/feed.xml'"
-            rm -f ~/.ssh/id_deploy
             echo "Feed erneuert: https://iminvests.de/podcast-audio/feed.xml"
+            # Bei ALLE auch die Tondateien (29.11.2026, Podcast eingestellt):
+            # Sonst bliebe jede Folge unter ihrer alten Adresse abrufbar. Nur
+            # *.mp3 in den beiden Podcast-Ordnern – der Feed bleibt (leer)
+            # stehen, damit Spotify ihn lesen und die Folgen herausnehmen kann.
+            if [ "$ALLE" = ja ]; then
+              ssh -p "$SSH_PORT" -i ~/.ssh/id_deploy "$USER@$HOST" \
+                "ls ~/podcast-audio/*.mp3 2>/dev/null | wc -l; \
+                 rm -f ~/podcast-audio/*.mp3 '$ZIELPFAD'/podcast-audio/*.mp3; \
+                 echo übrig: \$(ls ~/podcast-audio/*.mp3 '$ZIELPFAD'/podcast-audio/*.mp3 2>/dev/null | wc -l)"
+              echo "Tondateien auf dem Server entfernt."
+            fi
+            rm -f ~/.ssh/id_deploy
           else
             rm -f ~/.ssh/id_deploy
             echo "::error::Der Feed ließ sich nicht übertragen – Port $SSH_PORT antwortet nicht."

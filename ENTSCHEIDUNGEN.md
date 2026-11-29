@@ -5992,3 +5992,30 @@ sieht den Befund in seiner Probe und schreibt um; der Weg über die
 Schnittstelle fragt nicht nach – dort bleibt es eine Warnung, sonst ginge
 an solchen Tagen gar nichts hinaus (Betreiber 01.11.: „Stoppen ist nicht
 korrekt“).
+
+## Der Podcast ist eingestellt
+
+Betreiber am 29.11.2026: „wir stellen den Podcast jetzt ein nehme die Folgen
+herunter sowohl von YouTube als auch von Spotify. Alte Folgen alle löschen
+und ab jetzt keine neuen Folgen produzieren die Reputation. Dadurch ist sehr
+schlecht und wirft Kernschatten auf IM Capital zukünftig, wenn wir da so
+eine KI Scheiße produzieren.“
+
+Umgesetzt:
+
+- `podcast-erzeugen.yml` hat keine Termine mehr, und sein erster Job läuft
+  nicht (`if: false`) – damit auch keiner der folgenden.
+- Die Anstöße sind gestrichen: in `nachrichten.yml` (nach der Ausgabe), in
+  `kurse.yml` (Rückfall) und die Prüfung in `ausgabe-waechter.yml`. Ohne
+  diese drei Stellen bliebe ein Lauf, der jeden Morgen eine Folge vermisst
+  und rot wird.
+- `podcast.yml` (Abruf des Kanals für `/podcast/`) läuft nicht mehr nach
+  Termin.
+- `podcast-zuruecknehmen.yml` hat den Schalter `alle`: jedes Video aus
+  Register und Momentaufnahme bei YouTube löschen, beide Listen leeren, den
+  leeren Feed auf den Server legen und die MP3-Dateien dort entfernen.
+  Spotify liest den Feed und nimmt die Folgen heraus; die Sendung selbst
+  entfernt der Betreiber in Spotify for Creators.
+
+Wer den Podcast wieder aufnehmen will, findet Termine und Anstöße im
+Git-Verlauf dieses Commits.

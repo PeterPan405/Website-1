@@ -51,30 +51,15 @@ name: Podcastfolge erzeugen
 # GitHub am ehesten verworfen. Und weil geplante Läufe regelmäßig ganz
 # ausfallen, stößt `kurse.yml` den Lauf an, wenn er heute nicht stattfand.
 
+# ── EINGESTELLT (29.11.2026) ─────────────────────────────────────────────
+# Der Betreiber: „wir stellen den Podcast jetzt ein … ab jetzt keine neuen
+# Folgen produzieren. Die Reputation dadurch ist sehr schlecht und wirft
+# Kernschatten auf IM Capital.“ Die beiden Termine sind gestrichen, die
+# Anstöße in `nachrichten.yml`, `kurse.yml` und `ausgabe-waechter.yml`
+# ebenso, und der Job `text` – an dem alle anderen hängen – läuft nicht
+# mehr, auch nicht von Hand. Wer den Podcast wieder aufnehmen will, nimmt
+# `if: false` heraus und stellt Termine und Anstöße wieder her (Git-Verlauf).
 on:
-  schedule:
-    # **Jeden Tag.** Seit dem 9. August 2026 erscheint die Folge sieben Tage
-    # die Woche – Anordnung des Betreibers.
-    #
-    # Vorher stand hier `1-5` und daneben ein zweiter Eintrag für Sonntage,
-    # den ein Riegel über `data/podcast-probetage.txt` gewöhnlich sofort
-    # wieder abbrach. Beides ist weg: Ein Wochenende, an dem nichts
-    # erscheint, gibt es nicht mehr, und damit auch keinen Probetag, der
-    # eine Ausnahme davon wäre.
-    #
-    # Der Nachrichtenlauf lief ohnehin schon täglich – die Tagesausgabe, die
-    # hier vertont wird, ist also auch am Samstag da.
-    # **Nur noch Rückfall.** Seit dem 11. August 2026 stößt
-    # `nachrichten.yml` die Folge an, sobald die Tagesausgabe steht – der
-    # Podcast vertont sie, und vorher hat er nichts zu sprechen. Ein fester
-    # Termin war deshalb immer nur eine Schätzung, wann die Ausgabe fertig
-    # sein könnte, und am 11. August ging sie um 74 Minuten daneben.
-    #
-    # Die beiden Termine hier greifen, wenn der Anstoß ausbleibt: 03:53 und
-    # 04:33 deutscher Zeit. Der spätere ist der letzte, der die Frist um
-    # 6:00 noch hält – 37 Minuten braucht die Folge.
-    - cron: '53 1 * * *'
-    - cron: '33 2 * * *'
   workflow_dispatch:
     inputs:
       zugang_pruefen:
@@ -103,6 +88,9 @@ jobs:
   # 1. Der Text. Schnell, und ohne ihn hat der Rest nichts zu tun.
   # ====================================================================
   text:
+    # Eingestellt am 29.11.2026 – siehe oben. Ohne diesen Job laufen auch
+    # `sprechen` und `veroeffentlichen` nicht (`needs`).
+    if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:

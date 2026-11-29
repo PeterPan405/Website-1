@@ -612,38 +612,8 @@ jobs:
           echo "Der Paketbau ist angefordert – die Ausgabe geht damit auf den Webspace."
 
       # ------------------------------------------------------------------
-      # Und die Folge des Tages gleich mit.
-      #
-      # ## Warum der Podcast hier hängt und nicht an einer Uhrzeit
-      #
-      # Weil er ohnehin auf genau dieses Ereignis wartet: Er vertont die
-      # Tagesausgabe, und vorher hat er nichts zu sprechen. Ein eigener Termin
-      # ist deshalb bestenfalls eine Schätzung, wann die Ausgabe fertig sein
-      # könnte – und schlimmstenfalls das, was am 11. August 2026 passierte:
-      #
-      #     02:53 UTC   der Podcasttermin
-      #     04:07 UTC   ausgeführt, 74 Minuten zu spät
-      #     06:20 UTC   die Folge war schließlich oben – 8:20 deutscher Zeit
-      #
-      # Die Zusage lautet 6:00 Uhr deutscher Zeit. Sie hält nicht, wenn das
-      # letzte Glied der Kette auf eine Uhr wartet, die zwei Stunden nachgeht.
-      #
-      # Angestoßen statt terminiert braucht die Folge ab hier rund 37 Minuten.
-      # Selbst wenn dieser Lauf erst um 02:43 UTC zum Zuge käme – dem letzten
-      # Cron –, wäre sie um 03:20 UTC online, also 5:20 deutscher Zeit.
-      #
-      # Doppelt angestoßen schadet nicht: `podcast-erzeugen.yml` fragt als
-      # Erstes `origin/main`, ob die Folge des Tages schon im Register steht,
-      # und der Upload fragt vorher noch einmal den Kanal selbst.
-      - name: Podcastfolge anstoßen
-        if: steps.veroeffentlichen.outputs.gepusht == 'ja'
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          gh workflow run podcast-erzeugen.yml \
-            --repo "${{ github.repository }}" --ref main \
-            && echo "Die Folge des Tages ist angefordert – sie vertont die eben geschriebene Ausgabe." \
-            || echo "::warning::Der Podcastlauf ließ sich nicht anstoßen – Cron und kurse.yml greifen."
+      # (29.11.2026: Der Anstoß der Podcastfolge ist entfallen – der Podcast
+      # ist eingestellt, siehe `podcast-erzeugen.yml`.)
 
       # ------------------------------------------------------------------
       # Zuletzt: Was schon vor der Ausgabe rot war, wird nicht verschwiegen.

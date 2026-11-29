@@ -12,9 +12,9 @@ name: Podcastfolgen aktualisieren
 # jeder Abspieler liest ihn.
 
 on:
-  schedule:
-    # Täglich um 04:40 UTC – vor dem Kursabruf und nach den nächtlichen Läufen.
-    - cron: '41 3 * * *'
+  # Der tägliche Termin ist gestrichen (29.11.2026): Der Podcast ist
+  # eingestellt, die Folgen sind gelöscht – ein Abruf des Kanals hätte nichts
+  # mehr zu holen und dürfte nichts zurückbringen.
   workflow_dispatch:
 
 concurrency:
