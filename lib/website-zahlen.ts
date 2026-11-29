@@ -10,7 +10,6 @@ import { getLearnTopics, getLearnLevelParams } from '@/lib/learn'
 import { getInstruments } from '@/lib/markets'
 import { METHODEN } from '@/lib/methoden'
 import { getNewsArticles } from '@/lib/news'
-import { getFolgen } from '@/lib/podcast'
 import { getQuartalsterminAbdeckung } from '@/lib/quartalstermine'
 import { getQuellengruppen } from '@/lib/quellen'
 
@@ -76,7 +75,6 @@ export async function getWebsiteZahlen(): Promise<Zahl[]> {
     ])
 
   const lektionen = getAlleLektionen()
-  const folgen = getFolgen()
 
   /*
     `getGlossar()` liefert die Einträge flach, `getQuellengruppen()` gruppiert.
@@ -146,13 +144,8 @@ export async function getWebsiteZahlen(): Promise<Zahl[]> {
       hinweis: 'Eine je Erscheinungstag, seit dem Start.',
       ziel: '/news/tag',
     },
-    {
-      id: 'podcastfolgen',
-      label: 'Podcastfolgen',
-      wert: folgen.length,
-      hinweis: 'Täglich, rund fünf Minuten – Text und Stimme mit KI erzeugt.',
-      ziel: '/podcast',
-    },
+    /* „Podcastfolgen“ entfällt: Der Podcast ist am 29.11.2026 eingestellt, alle
+       Folgen gelöscht. Eine Zahl, die gewollt null ist, bewacht nichts. */
     {
       id: 'glossarbegriffe',
       label: 'Glossarbegriffe',
