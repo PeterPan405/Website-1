@@ -202,7 +202,9 @@ pruefen(
     dass wieder eine Folge entstanden ist, und dann muss sie geprüft werden.
   */
   if (register.folgen.length === 0) {
-    console.log('     Podcast eingestellt (29.11.2026) – Register leer, nichts abzugleichen.')
+    console.log(
+      '     Podcast eingestellt (29.11.2026) – Register leer, nichts abzugleichen.'
+    )
   } else {
     pruefen(
       'Es gibt Folgen mit Hinweis im Bestand',
