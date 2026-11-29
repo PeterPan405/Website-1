@@ -45,6 +45,7 @@ import {
 import { abstandZumHoch } from '@/lib/instagram/arten/begriff'
 import { MARGEN_SEC } from '@/data/instagram-reihen-margen'
 import { GEBURTENZIFFER_2024 } from '@/data/instagram-reihen-geburten'
+import { MARKTBREITE } from '@/data/instagram-reihen-marktbreite'
 import { dossier as dossierArt } from '@/lib/instagram/arten/dossier'
 import { zoneVon, zonen as zonenArt } from '@/lib/instagram/arten/zonen'
 import {
@@ -3137,6 +3138,47 @@ for (let i = 1; i < nachDatum.length; i++)
     pruefe(
       'Geburten: die Beschriftung nennt die Ausnahme Monaco',
       k.text.includes('Monaco bei 2,10')
+    )
+  }
+}
+
+/* 29.11.2026: Eine Woche, zwei Extreme – Marktbreite (eigene Zählung). Einseiter, tacho. */
+{
+  const k = karteVom('2026-11-29')
+  pruefe('Marktbreite: Karte für den 29.11. ist ein Tacho', k?.art === 'tacho')
+  if (k?.art === 'tacho') {
+    pruefe(
+      'Marktbreite: keine Beanstandung',
+      pruefeZahlenkarte(k).length === 0,
+      pruefeZahlenkarte(k).join(' | ')
+    )
+    pruefe(
+      'Marktbreite: Form anders als am Vortag',
+      form(k) !== form(karteVom('2026-11-28')!)
+    )
+    const { freitag, freitagDavor, hoechsterTag } = MARKTBREITE
+    pruefe(
+      'Marktbreite: Tacho-Werte aus der eingefrorenen Zählung',
+      k.von.wert === freitagDavor.steigend &&
+        k.ist.wert === freitag.steigend &&
+        k.bis.wert === hoechsterTag.steigend
+    )
+    pruefe(
+      'Marktbreite: „1.027 Aktien“ stimmt an beiden Freitagen',
+      freitag.steigend + freitag.fallend + freitag.unveraendert === 1027 &&
+        freitagDavor.steigend + freitagDavor.fallend + freitagDavor.unveraendert === 1027
+    )
+    const reihe = (
+      JSON.parse(readFileSync('data/snapshots/marktbreite.json', 'utf8')) as {
+        reihe: { d: string; steigend: number }[]
+      }
+    ).reihe
+    pruefe(
+      'Marktbreite: zwischen 8.4. und 27.11. kein Tag mit mehr Aktien im Plus, und keiner davor über 818',
+      reihe
+        .filter((p) => p.d > '2026-04-08' && p.d < '2026-11-27')
+        .every((p) => p.steigend < 815) &&
+        reihe.filter((p) => p.d <= '2026-11-27').every((p) => p.steigend <= 818)
     )
   }
 }

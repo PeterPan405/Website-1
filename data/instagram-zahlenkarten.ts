@@ -54,6 +54,45 @@ import { DAX_NUR_SOMMER, DAX_NUR_WINTER } from './instagram-reihen-dax-halbjahre
 export const zahlenkarten: Zahlenkarte[] = [
   {
     /*
+      Zahlenkarte 29.11.2026, „Eine Woche, zwei Extreme“ – vollautomatisch,
+      Ideenpool Nr. 2 („762 von 1.027 Aktien fielen – das Angst-Barometer“,
+      jetzt mit dem Gegenstück eine Woche später), Aufhänger-Typ „Barometer“
+      – in den sieben Tagen davor nicht vergeben. Einseiter (28.11. auch
+      Einseiter; höchstens zwei Tage dieselbe Klasse). Sonntag – ein
+      Wochenrückblick passt.
+
+      Zahlen: data/snapshots/marktbreite.json, eigene Aufzeichnung beim
+      Kursabruf über alle Aktien aus data/markets.ts (1.027 mit Kurs, aus
+      aller Welt, 303 aus den USA, 90 aus Deutschland), eingefroren in
+      data/instagram-reihen-marktbreite.ts. 20.11.: 245 im Plus, 762 im
+      Minus; 27.11.: 815 im Plus, 197 im Minus – so viele wie seit dem
+      08.04.2026 (818) nicht, in der Reihe seit 25.06.2025 der zweithöchste
+      Wert. Kein Warum: Die Reihe nennt keine Gründe.
+    */
+    art: 'tacho',
+    datum: '2026-11-29',
+    freigabe: '2026-11-29',
+    titel: [{ text: 'Eine Woche,' }, { text: 'zwei Extreme.', gruen: true }],
+    unterzeile: 'Wie viele von 1.027 großen Aktien weltweit am Tag im Plus schlossen.',
+    von: { wert: 245, zahl: '245', text: 'Freitag, 20. November' },
+    bis: { wert: 818, zahl: '818', text: 'Höchstwert, 8. April' },
+    ist: { wert: 815, zahl: '815', text: 'Freitag, 27. November' },
+    satz: 'So viele im Plus wie seit dem 8. April nicht.',
+    fusszeile:
+      'Stand: 27.11.2026 | Quelle: Yahoo Finance (Schlusskurse); eigene Zählung über 1.027 Aktien',
+    text:
+      'Eine Woche, zwei Extreme. 🌡️\n\n' +
+      'Wir zählen jeden Handelstag, wie viele von 1.027 großen Aktien aus aller Welt im Plus schließen.\n\n' +
+      'Freitag, 20. November: 245 im Plus, 762 im Minus.\n' +
+      'Freitag, 27. November: 815 im Plus, 197 im Minus.\n\n' +
+      'So viele Aktien im Plus gab es zuletzt am 8. April (818) – in unserer Zählung seit Juni 2025 der zweithöchste Wert.\n\n' +
+      'Im Schnitt: −1,82 % am 20. November, +1,50 % am 27. November.\n\n' +
+      'Warum? Das sagt die Zählung nicht – sie misst nur, wie breit der Markt sich bewegt.\n\n' +
+      'Quelle: Yahoo Finance (Schlusskurse); eigene Zählung über 1.027 Aktien (303 aus den USA, 90 aus Deutschland)',
+    schlagworte: ['börse', 'aktien', 'wochenrückblick', 'investieren', 'finanzen'],
+  },
+  {
+    /*
       Zahlenkarte 28.11.2026, „Kinder pro Frau: EU-weit unter 2“ –
       vollautomatisch, Ideenpool Nr. 13 („Wo die Kinder fehlen“, nur die
       Karte), Aufhänger-Typ „Weltkarte/Länder“ – in den sieben Tagen davor
