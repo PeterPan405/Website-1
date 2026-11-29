@@ -1,0 +1,26 @@
+{
+  "zusammenfassung": "Spanien wählt ein neues Parlament, der EU-Haushaltsgipfel scheitert, Dangotes Raffinerie geht an die Börse, ein Billigflieger wird insolvent, und die USA weisen Irans Vorwürfe zu einem Angriff auf einen Flugzeugträger zurück.",
+  "kacheln": [
+    {
+      "titel": "Spanien vor Machtwechsel",
+      "text": "Spanien wählt ein neues Parlament. Umfragen sehen die Mitte-rechts-Partei PP vorn, für eine Mehrheit könnte sie auf die rechtsextreme Vox angewiesen sein."
+    },
+    {
+      "titel": "EU-Gipfel ohne Einigung",
+      "text": "Die EU-Staaten haben sich beim Gipfel in Brüssel nicht auf den Haushalt bis 2034 geeinigt. Sechs Länder fordern weitere Kürzungen, die Gespräche gehen im Dezember weiter."
+    },
+    {
+      "titel": "Afrikas größter Börsengang",
+      "text": "Die nigerianische Dangote-Raffinerie geht an die Börse in Lagos. Beim Ausgabepreis ergibt sich eine Bewertung von rund 47 Milliarden Dollar."
+    },
+    {
+      "titel": "Billigflieger ist insolvent",
+      "text": "Die norwegische Fluggesellschaft Norse Atlantic hat Insolvenz angemeldet. Stark gestiegene Treibstoffkosten seit Kriegsbeginn im Iran hatten das Unternehmen zuvor in eine Notlage gebracht."
+    },
+    {
+      "titel": "USA weisen Iran-Vorwurf ab",
+      "text": "Irans Marinechef behauptete einen Angriff auf den US-Flugzeugträger Abraham Lincoln. Das US-Militär wies das als erfundene Lüge zurück."
+    }
+  ],
+  "schlagworte": ["spanien", "iran", "ölpreis", "börse", "wirtschaft"]
+}

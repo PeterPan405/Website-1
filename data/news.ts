@@ -101,6 +101,321 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    slug: 'spaniens-wahl-sanchez-amtszeit',
+    title: "Spaniens vorgezogene Wahl kann Sánchez' Amtszeit beenden",
+    teaser:
+      'Spanien wählt heute ein neues Parlament. Umfragen sehen die Mitte-rechts-Partei PP vorn – für eine Mehrheit braucht sie wohl die rechtsextreme Vox.',
+    category: 'Märkte',
+    publishedAt: '2026-11-29T07:50:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Spanien', 'Wahl', 'Sánchez', 'Politik'],
+    relatedTopics: ['aktien-laender-branchen', 'waehrungen-wechselkurse'],
+    relatedSymbols: ['eur-usd'],
+    sources: [
+      {
+        label:
+          "CNBC, Meldung vom 27.11.2026, 13:00 Uhr GMT: „Spain's election could pull Madrid closer to Trump's Washington\"",
+        url: 'https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Spanien wählt heute ein neues Parlament. Ministerpräsident Pedro Sánchez hatte die Wahl vorgezogen, nachdem das Parlament zwei Dekrete zum Mieterschutz abgelehnt hatte. Ein überarbeitetes Dekret gegen Mieterhöhungen und Räumungen in bestimmten Fällen wurde später bestätigt.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Die Ausgangslage in den Umfragen',
+      },
+      {
+        type: 'paragraph',
+        text: 'Im Durchschnitt der Umfragen von El País vom 24. November liegt die konservative Partido Popular unter Alberto Núñez Feijóo mit 31,4 Prozent vorn, vor den Sozialisten von Sánchez mit 29,1 Prozent. Die rechtsextreme Vox unter Santiago Abascal kommt auf 17,9 Prozent. Mehrere Sitzprognosen sehen PP und Vox gemeinsam über den 176 Sitzen, die im 350 Sitze zählenden Unterhaus für eine Mehrheit nötig sind.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Wohnen als zentrales Thema',
+      },
+      {
+        type: 'paragraph',
+        text: 'Laut einer YouGov-Umfrage nennen 53 Prozent der Befragten das Wohnen als eines der zwei wichtigsten Probleme des Landes. Die Kaufpreise für Immobilien haben sich nach Eurostat-Daten im Jahrzehnt bis zum zweiten Quartal 2026 nahezu verdoppelt. Die PP will das Wohnungsgesetz von 2023 aufheben, die Sozialisten wollen den Mieterschutz dagegen ausbauen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Der Blick nach Washington',
+      },
+      {
+        type: 'paragraph',
+        text: 'Sánchez war mit US-Präsident Donald Trump über Nato-Ausgaben, den Gaza-Krieg und die Weigerung in Konflikt geraten, amerikanischen Streitkräften Stützpunkte für den Einsatz gegen Iran zu erlauben. Laut CNBC drohte Trump, den gesamten Handel mit Spanien zu stoppen. Die Analystin Carla Hobbs erwartet von einer PP-Regierung engere Bindungen an die USA.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Eine Regierungsbeteiligung von Vox wäre die erste einer rechtsextremen Partei in Spanien seit dem Ende der Franco-Diktatur 1975 – und ein Testfall dafür, ob weitere Mitte-rechts-Parteien in Europa vor den Wahlen in Frankreich und Polen im kommenden Jahr ähnliche Bündnisse eingehen.',
+      },
+    ],
+  },
+  {
+    slug: 'eu-haushaltsgipfel-scheitert-2034',
+    title: 'EU-Gipfel scheitert an Milliardenstreit über Haushalt bis 2034',
+    teaser:
+      'Der Gipfel der EU-Staats- und Regierungschefs ist ohne Einigung auf den Haushalt bis 2034 zu Ende gegangen. Sechs Länder fordern tiefere Kürzungen.',
+    category: 'Märkte',
+    publishedAt: '2026-11-29T07:45:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['EU', 'Haushalt', 'Brüssel', 'Merz'],
+    relatedTopics: ['staatsanleihe', 'schulden-und-kredit'],
+    relatedSymbols: ['euro-stoxx-50'],
+    sources: [
+      {
+        label:
+          'CNBC, Meldung vom 27.11.2026, 14:12 Uhr GMT: „EU leaders fail to break $1.7 trillion budget deadlock as political pressure mounts"',
+        url: 'https://www.cnbc.com/2026/11/27/eu-budget-2028-2034-deadlock.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die Staats- und Regierungschefs der EU sind beim Gipfel in Brüssel ohne Einigung auf den Haushalt für die Jahre 2028 bis 2034 auseinandergegangen. Ratspräsident António Costa hatte zuvor ein auf 1,58 Billionen Euro gekürztes Volumen vorgeschlagen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Der Streit um die Kürzungen',
+      },
+      {
+        type: 'paragraph',
+        text: 'Sechs Nettozahler-Staaten fordern deutlich stärkere Einschnitte. Sie wollen die Mittel auf Verteidigung, Wettbewerbsfähigkeit, Innovation und die Bekämpfung irregulärer Migration konzentrieren. Die meisten anderen Mitgliedstaaten lehnen weitere Kürzungen ab, einige wollen frühere Einschnitte sogar zurücknehmen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Zwölf Stunden ohne Ergebnis',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der Gipfel dauerte laut CNBC rund zwölf Stunden. Zeitweise verließen Teilnehmer dem Bericht der BBC zufolge zwischenzeitlich die Runde. Auch das Europaparlament ist unzufrieden: Der rumänische Europaabgeordnete Siegfried Mureşan warf dem Rat vor, Kürzungen zu fordern, während das Parlament mehr Investitionen verlange.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Der Zeitdruck aus Paris',
+      },
+      {
+        type: 'paragraph',
+        text: 'Frankreichs Präsident Emmanuel Macron drängt auf eine Einigung noch in diesem Jahr. Nach dem 31. Dezember sei er politisch kaum noch in der Lage, die Haushaltsdebatte wieder aufzunehmen, sagte er laut CNBC, weil der französische Präsidentschaftswahlkampf 2027 dann zu nahe rücke. Die rechtsextreme Marine Le Pen gilt in diesem Wahlkampf als Favoritin.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Scheitert auch der Dezember-Termin, geriete die Einigung über den größten gemeinsamen EU-Haushalt mitten in die Wahljahre in Frankreich, Spanien, Polen und Italien – ein politisches Umfeld, in dem Kürzungen oder höhere Beiträge noch schwerer zu vermitteln wären.',
+      },
+    ],
+  },
+  {
+    slug: 'dangote-raffinerie-boersengang-lagos',
+    title: 'Dangote bringt seine Megaraffinerie an die Börse von Lagos',
+    teaser:
+      'Die größte Raffinerie Afrikas wagt den größten Börsengang des Kontinents. Beim Ausgabepreis ergibt sich eine Bewertung von rund 47 Milliarden Dollar.',
+    category: 'Märkte',
+    publishedAt: '2026-11-29T07:40:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Dangote', 'Börsengang', 'Nigeria', 'Öl'],
+    relatedTopics: ['boerse', 'rohstoffe'],
+    relatedSymbols: ['brent'],
+    sources: [
+      {
+        label:
+          'CNBC, Meldung vom 28.11.2026: „Africa\'s richest man is taking his mega-refinery public in a blockbuster IPO"',
+        url: 'https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die Dangote Petroleum Refinery in Lagos bringt einen Minderheitsanteil an die Börse. Es ist der bislang größte Börsengang in der Geschichte Afrikas.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Die Zahlen zum Börsengang',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Aktien werden zu 525 Naira, umgerechnet rund 0,39 Dollar, ausgegeben. Daraus ergibt sich nach einer Berechnung von Reuters eine Bewertung von etwa 47 Milliarden Dollar. Mindestens zehn Aktien müssen Anleger zeichnen, der Handelsstart ist laut CNBC für den 1. Dezember in Lagos vorgesehen – vorbehaltlich der behördlichen Genehmigung. Die Raffinerie äußerte sich dazu bislang nicht.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Eine Raffinerie als Kronjuwel',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Anlage ist seit 2024 in Betrieb, wurde für rund 20 Milliarden Dollar gebaut und verarbeitet derzeit 650.000 bis 700.000 Barrel Öl pro Tag. Bis 2029 soll die Kapazität auf 1,4 Millionen Barrel verdoppelt werden. Gründer Aliko Dangote gilt laut CNBC als reichster Mann Afrikas und nannte den Börsengang einen „IPO for the people".',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Starke Nachfrage aus aller Welt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Emission war nach Medienberichten deutlich überzeichnet. Anträge kamen aus 120 Ländern und allen 54 afrikanischen Staaten. Die Verladungen von Raffinerieprodukten erreichten in den ersten drei Novemberwochen mit 575.000 Barrel pro Tag einen Rekord, nach durchschnittlich rund 400.000 Barrel von Januar bis Oktober.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Die Raffinerie liefert bereits einen wichtigen Teil des Kerosins für Westafrika, seit Lieferungen aus dem kriegsgeplagten Nahen Osten gestört sind. Gelingt der Börsengang, wäre das nach Einschätzung von Capital Economics ein seltenes Beispiel für erfolgreiche Industriepolitik auf dem afrikanischen Kontinent.',
+      },
+    ],
+  },
+  {
+    slug: 'norse-atlantic-insolvenz-treibstoff',
+    title: 'Billigflieger Norse Atlantic meldet Insolvenz in Norwegen',
+    teaser:
+      'Explodierende Treibstoffkosten seit Kriegsbeginn im Iran haben die norwegische Fluggesellschaft Norse Atlantic in die Zahlungsunfähigkeit getrieben.',
+    category: 'Märkte',
+    publishedAt: '2026-11-29T07:35:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['Fluggesellschaft', 'Insolvenz', 'Treibstoffkosten', 'Norwegen'],
+    relatedTopics: ['schulden-und-kredit'],
+    relatedSymbols: ['brent'],
+    sources: [
+      {
+        label:
+          'CNBC, Meldung vom 27.11.2026, 18:20 Uhr GMT: „Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding"',
+        url: 'https://www.cnbc.com/2026/11/27/norse-atlantic-bankruptcy-fuel-costs.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die norwegische Billigfluggesellschaft Norse Atlantic hat am Freitag beim Amtsgericht Agder Insolvenz angemeldet. Alle Flüge sind gestrichen, der Ticketverkauf ist eingestellt.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Warum das Geld nicht mehr reichte',
+      },
+      {
+        type: 'paragraph',
+        text: 'Nach eigenen Angaben gelang es dem Unternehmen trotz intensiver Bemühungen nicht, ausreichend Finanzierung für die kurzfristige Liquidität zu sichern. Wenige Tage zuvor hatte Norse Atlantic von einer kritischen finanziellen Lage gesprochen und Optionen von einer Übernahme bis zu kurzfristigen Kapazitätsverträgen geprüft.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Der Treibstoff als Auslöser',
+      },
+      {
+        type: 'paragraph',
+        text: 'Seit Beginn des Kriegs im Iran am 28. Februar sind die Kerosinpreise laut der Luftfahrtorganisation IATA um fast 72 Prozent auf 155 Dollar je Barrel gestiegen, Stand der Woche bis zum 20. November. Die Aktie von Norse Atlantic war bereits am Mittwoch zuvor um 85 Prozent eingebrochen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Nicht die erste Fluggesellschaft diesen Winter',
+      },
+      {
+        type: 'paragraph',
+        text: 'Norse Atlantic ist nach CNBC-Angaben nicht die einzige europäische Fluggesellschaft, die diesen Winter den Betrieb einstellt. Auch AirExplore aus der Slowakei, AlbaStar aus Spanien und Fly4 aus Irland haben ihren Flugbetrieb beendet. Firmenchef Eivind Roald entschuldigte sich bei Passagieren, Mitarbeitern und Partnern für die Folgen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Der Zusammenbruch zeigt, wie knapp die Gewinnmargen vieler Billigflieger kalkuliert sind. Ein einzelner geopolitischer Schock bei den Treibstoffkosten kann binnen Monaten über die Zahlungsfähigkeit entscheiden.',
+      },
+    ],
+  },
+  {
+    slug: 'centcom-iran-vorwurf-flugzeugtraeger',
+    title: 'Centcom weist Irans Vorwurf zum Angriff auf Flugzeugträger zurück',
+    teaser:
+      'Irans Marinechef behauptete einen Angriff auf die USS Abraham Lincoln. Das US-Zentralkommando Centcom nannte das eine erfundene Lüge.',
+    category: 'Märkte',
+    publishedAt: '2026-11-29T07:30:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Iran', 'Öl', 'Militär', 'Hormus'],
+    relatedTopics: ['rohstoffe'],
+    relatedSymbols: ['brent', 'wti'],
+    sources: [
+      {
+        label:
+          'CNBC, Meldung vom 28.11.2026: „U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls"',
+        url: 'https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html',
+      },
+      {
+        label:
+          'CNBC, Meldung vom 28.11.2026: „The Iran war could shatter rising expectations of surplus oil supply in coming months"',
+        url: 'https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Irans Marinechef Amir Shahram Irani hat laut der Nachrichtenagentur Tasnim neue Vorwürfe gegen die USA erhoben. Er behauptete, iranische Kräfte hätten zwei zuvor gestohlene Tanker zurückerobert und am ersten Kriegstag den Flugzeugträger USS Abraham Lincoln angegriffen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Das US-Zentralkommando widerspricht',
+      },
+      {
+        type: 'paragraph',
+        text: 'Centcom bezeichnete die Aussagen als erfundene Lüge und erklärte, Iran verfüge gar nicht mehr über eine Marine. Die Lincoln-Kampfgruppe sei gut geschützt gewesen und nie getroffen worden. Sie sei im vergangenen Monat nach einem Einsatz in die USA zurückgekehrt.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Gebühren für die Durchfahrt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Irans Marinechef sprach zudem von „Millionen Dollar", die die USA pro Schiff für die Durchfahrt durch die Straße von Hormus verlangten. Centcom erklärte dazu, es gebe keine solche Gebühr für durchfahrende Schiffe. Die USA und ihre Partner hätten dort die Freiheit der Schifffahrt wiederhergestellt.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was das für den Ölpreis bedeutet',
+      },
+      {
+        type: 'paragraph',
+        text: 'Brent-Öl beendete am Freitag eine dreiwöchige Verlustserie und legte in der Woche rund drei Prozent zu, nach einem Rückgang um etwa ein Fünftel im gesamten November. Die Rohölexporte aus dem Nahen Osten lagen zuletzt bei 12,8 Millionen Barrel pro Tag, laut dem Datendienst Kpler rund ein Viertel unter dem Niveau vor Kriegsbeginn.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Analysten wie David Goldwyn halten die von der Internationalen Energieagentur erwartete Angebotsschwemme für unwahrscheinlich, solange der Krieg andauert. Jede neue Eskalation in der Straße von Hormus könnte die Preise nach Einschätzung von Rapidan Energy deutlich über 100 Dollar je Barrel treiben.',
+      },
+    ],
+  },
+  {
     slug: 'tarifabschluss-metall-elektroindustrie-mannheim',
     title: 'Tarifeinigung in der Metallindustrie: 4,3 Prozent mehr Lohn',
     teaser:
