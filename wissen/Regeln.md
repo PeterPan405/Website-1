@@ -176,7 +176,7 @@ Die Prüfung in `scripts/nachrichten-erzeugen.ts` spiegelt `lib/news-validate.ts
 
 → `ENTSCHEIDUNGEN.md`: [[Jeden Tag neue Bilder]], [[Meta merkt sich Bilder an der Adresse]], [[Der Prompt zählt in Bytes]]
 
-## Der Fahrplan – Zusage ist 6:00 Uhr deutscher Zeit, für Nachrichten und Folge
+## Der Fahrplan – Zusage ist 6:00 Uhr deutscher Zeit für die Nachrichten
 
 | Deutsche Zeit | UTC   | Was                                                        |
 | ------------- | ----- | ---------------------------------------------------------- |
@@ -186,11 +186,8 @@ Die Prüfung in `scripts/nachrichten-erzeugen.ts` spiegelt `lib/news-validate.ts
 | **↳ sofort**  | –     | der Agent **stößt den Nachrichtenlauf an**                 |
 | 03:03 / 03:33 | 01:03 | zweiter und dritter Anlauf des Agenten                     |
 | **↳ ~03:00**  | 01:00 | `nachrichten.yml` – prüfen, bauen, senden → live ab ~03:20 |
-| **↳ sofort**  | –     | der Nachrichtenlauf **stößt den Podcast an**               |
 | **↳ ~03:20**  | 01:20 | `paket-bauen.yml` → Tagesbilder → **Instagram-Beitrag**    |
-| **~04:00**    | 02:00 | **die Folge ist online**                                   |
 | 03:13 … 04:47 | 01:13 | `nachrichten.yml` als Cron – vier Rückfalltermine          |
-| 03:53 / 04:33 | 01:53 | `podcast-erzeugen.yml` als Cron – zwei Rückfalltermine     |
 | 04:52         | 02:52 | `instagram-beitrag.yml` als Cron – der Rückfall            |
 | ab 03:00      | 01:00 | `kurse.yml` stößt an, was fehlt – alle 5 Minuten geplant   |
 | 05:11         | 03:11 | `ausgabe-waechter.yml` – der Alarm kommt **vor** der Frist |
@@ -202,10 +199,10 @@ Die Prüfung in `scripts/nachrichten-erzeugen.ts` spiegelt `lib/news-validate.ts
   stehen – ein doppelter kostet vierzig Sekunden, ein fehlender den Tag.
 - **Wer eine Zeit ändert, ändert alle** – die Routine „Zeitumstellung" zieht sie
   zweimal im Jahr nach.
-- Der Podcast **muss nach** der Nachrichtenausgabe laufen – er vertont sie.
 - Der **Instagram-Beitrag muss nach der Übertragung** laufen: Meta holt die
   Bilder von der Website, und die Adresse antwortet auch mit gestern.
-- Die Folge erscheint **täglich**.
+- **Der Podcast ist eingestellt (29.11.2026)**, alle Folgen gelöscht – keine
+  neuen, auch nicht von Hand (`podcast-erzeugen.yml`).
 - `folgennummer()` zählt zweiteilig, Naht am 9. August 2026 – keine Lücke.
 
 → `ENTSCHEIDUNGEN.md`: [[Diese Umgebung erreicht nur GitHub#Wann die Nachrichten entstehen – und wann der Podcast|Wann die Nachrichten entstehen – und wann der Podcast]]

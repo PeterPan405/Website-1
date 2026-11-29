@@ -171,9 +171,11 @@ jobs:
       # 9. August 2026 falsch: Die Folge erscheint sieben Tage die Woche.
       # Ausgerechnet an den Tagen, an denen am wenigsten sonst läuft, hätte
       # der Wächter geschwiegen.
+      # Eingestellt am 29.11.2026: Der Podcast erscheint nicht mehr (Betreiber),
+      # also fragt der Wächter auch nicht mehr nach der Folge.
       - name: Steht die Folge von heute?
         id: podcast
-        if: inputs.tag == ''
+        if: ${{ false }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

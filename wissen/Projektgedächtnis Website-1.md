@@ -22,6 +22,10 @@ Repository – dieser Ordner ist ein Abbild und wird erzeugt, nicht gepflegt.
 
 - **2026-11-21** – [[Ein Name der letzten drei Tage gehört nach hinten]]
 - **2026-11-20** – [[Die Zahlenkarte geht vollautomatisch hinaus]]
+    - [[Die Zahlenkarte geht vollautomatisch hinaus#Der Riegel bleibt, nur die Hand wechselt|Der Riegel bleibt, nur die Hand wechselt]]
+    - [[Die Zahlenkarte geht vollautomatisch hinaus#Was die Routine nicht darf|Was die Routine nicht darf]]
+    - [[Die Zahlenkarte geht vollautomatisch hinaus#Schlagzeile, keine Zahlenkolonne|Schlagzeile, keine Zahlenkolonne]]
+    - [[Die Zahlenkarte geht vollautomatisch hinaus#Der Podcast ist eingestellt|Der Podcast ist eingestellt]]
 - **2026-11-10** – [[Dauerthemen]]
 - **2026-10-27** – [[Die Designsprache von IM Capital]]
 - **2026-10-21** – [[Jeden Tag neue Bilder]]

@@ -48,6 +48,15 @@ const CLIENT_SECRET = process.env.YT_CLIENT_SECRET?.trim()
 const REFRESH_TOKEN = process.env.YT_REFRESH_TOKEN?.trim()
 
 const DATUM = process.env.DATUM?.trim() ?? ''
+/*
+  **Alles zurücknehmen (29.11.2026).** Der Betreiber stellte den Podcast ein:
+  „nehme die Folgen herunter sowohl von YouTube als auch von Spotify. Alte
+  Folgen alle löschen und ab jetzt keine neuen Folgen produzieren.“ Mit
+  ALLE=ja wird jede Folge aus Register und Momentaufnahme genommen und jedes
+  dort genannte Video gelöscht; der Feed danach hat keine Folge mehr, und
+  Spotify nimmt sie beim nächsten Abruf heraus.
+*/
+const ALLE = process.env.ALLE?.trim() === 'ja'
 const VIDEOS = (process.env.VIDEOS ?? '')
   .split(/[,\s]+/)
   .map((eintrag) => eintrag.trim())
@@ -84,9 +93,9 @@ interface Register {
   folgen: Folge[]
 }
 
-if (!DATUM && VIDEOS.length === 0) {
+if (!ALLE && !DATUM && VIDEOS.length === 0) {
   console.error(
-    '::error::Weder DATUM noch VIDEOS gesetzt – es gibt nichts zurückzunehmen.'
+    '::error::Weder ALLE noch DATUM noch VIDEOS gesetzt – es gibt nichts zurückzunehmen.'
   )
   process.exit(1)
 }
@@ -96,7 +105,23 @@ const register = JSON.parse(readFileSync(REGISTER, 'utf8')) as Register
 /* Erst sammeln, dann löschen. So steht im Protokoll vollständig, was
    gleich verschwindet – und wenn nichts zusammenkommt, hört der Lauf auf,
    bevor er sich bei YouTube anmeldet. */
-const betroffen = DATUM ? register.folgen.filter((folge) => folge.datum === DATUM) : []
+/* Bei ALLE auch die Momentaufnahme: Sie kann Videos nennen, die das
+   Register nicht (mehr) kennt – etwa den Doppel-Upload vom 9. August. */
+const momentaufnahme = (() => {
+  try {
+    return (
+      (JSON.parse(readFileSync(MOMENTAUFNAHME, 'utf8')) as { folgen?: Folge[] }).folgen ??
+      []
+    )
+  } catch {
+    return [] as Folge[]
+  }
+})()
+const betroffen = ALLE
+  ? [...register.folgen, ...momentaufnahme]
+  : DATUM
+    ? register.folgen.filter((folge) => folge.datum === DATUM)
+    : []
 
 const kennungen = [
   ...betroffen.map((folge) => folge.youtubeId).filter((id): id is string => Boolean(id)),
@@ -104,7 +129,12 @@ const kennungen = [
 ]
 const zuLoeschen = [...new Set(kennungen)]
 
-if (DATUM) {
+if (ALLE) {
+  console.log(
+    `[zurücknehmen] ALLE: ${register.folgen.length} Folge(n) im Register, ` +
+      `${momentaufnahme.length} in der Momentaufnahme, ${zuLoeschen.length} Video(s) zu löschen.`
+  )
+} else if (DATUM) {
   if (betroffen.length === 0) {
     console.log(`[zurücknehmen] Im Register steht keine Folge vom ${DATUM}.`)
   } else {
@@ -208,6 +238,7 @@ function ausmisten(pfad: string, name: string): void {
   datei.folgen = datei.folgen.filter(
     (folge) =>
       !(
+        ALLE ||
         (DATUM && folge.datum === DATUM) ||
         (folge.youtubeId && kennungen.includes(folge.youtubeId))
       )
