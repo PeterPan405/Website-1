@@ -195,11 +195,23 @@ pruefen(
     Wären es null, wäre die Prüfung darüber erfüllt und hätte nichts gesehen –
     ein Mittelwert, der nichts findet, weil er nichts zu mitteln hat.
   */
-  pruefen(
-    'Es gibt Folgen mit Hinweis im Bestand',
-    mitHinweis > 0,
-    'Ohne Material prüft der Abgleich oben nichts.'
-  )
+  /*
+    Seit dem 29. November 2026 ist der Podcast eingestellt und das Register
+    leer – dann gibt es nichts zu vergleichen, und die Gegenprobe fragt
+    stattdessen, ob es wirklich **leer** ist: Ein einziger Eintrag hieße,
+    dass wieder eine Folge entstanden ist, und dann muss sie geprüft werden.
+  */
+  if (register.folgen.length === 0) {
+    console.log(
+      '     Podcast eingestellt (29.11.2026) – Register leer, nichts abzugleichen.'
+    )
+  } else {
+    pruefen(
+      'Es gibt Folgen mit Hinweis im Bestand',
+      mitHinweis > 0,
+      'Ohne Material prüft der Abgleich oben nichts.'
+    )
+  }
 }
 
 console.log(
