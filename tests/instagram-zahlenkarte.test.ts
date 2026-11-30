@@ -46,6 +46,7 @@ import { abstandZumHoch } from '@/lib/instagram/arten/begriff'
 import { MARGEN_SEC } from '@/data/instagram-reihen-margen'
 import { GEBURTENZIFFER_2024 } from '@/data/instagram-reihen-geburten'
 import { MARKTBREITE } from '@/data/instagram-reihen-marktbreite'
+import { BANKEN_KURS_2026, BANKEN_NACH_WERT } from '@/data/instagram-reihen-banken'
 import { dossier as dossierArt } from '@/lib/instagram/arten/dossier'
 import { zoneVon, zonen as zonenArt } from '@/lib/instagram/arten/zonen'
 import {
@@ -3179,6 +3180,138 @@ for (let i = 1; i < nachDatum.length; i++)
         .filter((p) => p.d > '2026-04-08' && p.d < '2026-11-27')
         .every((p) => p.steigend < 815) &&
         reihe.filter((p) => p.d <= '2026-11-27').every((p) => p.steigend <= 818)
+    )
+  }
+}
+
+/* 30.11.2026: JPMorgan wiegt Europa auf – Banken nach Börsenwert. Karussell aus stapel, marktkarte, kuchen. */
+{
+  const k = karteVom('2026-11-30')
+  pruefe('Banken: Karte für den 30.11. ist ein Dossier', k?.art === 'dossier')
+  if (k?.art === 'dossier') {
+    pruefe(
+      'Banken: keine Beanstandung',
+      pruefeZahlenkarte(k).length === 0,
+      pruefeZahlenkarte(k).join(' | ')
+    )
+    pruefe('Banken: Form anders als am Vortag', form(k) !== form(karteVom('2026-11-29')!))
+    const wert = (n: string) => BANKEN_NACH_WERT.find((b) => b.name === n)!.wert
+    const EUROPA = [
+      'United Kingdom',
+      'Spain',
+      'Switzerland',
+      'Italy',
+      'France',
+      'Netherlands',
+      'Germany',
+      'Finland',
+      'Sweden',
+      'Denmark',
+      'Norway',
+      'Belgium',
+      'Austria',
+      'Ireland',
+      'Poland',
+    ]
+    const europa5 = BANKEN_NACH_WERT.filter((b) => EUROPA.includes(b.land)).slice(0, 5)
+    const summe5 = europa5.reduce((s, b) => s + b.wert, 0)
+    pruefe(
+      'Banken: Europas fünf wertvollste sind HSBC, Santander, UBS, BBVA, UniCredit – zusammen 854,4 Mrd. $',
+      europa5.map((b) => b.name).join(',') ===
+        'HSBC,Santander,UBS,Banco Bilbao Vizcaya Argentaria,UniCredit' &&
+        summe5.toFixed(1) === '854.4',
+      summe5.toFixed(2)
+    )
+    /* Gegenprobe: Mit der sechsten (BNP Paribas) wäre Europa vorn – der Satz hängt an genau fünf. */
+    const sechste = BANKEN_NACH_WERT.filter((b) => EUROPA.includes(b.land))[5]
+    pruefe(
+      'Banken: JPMorgan > Europas Top 5, aber < Top 6',
+      wert('JPMorgan Chase') > summe5 && wert('JPMorgan Chase') < summe5 + sechste.wert
+    )
+    const deutsch = wert('Deutsche Bank') + wert('Commerzbank')
+    pruefe(
+      'Banken: Deutsche Bank + Commerzbank 99,8 Mrd. $, JPMorgan 8,6-mal so viel',
+      deutsch.toFixed(1) === '99.8' &&
+        (wert('JPMorgan Chase') / deutsch).toFixed(1) === '8.6'
+    )
+    const stapel = k.teile[0]
+    pruefe(
+      'Banken: Stapel tragen die nachgerechneten Werte',
+      stapel.art === 'stapel' &&
+        Math.abs(stapel.stapel[0].wert - wert('JPMorgan Chase')) < 0.01 &&
+        Math.abs(stapel.stapel[1].wert - summe5) < 0.01 &&
+        Math.abs(stapel.stapel[2].wert - deutsch) < 0.01
+    )
+    const karte = k.teile[1]
+    pruefe(
+      'Banken: Marktkarte = die zehn ersten der Liste, Kursveränderung nachgerechnet',
+      karte.art === 'marktkarte' &&
+        karte.felder.length === 10 &&
+        karte.felder.every(
+          (f, i) =>
+            Math.abs(f.gewicht - BANKEN_NACH_WERT[i].wert) < 0.01 &&
+            Math.abs(
+              f.aenderung -
+                Number(
+                  (
+                    (BANKEN_KURS_2026[i].zuletzt.c / BANKEN_KURS_2026[i].vorjahr.c - 1) *
+                    100
+                  ).toFixed(1)
+                )
+            ) < 1e-9 &&
+            BANKEN_KURS_2026[i].name === BANKEN_NACH_WERT[i].name
+        )
+    )
+    const top50 = BANKEN_NACH_WERT.slice(0, 50)
+    const gesamt = top50.reduce((s, b) => s + b.wert, 0)
+    const anteil = (laender: string[]) =>
+      Number(
+        (
+          (top50.filter((b) => laender.includes(b.land)).reduce((s, b) => s + b.wert, 0) /
+            gesamt) *
+          100
+        ).toFixed(1)
+      )
+    const kuchen = k.teile[2]
+    pruefe(
+      'Banken: Kuchen – Anteile der Top 50 nachgerechnet, Summe 100',
+      kuchen.art === 'kuchen' &&
+        kuchen.stuecke[0].wert === anteil(['United States']) &&
+        kuchen.stuecke[1].wert === anteil(['China']) &&
+        kuchen.stuecke[2].wert ===
+          anteil([
+            'United Kingdom',
+            'Spain',
+            'Italy',
+            'Switzerland',
+            'France',
+            'Netherlands',
+          ]) &&
+        kuchen.stuecke[4].wert === anteil(['India', 'Singapore']) &&
+        Math.abs(kuchen.stuecke.reduce((s, x) => s + x.wert, 0) - 100) < 0.15
+    )
+    pruefe(
+      'Banken: Unter den Top 50 kein Land außerhalb der Stücke vergessen',
+      top50.every((b) =>
+        [
+          'United States',
+          'China',
+          'United Kingdom',
+          'Spain',
+          'Italy',
+          'Switzerland',
+          'France',
+          'Netherlands',
+          'Canada',
+          'India',
+          'Singapore',
+          'Japan',
+          'Australia',
+          'Saudi Arabia',
+          'Brazil',
+          'Russia',
+        ].includes(b.land)
+      )
     )
   }
 }
