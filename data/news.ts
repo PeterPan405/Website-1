@@ -101,6 +101,280 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    slug: 'saudi-arabien-vision-2030-sparkurs',
+    title: 'Saudi-Arabien tritt bei Mega-Bauprojekten auf die Bremse',
+    teaser:
+      'Wirtschaftsminister Alibrahim spricht vom „richtigen Preis" statt vom schnellen Wachstum. Neom, das Golfturnier LIV und ein Wolkenkratzer in Riad werden gekürzt',
+    category: 'Märkte',
+    publishedAt: '2026-11-30T07:50:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Saudi-Arabien', 'Vision 2030', 'Neom', 'Staatsfonds', 'Öl'],
+    relatedTopics: ['budget-und-sparquote', 'rohstoffe'],
+    relatedSymbols: ['saudi-aramco', 'brent'],
+    sources: [
+      {
+        label:
+          'CNBC, Meldung vom 28.11.2026: „Saudi Arabia shifts Vision 2030 spending amid economic and security pressure"',
+        url: 'https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html',
+      },
+      {
+        label:
+          'Semafor, Meldung vom 07.06.2026: „Saudis’ Neom faces $16 billion bill to cancel Neom contracts"',
+        url: 'https://www.semafor.com/article/06/07/2026/saudis-neom-faces-16-billion-bill-to-cancel-neom-contracts',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Saudi-Arabiens Wirtschaftsminister Faisal Alibrahim hat in einem Interview mit CNBC eine Kurskorrektur beim nationalen Reformprogramm Vision 2030 beschrieben: Die Diversifizierung weg vom Öl laufe nun nicht mehr nach dem Motto „Ausgeben und Liefern um jeden Preis", sondern nach dem „richtigen Preis". Jeder eingesetzte Rial solle gezielter wirken.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Welche Projekte gekürzt werden',
+      },
+      {
+        type: 'paragraph',
+        text: 'Mehrere Vorzeigeprojekte wurden laut CNBC gestreckt, verschoben oder gestoppt: Teile der Gigastadt Neom und ihr Kernstück „The Line", die Förderung des Golfturniers LIV durch den Staatsfonds PIF, sowie – laut Reuters-Angaben – ein geplanter Wolkenkratzer in Riad namens „The Mukaab". Die asiatischen Winterspiele 2029 im Neom-Skigebiet Trojena wurden bereits im Januar verschoben, die Investorenkonferenz „Davos in der Wüste" von November auf 2027. Zusätzlich kündigte Alibrahim eine Mindeststeuer von 15 Prozent auf die Gewinne multinationaler Konzerne an, die der Privatwirtschaft mehr Klarheit geben solle.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Woher der Druck kommt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Zwei Kräfte drücken laut CNBC auf das Programm. Wirtschaftlich: Das reale Bruttoinlandsprodukt sank im dritten Quartal um 3,8 Prozent gegenüber dem Vorjahr, die Ölaktivität brach um 20,4 Prozent ein, während die Nicht-Öl-Wirtschaft um 1,9 Prozent wuchs; die Nettozuflüsse ausländischer Direktinvestitionen fielen im zweiten Quartal um 19,5 Prozent. Sicherheitspolitisch: Huthi-Angriffe trafen laut dem Bericht einen PIF-Turm, den Flughafen Riad und die größte Ölraffinerie des Landes; der Außenhandel wurde deshalb über Land von Ost- auf Westhäfen verlegt. Die Energieproduktion liege nach Alibrahims Angaben inzwischen wieder nahe am Stand vor der Krise.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Wie groß der Rückbau wirklich ist',
+      },
+      {
+        type: 'paragraph',
+        text: 'Wie weit die Kürzungen reichen, zeigt ein Bericht des Magazins Semafor vom Juni: Allein die Stornierung laufender Neom-Verträge soll Saudi-Arabien rund 60 Milliarden Rial (etwa 16 Milliarden Dollar) kosten – mehr, als für neue Bauarbeiten vorgesehen ist. Rund 64 Milliarden Dollar sind bereits in Neom geflossen, ursprünglich war allein „The Line" mit über einer Billion Dollar veranschlagt; Arbeiten daran ruhen Semafor zufolge bis nach 2030. Der Ökonom Nick Patience und die Analystin Akanksha Samdani von Oxford Economics werten das als Übergang von schnellem Wachstum zu einer Phase, in der Projekte sich rechnen müssen – das grundsätzliche Diversifizierungsziel bleibe aber bestehen.',
+      },
+    ],
+  },
+  {
+    slug: 'usa-chipregeln-china-ki-luecke',
+    title: 'Washington zieht die Daumenschrauben für Pekings KI-Chips an',
+    metaTitle: 'USA verschärfen Chip-Exportregeln gegen China',
+    teaser:
+      'Eine neue US-Regel schließt eine Lücke, über die chinesische Firmen Nvidia-Rechenleistung im Ausland mieten konnten. Das soll Chinas KI-Modelle zurückwerfen.',
+    category: 'Märkte',
+    publishedAt: '2026-11-30T07:45:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['USA', 'China', 'Nvidia', 'KI', 'Chips', 'Exportkontrollen'],
+    relatedTopics: ['aktien-laender-branchen'],
+    relatedSymbols: ['nvidia', 'tsmc'],
+    sources: [
+      {
+        label:
+          'CNBC, Meldung vom 30.11.2026: „China-U.S. AI gap could widen as Washington cracks down on chip access"',
+        url: 'https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die US-Behörde für Außenhandelskontrolle, das Bureau of Industry and Security, hat im November eine neue Regel erlassen: Chinesische Firmen sollen keine Nvidia-Rechenleistung mehr in Rechenzentren außerhalb Chinas mieten können. Bislang nutzten manche Unternehmen dafür laut CNBC vor allem Anbieter in Südostasien – ein Umweg um das bestehende Verbot, Nvidias schnellste Chips direkt nach China zu liefern.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Training gegen Betrieb',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Regel trifft vor allem das Training neuer, besonders großer KI-Modelle, sagt Analyst Neil Shah von Counterpoint Research: Dafür braucht es Zehntausende vernetzte Spitzen-Chips mit schnellem Speicher. Den laufenden Betrieb bereits trainierter Modelle treffe das Verbot kaum. Chinesische Modelle blieben deshalb bei Text, Programmiercode und Unternehmensanwendungen wettbewerbsfähig – die Lücke öffne sich vor allem bei besonders rechenhungrigen, multimodalen und agentenhaften Systemen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Ein zweiter Hebel: weniger Lernen vom Vorbild',
+      },
+      {
+        type: 'paragraph',
+        text: 'Parallel gehen laut CNBC auch die US-Anbieter OpenAI und Anthropic gegen sogenannte Destillation vor: Dabei trainiert ein günstigeres Modell darauf, die Antworten eines teureren, fortschrittlicheren Modells nachzuahmen, statt selbst von Grund auf zu lernen. Nach Reuters-Angaben hat das chinesische Unternehmen Z.ai sein nächstes Spitzenmodell – mit geplant drei Billionen Parametern – deshalb bereits verschoben; auch beim Anbieter Moonshot dauere die Entwicklung länger als geplant.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Die eigene Alternative',
+      },
+      {
+        type: 'paragraph',
+        text: 'Als Ausweg baut China die eigene Chipfertigung aus: Huaweis Ascend-Reihe gilt als wichtigster heimischer Ersatz für Nvidia-Chips. Laut CNBC hat Z.ai bereits Modelle darauf trainiert, DeepSeek und Alibaba sollen Bestellungen planen, und Alibaba entwickelt zusätzlich einen eigenen Chip für den laufenden Modellbetrieb. Analyst Nick Patience von Futurum Group erwartet, dass der Abstand zwischen den besten US- und chinesischen Modellen sich 2027 zunächst vergrößert – bis heimische Chips in ausreichender Stückzahl verfügbar sind.',
+      },
+    ],
+  },
+  {
+    slug: 'oregon-berkshire-pacificorp-waldbrand-urteil',
+    title: 'Oregons Höchstgericht nimmt den Berkshire-Prozess in voller Breite neu auf',
+    metaTitle: 'Oregon öffnet Berkshire-Urteil neu',
+    teaser:
+      'Der oberste Gerichtshof von Oregon prüft noch einmal jeden Streitpunkt im Prozess um ein Milliardenurteil gegen die Berkshire-Tochter PacifiCorp.',
+    category: 'Geldanlage',
+    publishedAt: '2026-11-30T07:40:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Berkshire Hathaway', 'PacifiCorp', 'Waldbrände', 'Gericht', 'Oregon'],
+    relatedTopics: ['risiko-und-rendite'],
+    relatedSymbols: ['berkshire'],
+    sources: [
+      {
+        label:
+          'CNBC, Meldung vom 28.11.2026: „Billions on the line for Berkshire utility as Oregon’s high court reviews wildfire claims"',
+        url: 'https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html',
+      },
+      {
+        label:
+          'OPB, Meldung vom 04.11.2026: „Wildfire survivors pack courtroom for PacifiCorp lawsuit"',
+        url: 'https://www.opb.org/article/2026/11/04/wildfire-survivors-lawsuit-utility-company-fire-oregon/',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Der Oberste Gerichtshof von Oregon hat laut CNBC entschieden, seine Prüfung eines Rechtsstreits gegen die Energietochter PacifiCorp von Berkshire Hathaway auszuweiten: Statt nur die vom Berufungsgericht bereits geprüften Fragen zur Jury-Anweisung zu behandeln, sieht sich das Gericht nun sämtliche Einwände beider Seiten an – auch die Frage, ob der Fall überhaupt als Sammelklage zugelassen werden durfte.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Vier Brände an einem Wochenende',
+      },
+      {
+        type: 'paragraph',
+        text: 'Grundlage ist eine Klage wegen vier Waldbränden am Labor-Day-Wochenende 2020 in Santiam Canyon, Chiloquin, Lincoln City und Eagle Point, berichtet der Sender OPB. Die Brände zerstörten mehr als 3.000 Gebäude und töteten elf Menschen. Eine Jury befand PacifiCorp 2023 für grob fahrlässig, weil der Versorger die Stromleitungen während eines schweren Sturms nicht abschaltete, und sprach Geschädigten mehr als eine Milliarde Dollar Schadensersatz zu.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Ein Berufungsgericht kassierte das Urteil',
+      },
+      {
+        type: 'paragraph',
+        text: 'Ein Berufungsgericht hob das Urteil laut CNBC im April wieder auf. Es sah einen Fehler in der Jury-Anweisung: Den Geschworenen sei gesagt worden, Beweise einer kleinen Gruppe von Klägern gälten auch für Tausende weitere Betroffene. Nach Angaben von OPB haben bislang rund 200 Geschädigte eine Entschädigung von zusammen mehr als einer Milliarde Dollar erhalten; über rund 2.000 weitere Ansprüche ist noch nicht entschieden.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was auf dem Spiel steht',
+      },
+      {
+        type: 'paragraph',
+        text: 'Weitere Prozesse zur Schadenshöhe einzelner Geschädigtengruppen ruhen, bis der Gerichtshof entscheidet. Gewinnen die Kläger, drohen PacifiCorp laut CNBC Forderungen in zweistelliger Milliardenhöhe; gewinnt der Versorger, begänne der Rechtsstreit praktisch neu. Beide Seiten könnten den Fall anschließend noch vor den Supreme Court der USA bringen. PacifiCorp erklärte laut CNBC, man sei „ermutigt", dass das Gericht den Fall nun vollständig überprüfe.',
+      },
+    ],
+  },
+  {
+    slug: 'world-liberty-financial-wlfi-absturz-binance',
+    title: 'Trumps Krypto-Firma verliert die Hälfte in einem Tag',
+    metaTitle: 'Trumps Krypto-Token WLFI stürzt ab',
+    teaser:
+      'Der Token WLFI von World Liberty Financial, an der Trumps Familie beteiligt ist, hat binnen eines Tages mehr als die Hälfte seines Wertes verloren.',
+    category: 'Geldanlage',
+    publishedAt: '2026-11-30T07:35:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['Kryptowährung', 'Trump', 'Binance', 'World Liberty Financial'],
+    relatedTopics: ['bitcoin-krypto', 'risiko-und-rendite'],
+    relatedSymbols: ['bitcoin'],
+    sources: [
+      {
+        label:
+          'CNBC, Meldung vom 28.11.2026: „Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%"',
+        url: 'https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Der Governance-Token WLFI des Kryptounternehmens World Liberty Financial ist am Samstag binnen eines Tages um mehr als die Hälfte eingebrochen. Laut CNBC und dem Datendienst CoinMarketCap fiel der Kurs von rund 0,037 auf etwa 0,016 Dollar. An der Firma, die 2024 gestartet wurde und neben dem Token auch den Stablecoin USD1 betreibt, hält eine Gesellschaft aus dem Umfeld der Familie von Präsident Donald Trump laut CNBC rund 38 Prozent.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Der Vorwurf an Binance',
+      },
+      {
+        type: 'paragraph',
+        text: 'World Liberty Financial machte in einem Social-Media-Beitrag die Handelsplattform Binance verantwortlich: Diese habe WLFI-Terminkontrakte (Perpetual Futures) automatisch abgewickelt und geschlossen, was den Kurssturz ausgelöst habe. Binance erklärte laut CNBC, man sei sich der Berichte über die WLFI-Terminkontrakte „bewusst" und prüfe aktiv die Marktaktivität und die Ausführungsdaten. Nach eigenen Angaben schließt die Börse Positionen automatisch, wenn der Handel ungewöhnlich schwankt und das Volumen gering ist.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Vom Höchststand weit entfernt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Zum Vergleich: Laut einem von CNBC zitierten Reuters-Bericht handelte der Token im September 2025 noch über 0,30 Dollar. Der aktuelle Kurs liegt damit mehr als 90 Prozent darunter. Der Fall zeigt, wie stark Kursbewegungen bei einem einzelnen Termin-Kontrakt auf einer einzigen Handelsplattform den gesamten, oft wenig liquiden Markt eines Tokens bewegen können – unabhängig davon, wer am Unternehmen dahinter beteiligt ist.',
+      },
+    ],
+  },
+  {
+    slug: 'spanien-rechtsbuendnis-waehlt-sanchez-ab',
+    title: 'Rechtsbündnis entmachtet Sánchez: Rechtsruck in Madrid',
+    teaser:
+      'Konservative und die rechtspopulistische Vox gewinnen bei der vorgezogenen Wahl zusammen die Mehrheit im spanischen Parlament. Sánchez ist abgewählt.',
+    category: 'Märkte',
+    publishedAt: '2026-11-30T07:30:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Spanien', 'Wahl', 'Sánchez', 'Vox', 'Feijóo'],
+    relatedTopics: ['aktien-laender-branchen'],
+    relatedSymbols: ['santander', 'euro-stoxx-50'],
+    sources: [
+      {
+        label:
+          'onvista, dpa-AFX-Meldung vom 29.11.2026, 22:35 Uhr: „ROUNDUP 3: Rechtsbündnis gewinnt Wahl in Spanien - Sánchez abgewählt"',
+        url: 'https://www.onvista.de/news/2026/11-29-roundup-3-rechtsbuendnis-gewinnt-wahl-in-spanien-snchez-abgewaehlt-0-10-26582473',
+      },
+      {
+        label:
+          'CNBC, Meldung vom 27.11.2026, 13:00 Uhr GMT: „Spain’s election could pull Madrid closer to Trump’s Washington"',
+        url: 'https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Spanien hat gewählt, und das Ergebnis räumt mit acht Jahren Sánchez-Regierung auf: Die konservative Partido Popular von Alberto Núñez Feijóo und die rechtspopulistische Vox von Santiago Abascal kommen laut Innenministerium nach Auszählung von rund 85 Prozent der Stimmen gemeinsam auf 186 der 350 Sitze – zehn mehr, als für die Mehrheit nötig wären. Sánchez’ Sozialisten kamen auf 117 Sitze. Die Wahlbeteiligung lag bei fast 80 Prozent, dem höchsten Stand seit Spaniens Rückkehr zur Demokratie nach Franco und 13 Punkte über der Wahl von 2023.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Eine Koalition ohne Brandmauer',
+      },
+      {
+        type: 'paragraph',
+        text: 'Feijóo muss sich mit Vox-Chef Abascal noch auf die Einzelheiten der Zusammenarbeit einigen, bevor ihn das Parlament zum Regierungschef wählt – laut onvista gilt das als Formsache. Anders als die deutsche CDU gegenüber der AfD hat die spanische Rechte keine „Brandmauer" gegen Vox errichtet: Es wäre die erste Regierungsbeteiligung der extremen Rechten seit dem Ende der Franco-Diktatur Mitte der 1970er-Jahre. Die AfD-Vorsitzende Alice Weidel gratulierte Vox bereits öffentlich auf X.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Wohnen bleibt das große Thema',
+      },
+      {
+        type: 'paragraph',
+        text: 'Sánchez hatte die vorgezogene Wahl ausgerufen, nachdem zwei Verordnungen zum Mieterschutz im Parlament keine Mehrheit fanden; er warb zuletzt für sozialen Wohnungsbau, Mietendeckel in angespannten Märkten und höhere Steuern für Großvermieter ohne erschwingliche Angebote. Feijóo wiederum hat eine Million neue Wohnungen versprochen – die Wohnungsnot bleibt damit für jede künftige Regierung die zentrale Baustelle.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Der Blick nach Washington',
+      },
+      {
+        type: 'paragraph',
+        text: 'Sánchez lag wiederholt mit Donald Trump über Kreuz: über Nato-Ausgaben, über Gaza und darüber, dass Spanien seine Militärbasen nicht für Operationen gegen Iran zur Verfügung stellte – Trump drohte laut CNBC sogar mit einem Handelsstopp. Carla Hobbs vom European Council on Foreign Relations erwartet, dass eine PP-geführte Regierung engere Beziehungen zu Washington sucht und ihre China-Politik stärker an die EU-Linie angleicht; der erste Test sei, ob Madrid seine Haltung zu Verteidigungsausgaben und den US-Militärbasen ändert. Die USA waren zuletzt mit Zuflüssen von 11,6 Milliarden Euro binnen zwölf Monaten bis Juni 2026 die größte Quelle ausländischer Direktinvestitionen in Spanien.',
+      },
+    ],
+  },
+  {
     slug: 'spaniens-wahl-sanchez-amtszeit',
     title: "Spaniens vorgezogene Wahl kann Sánchez' Amtszeit beenden",
     teaser:

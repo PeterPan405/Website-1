@@ -1,0 +1,26 @@
+{
+  "zusammenfassung": "Rechtsruck in Spanien, Saudi-Arabiens Sparkurs bei Mega-Projekten, schärfere US-Chipregeln gegen China, ein Milliardenurteil gegen eine Berkshire-Tochter und der Absturz von Trumps Krypto-Token WLFI.",
+  "kacheln": [
+    {
+      "titel": "Saudi-Arabien bremst",
+      "text": "Saudi-Arabien fährt Mega-Bauprojekte wie Neom und das Golfturnier LIV zurück. Das Land spricht jetzt vom „richtigen Preis\" statt vom schnellen Wachstum."
+    },
+    {
+      "titel": "Washington bremst Chip-Deals",
+      "text": "Washington schließt eine Lücke, über die chinesische Firmen Nvidia-Rechenleistung im Ausland mieten konnten. Das soll Chinas KI-Modelle zurückwerfen."
+    },
+    {
+      "titel": "Berkshire vor Gericht",
+      "text": "Oregons oberstes Gericht nimmt den Streit um ein Milliardenurteil gegen die Berkshire-Tochter PacifiCorp wegen Waldbränden komplett neu auf."
+    },
+    {
+      "titel": "Trumps Krypto-Token stürzt",
+      "text": "Der Token WLFI von Trumps Firma World Liberty Financial hat an einem Tag mehr als die Hälfte seines Werts verloren. Die Firma gibt Binance die Schuld."
+    },
+    {
+      "titel": "Rechtsruck in Spanien",
+      "text": "Die Konservativen und die rechtspopulistische Vox gewinnen gemeinsam die Mehrheit im spanischen Parlament. Pedro Sánchez ist abgewählt."
+    }
+  ],
+  "schlagworte": ["wahl", "dax", "krypto", "börse", "aktien"]
+}
