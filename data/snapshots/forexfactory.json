@@ -1,5 +1,5 @@
 {
-  "abgerufen": "2026-11-29T12:31:26.136Z",
+  "abgerufen": "2026-11-30T14:22:11.542Z",
   "ereignisse": [
     {"title":"Bank Holiday","country":"JPY","date":"2026-10-11T19:00:00-04:00","impact":"Holiday","forecast":"","previous":""},
     {"title":"MPC Member Breeden Speaks","country":"GBP","date":"2026-10-12T05:30:00-04:00","impact":"Low","forecast":"","previous":""},
@@ -741,7 +741,7 @@
     {"title":"KOF Economic Barometer","country":"CHF","date":"2026-11-30T03:00:00-05:00","impact":"Low","forecast":"107.9","previous":"107.6"},
     {"title":"M4 Money Supply m/m","country":"GBP","date":"2026-11-30T04:30:00-05:00","impact":"Low","forecast":"0.2%","previous":"0.1%"},
     {"title":"Mortgage Approvals","country":"GBP","date":"2026-11-30T04:30:00-05:00","impact":"Low","forecast":"53K","previous":"53K"},
-    {"title":"Net Lending to Individuals m/m","country":"GBP","date":"2026-11-30T04:30:00-05:00","impact":"Low","forecast":"5.6B","previous":"5.8B"},
+    {"title":"Net Lending to Individuals m/m","country":"GBP","date":"2026-11-30T04:32:00-05:00","impact":"Low","forecast":"5.6B","previous":"5.8B"},
     {"title":"Italian Prelim CPI m/m","country":"EUR","date":"2026-11-30T05:00:00-05:00","impact":"Low","forecast":"-0.2%","previous":"0.9%"},
     {"title":"GDP m/m","country":"CAD","date":"2026-11-30T08:30:00-05:00","impact":"High","forecast":"-0.1%","previous":"0.0%"},
     {"title":"ECB President Lagarde Speaks","country":"EUR","date":"2026-11-30T09:30:00-05:00","impact":"Medium","forecast":"","previous":""},
