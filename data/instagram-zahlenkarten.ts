@@ -54,6 +54,117 @@ import { DAX_NUR_SOMMER, DAX_NUR_WINTER } from './instagram-reihen-dax-halbjahre
 export const zahlenkarten: Zahlenkarte[] = [
   {
     /*
+      Zahlenkarte 30.11.2026, „JPMorgan wiegt Europa auf“ – vollautomatisch,
+      Ideenpool Nr. 11 („Die wertvollsten Banken der Welt“, Anregung Visual
+      Capitalist), Aufhänger-Typ „Rangliste“ – in den sieben Tagen davor nicht
+      vergeben. Karussell 3 S. (28. und 29.11. waren Einseiter; höchstens zwei
+      Tage dieselbe Klasse). Arten stapel, marktkarte, kuchen – keine davon
+      in den sieben Tagen davor.
+
+      Aha: JPMorgan allein (857,7 Mrd. $) ist mehr wert als die fünf
+      wertvollsten Banken Europas zusammen (HSBC, Santander, UBS, BBVA,
+      UniCredit: 854,4 Mrd. $) – und 8,6-mal so viel wie Deutsche Bank und
+      Commerzbank zusammen (99,8 Mrd. $). Im Test aus der Liste
+      nachgerechnet.
+
+      Zahlen: CompaniesMarketCap „Largest banks by market cap“ (CSV,
+      30.11.2026 09:20 UTC über quellen-holen.yml), eingefroren in
+      data/instagram-reihen-banken.ts; Kurse 2026 aus markets.json (Yahoo
+      Finance), Royal Bank of Canada aus der Yahoo-Chart-Schnittstelle. Die
+      Kursveränderung der chinesischen Banken ist die der Hongkonger Aktie –
+      der Börsenwert der Quelle rechnet mit der Schanghaier; das steht in
+      der Beschreibung. Kein Warum: Keine gelesene Quelle nennt Gründe für
+      die Kursverläufe.
+
+      Daily News des Tages: Saudi-Arabien, Chips, Berkshire, Krypto-Token,
+      Spanien – keine Bank. Montag nach einer grünen Woche (29.11.: 815
+      von 1.027 Aktien im Plus) – eine Rangliste widerspricht dem nicht.
+    */
+    art: 'dossier',
+    datum: '2026-11-30',
+    freigabe: '2026-11-30',
+    titel: [{ text: 'JPMorgan wiegt' }, { text: 'Europa auf.', gruen: true }],
+    unterzeile: 'Börsenwert in Mrd. $, Schlusskurse 27.11.2026.',
+    teile: [
+      {
+        art: 'stapel',
+        datum: '2026-11-30',
+        titel: [{ text: 'JPMorgan wiegt' }, { text: 'Europa auf.', gruen: true }],
+        unterzeile: 'Börsenwert in Mrd. $, Schlusskurse 27.11.2026.',
+        einheit: 50,
+        legende: '1 Münze = 50 Mrd. $',
+        stapel: [
+          { name: 'JPMorgan', wert: 857.66, anzeige: '857,7 Mrd. $' },
+          { name: 'Europas Top 5', wert: 854.37, anzeige: '854,4 Mrd. $' },
+          { name: 'Deutschlands Top 2', wert: 99.76, anzeige: '99,8 Mrd. $' },
+        ],
+        fusszeile:
+          'Stand: Schlusskurse 27.11.2026 | Quelle: CompaniesMarketCap; eigene Rechnung',
+        text: '',
+        schlagworte: [],
+      },
+      {
+        art: 'marktkarte',
+        datum: '2026-11-30',
+        titel: [
+          { text: 'Top 10, Kurs seit 1.1.:' },
+          { text: 'China legt zu.', gruen: true },
+        ],
+        unterzeile: 'Fläche = Börsenwert, Farbe = Kursveränderung seit Jahresbeginn.',
+        felder: [
+          { name: 'JPMorgan', gewicht: 857.66, aenderung: 0.2 },
+          { name: 'China Construction', gewicht: 484.85, aenderung: 32.1 },
+          { name: 'Agricultural Bank', gewicht: 404.55, aenderung: 11.9 },
+          { name: 'Bank of China', gewicht: 353.08, aenderung: 37.7 },
+          { name: 'ICBC', gewicht: 350.07, aenderung: 22.3 },
+          { name: 'Bank of America', gewicht: 338.59, aenderung: -10.8 },
+          { name: 'HSBC', gewicht: 284.82, aenderung: 6.1 },
+          { name: 'Morgan Stanley', gewicht: 267.09, aenderung: -3.7 },
+          { name: 'Royal Bank Canada', gewicht: 262.11, aenderung: 11.1 },
+          { name: 'Wells Fargo', gewicht: 246.99, aenderung: -11.7 },
+        ],
+        fusszeile:
+          'Stand: 27.11.2026 | Quellen: CompaniesMarketCap, Yahoo Finance; eigene Rechnung',
+        text: '',
+        schlagworte: [],
+      },
+      {
+        art: 'kuchen',
+        datum: '2026-11-30',
+        titel: [{ text: 'Börsenwert der Top 50:' }, { text: 'USA vorn.', gruen: true }],
+        unterzeile: 'Anteil am Börsenwert der 50 wertvollsten Banken, nach Sitz.',
+        stuecke: [
+          { name: 'USA', wert: 30.9, anzeige: '30,9 %', zusatz: '11 Banken' },
+          { name: 'China', wert: 23.7, anzeige: '23,7 %', zusatz: '8 Banken' },
+          { name: 'Europa', wert: 16, anzeige: '16,0 %', zusatz: '11 Banken' },
+          { name: 'Kanada', wert: 8.7, anzeige: '8,7 %', zusatz: '5 Banken' },
+          { name: 'Indien, Singapur', wert: 7.2, anzeige: '7,2 %', zusatz: '5 Banken' },
+          { name: 'Japan', wert: 5.6, anzeige: '5,6 %', zusatz: '3 Banken' },
+          { name: 'Australien', wert: 4.9, anzeige: '4,9 %', zusatz: '4 Banken' },
+          { name: 'Übrige', wert: 3, anzeige: '3,0 %', zusatz: '3 Banken' },
+        ],
+        fusszeile:
+          'Stand: Schlusskurse 27.11.2026 | Quelle: CompaniesMarketCap; eigene Rechnung',
+        text: '',
+        schlagworte: [],
+      },
+    ],
+    fusszeile:
+      'Stand: Schlusskurse 27.11.2026 | Quellen: CompaniesMarketCap, Yahoo Finance; eigene Rechnung',
+    text:
+      'Eine einzige US-Bank ist mehr wert als die fünf größten Banken Europas zusammen. 🏦\n\n' +
+      'Börsenwert zu den Schlusskursen vom 27.11.2026:\n' +
+      'JPMorgan: 857,7 Mrd. $\n' +
+      'HSBC, Santander, UBS, BBVA und UniCredit zusammen: 854,4 Mrd. $\n' +
+      'Deutsche Bank und Commerzbank zusammen: 99,8 Mrd. $ – JPMorgan ist 8,6-mal so viel wert.\n\n' +
+      'Die zehn wertvollsten Banken: vier aus den USA, vier aus China, dazu HSBC und Royal Bank of Canada. Seit Jahresbeginn legten die Aktien der vier chinesischen Banken zwischen 11,9 % und 37,7 % zu; Bank of America (−10,8 %) und Wells Fargo (−11,7 %) verloren, JPMorgan blieb nahezu gleich (+0,2 %).\n\n' +
+      'Unter den 50 wertvollsten Banken entfallen 30,9 % des Börsenwerts auf die USA, 23,7 % auf China und 16,0 % auf Europa (elf Banken).\n\n' +
+      'Gerechnet: Börsenwert laut CompaniesMarketCap in US-Dollar. Kursveränderung vom letzten Schluss 2025 bis zum 27.11.2026 (HSBC: 26.11.), an der Börse, die die Website führt – bei den chinesischen Banken die Aktie in Hongkong.\n\n' +
+      'Quellen: CompaniesMarketCap (Largest banks by market cap, abgerufen 30.11.2026), Yahoo Finance; eigene Rechnung',
+    schlagworte: ['banken', 'jpmorgan', 'aktien', 'europa', 'boerse'],
+  },
+  {
+    /*
       Zahlenkarte 29.11.2026, „Eine Woche, zwei Extreme“ – vollautomatisch,
       Ideenpool Nr. 2 („762 von 1.027 Aktien fielen – das Angst-Barometer“,
       jetzt mit dem Gegenstück eine Woche später), Aufhänger-Typ „Barometer“
