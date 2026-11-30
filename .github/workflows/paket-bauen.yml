@@ -1154,9 +1154,22 @@ jobs:
           if [ -z "$URL" ]; then URL="https://iminvests.de"; fi
           UA="Mozilla/5.0 (compatible; IMInvestsDeploy/1.0)"
 
-          juengste=$(python3 -c "import json;print(max(f['datum'] for f in json.load(open('data/podcast-eigener-feed.json'))['folgen']))")
+          juengste=$(python3 -c "import json;print(max([f['datum'] for f in json.load(open('data/podcast-eigener-feed.json'))['folgen']] or ['']))")
           code=$(curl -sS -A "$UA" -o /tmp/podcastfeed.xml -w '%{http_code}' \
             "$URL/podcast-audio/feed.xml" || echo 000)
+
+          # Seit dem 29.11.2026 ist der Podcast eingestellt und das Register
+          # leer. Dann ist die Frage umgekehrt: Steht im ausgelieferten Feed
+          # wirklich **keine** Folge mehr? Sonst zeigt Spotify sie weiter.
+          if [ -z "$juengste" ]; then
+            if [ "$code" = 200 ] && grep -q '<item>' /tmp/podcastfeed.xml; then
+              echo "::error::Das Register ist leer (Podcast eingestellt), der Feed führt aber noch Folgen."
+              echo "  Nachzuholen mit podcast-zuruecknehmen.yml (alle=true)."
+              exit 1
+            fi
+            echo "Podcast eingestellt – Feed ohne Folge (Code $code)."
+            exit 0
+          fi
 
           case "$code" in
             000)
