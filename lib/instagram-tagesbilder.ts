@@ -536,10 +536,20 @@ export function nennungNoetig(lizenz: string): boolean {
  * Der Betreiber am 01.11.2026, als drei Logos ohne Angabe blieben: „Fehlt da
  * nicht eine Quellenangabe … in Zukunft beachten, dass sowas nicht fehlt."
  */
-export function bildnachweis(datum: string, register = leseRegister()): string {
-  const bilder = (register[datum] ?? [])
-    .filter((b) => b.datei && b.lizenz !== 'Kursgrafik')
-    .sort((a, b) => a.stelle - b.stelle)
+export function bildnachweis(
+  datum: string,
+  register = leseRegister(),
+  /**
+   * Feste Motive von außen (`MOTIVE` mit `herkunft`) auf Kacheln ohne
+   * Tagesbild. Am 30.11.2026 trug Kachel 5 das Trump-Porträt aus `MOTIVE`,
+   * der Nachweis fehlte – die Bildprüfung hielt den Beitrag bis 07:00 an.
+   */
+  motive: { stelle: number; urheber: string; lizenz: string }[] = []
+): string {
+  const bilder = [
+    ...(register[datum] ?? []).filter((b) => b.datei && b.lizenz !== 'Kursgrafik'),
+    ...motive,
+  ].sort((a, b) => a.stelle - b.stelle)
   if (!bilder.length) return ''
   return [
     'Bilder (Wikimedia Commons):',
