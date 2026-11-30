@@ -1,7 +1,15 @@
 import { allItems, getEdition } from '@/lib/editions'
 import { instagramHeute } from '@/lib/instagram-heute'
 import { beschriftungTagesnews } from '@/lib/instagram-plan'
-import { bildnachweis } from '@/lib/instagram-tagesbilder'
+import { deckblaetter } from '@/lib/instagram-bild'
+import {
+  MOTIVE,
+  bebildere,
+  deckblattMotiv,
+  kachelnVomVortag,
+  motiveVomVortag,
+} from '@/lib/instagram-motive'
+import { bildnachweis, tagesbild, tageskurs } from '@/lib/instagram-tagesbilder'
 
 /**
  * Der Text unter dem Instagram-Beitrag, als `/instagram/beschriftung.txt`.
@@ -28,7 +36,11 @@ export async function GET() {
     stand?.status === 'tagesnews'
       ? beschriftungTagesnews(
           stand.plan,
-          bildnachweis(stand.datum),
+          bildnachweis(
+            stand.datum,
+            undefined,
+            motivNachweis(stand.datum, stand.plan.kacheln)
+          ),
           ausgabe ? allItems(ausgabe) : []
         )
       : `Kein Beitrag. ${stand?.status === 'kein-beitrag' ? stand.grund : 'Es gibt keine Ausgabe.'}`
@@ -37,5 +49,29 @@ export async function GET() {
       'Content-Type': 'text/plain; charset=utf-8',
       'Cache-Control': 'public, max-age=300',
     },
+  })
+}
+
+/**
+ * Die festen Motive von außen, die heute auf einer Kachel stehen – dieselbe
+ * Auswahl wie in `app/instagram/[nr]/route.ts`: nur Kacheln ohne Tagesbild
+ * und ohne Kursverlauf, und nur Motive mit `herkunft` (die aus den eigenen
+ * Deckblättern geschnittenen brauchen keinen Nachweis).
+ */
+function motivNachweis(
+  datum: string,
+  kacheln: { titel: string; text: string }[]
+): { stelle: number; urheber: string; lizenz: string }[] {
+  const thema = tagesbild(datum, 1)
+    ? null
+    : deckblattMotiv(kacheln, deckblaetter(), kachelnVomVortag(datum))
+  const bilder = bebildere(kacheln, [thema?.id, ...motiveVomVortag(datum)])
+  return bilder.flatMap((b, i) => {
+    const stelle = i + 2
+    if (tagesbild(datum, stelle) || tageskurs(datum, stelle)) return []
+    const herkunft = MOTIVE.find((m) => m.id === b.motiv)?.herkunft
+    return herkunft
+      ? [{ stelle, urheber: herkunft.urheber, lizenz: herkunft.lizenz }]
+      : []
   })
 }

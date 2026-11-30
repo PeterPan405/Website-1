@@ -136,6 +136,17 @@ pruefe(
   nachweis
 )
 pruefe('ohne Bilder keine Zeile', bildnachweis('2099-01-02', {}) === '')
+/* 30.11.2026: Kachel 5 trug ein festes Motiv (Trump-Porträt) ohne Nachweis. */
+const mitMotiv = bildnachweis('2099-01-02', {}, [
+  { stelle: 5, urheber: 'Daniel Torok, Weißes Haus', lizenz: 'Public domain' },
+  { stelle: 3, urheber: 'Anna Muster', lizenz: 'CC BY 4.0' },
+])
+pruefe(
+  'feste Motive werden genannt, nach Seite geordnet (30.11.2026)',
+  mitMotiv.includes('Seite 5: gemeinfrei (Public domain)') &&
+    mitMotiv.indexOf('Seite 3:') < mitMotiv.indexOf('Seite 5:'),
+  mitMotiv
+)
 pruefe(
   'Persönlichkeitsrecht: taugt nicht',
   !taugt({ ...gut, einschraenkung: 'personality' }, leer)
