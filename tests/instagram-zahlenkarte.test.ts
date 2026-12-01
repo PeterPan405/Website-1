@@ -47,6 +47,7 @@ import { MARGEN_SEC } from '@/data/instagram-reihen-margen'
 import { GEBURTENZIFFER_2024 } from '@/data/instagram-reihen-geburten'
 import { MARKTBREITE } from '@/data/instagram-reihen-marktbreite'
 import { BANKEN_KURS_2026, BANKEN_NACH_WERT } from '@/data/instagram-reihen-banken'
+import { NASDAQ100_WOCHEN } from '@/data/instagram-reihen-nasdaq-wochen'
 import { dossier as dossierArt } from '@/lib/instagram/arten/dossier'
 import { zoneVon, zonen as zonenArt } from '@/lib/instagram/arten/zonen'
 import {
@@ -3312,6 +3313,70 @@ for (let i = 1; i < nachDatum.length; i++)
           'Russia',
         ].includes(b.land)
       )
+    )
+  }
+}
+
+/* 01.12.2026: Nasdaq-Absturzwochen – und ein Jahr später. Einseiter, balkenliste. */
+{
+  const k = karteVom('2026-12-01')
+  pruefe(
+    'Nasdaq-Wochen: Karte für den 01.12. ist eine Balkenliste',
+    k?.art === 'balkenliste'
+  )
+  if (k?.art === 'balkenliste') {
+    pruefe(
+      'Nasdaq-Wochen: keine Beanstandung',
+      pruefeZahlenkarte(k).length === 0,
+      pruefeZahlenkarte(k).join(' | ')
+    )
+    pruefe(
+      'Nasdaq-Wochen: Form anders als am Vortag',
+      form(k) !== form(karteVom('2026-11-30')!)
+    )
+    const w = NASDAQ100_WOCHEN
+    pruefe(
+      'Nasdaq-Wochen: Reihe ab 30.09.1985, ohne die laufende Woche ab 30.11.2026',
+      w[0][0] === '1985-09-30' && w.at(-1)![0] === '2026-11-23'
+    )
+    const wochen = w
+      .slice(1)
+      .map(([d, c], i) => ({ d, i: i + 1, p: (c / w[i][1] - 1) * 100 }))
+      .sort((a, b) => a.p - b.p)
+    const danach = (i: number) => (w[i + 52][1] / w[i][1] - 1) * 100
+    const top = wochen.slice(0, 10)
+    const datumDe = (d: string) => {
+      const [j, m, t] = d.split('-')
+      return `${Number(t)}.${Number(m)}.${j}`
+    }
+    pruefe(
+      'Nasdaq-Wochen: die zehn Zeilen sind die zehn schlimmsten Wochen, Wert = 52 Wochen danach',
+      k.zeilen.length === 10 &&
+        top.every((t) => {
+          const z = k.zeilen.find((x) => x.name === `Woche ${datumDe(t.d)}`)
+          return (
+            z !== undefined &&
+            z.wert === Number(danach(t.i).toFixed(1)) &&
+            z.zusatz === `in der Woche −${Math.abs(t.p).toFixed(1).replace('.', ',')} %`
+          )
+        }),
+      top.map((t) => `${t.d} ${t.p.toFixed(1)} ${danach(t.i).toFixed(1)}`).join(' | ')
+    )
+    /* Gegenprobe: Die Woche ab 16.11.2026 ist Platz 11 – knapp vor dem 24.02.2020 – und steht deshalb nicht in der Liste. */
+    const platz = wochen.findIndex((x) => x.d === '2026-11-16') + 1
+    pruefe(
+      'Nasdaq-Wochen: Woche ab 16.11.2026 = −10,4 %, Platz 11 (nicht in den zehn)',
+      platz === 11 &&
+        wochen[10].p.toFixed(1) === '-10.4' &&
+        wochen[11].d === '2020-02-24' &&
+        !top.some((t) => t.d === '2026-11-16')
+    )
+    pruefe(
+      'Nasdaq-Wochen: viermal höher, sechsmal tiefer – die sechs alle 2000/2001',
+      top.filter((t) => danach(t.i) > 0).length === 4 &&
+        top
+          .filter((t) => danach(t.i) < 0)
+          .every((t) => t.d.startsWith('2000') || t.d.startsWith('2001'))
     )
   }
 }
