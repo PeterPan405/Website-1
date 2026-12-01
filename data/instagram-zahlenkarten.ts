@@ -50,8 +50,73 @@ import {
   GTA_TESLA,
 } from './instagram-reihen-gta.ts'
 import { DAX_NUR_SOMMER, DAX_NUR_WINTER } from './instagram-reihen-dax-halbjahre.ts'
+import { NASDAQ100_WOCHEN } from './instagram-reihen-nasdaq-wochen.ts'
 
 export const zahlenkarten: Zahlenkarte[] = [
+  {
+    /*
+      Zahlenkarte 01.12.2026, „Nasdaq-Absturzwochen: Und ein Jahr später?“ –
+      vollautomatisch, Ideenpool Nr. 7 („Was passierte nach den schlimmsten
+      Nasdaq-Wochen?“), Aufhänger-Typ „Geschichte“ – in den sieben Tagen
+      davor nicht vergeben. Einseiter nach dem Karussell vom 30.11.
+      (Mix: 26./27./30.11. Karussells, 28./29.11. Einseiter). Art
+      balkenliste – zuletzt am 24.11., also außerhalb der sieben Tage.
+
+      Brücke zum Tag: Die Woche ab 16.11.2026 (−10,4 %) war die elftschlimmste
+      des Nasdaq-100 seit 1985 – im Test aus der Reihe nachgerechnet.
+
+      Zahlen: Yahoo-Chart-Schnittstelle ^NDX, interval=1wk, ab 30.09.1985,
+      gelesen am 01.12.2026 über quellen-holen.yml, eingefroren in
+      data/instagram-reihen-nasdaq-wochen.ts (laufende Woche weggelassen).
+      Wochenveränderung = Wochenschluss gegen Vorwochenschluss; „ein Jahr
+      später“ = Schluss 52 Wochen danach gegen den Schluss der Absturzwoche.
+      Kein Warum und keine Prognose: Die Reihe nennt keine Gründe, und was
+      nach der Woche ab 16.11.2026 kommt, sagt sie nicht.
+    */
+    art: 'balkenliste',
+    datum: '2026-12-01',
+    freigabe: '2026-12-01',
+    titel: [
+      { text: 'Nasdaq-Absturzwochen:' },
+      { text: 'Und ein Jahr später?', gruen: true },
+    ],
+    unterzeile:
+      'Die zehn schlimmsten Wochen des Nasdaq-100 seit 1985 – und der Stand 52 Wochen danach.',
+    achse: 'Veränderung 52 Wochen nach der Absturzwoche, in %',
+    zeilen: [
+      { name: 'Woche 16.3.2020', zusatz: 'in der Woche −12,5 %', wert: 84.0 },
+      { name: 'Woche 6.10.2008', zusatz: 'in der Woche −13,7 %', wert: 36.1 },
+      { name: 'Woche 19.10.1987', zusatz: 'in der Woche −20,7 %', wert: 23.6 },
+      { name: 'Woche 29.9.2008', zusatz: 'in der Woche −12,0 %', wert: 13.0 },
+      { name: 'Woche 17.9.2001', zusatz: 'in der Woche −17,5 %', wert: -22.7 },
+      { name: 'Woche 24.1.2000', zusatz: 'in der Woche −10,5 %', wert: -23.6 },
+      { name: 'Woche 11.12.2000', zusatz: 'in der Woche −12,2 %', wert: -36.9 },
+      { name: 'Woche 10.4.2000', zusatz: 'in der Woche −25,2 %', wert: -46.6 },
+      { name: 'Woche 6.11.2000', zusatz: 'in der Woche −13,0 %', wert: -47.6 },
+      { name: 'Woche 24.7.2000', zusatz: 'in der Woche −11,0 %', wert: -51.6 },
+    ],
+    satz: 'Die Woche ab 16.11.2026: −10,4 % – Platz 11 seit 1985.',
+    fusszeile:
+      'Stand: Wochenschlüsse bis 27.11.2026 | Quelle: Yahoo Finance (^NDX); eigene Rechnung',
+    text:
+      'Die Woche ab dem 16. November war für den Nasdaq-100 eine der schlimmsten seit 1985: −10,4 %, Platz 11. Was kam nach den zehn noch schlimmeren Wochen? 📉\n\n' +
+      'Ein Jahr (52 Wochen) danach stand der Index …\n' +
+      'nach der Woche ab 16.03.2020 (−12,5 %): +84,0 %\n' +
+      'nach der Woche ab 06.10.2008 (−13,7 %): +36,1 %\n' +
+      'nach der Woche ab 19.10.1987 (−20,7 %): +23,6 %\n' +
+      'nach der Woche ab 29.09.2008 (−12,0 %): +13,0 %\n' +
+      'nach der Woche ab 17.09.2001 (−17,5 %): −22,7 %\n' +
+      'nach der Woche ab 24.01.2000 (−10,5 %): −23,6 %\n' +
+      'nach der Woche ab 11.12.2000 (−12,2 %): −36,9 %\n' +
+      'nach der Woche ab 10.04.2000 (−25,2 %): −46,6 %\n' +
+      'nach der Woche ab 06.11.2000 (−13,0 %): −47,6 %\n' +
+      'nach der Woche ab 24.07.2000 (−11,0 %): −51,6 %\n\n' +
+      'Viermal lag der Index ein Jahr später höher, sechsmal tiefer – alle sechs Male nach Wochen aus den Jahren 2000 und 2001.\n\n' +
+      'Was nach der Woche ab dem 16.11.2026 kommt, sagt die Reihe nicht.\n\n' +
+      'Gerechnet: Wochenschluss gegen Vorwochenschluss; ein Jahr später = Schluss 52 Wochen danach.\n\n' +
+      'Quelle: Yahoo Finance, Nasdaq-100 (^NDX), Wochenschlüsse seit 1985; eigene Rechnung',
+    schlagworte: ['nasdaq', 'boersengeschichte', 'crash', 'aktien', 'boerse'],
+  },
   {
     /*
       Zahlenkarte 30.11.2026, „JPMorgan wiegt Europa auf“ – vollautomatisch,
