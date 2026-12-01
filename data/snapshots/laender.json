@@ -1,6 +1,6 @@
 {
-  "abgerufenAm": "2026-11-01T11:29:13.126Z",
-  "bezugsjahr": 2023,
+  "abgerufenAm": "2026-12-01T23:09:50.459Z",
+  "bezugsjahr": 2025,
   "quelle": {
     "label": "Weltbank (NY.GDP.MKTP.CD, SP.POP.TOTL) über die offenen CSV-Spiegel",
     "urls": [
@@ -60,7 +60,7 @@
       "region": "Asia",
       "subregion": "Southern Asia",
       "waehrung": "AFN",
-      "einwohner": 41454761,
+      "einwohner": 43844111,
       "schuldenquote": {
         "wert": 7.6,
         "jahr": 2025
@@ -99,8 +99,8 @@
       "region": "Europe",
       "subregion": "Southern Europe",
       "waehrung": "ALL",
-      "bipUsd": 22978,
-      "einwohner": 2411658,
+      "bipUsd": 30540,
+      "einwohner": 2349580,
       "schuldenquote": {
         "wert": 53.8,
         "jahr": 2025
@@ -136,8 +136,8 @@
       "region": "Africa",
       "subregion": "Northern Africa",
       "waehrung": "DZD",
-      "bipUsd": 239899,
-      "einwohner": 46164219,
+      "bipUsd": 287031,
+      "einwohner": 47435312,
       "schuldenquote": {
         "wert": 52.1,
         "jahr": 2025
@@ -169,7 +169,7 @@
       "region": "Oceania",
       "subregion": "Polynesia",
       "waehrung": "USD",
-      "einwohner": 47521,
+      "einwohner": 46029,
       "geburtenziffer": {
         "wert": 2.27,
         "jahr": 2024
@@ -181,8 +181,8 @@
       "region": "Europe",
       "subregion": "Southern Europe",
       "waehrung": "EUR",
-      "bipUsd": 3728,
-      "einwohner": 80856,
+      "bipUsd": 4501,
+      "einwohner": 82904,
       "schuldenquote": {
         "wert": 30.3,
         "jahr": 2025
@@ -206,8 +206,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "AOA",
-      "bipUsd": 84723,
-      "einwohner": 36749906,
+      "bipUsd": 122175,
+      "einwohner": 39040039,
       "schuldenquote": {
         "wert": 52.9,
         "jahr": 2025
@@ -253,8 +253,8 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "XCD",
-      "bipUsd": 2033,
-      "einwohner": 93316,
+      "bipUsd": 2338,
+      "einwohner": 94209,
       "schuldenquote": {
         "wert": 70.2,
         "jahr": 2025
@@ -282,8 +282,8 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "ARS",
-      "bipUsd": 640591,
-      "einwohner": 45538401,
+      "bipUsd": 683098,
+      "einwohner": 45851378,
       "schuldenquote": {
         "wert": 80.1,
         "jahr": 2025
@@ -315,8 +315,8 @@
       "region": "Asia",
       "subregion": "Western Asia",
       "waehrung": "AMD",
-      "bipUsd": 24212,
-      "einwohner": 2964300,
+      "bipUsd": 29243,
+      "einwohner": 3086700,
       "schuldenquote": {
         "wert": 46.9,
         "jahr": 2025
@@ -348,7 +348,7 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "AWG",
-      "einwohner": 107359,
+      "einwohner": 108785,
       "schuldenquote": {
         "wert": 64.8,
         "jahr": 2025
@@ -376,8 +376,8 @@
       "region": "Oceania",
       "subregion": "Australia and New Zealand",
       "waehrung": "AUD",
-      "bipUsd": 1723827,
-      "einwohner": 26659922,
+      "bipUsd": 1798519,
+      "einwohner": 27614411,
       "schuldenquote": {
         "wert": 51.9,
         "jahr": 2025
@@ -417,8 +417,8 @@
       "region": "Europe",
       "subregion": "Western Europe",
       "waehrung": "EUR",
-      "bipUsd": 516034,
-      "einwohner": 9131761,
+      "bipUsd": 579470,
+      "einwohner": 9208163,
       "schuldenquote": {
         "wert": 81.4,
         "jahr": 2025
@@ -462,8 +462,8 @@
       "region": "Asia",
       "subregion": "Western Asia",
       "waehrung": "AZN",
-      "bipUsd": 72356,
-      "einwohner": 10153958,
+      "bipUsd": 75938,
+      "einwohner": 10246996,
       "schuldenquote": {
         "wert": 20.1,
         "jahr": 2025
@@ -495,8 +495,7 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "BSD",
-      "bipUsd": 14339,
-      "einwohner": 399440,
+      "einwohner": 403033,
       "schuldenquote": {
         "wert": 71.7,
         "jahr": 2025
@@ -528,8 +527,8 @@
       "region": "Asia",
       "subregion": "Western Asia",
       "waehrung": "BHD",
-      "bipUsd": 43205,
-      "einwohner": 1577059,
+      "bipUsd": 48966,
+      "einwohner": 1600366,
       "schuldenquote": {
         "wert": 144.3,
         "jahr": 2025
@@ -561,8 +560,8 @@
       "region": "Asia",
       "subregion": "Southern Asia",
       "waehrung": "BDT",
-      "bipUsd": 437415,
-      "einwohner": 171466990,
+      "bipUsd": 456319,
+      "einwohner": 175686899,
       "schuldenquote": {
         "wert": 42,
         "jahr": 2025
@@ -594,8 +593,8 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "BBD",
-      "bipUsd": 6394,
-      "einwohner": 282336,
+      "bipUsd": 8017,
+      "einwohner": 282623,
       "schuldenquote": {
         "wert": 96.2,
         "jahr": 2025
@@ -627,8 +626,8 @@
       "region": "Europe",
       "subregion": "Eastern Europe",
       "waehrung": "BYN",
-      "bipUsd": 71857,
-      "einwohner": 9178298,
+      "bipUsd": 93397,
+      "einwohner": 9085991,
       "schuldenquote": {
         "wert": 31.3,
         "jahr": 2025
@@ -660,8 +659,8 @@
       "region": "Europe",
       "subregion": "Western Europe",
       "waehrung": "EUR",
-      "bipUsd": 632217,
-      "einwohner": 11779946,
+      "bipUsd": 725466,
+      "einwohner": 11941781,
       "schuldenquote": {
         "wert": 107.9,
         "jahr": 2025
@@ -705,8 +704,8 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "BZD",
-      "bipUsd": 3282,
-      "einwohner": 411106,
+      "bipUsd": 3327,
+      "einwohner": 422924,
       "schuldenquote": {
         "wert": 66.9,
         "jahr": 2025
@@ -738,8 +737,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "XOF",
-      "bipUsd": 19673,
-      "einwohner": 14111034,
+      "bipUsd": 24566,
+      "einwohner": 14814460,
       "schuldenquote": {
         "wert": 59.3,
         "jahr": 2025
@@ -771,7 +770,7 @@
       "region": "Americas",
       "subregion": "Northern America",
       "waehrung": "BMD",
-      "einwohner": 64698,
+      "einwohner": 64555,
       "bneProKopf": {
         "wert": 139370,
         "jahr": 2024
@@ -791,7 +790,8 @@
       "region": "Asia",
       "subregion": "Southern Asia",
       "waehrung": "INR,BTN",
-      "einwohner": 786385,
+      "bipUsd": 3579,
+      "einwohner": 796682,
       "schuldenquote": {
         "wert": 102.6,
         "jahr": 2025
@@ -823,8 +823,8 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "BOB",
-      "bipUsd": 45850,
-      "einwohner": 12244159,
+      "bipUsd": 64769,
+      "einwohner": 12581843,
       "schuldenquote": {
         "wert": 83.3,
         "jahr": 2025
@@ -863,8 +863,8 @@
       "region": "Europe",
       "subregion": "Southern Europe",
       "waehrung": "BAM",
-      "bipUsd": 27055,
-      "einwohner": 3185073,
+      "bipUsd": 32600,
+      "einwohner": 3140095,
       "schuldenquote": {
         "wert": 28.8,
         "jahr": 2025
@@ -896,8 +896,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "BWP",
-      "bipUsd": 19396,
-      "einwohner": 2480244,
+      "bipUsd": 19928,
+      "einwohner": 2562122,
       "schuldenquote": {
         "wert": 34,
         "jahr": 2025
@@ -936,8 +936,8 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "BRL",
-      "bipUsd": 2173666,
-      "einwohner": 211140729,
+      "bipUsd": 2279920,
+      "einwohner": 212812405,
       "schuldenquote": {
         "wert": 93.3,
         "jahr": 2025
@@ -976,7 +976,7 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "USD",
-      "einwohner": 38985,
+      "einwohner": 39732,
       "geburtenziffer": {
         "wert": 1.05,
         "jahr": 2024
@@ -988,8 +988,8 @@
       "region": "Asia",
       "subregion": "South-eastern Asia",
       "waehrung": "BND",
-      "bipUsd": 15128,
-      "einwohner": 458949,
+      "bipUsd": 15032,
+      "einwohner": 466330,
       "schuldenquote": {
         "wert": 1.6,
         "jahr": 2025
@@ -1021,8 +1021,8 @@
       "region": "Europe",
       "subregion": "Eastern Europe",
       "waehrung": "EUR",
-      "bipUsd": 101584,
-      "einwohner": 6446596,
+      "bipUsd": 130777,
+      "einwohner": 6433302,
       "schuldenquote": {
         "wert": 29.9,
         "jahr": 2025
@@ -1058,8 +1058,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "XOF",
-      "bipUsd": 20325,
-      "einwohner": 23025776,
+      "bipUsd": 27627,
+      "einwohner": 24074580,
       "schuldenquote": {
         "wert": 53.2,
         "jahr": 2025
@@ -1091,8 +1091,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "BIF",
-      "bipUsd": 2642,
-      "einwohner": 13689450,
+      "bipUsd": 3365,
+      "einwohner": 14390003,
       "schuldenquote": {
         "wert": 42,
         "jahr": 2025
@@ -1124,8 +1124,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "CVE",
-      "bipUsd": 2587,
-      "einwohner": 522331,
+      "bipUsd": 3057,
+      "einwohner": 527326,
       "schuldenquote": {
         "wert": 115.4,
         "jahr": 2025
@@ -1157,8 +1157,8 @@
       "region": "Asia",
       "subregion": "South-eastern Asia",
       "waehrung": "KHR",
-      "bipUsd": 31773,
-      "einwohner": 17423880,
+      "bipUsd": 51267,
+      "einwohner": 17847982,
       "schuldenquote": {
         "wert": 25.5,
         "jahr": 2025
@@ -1190,8 +1190,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "XAF",
-      "bipUsd": 47946,
-      "einwohner": 28372687,
+      "bipUsd": 58933,
+      "einwohner": 29879337,
       "schuldenquote": {
         "wert": 40.5,
         "jahr": 2025
@@ -1223,8 +1223,8 @@
       "region": "Americas",
       "subregion": "Northern America",
       "waehrung": "CAD",
-      "bipUsd": 2140086,
-      "einwohner": 40049088,
+      "bipUsd": 2319900,
+      "einwohner": 41651653,
       "schuldenquote": {
         "wert": 113.6,
         "jahr": 2025
@@ -1264,7 +1264,7 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "KYD",
-      "einwohner": 73038,
+      "einwohner": 75844,
       "bneProKopf": {
         "wert": 81920,
         "jahr": 2024
@@ -1284,8 +1284,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "XAF",
-      "bipUsd": 2555,
-      "einwohner": 5152421,
+      "bipUsd": 3066,
+      "einwohner": 5513282,
       "schuldenquote": {
         "wert": 42.6,
         "jahr": 2025
@@ -1317,8 +1317,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "XAF",
-      "bipUsd": 13149,
-      "einwohner": 19319064,
+      "bipUsd": 21473,
+      "einwohner": 21003705,
       "schuldenquote": {
         "wert": 33.3,
         "jahr": 2025
@@ -1350,8 +1350,8 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "CLP",
-      "bipUsd": 335533,
-      "einwohner": 19658835,
+      "bipUsd": 357371,
+      "einwohner": 19859921,
       "schuldenquote": {
         "wert": 41.5,
         "jahr": 2025
@@ -1387,8 +1387,8 @@
       "region": "Asia",
       "subregion": "Eastern Asia",
       "waehrung": "CNY",
-      "bipUsd": 17794782,
-      "einwohner": 1410710000,
+      "bipUsd": 19498039,
+      "einwohner": 1406585000,
       "schuldenquote": {
         "wert": 98.6,
         "jahr": 2025
@@ -1420,8 +1420,8 @@
       "region": "Asia",
       "subregion": "Eastern Asia",
       "waehrung": "HKD",
-      "bipUsd": 382055,
-      "einwohner": 7536100,
+      "bipUsd": 427310,
+      "einwohner": 7498900,
       "schuldenquote": {
         "wert": 12.1,
         "jahr": 2025
@@ -1453,8 +1453,8 @@
       "region": "Asia",
       "subregion": "Eastern Asia",
       "waehrung": "MOP",
-      "bipUsd": 47062,
-      "einwohner": 678800,
+      "bipUsd": 52061,
+      "einwohner": 685900,
       "bneProKopf": {
         "wert": 69920,
         "jahr": 2024
@@ -1496,8 +1496,8 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "COP",
-      "bipUsd": 363540,
-      "einwohner": 52321152,
+      "bipUsd": 457410,
+      "einwohner": 53425635,
       "schuldenquote": {
         "wert": 59.9,
         "jahr": 2025
@@ -1533,8 +1533,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "KMF",
-      "bipUsd": 1352,
-      "einwohner": 850387,
+      "bipUsd": 1815,
+      "einwohner": 882847,
       "schuldenquote": {
         "wert": 30.5,
         "jahr": 2025
@@ -1566,8 +1566,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "XAF",
-      "bipUsd": 15321,
-      "einwohner": 6182885,
+      "bipUsd": 16307,
+      "einwohner": 6484437,
       "schuldenquote": {
         "wert": 100.4,
         "jahr": 2025
@@ -1606,8 +1606,8 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "CRC",
-      "bipUsd": 86498,
-      "einwohner": 5105525,
+      "bipUsd": 102905,
+      "einwohner": 5152950,
       "schuldenquote": {
         "wert": 60.4,
         "jahr": 2025
@@ -1643,8 +1643,8 @@
       "region": "Europe",
       "subregion": "Southern Europe",
       "waehrung": "EUR",
-      "bipUsd": 82689,
-      "einwohner": 3859686,
+      "bipUsd": 105060,
+      "einwohner": 3876200,
       "schuldenquote": {
         "wert": 56.3,
         "jahr": 2025
@@ -1684,7 +1684,7 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "CUP",
-      "einwohner": 11019931,
+      "einwohner": 10937203,
       "bneProKopf": {
         "wert": 9010,
         "jahr": 2019
@@ -1704,7 +1704,7 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "XCG",
-      "einwohner": 154654,
+      "einwohner": 156263,
       "bneProKopf": {
         "wert": 22570,
         "jahr": 2024
@@ -1728,8 +1728,8 @@
       "region": "Asia",
       "subregion": "Western Asia",
       "waehrung": "EUR",
-      "bipUsd": 32230,
-      "einwohner": 1344976,
+      "bipUsd": 41226,
+      "einwohner": 1370754,
       "schuldenquote": {
         "wert": 55,
         "jahr": 2025
@@ -1765,8 +1765,8 @@
       "region": "Europe",
       "subregion": "Eastern Europe",
       "waehrung": "CZK",
-      "bipUsd": 330858,
-      "einwohner": 10864042,
+      "bipUsd": 391027,
+      "einwohner": 10886878,
       "schuldenquote": {
         "wert": 44.2,
         "jahr": 2025
@@ -1810,7 +1810,7 @@
       "region": "Asia",
       "subregion": "Eastern Asia",
       "waehrung": "KPW",
-      "einwohner": 26418204,
+      "einwohner": 26571036,
       "arbeitslosenquote": {
         "wert": 3.5,
         "jahr": 2025
@@ -1826,8 +1826,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "CDF",
-      "bipUsd": 66383,
-      "einwohner": 105789731,
+      "bipUsd": 91031,
+      "einwohner": 112832473,
       "schuldenquote": {
         "wert": 20.4,
         "jahr": 2025
@@ -1855,8 +1855,8 @@
       "region": "Europe",
       "subregion": "Northern Europe",
       "waehrung": "DKK",
-      "bipUsd": 404199,
-      "einwohner": 5946952,
+      "bipUsd": 462527,
+      "einwohner": 6009169,
       "schuldenquote": {
         "wert": 27.4,
         "jahr": 2025
@@ -1900,8 +1900,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "DJF",
-      "bipUsd": 4099,
-      "einwohner": 1152944,
+      "bipUsd": 4625,
+      "einwohner": 1184076,
       "schuldenquote": {
         "wert": 31.3,
         "jahr": 2025
@@ -1933,8 +1933,8 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "XCD",
-      "bipUsd": 654,
-      "einwohner": 66510,
+      "bipUsd": 724,
+      "einwohner": 65871,
       "schuldenquote": {
         "wert": 99.9,
         "jahr": 2025
@@ -1962,8 +1962,8 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "DOP",
-      "bipUsd": 121444,
-      "einwohner": 11331265,
+      "bipUsd": 127407,
+      "einwohner": 11520487,
       "schuldenquote": {
         "wert": 59,
         "jahr": 2025
@@ -1995,8 +1995,8 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "USD",
-      "bipUsd": 118845,
-      "einwohner": 17980083,
+      "bipUsd": 130321,
+      "einwohner": 18289896,
       "schuldenquote": {
         "wert": 54.5,
         "jahr": 2025
@@ -2028,8 +2028,8 @@
       "region": "Africa",
       "subregion": "Northern Africa",
       "waehrung": "EGP",
-      "bipUsd": 395926,
-      "einwohner": 114535772,
+      "bipUsd": 365255,
+      "einwohner": 118365995,
       "schuldenquote": {
         "wert": 86.8,
         "jahr": 2025
@@ -2061,8 +2061,8 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "SVC,USD",
-      "bipUsd": 34016,
-      "einwohner": 6309624,
+      "bipUsd": 36708,
+      "einwohner": 6365503,
       "schuldenquote": {
         "wert": 87.6,
         "jahr": 2025
@@ -2094,8 +2094,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "XAF",
-      "bipUsd": 12117,
-      "einwohner": 1847549,
+      "bipUsd": 12823,
+      "einwohner": 1938431,
       "schuldenquote": {
         "wert": 35.4,
         "jahr": 2025
@@ -2127,7 +2127,7 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "ERN",
-      "einwohner": 3470390,
+      "einwohner": 3607003,
       "schuldenquote": {
         "wert": 260.4,
         "jahr": 2019
@@ -2147,8 +2147,8 @@
       "region": "Europe",
       "subregion": "Northern Europe",
       "waehrung": "EUR",
-      "bipUsd": 40745,
-      "einwohner": 1370286,
+      "bipUsd": 47031,
+      "einwohner": 1366475,
       "schuldenquote": {
         "wert": 24,
         "jahr": 2025
@@ -2192,8 +2192,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "SZL",
-      "bipUsd": 4598,
-      "einwohner": 1230506,
+      "bipUsd": 5161,
+      "einwohner": 1256174,
       "schuldenquote": {
         "wert": 44.8,
         "jahr": 2025
@@ -2225,8 +2225,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "ETB",
-      "bipUsd": 163698,
-      "einwohner": 128691692,
+      "bipUsd": 126359,
+      "einwohner": 135472051,
       "schuldenquote": {
         "wert": 43.3,
         "jahr": 2025
@@ -2265,7 +2265,7 @@
       "region": "Europe",
       "subregion": "Northern Europe",
       "waehrung": "DKK",
-      "einwohner": 54398,
+      "einwohner": 54900,
       "bneProKopf": {
         "wert": 73120,
         "jahr": 2024
@@ -2285,8 +2285,8 @@
       "region": "Oceania",
       "subregion": "Melanesia",
       "waehrung": "FJD",
-      "bipUsd": 5495,
-      "einwohner": 924145,
+      "bipUsd": 6198,
+      "einwohner": 933154,
       "schuldenquote": {
         "wert": 77.1,
         "jahr": 2025
@@ -2318,8 +2318,8 @@
       "region": "Europe",
       "subregion": "Northern Europe",
       "waehrung": "EUR",
-      "bipUsd": 300187,
-      "einwohner": 5583911,
+      "bipUsd": 317039,
+      "einwohner": 5646436,
       "schuldenquote": {
         "wert": 88.4,
         "jahr": 2025
@@ -2363,8 +2363,8 @@
       "region": "Europe",
       "subregion": "Western Europe",
       "waehrung": "EUR",
-      "bipUsd": 3030904,
-      "einwohner": 68372286,
+      "bipUsd": 3366316,
+      "einwohner": 68720337,
       "schuldenquote": {
         "wert": 115.5,
         "jahr": 2025
@@ -2415,7 +2415,7 @@
       "region": "Oceania",
       "subregion": "Polynesia",
       "waehrung": "XPF",
-      "einwohner": 281118,
+      "einwohner": 282465,
       "bneProKopf": {
         "wert": 24100,
         "jahr": 2024
@@ -2442,8 +2442,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "XAF",
-      "bipUsd": 20516,
-      "einwohner": 2484789,
+      "bipUsd": 21427,
+      "einwohner": 2593130,
       "schuldenquote": {
         "wert": 84.2,
         "jahr": 2025
@@ -2475,8 +2475,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "GMD",
-      "bipUsd": 2340,
-      "einwohner": 2697845,
+      "bipUsd": 2594,
+      "einwohner": 2822093,
       "schuldenquote": {
         "wert": 73.7,
         "jahr": 2025
@@ -2508,8 +2508,8 @@
       "region": "Asia",
       "subregion": "Western Asia",
       "waehrung": "GEL",
-      "bipUsd": 30536,
-      "einwohner": 3715483,
+      "bipUsd": 38144,
+      "einwohner": 3935766,
       "schuldenquote": {
         "wert": 34.3,
         "jahr": 2025
@@ -2541,8 +2541,8 @@
       "region": "Europe",
       "subregion": "Western Europe",
       "waehrung": "EUR",
-      "bipUsd": 4456081,
-      "einwohner": 83287273,
+      "bipUsd": 5050923,
+      "einwohner": 83491249,
       "schuldenquote": {
         "wert": 62.7,
         "jahr": 2025
@@ -2586,8 +2586,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "GHS",
-      "bipUsd": 76370,
-      "einwohner": 33787914,
+      "bipUsd": 114210,
+      "einwohner": 35064272,
       "schuldenquote": {
         "wert": 48.8,
         "jahr": 2025
@@ -2619,7 +2619,7 @@
       "region": "Europe",
       "subregion": "Southern Europe",
       "waehrung": "GIP",
-      "einwohner": 38471,
+      "einwohner": 40126,
       "geburtenziffer": {
         "wert": 1.89,
         "jahr": 2024
@@ -2631,8 +2631,8 @@
       "region": "Europe",
       "subregion": "Southern Europe",
       "waehrung": "EUR",
-      "bipUsd": 238206,
-      "einwohner": 10407351,
+      "bipUsd": 280636,
+      "einwohner": 10413962,
       "schuldenquote": {
         "wert": 146.6,
         "jahr": 2025
@@ -2676,7 +2676,7 @@
       "region": "Americas",
       "subregion": "Northern America",
       "waehrung": "DKK",
-      "einwohner": 56865,
+      "einwohner": 56831,
       "bipProKopfKKP": {
         "wert": 78906,
         "jahr": 2023
@@ -2692,8 +2692,8 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "XCD",
-      "bipUsd": 1320,
-      "einwohner": 117081,
+      "bipUsd": 1420,
+      "einwohner": 117303,
       "schuldenquote": {
         "wert": 69.4,
         "jahr": 2025
@@ -2728,7 +2728,7 @@
       "region": "Oceania",
       "subregion": "Micronesia",
       "waehrung": "USD",
-      "einwohner": 166506,
+      "einwohner": 168999,
       "arbeitslosenquote": {
         "wert": 5.6,
         "jahr": 2025
@@ -2744,8 +2744,8 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "GTQ",
-      "bipUsd": 102050,
-      "einwohner": 18124838,
+      "bipUsd": 123306,
+      "einwohner": 18687881,
       "schuldenquote": {
         "wert": 26.7,
         "jahr": 2025
@@ -2784,8 +2784,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "GNF",
-      "bipUsd": 23612,
-      "einwohner": 14405468,
+      "bipUsd": 28346,
+      "einwohner": 15099727,
       "schuldenquote": {
         "wert": 36.3,
         "jahr": 2025
@@ -2817,8 +2817,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "XOF",
-      "bipUsd": 1966,
-      "einwohner": 2153339,
+      "bipUsd": 2528,
+      "einwohner": 2249515,
       "schuldenquote": {
         "wert": 75.1,
         "jahr": 2025
@@ -2850,8 +2850,8 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "GYD",
-      "bipUsd": 16786,
-      "einwohner": 826353,
+      "bipUsd": 27097,
+      "einwohner": 835986,
       "schuldenquote": {
         "wert": 28.9,
         "jahr": 2025
@@ -2883,8 +2883,8 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "HTG,USD",
-      "bipUsd": 19851,
-      "einwohner": 11637398,
+      "bipUsd": 32077,
+      "einwohner": 11906095,
       "schuldenquote": {
         "wert": 12.3,
         "jahr": 2025
@@ -2930,8 +2930,8 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "HNL",
-      "bipUsd": 34401,
-      "einwohner": 10644851,
+      "bipUsd": 39601,
+      "einwohner": 11005850,
       "schuldenquote": {
         "wert": 40.3,
         "jahr": 2025
@@ -2963,8 +2963,8 @@
       "region": "Europe",
       "subregion": "Eastern Europe",
       "waehrung": "HUF",
-      "bipUsd": 212389,
-      "einwohner": 9592186,
+      "bipUsd": 246490,
+      "einwohner": 9514251,
       "schuldenquote": {
         "wert": 74.6,
         "jahr": 2025
@@ -3008,8 +3008,8 @@
       "region": "Europe",
       "subregion": "Northern Europe",
       "waehrung": "ISK",
-      "bipUsd": 31020,
-      "einwohner": 385663,
+      "bipUsd": 38583,
+      "einwohner": 392404,
       "schuldenquote": {
         "wert": 56.7,
         "jahr": 2025
@@ -3045,8 +3045,8 @@
       "region": "Asia",
       "subregion": "Southern Asia",
       "waehrung": "INR",
-      "bipUsd": 3549919,
-      "einwohner": 1438069596,
+      "bipUsd": 3956067,
+      "einwohner": 1463865525,
       "schuldenquote": {
         "wert": 84.3,
         "jahr": 2025
@@ -3078,8 +3078,8 @@
       "region": "Asia",
       "subregion": "South-eastern Asia",
       "waehrung": "IDR",
-      "bipUsd": 1371171,
-      "einwohner": 281190067,
+      "bipUsd": 1445643,
+      "einwohner": 285721236,
       "schuldenquote": {
         "wert": 40.9,
         "jahr": 2025
@@ -3111,8 +3111,8 @@
       "region": "Asia",
       "subregion": "Southern Asia",
       "waehrung": "IRR",
-      "bipUsd": 401505,
-      "einwohner": 90608707,
+      "bipUsd": 362682,
+      "einwohner": 92417681,
       "schuldenquote": {
         "wert": 35.6,
         "jahr": 2025
@@ -3144,8 +3144,8 @@
       "region": "Asia",
       "subregion": "Western Asia",
       "waehrung": "IQD",
-      "bipUsd": 250843,
-      "einwohner": 45074049,
+      "bipUsd": 254367,
+      "einwohner": 47020774,
       "schuldenquote": {
         "wert": 52.8,
         "jahr": 2025
@@ -3177,8 +3177,8 @@
       "region": "Europe",
       "subregion": "Northern Europe",
       "waehrung": "EUR",
-      "bipUsd": 545629,
-      "einwohner": 5311538,
+      "bipUsd": 721701,
+      "einwohner": 5484367,
       "schuldenquote": {
         "wert": 34.8,
         "jahr": 2025
@@ -3222,7 +3222,7 @@
       "region": "Europe",
       "subregion": "Northern Europe",
       "waehrung": "GBP",
-      "einwohner": 84165,
+      "einwohner": 84118,
       "bneProKopf": {
         "wert": 87030,
         "jahr": 2023
@@ -3238,8 +3238,8 @@
       "region": "Asia",
       "subregion": "Western Asia",
       "waehrung": "ILS",
-      "bipUsd": 509901,
-      "einwohner": 9849000,
+      "bipUsd": 610778,
+      "einwohner": 10122800,
       "schuldenquote": {
         "wert": 67.9,
         "jahr": 2025
@@ -3275,8 +3275,8 @@
       "region": "Europe",
       "subregion": "Southern Europe",
       "waehrung": "EUR",
-      "bipUsd": 2254851,
-      "einwohner": 58984216,
+      "bipUsd": 2551557,
+      "einwohner": 58915656,
       "schuldenquote": {
         "wert": 137.1,
         "jahr": 2025
@@ -3320,8 +3320,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "XOF",
-      "bipUsd": 78789,
-      "einwohner": 31165654,
+      "bipUsd": 99774,
+      "einwohner": 32711547,
       "schuldenquote": {
         "wert": 57.1,
         "jahr": 2025
@@ -3353,8 +3353,8 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "JMD",
-      "bipUsd": 19423,
-      "einwohner": 2839786,
+      "bipUsd": 22705,
+      "einwohner": 2837077,
       "schuldenquote": {
         "wert": 66,
         "jahr": 2025
@@ -3386,8 +3386,8 @@
       "region": "Asia",
       "subregion": "Eastern Asia",
       "waehrung": "JPY",
-      "bipUsd": 4212945,
-      "einwohner": 124516650,
+      "bipUsd": 4435163,
+      "einwohner": 123366734,
       "schuldenquote": {
         "wert": 204.8,
         "jahr": 2025
@@ -3434,8 +3434,8 @@
       "region": "Asia",
       "subregion": "Western Asia",
       "waehrung": "JOD",
-      "bipUsd": 50814,
-      "einwohner": 11439213,
+      "bipUsd": 61610,
+      "einwohner": 11520684,
       "schuldenquote": {
         "wert": 83.6,
         "jahr": 2025
@@ -3467,8 +3467,8 @@
       "region": "Asia",
       "subregion": "Central Asia",
       "waehrung": "KZT",
-      "bipUsd": 261421,
-      "einwohner": 20330104,
+      "bipUsd": 306239,
+      "einwohner": 20843754,
       "schuldenquote": {
         "wert": 24.3,
         "jahr": 2025
@@ -3500,8 +3500,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "KES",
-      "bipUsd": 107441,
-      "einwohner": 55339003,
+      "bipUsd": 135941,
+      "einwohner": 57532493,
       "schuldenquote": {
         "wert": 71.3,
         "jahr": 2025
@@ -3533,8 +3533,8 @@
       "region": "Oceania",
       "subregion": "Micronesia",
       "waehrung": "AUD",
-      "bipUsd": 279,
-      "einwohner": 132530,
+      "bipUsd": 349,
+      "einwohner": 136488,
       "schuldenquote": {
         "wert": 8,
         "jahr": 2025
@@ -3562,8 +3562,8 @@
       "region": "Asia",
       "subregion": "Western Asia",
       "waehrung": "KWD",
-      "bipUsd": 161772,
-      "einwohner": 4853420,
+      "bipUsd": 157209,
+      "einwohner": 4865298,
       "schuldenquote": {
         "wert": 14.6,
         "jahr": 2025
@@ -3595,8 +3595,8 @@
       "region": "Asia",
       "subregion": "Central Asia",
       "waehrung": "KGS",
-      "bipUsd": 13988,
-      "einwohner": 7099750,
+      "bipUsd": 22624,
+      "einwohner": 7343064,
       "schuldenquote": {
         "wert": 39.4,
         "jahr": 2025
@@ -3628,8 +3628,8 @@
       "region": "Asia",
       "subregion": "South-eastern Asia",
       "waehrung": "LAK",
-      "bipUsd": 15843,
-      "einwohner": 7664993,
+      "bipUsd": 18303,
+      "einwohner": 7873046,
       "schuldenquote": {
         "wert": 88.8,
         "jahr": 2025
@@ -3661,8 +3661,8 @@
       "region": "Europe",
       "subregion": "Northern Europe",
       "waehrung": "EUR",
-      "bipUsd": 43627,
-      "einwohner": 1883710,
+      "bipUsd": 48619,
+      "einwohner": 1847785,
       "schuldenquote": {
         "wert": 46.9,
         "jahr": 2025
@@ -3706,7 +3706,7 @@
       "region": "Asia",
       "subregion": "Western Asia",
       "waehrung": "LBP",
-      "einwohner": 5773493,
+      "einwohner": 5849421,
       "schuldenquote": {
         "wert": 139.4,
         "jahr": 2025
@@ -3738,8 +3738,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "LSL,ZAR",
-      "bipUsd": 2046,
-      "einwohner": 2311472,
+      "bipUsd": 2574,
+      "einwohner": 2363325,
       "schuldenquote": {
         "wert": 49.4,
         "jahr": 2025
@@ -3771,8 +3771,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "LRD",
-      "bipUsd": 4332,
-      "einwohner": 5493031,
+      "bipUsd": 5246,
+      "einwohner": 5731206,
       "schuldenquote": {
         "wert": 55.1,
         "jahr": 2025
@@ -3804,8 +3804,8 @@
       "region": "Africa",
       "subregion": "Northern Africa",
       "waehrung": "LYD",
-      "bipUsd": 50492,
-      "einwohner": 7305659,
+      "bipUsd": 48099,
+      "einwohner": 7458555,
       "schuldenquote": {
         "wert": 153.8,
         "jahr": 2025
@@ -3837,7 +3837,7 @@
       "region": "Europe",
       "subregion": "Western Europe",
       "waehrung": "CHF",
-      "einwohner": 39846,
+      "einwohner": 41024,
       "schuldenquote": {
         "wert": 0.5,
         "jahr": 2025
@@ -3853,8 +3853,8 @@
       "region": "Europe",
       "subregion": "Northern Europe",
       "waehrung": "EUR",
-      "bipUsd": 77836,
-      "einwohner": 2871585,
+      "bipUsd": 95210,
+      "einwohner": 2888774,
       "schuldenquote": {
         "wert": 39.5,
         "jahr": 2025
@@ -3898,8 +3898,8 @@
       "region": "Europe",
       "subregion": "Western Europe",
       "waehrung": "EUR",
-      "bipUsd": 85755,
-      "einwohner": 666430,
+      "bipUsd": 101158,
+      "einwohner": 686970,
       "schuldenquote": {
         "wert": 26.5,
         "jahr": 2025
@@ -3943,8 +3943,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "MGA",
-      "bipUsd": 16032,
-      "einwohner": 31195932,
+      "bipUsd": 19620,
+      "einwohner": 32740678,
       "schuldenquote": {
         "wert": 47.7,
         "jahr": 2025
@@ -3976,8 +3976,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "MWK",
-      "bipUsd": 14084,
-      "einwohner": 21104482,
+      "bipUsd": 14918,
+      "einwohner": 22216120,
       "schuldenquote": {
         "wert": 96.6,
         "jahr": 2025
@@ -4009,8 +4009,8 @@
       "region": "Asia",
       "subregion": "South-eastern Asia",
       "waehrung": "MYR",
-      "bipUsd": 399649,
-      "einwohner": 35126298,
+      "bipUsd": 472193,
+      "einwohner": 35977838,
       "schuldenquote": {
         "wert": 70.5,
         "jahr": 2025
@@ -4042,8 +4042,8 @@
       "region": "Asia",
       "subregion": "Southern Asia",
       "waehrung": "MVR",
-      "bipUsd": 6600,
-      "einwohner": 525994,
+      "bipUsd": 7741,
+      "einwohner": 529676,
       "schuldenquote": {
         "wert": 129.4,
         "jahr": 2025
@@ -4075,8 +4075,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "XOF",
-      "bipUsd": 20905,
-      "einwohner": 23769127,
+      "bipUsd": 30069,
+      "einwohner": 25198821,
       "schuldenquote": {
         "wert": 40.3,
         "jahr": 2025
@@ -4108,8 +4108,8 @@
       "region": "Europe",
       "subregion": "Southern Europe",
       "waehrung": "EUR",
-      "bipUsd": 20957,
-      "einwohner": 552747,
+      "bipUsd": 27772,
+      "einwohner": 579704,
       "schuldenquote": {
         "wert": 46.2,
         "jahr": 2025
@@ -4145,8 +4145,8 @@
       "region": "Oceania",
       "subregion": "Micronesia",
       "waehrung": "USD",
-      "bipUsd": 284,
-      "einwohner": 38827,
+      "bipUsd": 308,
+      "einwohner": 36282,
       "schuldenquote": {
         "wert": 8.8,
         "jahr": 2025
@@ -4177,8 +4177,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "MRU",
-      "bipUsd": 10453,
-      "einwohner": 5022441,
+      "bipUsd": 11680,
+      "einwohner": 5315065,
       "schuldenquote": {
         "wert": 40.4,
         "jahr": 2025
@@ -4210,8 +4210,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "MUR",
-      "bipUsd": 14397,
-      "einwohner": 1248647,
+      "bipUsd": 16158,
+      "einwohner": 1243741,
       "schuldenquote": {
         "wert": 86.8,
         "jahr": 2025
@@ -4250,8 +4250,8 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "MXN",
-      "bipUsd": 1788887,
-      "einwohner": 129739759,
+      "bipUsd": 1832641,
+      "einwohner": 131946900,
       "schuldenquote": {
         "wert": 61.7,
         "jahr": 2025
@@ -4287,8 +4287,8 @@
       "region": "Oceania",
       "subregion": "Micronesia",
       "waehrung": "USD",
-      "bipUsd": 460,
-      "einwohner": 112630,
+      "bipUsd": 502,
+      "einwohner": 113683,
       "schuldenquote": {
         "wert": 8.8,
         "jahr": 2025
@@ -4316,7 +4316,7 @@
       "region": "Europe",
       "subregion": "Western Europe",
       "waehrung": "EUR",
-      "einwohner": 38956,
+      "einwohner": 38341,
       "geburtenziffer": {
         "wert": 2.1,
         "jahr": 2024
@@ -4328,8 +4328,8 @@
       "region": "Asia",
       "subregion": "Eastern Asia",
       "waehrung": "MNT",
-      "bipUsd": 19872,
-      "einwohner": 3481145,
+      "bipUsd": 25369,
+      "einwohner": 3568978,
       "schuldenquote": {
         "wert": 45,
         "jahr": 2025
@@ -4361,8 +4361,8 @@
       "region": "Europe",
       "subregion": "Southern Europe",
       "waehrung": "EUR",
-      "bipUsd": 7405,
-      "einwohner": 623529,
+      "bipUsd": 9233,
+      "einwohner": 623129,
       "schuldenquote": {
         "wert": 63.5,
         "jahr": 2025
@@ -4401,8 +4401,8 @@
       "region": "Africa",
       "subregion": "Northern Africa",
       "waehrung": "MAD",
-      "bipUsd": 141109,
-      "einwohner": 37712505,
+      "bipUsd": 182374,
+      "einwohner": 38430770,
       "schuldenquote": {
         "wert": 66.6,
         "jahr": 2025
@@ -4434,8 +4434,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "MZN",
-      "bipUsd": 20625,
-      "einwohner": 33635160,
+      "bipUsd": 22338,
+      "einwohner": 35631653,
       "schuldenquote": {
         "wert": 90.3,
         "jahr": 2025
@@ -4467,8 +4467,8 @@
       "region": "Asia",
       "subregion": "South-eastern Asia",
       "waehrung": "MMK",
-      "bipUsd": 64815,
-      "einwohner": 54133798,
+      "bipUsd": 81666,
+      "einwohner": 54850648,
       "schuldenquote": {
         "wert": 51.9,
         "jahr": 2025
@@ -4500,8 +4500,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "NAD,ZAR",
-      "bipUsd": 12351,
-      "einwohner": 2963095,
+      "bipUsd": 15080,
+      "einwohner": 3092816,
       "schuldenquote": {
         "wert": 67.5,
         "jahr": 2025
@@ -4533,8 +4533,8 @@
       "region": "Oceania",
       "subregion": "Micronesia",
       "waehrung": "AUD",
-      "bipUsd": 154,
-      "einwohner": 11875,
+      "bipUsd": 176,
+      "einwohner": 12025,
       "schuldenquote": {
         "wert": 12.2,
         "jahr": 2025
@@ -4558,8 +4558,8 @@
       "region": "Asia",
       "subregion": "Southern Asia",
       "waehrung": "NPR",
-      "bipUsd": 40908,
-      "einwohner": 29694614,
+      "bipUsd": 45490,
+      "einwohner": 29618118,
       "schuldenquote": {
         "wert": 47.4,
         "jahr": 2025
@@ -4591,8 +4591,8 @@
       "region": "Europe",
       "subregion": "Western Europe",
       "waehrung": "EUR",
-      "bipUsd": 1118125,
-      "einwohner": 17877117,
+      "bipUsd": 1332768,
+      "einwohner": 18087633,
       "schuldenquote": {
         "wert": 44.7,
         "jahr": 2025
@@ -4636,7 +4636,7 @@
       "region": "Oceania",
       "subregion": "Melanesia",
       "waehrung": "XPF",
-      "einwohner": 289870,
+      "einwohner": 295333,
       "bneProKopf": {
         "wert": 30070,
         "jahr": 2024
@@ -4656,8 +4656,8 @@
       "region": "Oceania",
       "subregion": "Australia and New Zealand",
       "waehrung": "NZD",
-      "bipUsd": 253466,
-      "einwohner": 5200000,
+      "bipUsd": 264057,
+      "einwohner": 5324700,
       "schuldenquote": {
         "wert": 54.7,
         "jahr": 2025
@@ -4697,8 +4697,8 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "NIO",
-      "bipUsd": 17829,
-      "einwohner": 6823613,
+      "bipUsd": 22237,
+      "einwohner": 7007502,
       "schuldenquote": {
         "wert": 34.6,
         "jahr": 2025
@@ -4730,8 +4730,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "XOF",
-      "bipUsd": 16819,
-      "einwohner": 26159867,
+      "bipUsd": 21646,
+      "einwohner": 27917831,
       "schuldenquote": {
         "wert": 45.5,
         "jahr": 2025
@@ -4763,8 +4763,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "NGN",
-      "bipUsd": 362815,
-      "einwohner": 227882945,
+      "bipUsd": 290794,
+      "einwohner": 237527782,
       "schuldenquote": {
         "wert": 36.1,
         "jahr": 2025
@@ -4810,7 +4810,7 @@
       "region": "Oceania",
       "subregion": "Micronesia",
       "waehrung": "USD",
-      "einwohner": 45143,
+      "einwohner": 43541,
       "geburtenziffer": {
         "wert": 2.32,
         "jahr": 2024
@@ -4822,8 +4822,8 @@
       "region": "Europe",
       "subregion": "Southern Europe",
       "waehrung": "MKD",
-      "bipUsd": 14761,
-      "einwohner": 1827816,
+      "bipUsd": 19101,
+      "einwohner": 1820909,
       "schuldenquote": {
         "wert": 52.6,
         "jahr": 2025
@@ -4855,8 +4855,8 @@
       "region": "Europe",
       "subregion": "Northern Europe",
       "waehrung": "NOK",
-      "bipUsd": 485513,
-      "einwohner": 5519601,
+      "bipUsd": 530756,
+      "einwohner": 5610870,
       "schuldenquote": {
         "wert": 54,
         "jahr": 2025
@@ -4900,8 +4900,8 @@
       "region": "Asia",
       "subregion": "Western Asia",
       "waehrung": "OMR",
-      "bipUsd": 108192,
-      "einwohner": 5049269,
+      "bipUsd": 109605,
+      "einwohner": 5494691,
       "schuldenquote": {
         "wert": 34.7,
         "jahr": 2025
@@ -4933,8 +4933,8 @@
       "region": "Asia",
       "subregion": "Southern Asia",
       "waehrung": "PKR",
-      "bipUsd": 338368,
-      "einwohner": 247504495,
+      "bipUsd": 407307,
+      "einwohner": 255219554,
       "schuldenquote": {
         "wert": 72.8,
         "jahr": 2025
@@ -4966,8 +4966,8 @@
       "region": "Oceania",
       "subregion": "Micronesia",
       "waehrung": "USD",
-      "bipUsd": 263,
-      "einwohner": 17727,
+      "bipUsd": 345,
+      "einwohner": 17663,
       "schuldenquote": {
         "wert": 52.8,
         "jahr": 2025
@@ -4995,8 +4995,8 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "PAB,USD",
-      "bipUsd": 83382,
-      "einwohner": 4458759,
+      "bipUsd": 90463,
+      "einwohner": 4571189,
       "schuldenquote": {
         "wert": 56.6,
         "jahr": 2025
@@ -5028,8 +5028,8 @@
       "region": "Oceania",
       "subregion": "Melanesia",
       "waehrung": "PGK",
-      "bipUsd": 30932,
-      "einwohner": 10389635,
+      "bipUsd": 32499,
+      "einwohner": 10762817,
       "schuldenquote": {
         "wert": 51.6,
         "jahr": 2025
@@ -5061,8 +5061,8 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "PYG",
-      "bipUsd": 42956,
-      "einwohner": 6844146,
+      "bipUsd": 49278,
+      "einwohner": 7013078,
       "schuldenquote": {
         "wert": 38.2,
         "jahr": 2025
@@ -5094,8 +5094,8 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "PEN",
-      "bipUsd": 267603,
-      "einwohner": 33845617,
+      "bipUsd": 334855,
+      "einwohner": 34576665,
       "schuldenquote": {
         "wert": 30.1,
         "jahr": 2025
@@ -5127,8 +5127,8 @@
       "region": "Asia",
       "subregion": "South-eastern Asia",
       "waehrung": "PHP",
-      "bipUsd": 437146,
-      "einwohner": 114891199,
+      "bipUsd": 487086,
+      "einwohner": 116786962,
       "schuldenquote": {
         "wert": 59.1,
         "jahr": 2025
@@ -5167,8 +5167,8 @@
       "region": "Europe",
       "subregion": "Eastern Europe",
       "waehrung": "PLN",
-      "bipUsd": 811229,
-      "einwohner": 36687353,
+      "bipUsd": 1035492,
+      "einwohner": 36435861,
       "schuldenquote": {
         "wert": 59.7,
         "jahr": 2025
@@ -5212,8 +5212,8 @@
       "region": "Europe",
       "subregion": "Southern Europe",
       "waehrung": "EUR",
-      "bipUsd": 287080,
-      "einwohner": 10578174,
+      "bipUsd": 346640,
+      "einwohner": 10804871,
       "schuldenquote": {
         "wert": 89.7,
         "jahr": 2025
@@ -5257,8 +5257,8 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "USD",
-      "bipUsd": 117902,
-      "einwohner": 3203794,
+      "bipUsd": 129368,
+      "einwohner": 3184835,
       "schuldenquote": {
         "wert": 17.6,
         "jahr": 2025
@@ -5286,7 +5286,8 @@
       "region": "Asia",
       "subregion": "Western Asia",
       "waehrung": "QAR",
-      "einwohner": 2656032,
+      "bipUsd": 215560,
+      "einwohner": 2972215,
       "schuldenquote": {
         "wert": 42.5,
         "jahr": 2025
@@ -5318,8 +5319,8 @@
       "region": "Asia",
       "subregion": "Eastern Asia",
       "waehrung": "KRW",
-      "bipUsd": 1712793,
-      "einwohner": 51712619,
+      "bipUsd": 1872375,
+      "einwohner": 51684564,
       "schuldenquote": {
         "wert": 52.4,
         "jahr": 2025
@@ -5359,8 +5360,8 @@
       "region": "Europe",
       "subregion": "Eastern Europe",
       "waehrung": "MDL",
-      "bipUsd": 16539,
-      "einwohner": 2457783,
+      "bipUsd": 20352,
+      "einwohner": 2360527,
       "schuldenquote": {
         "wert": 39.2,
         "jahr": 2025
@@ -5399,8 +5400,8 @@
       "region": "Europe",
       "subregion": "Eastern Europe",
       "waehrung": "RON",
-      "bipUsd": 351003,
-      "einwohner": 19061062,
+      "bipUsd": 428678,
+      "einwohner": 19020271,
       "schuldenquote": {
         "wert": 60.4,
         "jahr": 2025
@@ -5436,8 +5437,8 @@
       "region": "Europe",
       "subregion": "Eastern Europe",
       "waehrung": "RUB",
-      "bipUsd": 2021421,
-      "einwohner": 143826130,
+      "bipUsd": 2561310,
+      "einwohner": 143513328,
       "schuldenquote": {
         "wert": 16.6,
         "jahr": 2025
@@ -5469,8 +5470,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "RWF",
-      "bipUsd": 14098,
-      "einwohner": 13954471,
+      "bipUsd": 16372,
+      "einwohner": 14569341,
       "schuldenquote": {
         "wert": 64.7,
         "jahr": 2025
@@ -5516,8 +5517,8 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "XCD",
-      "bipUsd": 1077,
-      "einwohner": 46758,
+      "bipUsd": 1184,
+      "einwohner": 46922,
       "schuldenquote": {
         "wert": 58.7,
         "jahr": 2025
@@ -5545,8 +5546,8 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "XCD",
-      "bipUsd": 2520,
-      "einwohner": 179285,
+      "bipUsd": 2656,
+      "einwohner": 180149,
       "schuldenquote": {
         "wert": 76.8,
         "jahr": 2025
@@ -5578,7 +5579,7 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "EUR",
-      "einwohner": 27515,
+      "einwohner": 24941,
       "geburtenziffer": {
         "wert": 2.67,
         "jahr": 2024
@@ -5597,8 +5598,8 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "XCD",
-      "bipUsd": 1066,
-      "einwohner": 101323,
+      "bipUsd": 1255,
+      "einwohner": 99924,
       "schuldenquote": {
         "wert": 107.7,
         "jahr": 2025
@@ -5630,8 +5631,8 @@
       "region": "Oceania",
       "subregion": "Polynesia",
       "waehrung": "WST",
-      "bipUsd": 934,
-      "einwohner": 216663,
+      "bipUsd": 1288,
+      "einwohner": 219306,
       "schuldenquote": {
         "wert": 21.2,
         "jahr": 2025
@@ -5663,7 +5664,7 @@
       "region": "Europe",
       "subregion": "Southern Europe",
       "waehrung": "EUR",
-      "einwohner": 33860,
+      "einwohner": 34109,
       "schuldenquote": {
         "wert": 59.8,
         "jahr": 2025
@@ -5691,8 +5692,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "STN",
-      "bipUsd": 603,
-      "einwohner": 230871,
+      "bipUsd": 981,
+      "einwohner": 240254,
       "schuldenquote": {
         "wert": 59.1,
         "jahr": 2025
@@ -5724,8 +5725,8 @@
       "region": "Asia",
       "subregion": "Western Asia",
       "waehrung": "SAR",
-      "bipUsd": 1067583,
-      "einwohner": 33702731,
+      "bipUsd": 1276943,
+      "einwohner": 36973555,
       "schuldenquote": {
         "wert": 31.8,
         "jahr": 2025
@@ -5757,8 +5758,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "XOF",
-      "bipUsd": 31014,
-      "einwohner": 18077573,
+      "bipUsd": 37007,
+      "einwohner": 18931966,
       "schuldenquote": {
         "wert": 127.7,
         "jahr": 2025
@@ -5790,8 +5791,8 @@
       "region": "Europe",
       "subregion": "Southern Europe",
       "waehrung": "RSD",
-      "bipUsd": 75187,
-      "einwohner": 6623183,
+      "bipUsd": 99953,
+      "einwohner": 6549143,
       "schuldenquote": {
         "wert": 42.2,
         "jahr": 2025
@@ -5827,8 +5828,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "SCR",
-      "bipUsd": 2141,
-      "einwohner": 119773,
+      "bipUsd": 2387,
+      "einwohner": 122730,
       "schuldenquote": {
         "wert": 51.2,
         "jahr": 2025
@@ -5856,8 +5857,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "SLE",
-      "bipUsd": 3810,
-      "einwohner": 8460512,
+      "bipUsd": 7464,
+      "einwohner": 8819794,
       "schuldenquote": {
         "wert": 51.4,
         "jahr": 2025
@@ -5889,8 +5890,8 @@
       "region": "Asia",
       "subregion": "South-eastern Asia",
       "waehrung": "SGD",
-      "bipUsd": 501428,
-      "einwohner": 5917648,
+      "bipUsd": 603870,
+      "einwohner": 6111175,
       "schuldenquote": {
         "wert": 165.7,
         "jahr": 2025
@@ -5922,8 +5923,8 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "XCG",
-      "bipUsd": 1623,
-      "einwohner": 42749,
+      "bipUsd": 1888,
+      "einwohner": 43923,
       "bneProKopf": {
         "wert": 38950,
         "jahr": 2024
@@ -5943,8 +5944,8 @@
       "region": "Europe",
       "subregion": "Eastern Europe",
       "waehrung": "EUR",
-      "bipUsd": 132794,
-      "einwohner": 5426740,
+      "bipUsd": 154530,
+      "einwohner": 5413813,
       "schuldenquote": {
         "wert": 61.4,
         "jahr": 2025
@@ -5988,8 +5989,8 @@
       "region": "Europe",
       "subregion": "Southern Europe",
       "waehrung": "EUR",
-      "bipUsd": 68217,
-      "einwohner": 2120461,
+      "bipUsd": 79648,
+      "einwohner": 2130986,
       "schuldenquote": {
         "wert": 65.1,
         "jahr": 2025
@@ -6033,8 +6034,8 @@
       "region": "Oceania",
       "subregion": "Melanesia",
       "waehrung": "SBD",
-      "bipUsd": 1631,
-      "einwohner": 800005,
+      "bipUsd": 1750,
+      "einwohner": 838645,
       "schuldenquote": {
         "wert": 29.6,
         "jahr": 2025
@@ -6066,8 +6067,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "SOS",
-      "bipUsd": 11680,
-      "einwohner": 18358615,
+      "bipUsd": 12995,
+      "einwohner": 19654739,
       "bneProKopf": {
         "wert": 640,
         "jahr": 2025
@@ -6091,8 +6092,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "ZAR",
-      "bipUsd": 377782,
-      "einwohner": 63212384,
+      "bipUsd": 427184,
+      "einwohner": 64747319,
       "schuldenquote": {
         "wert": 78.4,
         "jahr": 2025
@@ -6131,7 +6132,7 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "SSP",
-      "einwohner": 11483374,
+      "einwohner": 12188788,
       "schuldenquote": {
         "wert": 64.2,
         "jahr": 2025
@@ -6155,8 +6156,8 @@
       "region": "Europe",
       "subregion": "Southern Europe",
       "waehrung": "EUR",
-      "bipUsd": 1580695,
-      "einwohner": 48352528,
+      "bipUsd": 1906453,
+      "einwohner": 49355143,
       "schuldenquote": {
         "wert": 100.5,
         "jahr": 2025
@@ -6200,8 +6201,8 @@
       "region": "Asia",
       "subregion": "Southern Asia",
       "waehrung": "LKR",
-      "bipUsd": 84357,
-      "einwohner": 22037000,
+      "bipUsd": 108825,
+      "einwohner": 21756000,
       "schuldenquote": {
         "wert": 96.8,
         "jahr": 2025
@@ -6233,8 +6234,8 @@
       "region": "Asia",
       "subregion": "Western Asia",
       "waehrung": "",
-      "bipUsd": 17396,
-      "einwohner": 5165775,
+      "bipUsd": 17167,
+      "einwohner": 5413596,
       "bneProKopf": {
         "wert": 3250,
         "jahr": 2025
@@ -6262,8 +6263,8 @@
       "region": "Africa",
       "subregion": "Northern Africa",
       "waehrung": "SDG",
-      "bipUsd": 109327,
-      "einwohner": 50042791,
+      "bipUsd": 60163,
+      "einwohner": 51662147,
       "schuldenquote": {
         "wert": 204.4,
         "jahr": 2025
@@ -6295,8 +6296,8 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "SRD",
-      "bipUsd": 3782,
-      "einwohner": 628886,
+      "bipUsd": 4524,
+      "einwohner": 639850,
       "schuldenquote": {
         "wert": 96.9,
         "jahr": 2025
@@ -6335,8 +6336,8 @@
       "region": "Europe",
       "subregion": "Northern Europe",
       "waehrung": "SEK",
-      "bipUsd": 593268,
-      "einwohner": 10536632,
+      "bipUsd": 668999,
+      "einwohner": 10596620,
       "schuldenquote": {
         "wert": 34.5,
         "jahr": 2025
@@ -6376,8 +6377,8 @@
       "region": "Europe",
       "subregion": "Western Europe",
       "waehrung": "CHF",
-      "bipUsd": 884940,
-      "einwohner": 8888822,
+      "bipUsd": 1043530,
+      "einwohner": 9092436,
       "schuldenquote": {
         "wert": 40.1,
         "jahr": 2025
@@ -6413,7 +6414,7 @@
       "region": "Asia",
       "subregion": "Western Asia",
       "waehrung": "SYP",
-      "einwohner": 23594623,
+      "einwohner": 25620427,
       "schuldenquote": {
         "wert": 30,
         "jahr": 2010
@@ -6456,8 +6457,8 @@
       "region": "Asia",
       "subregion": "Central Asia",
       "waehrung": "TJS",
-      "bipUsd": 12061,
-      "einwohner": 10389799,
+      "bipUsd": 17661,
+      "einwohner": 10786734,
       "schuldenquote": {
         "wert": 18.6,
         "jahr": 2025
@@ -6489,8 +6490,8 @@
       "region": "Asia",
       "subregion": "South-eastern Asia",
       "waehrung": "THB",
-      "bipUsd": 514945,
-      "einwohner": 71702435,
+      "bipUsd": 577010,
+      "einwohner": 71619863,
       "schuldenquote": {
         "wert": 64.7,
         "jahr": 2025
@@ -6522,8 +6523,8 @@
       "region": "Asia",
       "subregion": "South-eastern Asia",
       "waehrung": "USD",
-      "bipUsd": 2243,
-      "einwohner": 1384286,
+      "bipUsd": 1902,
+      "einwohner": 1418517,
       "schuldenquote": {
         "wert": 13.3,
         "jahr": 2025
@@ -6555,8 +6556,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "XOF",
-      "bipUsd": 9171,
-      "einwohner": 8223850,
+      "bipUsd": 11890,
+      "einwohner": 8591626,
       "schuldenquote": {
         "wert": 64.9,
         "jahr": 2025
@@ -6595,7 +6596,8 @@
       "region": "Oceania",
       "subregion": "Polynesia",
       "waehrung": "TOP",
-      "einwohner": 104597,
+      "bipUsd": 679,
+      "einwohner": 103742,
       "schuldenquote": {
         "wert": 26.9,
         "jahr": 2025
@@ -6627,8 +6629,8 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "TTD",
-      "bipUsd": 28140,
-      "einwohner": 1367510,
+      "bipUsd": 25943,
+      "einwohner": 1367764,
       "schuldenquote": {
         "wert": 84,
         "jahr": 2025
@@ -6660,8 +6662,8 @@
       "region": "Africa",
       "subregion": "Northern Africa",
       "waehrung": "TND",
-      "bipUsd": 48530,
-      "einwohner": 12200431,
+      "bipUsd": 57503,
+      "einwohner": 12348573,
       "schuldenquote": {
         "wert": 81.7,
         "jahr": 2025
@@ -6693,8 +6695,8 @@
       "region": "Asia",
       "subregion": "Western Asia",
       "waehrung": "TRY",
-      "bipUsd": 1108022,
-      "einwohner": 85325965,
+      "bipUsd": 1597293,
+      "einwohner": 85878556,
       "schuldenquote": {
         "wert": 23.7,
         "jahr": 2025
@@ -6734,8 +6736,8 @@
       "region": "Asia",
       "subregion": "Central Asia",
       "waehrung": "TMT",
-      "bipUsd": 59887,
-      "einwohner": 7364438,
+      "bipUsd": 49829,
+      "einwohner": 7618847,
       "schuldenquote": {
         "wert": 3.1,
         "jahr": 2025
@@ -6763,8 +6765,7 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "USD",
-      "bipUsd": 1402,
-      "einwohner": 46198,
+      "einwohner": 46855,
       "bneProKopf": {
         "wert": 36760,
         "jahr": 2024
@@ -6784,8 +6785,8 @@
       "region": "Oceania",
       "subregion": "Polynesia",
       "waehrung": "AUD",
-      "bipUsd": 62,
-      "einwohner": 9816,
+      "bipUsd": 57,
+      "einwohner": 9492,
       "schuldenquote": {
         "wert": 2.8,
         "jahr": 2025
@@ -6809,8 +6810,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "UGX",
-      "bipUsd": 49273,
-      "einwohner": 48656601,
+      "bipUsd": 61986,
+      "einwohner": 51384894,
       "schuldenquote": {
         "wert": 53.2,
         "jahr": 2025
@@ -6842,8 +6843,8 @@
       "region": "Europe",
       "subregion": "Eastern Europe",
       "waehrung": "UAH",
-      "bipUsd": 178757,
-      "einwohner": 37732836,
+      "bipUsd": 214233,
+      "einwohner": 38980376,
       "schuldenquote": {
         "wert": 107.1,
         "jahr": 2025
@@ -6875,8 +6876,7 @@
       "region": "Asia",
       "subregion": "Western Asia",
       "waehrung": "AED",
-      "bipUsd": 504173,
-      "einwohner": 10483751,
+      "einwohner": 11513149,
       "schuldenquote": {
         "wert": 33.9,
         "jahr": 2025
@@ -6908,8 +6908,8 @@
       "region": "Europe",
       "subregion": "Northern Europe",
       "waehrung": "GBP",
-      "bipUsd": 3340032,
-      "einwohner": 68526000,
+      "bipUsd": 4002588,
+      "einwohner": 69487000,
       "schuldenquote": {
         "wert": 102.1,
         "jahr": 2025
@@ -6949,8 +6949,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "TZS",
-      "bipUsd": 79158,
-      "einwohner": 66617606,
+      "bipUsd": 90143,
+      "einwohner": 70545865,
       "schuldenquote": {
         "wert": 49.8,
         "jahr": 2025
@@ -6989,8 +6989,8 @@
       "region": "Americas",
       "subregion": "Northern America",
       "waehrung": "USD",
-      "bipUsd": 27360935,
-      "einwohner": 336755052,
+      "bipUsd": 30769700,
+      "einwohner": 341784857,
       "schuldenquote": {
         "wert": 124.4,
         "jahr": 2025
@@ -7030,7 +7030,7 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "USD",
-      "einwohner": 104917,
+      "einwohner": 103792,
       "bipProKopfKKP": {
         "wert": 49785,
         "jahr": 2022
@@ -7050,8 +7050,8 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "UYU",
-      "bipUsd": 77241,
-      "einwohner": 3388081,
+      "bipUsd": 85348,
+      "einwohner": 3384688,
       "schuldenquote": {
         "wert": 65.6,
         "jahr": 2025
@@ -7083,8 +7083,8 @@
       "region": "Asia",
       "subregion": "Central Asia",
       "waehrung": "UZS",
-      "bipUsd": 90889,
-      "einwohner": 35652307,
+      "bipUsd": 147038,
+      "einwohner": 37053428,
       "schuldenquote": {
         "wert": 28.6,
         "jahr": 2025
@@ -7116,8 +7116,8 @@
       "region": "Oceania",
       "subregion": "Melanesia",
       "waehrung": "VUV",
-      "bipUsd": 1126,
-      "einwohner": 320409,
+      "bipUsd": 1354,
+      "einwohner": 335169,
       "schuldenquote": {
         "wert": 36.2,
         "jahr": 2025
@@ -7149,7 +7149,8 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "VES,VED",
-      "einwohner": 28300854,
+      "bipUsd": 99661,
+      "einwohner": 28516896,
       "schuldenquote": {
         "wert": 308.7,
         "jahr": 2025
@@ -7173,8 +7174,8 @@
       "region": "Asia",
       "subregion": "South-eastern Asia",
       "waehrung": "VND",
-      "bipUsd": 429717,
-      "einwohner": 100352192,
+      "bipUsd": 514697,
+      "einwohner": 101598527,
       "schuldenquote": {
         "wert": 30.5,
         "jahr": 2025
@@ -7220,7 +7221,7 @@
       "region": "Asia",
       "subregion": "Western Asia",
       "waehrung": "YER",
-      "einwohner": 39390799,
+      "einwohner": 41773878,
       "bneProKopf": {
         "wert": 740,
         "jahr": 2018
@@ -7240,8 +7241,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "ZMW",
-      "bipUsd": 28163,
-      "einwohner": 20723965,
+      "bipUsd": 28880,
+      "einwohner": 21913874,
       "schuldenquote": {
         "wert": 100.6,
         "jahr": 2025
@@ -7273,8 +7274,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "ZWG",
-      "bipUsd": 26538,
-      "einwohner": 16340822,
+      "bipUsd": 51216,
+      "einwohner": 16950795,
       "schuldenquote": {
         "wert": 38,
         "jahr": 2025
