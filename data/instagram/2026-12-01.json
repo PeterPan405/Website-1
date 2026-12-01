@@ -1,0 +1,26 @@
+{
+  "zusammenfassung": "Heute geht es um sinkende Inflation und steigende Zinserwartungen, Streit in der OPEC+, eine Tech-Rally an der Wall Street, Kongos Kobalt-Exportstopp und die geplante Ceconomy-Übernahme durch JD.com.",
+  "kacheln": [
+    {
+      "titel": "Inflation sinkt weiter",
+      "text": "Die Verbraucherpreise in Deutschland stiegen im November nur noch um 2,6 Prozent. Die Europäische Zentralbank könnte die Leitzinsen im Dezember trotzdem ein drittes Mal anheben."
+    },
+    {
+      "titel": "OPEC streitet über Quoten",
+      "text": "Die OPEC+ konnte sich nicht auf neue Fördermengen für 2027 einigen und vertagte die Entscheidung. Irak und Kasachstan halten ihre zugeteilten Förderkapazitäten für zu niedrig."
+    },
+    {
+      "titel": "Wall Street im Aufwind",
+      "text": "Der Nasdaq legte am Montag um 1,27 Prozent zu, der Dow stieg nur leicht. Anleger kauften KI-Werte zurück, während Investoren auf Nvidia-Chef Huangs Anhörung vor dem Kongress warten."
+    },
+    {
+      "titel": "Kongo stoppt Kobalt-Export",
+      "text": "Die Demokratische Republik Kongo hat ihre Kobalt-Ausfuhren gestoppt, um die Preise zu stützen. Das Land liefert rund drei Viertel des weltweit geförderten Kobalts für Batterien."
+    },
+    {
+      "titel": "Ceconomy soll von der Börse",
+      "text": "Der chinesische Online-Händler JD.com bietet 4,60 Euro je Aktie, um die MediaMarkt-Mutter Ceconomy von der Börse zu nehmen. Vorstand und Aufsichtsrat unterstützen das Angebot."
+    }
+  ],
+  "schlagworte": ["inflation", "ezb", "ölpreis", "börse", "aktien"]
+}

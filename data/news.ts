@@ -101,6 +101,317 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    slug: 'inflation-deutschland-november-2-6-prozent',
+    title: 'Inflation in Deutschland fällt im November auf 2,6 Prozent',
+    teaser:
+      'Die Verbraucherpreise legten im November nur noch um 2,6 Prozent zu. Die Kerninflation ohne Energie und Nahrungsmittel stieg dagegen leicht an.',
+    category: 'Geldpolitik',
+    publishedAt: '2026-12-01T07:50:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Inflation', 'Deutschland', 'EZB', 'Verbraucherpreise'],
+    relatedTopics: ['inflation', 'notenbanken-geldpolitik'],
+    relatedSymbols: ['dax'],
+    sources: [
+      {
+        label:
+          'tagesschau.de, Meldung vom 30.11.2026, 15:27 Uhr: „Deutsche Inflationsrate sinkt im November auf 2,6 Prozent“',
+        url: 'https://www.tagesschau.de/wirtschaft/verbraucher/inflation-november-erste-schaetzung-102.html',
+      },
+      {
+        label:
+          'handelsblatt.com, Geldpolitik vom 30.11.2026, 15:25 Uhr: „EZB: Kaum noch Zweifel an Leitzinserhöhung – trotz sinkender Inflation“',
+        url: 'https://www.handelsblatt.com/finanzen/geldpolitik/ezb-kaum-noch-zweifel-an-leitzinserhoehung-trotz-sinkender-inflation/100271251.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die Inflationsrate in Deutschland ist im November weiter gesunken. Nach einer ersten Schätzung des Statistischen Bundesamts legten die Verbraucherpreise nur noch um 2,6 Prozent gegenüber dem Vorjahresmonat zu – nach 2,8 Prozent im Oktober und 3,3 Prozent im September. Von Oktober auf November fielen die Preise sogar um 0,5 Prozent.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was günstiger und was teurer wurde',
+      },
+      {
+        type: 'paragraph',
+        text: 'Haushaltsenergie und Kraftstoffe verteuerten sich im November um 9,6 Prozent gegenüber dem Vorjahr – weniger stark als in den Monaten zuvor, aber immer noch deutlich. Ein neuer Tankrabatt drückt die Kraftstoffpreise seit Oktober um bis zu 17 Cent pro Liter; er läuft zum Jahresende aus. Nahrungsmittel kosteten im Schnitt 0,8 Prozent mehr als im Vorjahr, nach plus 0,4 Prozent im Oktober. Dienstleistungen wie Reisen oder Versicherungen verteuerten sich um 2,6 Prozent.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Die Kerninflation zeigt die andere Richtung',
+      },
+      {
+        type: 'paragraph',
+        text: 'Rechnet man Nahrungsmittel und Energie heraus, ergibt sich ein anderes Bild: Die sogenannte Kerninflation stieg von 2,1 auf 2,2 Prozent. Das ifo-Institut meldete zugleich, dass die Preiserwartungen der Unternehmen für die kommenden Monate gestiegen sind – von 26,0 auf 27,0 Punkte im November. ifo-Forscherin Tiphaine Wibault sagte, Unternehmen gäben gestiegene Energiekosten zunehmend an ihre Kunden weiter.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was die Notenbank daraus macht',
+      },
+      {
+        type: 'paragraph',
+        text: 'Trotz der sinkenden Rate rechnen Beobachter mit einem weiteren Zinsschritt der Europäischen Zentralbank. Nach Berichten aus dem EZB-Rat könnten die Leitzinsen in der Eurozone Mitte Dezember zum dritten Mal in diesem Jahr steigen, auf dann 2,75 Prozent. Die Inflationsrate in der gesamten Währungsunion liegt mit rund vier Prozent weiterhin deutlich über dem Zielwert von zwei Prozent.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Die Spanne zwischen fallender Gesamtrate und steigender Kerninflation zeigt, warum Notenbanken nicht nur auf die aktuelle Zahl schauen: Ein Zinsschritt zielt auf die erwartete Preisentwicklung der kommenden Monate, nicht auf das, was bereits vorbei ist.',
+      },
+    ],
+  },
+  {
+    slug: 'opec-foerderquoten-streit-2027',
+    title: 'OPEC+ vertagt Entscheidung über Förderquoten',
+    teaser:
+      'Die OPEC+ konnte sich nicht auf neue Förderquoten für 2027 einigen. Auslöser ist ein Streit über die geprüften Förderkapazitäten einzelner Mitglieder.',
+    category: 'Märkte',
+    publishedAt: '2026-12-01T07:45:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['OPEC', 'Öl', 'Irak', 'Saudi-Arabien'],
+    relatedTopics: ['rohstoffe'],
+    relatedSymbols: ['brent', 'wti'],
+    sources: [
+      {
+        label:
+          'CNBC, Meldung vom 30.11.2026, 22:55 Uhr MEZ (19:55 Uhr GMT): „Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving“',
+        url: 'https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html',
+      },
+      {
+        label:
+          'wallstreet-online.de, Meldung vom 30.11.2026: „Das Ölkartell wankt – Verliert die OPEC die Kontrolle über den Ölmarkt?“',
+        url: 'https://www.wallstreet-online.de/nachricht/21768452-oelkartell-wankt-verliert-opec-kontrolle-oelmarkt',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die Organisation erdölexportierender Länder und ihre Partner, die OPEC+, haben sich bei ihrem Ministertreffen am Sonntag nicht auf neue Förderquoten für das Jahr 2027 einigen können. Die Entscheidung wurde auf Juni 2027 verschoben, könnte nach Angaben aus dem Kartell aber auch früher fallen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Woran die Einigung scheiterte',
+      },
+      {
+        type: 'paragraph',
+        text: 'Eigentlich wollte die OPEC+ ihre künftigen Förderquoten auf Grundlage einer unabhängigen Untersuchung der Produktionskapazitäten ihrer Mitglieder festlegen. Dieser Versuch sorgte laut Reuters-Berichten, die wallstreet-online.de wiedergibt, selbst für neuen Streit: Irak und Kasachstan halten die für sie ermittelten Werte für zu niedrig. Für den Irak kamen die Gutachter auf 4,9 Millionen Barrel pro Tag, während Bagdad eine Quote von 5,9 Millionen Barrel anstrebt.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Ein Kartell mit schwindender Mitgliederzahl',
+      },
+      {
+        type: 'paragraph',
+        text: 'Nach Angaben von Reuters erwägt der Irak deshalb, seine Mitgliedschaft auszusetzen oder die OPEC ganz zu verlassen. Das irakische Ölministerium wies Berichte darüber zurück und erklärte, es gebe keinen Druck irgendeines Landes, aus der OPEC auszutreten. Seit 2019 haben bereits vier Länder das Bündnis verlassen: Katar, Ecuador, Angola und – im Mai dieses Jahres – die Vereinigten Arabischen Emirate.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Riad versucht zu beruhigen',
+      },
+      {
+        type: 'paragraph',
+        text: 'Saudi-Arabiens Energieminister Prinz Abdulaziz bin Salman sagte dem Sender CNBC, ihm sei nicht bekannt, dass der Irak einen Austritt erwäge. Der Zusammenhalt des Kartells sei wichtig, um Stabilität an den Märkten zu sichern. Als Grund für die verschobene Entscheidung nannte er auch die Unsicherheit über die Sicherheitslage im Nahen Osten, etwa an den Wasserstraßen Hormus und Bab al-Mandab.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Je mehr Förderländer sich den gemeinsamen Quoten entziehen oder das Bündnis verlassen, desto weniger kann die OPEC+ das weltweite Ölangebot steuern – ein Kartell ist nur so wirksam, wie seine Mitglieder zur gemeinsamen Linie stehen.',
+      },
+    ],
+  },
+  {
+    slug: 'kongo-kobalt-exportstopp',
+    title: 'Kongo verhängt neuen Exportstopp für Kobalt',
+    teaser:
+      'Die Demokratische Republik Kongo stoppt ihre Kobalt-Exporte, um die Preise zu stützen. Das Land fördert rund drei Viertel des Rohstoffs weltweit.',
+    category: 'Märkte',
+    publishedAt: '2026-12-01T07:40:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Kongo', 'Kobalt', 'Rohstoffe', 'Batterien'],
+    relatedTopics: ['rohstoffe'],
+    relatedSymbols: [],
+    sources: [
+      {
+        label:
+          'handelsblatt.com, Devisen + Rohstoffe vom 30.11.2026, 15:17 Uhr: „Rohstoffe: Kongo stoppt Kobaltexporte – und will so die Preise treiben“',
+        url: 'https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/rohstoffe-kongo-stoppt-kobaltexporte-und-will-so-die-preise-treiben/100273774.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die Demokratische Republik Kongo hat ein Ausfuhrverbot für Kobalt verhängt. Es gilt seit Montag für Kobalt aus industriellen Minen und aus dem Kleinbergbau, wie die kongolesische Rohstoffbehörde Arecoms mitteilte. Ein Enddatum nennt die Behörde nicht.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Der größte Anbieter der Welt greift durch',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der Kongo fördert nach eigenen Angaben rund drei Viertel des weltweit gewonnenen Kobalts. Das Metall steckt vor allem in wiederaufladbaren Batterien, etwa für Elektroautos, Smartphones und Laptops. Die Behörde kündigte zudem den Aufbau einer strategischen Reserve für kritische Rohstoffe an.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Ein Blick zurück: viermal hoch, zur Hälfte zurück',
+      },
+      {
+        type: 'paragraph',
+        text: 'Bereits im vergangenen Jahr hatte der Kongo wegen gesunkener Preise ein ähnliches Exportverbot erlassen. Nach Daten des Marktbeobachters Fastmarkets stieg der Preis für Kobalthydroxid danach zunächst auf mehr als das Vierfache. Seit seinem Hoch im April ist er wieder auf etwa die Hälfte gefallen. Nach etwa vier Monaten will die Behörde die neue Maßnahme überprüfen und dabei auch die Verteilung der Exportquoten anpassen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Der Tag beginnt mit einem Blick nach Asien',
+      },
+      {
+        type: 'paragraph',
+        text: 'Zum Start in den Dezember stand am frühen Morgen auch ein Konjunkturtermin aus Asien an: Um 02:45 Uhr deutscher Zeit veröffentlichten das Analysehaus RatingDog und S&P Global ihren Einkaufsmanagerindex für die chinesische Industrie im November – ein Frühindikator für die Nachfrage der größten Rohstoffverbraucherin der Welt, zu deren Importen auch Kobalt zählt.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Dass ein staatlicher Exportstopp Preise kurzfristig treibt, zeigt die Erfahrung von 2025 – dass er sie dauerhaft hoch hält, zeigt sie nicht: Der Kobaltpreis hat sich seit seinem Frühjahrshoch bereits wieder halbiert.',
+      },
+    ],
+  },
+  {
+    slug: 'allianz-lebensversicherung-verzinsung-2027',
+    title: 'Allianz erhöht Verzinsung der Lebensversicherung',
+    teaser:
+      'Allianz Leben hebt die Gesamtverzinsung für 2027 auf bis zu 4,1 Prozent an. Bei klassischen Policen steigt der Satz von 3,5 auf 3,8 Prozent.',
+    category: 'Vorsorge',
+    publishedAt: '2026-12-01T07:35:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Allianz', 'Lebensversicherung', 'Vorsorge', 'Zinsen'],
+    relatedTopics: ['rente'],
+    relatedSymbols: ['allianz'],
+    sources: [
+      {
+        label:
+          'wiwo.de, Vorsorge vom 30.11.2026, 11:47 Uhr: „Lebensversicherung der Allianz: Hürde genommen – Versicherung zahlt mehr als vier Prozent“',
+        url: 'https://www.wiwo.de/finanzen/vorsorge/lebensversicherung-der-allianz-huerde-genommen-versicherung-zahlt-mehr-als-vier-prozent/100273723.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Millionen Kunden von Lebensversicherungen in Deutschland dürfen sich auf höhere Zinsen freuen. Marktführer Allianz Leben kündigt für seine kapitalmarktnahen Verträge mit abgespeckter Garantie eine Gesamtverzinsung von bis zu 4,1 Prozent für das kommende Jahr an.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Wie sich die Verzinsung zusammensetzt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Gesamtverzinsung einer Lebensversicherung besteht aus zwei Teilen: Garantiezins und eine jährliche Überschussbeteiligung bilden die laufende Verzinsung, zum Vertragsende kommt ein Schlussüberschuss hinzu. Bei den klassischen Policen mit garantierter Mindestrendite über die gesamte Laufzeit hebt Allianz Leben die Verzinsung von 3,5 auf 3,8 Prozent an. Nach Angaben von Vorstand Volker Priebe schließt mehr als die Hälfte der Kunden inzwischen die neuere, kapitalmarktnahe Form ab.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Die ganze Branche zieht nach',
+      },
+      {
+        type: 'paragraph',
+        text: 'Vier Prozent Zinsen gab es bei der Allianz zuletzt 2016. Die auf Versicherungen spezialisierte Ratingagentur Assekurata erwartet für die gesamte Branche einen Anstieg der durchschnittlichen laufenden Verzinsung von 2,62 auf 2,7 bis 2,8 Prozent. Assekurata-Bereichsleiter Lars Heermann dämpfte zugleich die Erwartungen: Ein steigendes Zinsniveau stärke die Perspektive für höhere Überschussbeteiligungen, einen proportionalen Anstieg der Gesamtverzinsung lasse sich daraus aber nicht ableiten.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Warum das gerade jetzt zählt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Lebensversicherungen sind mit mehr als 80 Millionen Verträgen seit Jahrzehnten das meistverkaufte Vorsorgeprodukt in Deutschland. Die Nullzinspolitik der Europäischen Zentralbank bis 2022 hatte die Branche hart getroffen, weil die Erträge aus Anleihen schrumpften. Zum 1. Januar startet außerdem das staatlich geförderte Altersvorsorgedepot als Nachfolger der Riester-Rente, für das rund 45 Millionen Menschen antragsberechtigt sind.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Nur der Garantiezins ist Kunden vorab sicher – Überschussbeteiligung und Schlussüberschuss hängen von der Geschäftsentwicklung ab. Die angekündigten 4,1 Prozent sind deshalb eine Erwartung für das kommende Jahr, keine über die gesamte Laufzeit garantierte Zahl.',
+      },
+    ],
+  },
+  {
+    slug: 'jdcom-ceconomy-delisting-angebot',
+    title: 'JD.com will Ceconomy von der Börse nehmen',
+    teaser:
+      'Die JD-Tochter Jingdong Holding Germany bietet 4,60 Euro je Ceconomy-Aktie. Vorstand und Aufsichtsrat der MediaMarkt-Mutter unterstützen das Angebot.',
+    category: 'Geldanlage',
+    publishedAt: '2026-12-01T07:30:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['JD.com', 'Ceconomy', 'MediaMarkt', 'Übernahme'],
+    relatedTopics: ['aktie'],
+    relatedSymbols: ['dax'],
+    sources: [
+      {
+        label:
+          'wiwo.de, Börse vom 30.11.2026, 19:34 Uhr: „Delisting: JD.com bietet 4,60 Euro je Ceconomy-Aktie“',
+        url: 'https://www.wiwo.de/finanzen/boerse/delisting-jd.com-bietet-460-euro-je-ceconomy-aktie/100273900.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Der chinesische Online-Händler JD.com will seine deutsche Beteiligung Ceconomy von der Börse nehmen. Die JD-Tochter Jingdong Holding Germany bietet dafür 4,60 Euro in bar je Ceconomy-Aktie, die sie nicht bereits selbst hält.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Ein Angebot ohne Bedingungen',
+      },
+      {
+        type: 'paragraph',
+        text: 'Das Delisting-Angebot für die Muttergesellschaft der Elektronikhändler MediaMarkt und Saturn steht nach Angaben von Ceconomy nicht unter Bedingungen. Vorstand und Aufsichtsrat des Düsseldorfer Unternehmens unterstützen das Angebot und wollen es den übrigen Aktionären zur Annahme empfehlen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was ein Delisting für Aktionäre bedeutet',
+      },
+      {
+        type: 'paragraph',
+        text: 'Mit der Annahme des Angebots tauschen Ceconomy-Aktionäre ihre Anteile gegen Bargeld – und verlieren zugleich die Möglichkeit, sie später über die Börse zu handeln. Ein Delisting senkt für das Unternehmen die Kosten für Börsennotierung und Berichtspflichten, schränkt aber die Handelsmöglichkeiten freier Aktionäre ein.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Ein Delisting-Angebot kommt in der Regel, wenn ein Großaktionär bereits die Mehrheit hält und sich den Aufwand einer Börsennotierung sparen will. Wie die übrigen Aktionäre den gebotenen Preis im Vergleich zu den Geschäftsaussichten von MediaMarkt und Saturn bewerten, zeigt sich erst mit der Annahmequote.',
+      },
+    ],
+  },
+  {
     slug: 'saudi-arabien-vision-2030-sparkurs',
     title: 'Saudi-Arabien tritt bei Mega-Bauprojekten auf die Bremse',
     teaser:
