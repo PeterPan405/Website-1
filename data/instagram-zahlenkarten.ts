@@ -51,8 +51,63 @@ import {
 } from './instagram-reihen-gta.ts'
 import { DAX_NUR_SOMMER, DAX_NUR_WINTER } from './instagram-reihen-dax-halbjahre.ts'
 import { NASDAQ100_WOCHEN } from './instagram-reihen-nasdaq-wochen.ts'
+import { DAX_MONATE } from './instagram-reihen-dax-monate.ts'
 
 export const zahlenkarten: Zahlenkarte[] = [
+  {
+    /*
+      Zahlenkarte 02.12.2026, „Der Dezember im DAX: 18 von 25 im Plus“ –
+      vollautomatisch, Ideen vom 25.11. („Dezember an der Börse – 20 Jahre“,
+      ab 1.12.), Aufhänger-Typ „Kalender“ – zuletzt am 25.11., also außerhalb
+      der sieben Tage. Einseiter (01.12. Einseiter, 30.11. Karussell).
+      Art jahreskacheln – zuletzt 25.11., außerhalb der sieben Tage; Form
+      anders als am Vortag (balkenliste).
+
+      Verworfen heute: Big-Mac-Preise 2000/2026 – am 26.10. gab es schon
+      eine Big-Mac-Karte (Themenliste: kein Thema in anderer Form).
+      Der Dezember-Mythos war am 10.11. erwogen und nicht genommen
+      („Im Dezember steigt der DAX immer“ – 28 von 38), also nie gepostet.
+
+      Zahlen: Yahoo-Chart-Schnittstelle ^GDAXI, Monatsschlüsse ab Dezember
+      1987, gelesen 02.12.2026 über quellen-holen.yml, eingefroren in
+      data/instagram-reihen-dax-monate.ts. Dezember = Schluss Dezember gegen
+      Schluss November. 2001–2025: 18 von 25 im Plus, Ø +1,2 %; 1988–2025:
+      28 von 38, kein Monat öfter (November 25, April 27), Ø +2,2 % – im
+      Test nachgerechnet. Den laufenden Dezember zeigt die Karte nicht: Der
+      Bestand führt noch keinen Dezemberschluss. Keine Prognose.
+    */
+    art: 'jahreskacheln',
+    datum: '2026-12-02',
+    freigabe: '2026-12-02',
+    titel: [
+      { text: 'Der Dezember im DAX:' },
+      { text: '18 von 25 im Plus.', gruen: true },
+    ],
+    unterzeile: 'DAX im Dezember, Schluss gegen Schluss November, je Jahr.',
+    jahre: DAX_MONATE.flatMap(([monat, schluss], i) =>
+      monat.endsWith('-12') && monat >= '2001' && monat < '2026'
+        ? [
+            {
+              jahr: Number(monat.slice(0, 4)),
+              wert: Number(((schluss / DAX_MONATE[i - 1][1] - 1) * 100).toFixed(1)),
+            },
+          ]
+        : []
+    ),
+    satz: 'Seit 1988: 28 von 38 Dezembern im Plus – kein Monat öfter.',
+    fusszeile:
+      'Stand: Monatsschlüsse bis November 2026 | Quelle: Yahoo Finance (^GDAXI); eigene Rechnung',
+    text:
+      'Der Dezember hat begonnen. Wie lief er im DAX bisher? 🎄\n\n' +
+      'DAX im Dezember, 2001–2025: 18 von 25 Jahren im Plus, im Schnitt +1,2 %.\n' +
+      'Bester Dezember: 2016 mit +7,9 %.\n' +
+      'Schlechtester: 2002 mit −12,9 %.\n\n' +
+      'Seit 1988 waren es 28 von 38 Dezembern im Plus – in keinem anderen Monat stieg der DAX so oft. Im Schnitt lag der Dezember bei +2,2 %; nur November (+2,6 %) und April (+2,5 %) waren im Mittel stärker.\n\n' +
+      'Vergangene Dezember sagen nichts über diesen. Eine eigene Prognose geben wir nicht.\n\n' +
+      'Gerechnet: Monatsschluss Dezember gegen Monatsschluss November.\n\n' +
+      'Quelle: Yahoo Finance, DAX (^GDAXI), Monatsschlüsse seit 1987; eigene Rechnung',
+    schlagworte: ['dax', 'dezember', 'boerse', 'aktien', 'boersengeschichte'],
+  },
   {
     /*
       Zahlenkarte 01.12.2026, „Nasdaq-Absturzwochen: Und ein Jahr später?“ –

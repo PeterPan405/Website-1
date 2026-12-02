@@ -48,6 +48,7 @@ import { GEBURTENZIFFER_2024 } from '@/data/instagram-reihen-geburten'
 import { MARKTBREITE } from '@/data/instagram-reihen-marktbreite'
 import { BANKEN_KURS_2026, BANKEN_NACH_WERT } from '@/data/instagram-reihen-banken'
 import { NASDAQ100_WOCHEN } from '@/data/instagram-reihen-nasdaq-wochen'
+import { DAX_MONATE } from '@/data/instagram-reihen-dax-monate'
 import { dossier as dossierArt } from '@/lib/instagram/arten/dossier'
 import { zoneVon, zonen as zonenArt } from '@/lib/instagram/arten/zonen'
 import {
@@ -3377,6 +3378,66 @@ for (let i = 1; i < nachDatum.length; i++)
         top
           .filter((t) => danach(t.i) < 0)
           .every((t) => t.d.startsWith('2000') || t.d.startsWith('2001'))
+    )
+  }
+}
+
+/* 02.12.2026: Der Dezember im DAX – 18 von 25 im Plus. Einseiter, jahreskacheln. */
+{
+  const k = karteVom('2026-12-02')
+  pruefe('Dezember: Karte für den 02.12. sind Jahreskacheln', k?.art === 'jahreskacheln')
+  if (k?.art === 'jahreskacheln') {
+    pruefe(
+      'Dezember: keine Beanstandung',
+      pruefeZahlenkarte(k).length === 0,
+      pruefeZahlenkarte(k).join(' | ')
+    )
+    pruefe(
+      'Dezember: Form anders als am Vortag',
+      form(k) !== form(karteVom('2026-12-01')!)
+    )
+    pruefe(
+      'Dezember: Reihe Dezember 1987 bis November 2026, ohne den laufenden Dezember',
+      DAX_MONATE[0][0] === '1987-12' && DAX_MONATE.at(-1)![0] === '2026-11'
+    )
+    const je: Record<string, number[]> = {}
+    for (let i = 1; i < DAX_MONATE.length; i++) {
+      const [monat, schluss] = DAX_MONATE[i]
+      const jahr = Number(monat.slice(0, 4))
+      if (jahr < 1988 || jahr > 2025) continue
+      ;(je[monat.slice(5)] ??= []).push((schluss / DAX_MONATE[i - 1][1] - 1) * 100)
+    }
+    const plus = (m: string) => je[m].filter((v) => v > 0).length
+    const schnitt = (m: string) => je[m].reduce((a, b) => a + b, 0) / je[m].length
+    const dez = k.jahre
+    pruefe(
+      'Dezember: 25 Jahre 2001–2025, 18 im Plus, Ø +1,2 %, bester 2016 +7,9, schlechtester 2002 −12,9',
+      dez.length === 25 &&
+        dez[0].jahr === 2001 &&
+        dez.at(-1)!.jahr === 2025 &&
+        dez.filter((j) => j.wert > 0).length === 18 &&
+        je['12'].slice(13).reduce((a, b) => a + b, 0) / 25 > 1.15 &&
+        je['12'].slice(13).reduce((a, b) => a + b, 0) / 25 < 1.25 &&
+        Math.max(...dez.map((j) => j.wert)) === 7.9 &&
+        dez.find((j) => j.wert === 7.9)!.jahr === 2016 &&
+        Math.min(...dez.map((j) => j.wert)) === -12.9 &&
+        dez.find((j) => j.wert === -12.9)!.jahr === 2002
+    )
+    /* Gegenprobe: „kein Monat öfter“ – der nächste ist April mit 27; im Mittel liegen November und April vorn. */
+    const monate = Object.keys(je)
+    pruefe(
+      'Dezember: 28 von 38 seit 1988, kein Monat öfter (April 27); Ø 2,2 % hinter November 2,6 und April 2,5',
+      je['12'].length === 38 &&
+        plus('12') === 28 &&
+        monate.every((m) => m === '12' || plus(m) < 28) &&
+        plus('04') === 27 &&
+        schnitt('12').toFixed(1) === '2.2' &&
+        schnitt('11').toFixed(1) === '2.6' &&
+        schnitt('04').toFixed(1) === '2.5' &&
+        monate
+          .filter((m) => schnitt(m) > schnitt('12'))
+          .sort()
+          .join(',') === '04,11'
     )
   }
 }
