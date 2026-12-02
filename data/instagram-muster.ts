@@ -78,16 +78,16 @@ export const musterkarten: Zahlenkarte[] = [
     /* Punktraster: Einwohner je Weltregion, data/snapshots/laender.json (Weltbank), gerundet auf ganze Punkte. */
     art: 'punktraster',
     datum: '2026-11-15',
-    titel: [{ text: 'Von 100 Menschen' }, { text: 'leben 59 in Asien.', gruen: true }],
+    titel: [{ text: 'Von 100 Menschen' }, { text: 'leben 58 in Asien.', gruen: true }],
     unterzeile: 'Die Weltbevölkerung nach Regionen, auf 100 Menschen gerechnet.',
     teile: [
-      { name: 'Asien', punkte: 59 },
-      { name: 'Afrika', punkte: 18 },
+      { name: 'Asien', punkte: 58 },
+      { name: 'Afrika', punkte: 19 },
       { name: 'Amerika', punkte: 13 },
       { name: 'Europa', punkte: 9 },
       { name: 'Ozeanien', punkte: 1 },
     ],
-    fusszeile: 'Stand: 2023 | Quelle: Weltbank (Einwohner je Land); eigene Rechnung',
+    fusszeile: 'Stand: 2025 | Quelle: Weltbank (Einwohner je Land); eigene Rechnung',
     text: 'Muster.\n\nQuellen: Weltbank',
     schlagworte: ['welt', 'bevölkerung', 'asien', 'wirtschaft', 'wissen'],
   },
@@ -673,20 +673,20 @@ export const musterkarten: Zahlenkarte[] = [
     schlagworte: ['börse', 'handelszeiten', 'xetra', 'newyork', 'tokio'],
   },
   {
-    /* Schätzfrage: Einwohner 2023 (Weltbank) und Arbeitslosenquote 2025 (Weltbank), data/snapshots/laender.json. */
+    /* Schätzfrage: Einwohner 2025 (Weltbank) und Arbeitslosenquote 2025 (Weltbank), data/snapshots/laender.json. */
     art: 'schaetzfrage',
     datum: '2026-11-15',
     titel: [{ text: 'Zwei Fragen:' }, { text: 'Wie gut schätzt du?', gruen: true }],
     unterzeile: 'Erst schätzen, dann wischen – die Antwort steht auf der nächsten Seite.',
     fragen: [
       {
-        frage: 'Wie viele Menschen lebten 2023 in Indien?',
+        frage: 'Wie viele Menschen lebten 2025 in Indien?',
         von: 0,
         bis: 2000,
         schritt: 500,
         einheit: 'Mio.',
-        antwort: 1438.07,
-        anzeige: '1,44 Mrd.',
+        antwort: 1463.87,
+        anzeige: '1,46 Mrd.',
         satz: 'Mehr als in China mit 1,41 Mrd. – Indien ist das bevölkerungsreichste Land.',
       },
       {
@@ -700,7 +700,7 @@ export const musterkarten: Zahlenkarte[] = [
         satz: 'Die höchste der EU. Deutschland: 3,7 %.',
       },
     ],
-    fusszeile: 'Stand: 2023 und 2025 | Quelle: Weltbank',
+    fusszeile: 'Stand: 2025 | Quelle: Weltbank',
     text: 'Muster.\n\nQuelle: Weltbank',
     schlagworte: ['quiz', 'indien', 'spanien', 'arbeitsmarkt', 'bevölkerung'],
   },

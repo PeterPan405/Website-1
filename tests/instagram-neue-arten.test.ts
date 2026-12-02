@@ -118,12 +118,26 @@ function muster<A extends Zahlenkarte['art']>(art: A) {
     Europa: 'Europe',
     Ozeanien: 'Oceania',
   }
+  /*
+    Auf genau 100 Punkte gebracht: Einzeln gerundet ergäben die Anteile von
+    2025 (Asien 58,6, Afrika 18,9, Amerika 12,8, Europa 9,1, Ozeanien 0,6)
+    101 – deshalb höchstens einen Punkt Abweichung je Region, Summe 100.
+    Seit dem Länderabruf vom 01.12.2026 (Bezugsjahr 2025) brach die
+    ganzzahlige Rundung jeden Bau.
+  */
   for (const t of k.teile)
     pruefe(
       `Punktraster: ${t.name} ${t.punkte} von 100`,
-      Math.round((je[name[t.name]] / summe) * 100) === t.punkte
+      Math.abs((je[name[t.name]] / summe) * 100 - t.punkte) < 1
     )
-  const kaputt = { ...k, teile: [{ ...k.teile[0], punkte: 58 }, ...k.teile.slice(1)] }
+  pruefe(
+    'Punktraster: zusammen 100 Punkte',
+    k.teile.reduce((s, t) => s + t.punkte, 0) === 100
+  )
+  const kaputt = {
+    ...k,
+    teile: [{ ...k.teile[0], punkte: k.teile[0].punkte - 1 }, ...k.teile.slice(1)],
+  }
   pruefe(
     'Punktraster: 99 Punkte werden beanstandet',
     pruefeZahlenkarte(kaputt).some((f) => f.includes('genau 100'))
@@ -524,12 +538,12 @@ function muster<A extends Zahlenkarte['art']>(art: A) {
   )
 }
 
-/* Schätzfrage: Einwohner 2023 und Arbeitslosenquote 2025 aus laender.json. */
+/* Schätzfrage: Einwohner und Arbeitslosenquote 2025 aus laender.json. */
 {
   const k = muster('schaetzfrage')
   const laender = JSON.parse(readFileSync('data/snapshots/laender.json', 'utf8')).laender
   pruefe(
-    'Schätzfrage: Indien 1.438,07 Mio. Einwohner',
+    'Schätzfrage: Indien 1.463,87 Mio. Einwohner',
     runde(laender.IND.einwohner / 1e6, 2) === k.fragen[0].antwort
   )
   pruefe(
