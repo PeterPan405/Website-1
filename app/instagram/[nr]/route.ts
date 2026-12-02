@@ -11,6 +11,7 @@ import {
   deckblattMotiv,
   kachelnVomVortag,
   motiveVomVortag,
+  todesnachricht,
 } from '@/lib/instagram-motive'
 import { tagesbild, tageskurs } from '@/lib/instagram-tagesbilder'
 import { instagramHeute } from '@/lib/instagram-heute'
@@ -112,7 +113,8 @@ export async function GET(_anfrage: Request, ctx: { params: Promise<{ nr: string
       brauchbares Markenfoto. Lässt sich der Verlauf nicht zeigen
       (`kursFuerKachel()` lehnt ab), bleibt es beim Motiv.
     */
-    const nurKurs = tageskurs(stand.datum, stelle)
+    /* Bei einem Todesfall auch kein von Hand eingetragener Verlauf (02.12.2026). */
+    const nurKurs = todesnachricht(kachel) ? null : tageskurs(stand.datum, stelle)
     const verlauf = nurKurs ? await kachelKurs(nurKurs, kachel, stand.datum) : null
     const foto = verlauf
       ? null

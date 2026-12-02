@@ -152,7 +152,8 @@ schreibt, der Läufer veröffentlicht", „Warum es Auffangnetz und Wächter gib
 - **Jede Kachel ein Bild, nie ein falsches, nie ein altes:** täglich neu
   (`instagram-bilder.yml`), sonst `RUECKFALL`; PD/CC0/BY(-SA), genannt.
   **Bildsprache wie Trade Republic/HKCM:** Marke, Logo, Ort erkennbar,
-  bei Zins der Notenbankchef (`NOTENBANKCHEFS`, Kategorie statt Name);
+  bei Zins der Notenbankchef (`NOTENBANKCHEFS`, Kategorie statt Name),
+  bei Todesfall ein Foto der Person, nie Kurs/Logo (`todesnachricht()`);
   sonst erst zeigen (`halt.txt`).
 - **Zahlenkarte: Form, Farbe nie wie am Vortag** (`form()`,
   `akzentfarbe()`); keine Rangnummern bei Auswahl; **keine große fette

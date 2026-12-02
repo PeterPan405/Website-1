@@ -87,3 +87,20 @@ Umgesetzt:
 
 Wer den Podcast wieder aufnehmen will, findet Termine und Anstöße im
 Git-Verlauf dieses Commits.
+
+## Bei einem Todesfall das Gesicht, nicht der Kurs
+
+Am 02.12.2026 starb Warren Buffett. Die Kachel zeigte – nach mehreren
+Reparaturen, weil die freien Fotos ihn nur mit Fremden zeigten – den
+Kursverlauf von Berkshire Hathaway. Der Betreiber danach: „bei
+Todesnachricht in Zukunft, lieber ein Bild des Verstorbenen und kein Chart.
+Das ist ein bisschen unsensibel.“
+
+Seitdem erkennt `todesnachricht()` (`lib/instagram-motive.ts`) eine
+Meldung über einen Todesfall an Überschrift oder erstem Satz – nur an
+Wörtern des Sterbens, nicht an „Tod“ allein („Todeszone“). Für solche
+Kacheln gibt es keinen Kursverlauf: weder automatisch (`bebildere()`,
+`scripts/instagram-bilder.ts`) noch von Hand eingetragen (Route der
+Kacheln). Die Sichtprüfung beanstandet alles außer einem Foto der Person.
+Für die Wahl von Hand lässt `taugt()` bei Personen Dateien mit „portrait“
+im Namen zu, die es sonst aussortiert.

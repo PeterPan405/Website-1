@@ -542,6 +542,22 @@ const NAMEN: [RegExp, string][] = marketDefinitions
  * Gewicht, das die Meldung ihm nicht gibt. Bei mehreren gewinnt, was zuerst
  * steht; bei gleicher Stelle der Beiname.
  */
+/**
+ * Handelt die Kachel von einem Todesfall? Dann gehört ein Foto der Person
+ * hinein, kein Kursverlauf und kein Logo (Betreiber, 02.12.2026, zu Warren
+ * Buffett mit Berkshire-Chart: „lieber ein Bild des Verstorbenen und kein
+ * Chart. Das ist ein bisschen unsensibel.“). Gefragt werden Überschrift und
+ * erster Satz – nur Wörter des Sterbens, nicht „Tod“ allein (das steht auch
+ * in „Todesstrafe“ oder „Todeszone“).
+ */
+const STERBEN =
+  /(?<![\p{L}])(gestorben|verstorben|stirbt|starb|verstirbt|verstarb|ist tot|tot aufgefunden|ums Leben gekommen|kam ums Leben|Nachruf|trauert um|Trauer um)(?![\p{L}])/iu
+
+export function todesnachricht(k: { titel: string; text: string }): boolean {
+  const ersterSatz = k.text.split(/(?<=[.!?])\s/)[0] ?? ''
+  return STERBEN.test(k.titel) || STERBEN.test(ersterSatz)
+}
+
 export function kursZurKachel(titel: string): string | null {
   let bester: { stelle: number; symbol: string } | null = null
   for (const [muster, symbol] of [...BEINAMEN, ...NAMEN]) {
@@ -639,7 +655,8 @@ export function bebildere(
         RUECKFALL[0]
     vergeben.add(motiv)
     imBeitrag.add(motiv)
-    return { motiv, kurs: kursZurKachel(titel) }
+    /* Bei einem Todesfall kein Kursverlauf – siehe `todesnachricht()`. */
+    return { motiv, kurs: todesnachricht({ titel, text }) ? null : kursZurKachel(titel) }
   })
 }
 
