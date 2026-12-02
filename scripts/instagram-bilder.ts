@@ -25,7 +25,7 @@ import {
 } from '@/lib/commons-suche'
 import { DECKBLATT_FOTO_OBEN } from '@/lib/instagram-bild'
 import { kachelKurs } from '@/lib/instagram-kurs'
-import { bebildere, kursZurKachel } from '@/lib/instagram-motive'
+import { bebildere, kursZurKachel, todesnachricht } from '@/lib/instagram-motive'
 import {
   dateiname,
   deckblattSuchen,
@@ -122,7 +122,10 @@ for (const [i, kachel] of plan.kacheln.entries()) {
     Motiv. Bei der UBS („Zahlen gut, Kurs fällt") war das ein Banktresor,
     acht Reparaturen lang. Dann wird ein Foto gesucht.
   */
-  const kandidat = suchen.some((s) => s.marke) ? kursZurKachel(kachel.titel) : null
+  const kandidat =
+    !todesnachricht(kachel) && suchen.some((s) => s.marke)
+      ? kursZurKachel(kachel.titel)
+      : null
   const symbol = kandidat && (await kachelKurs(kandidat, kachel, DATUM)) ? kandidat : null
   if (kandidat && !symbol)
     console.log(`Kachel ${stelle}: Kursverlauf ${kandidat} taugt nicht – suche ein Foto.`)

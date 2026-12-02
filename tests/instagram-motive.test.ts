@@ -27,6 +27,7 @@ import {
   kursZurKachel,
   MOTIVE,
   RUECKFALL,
+  todesnachricht,
   woerter,
 } from '@/lib/instagram-motive'
 
@@ -363,6 +364,44 @@ pruefe(
     'vier Kacheln ohne Thema, Rückfall vom Vortag gesperrt: kein Motiv doppelt',
     new Set(gesperrt).size === gesperrt.length,
     JSON.stringify(gesperrt)
+  )
+}
+
+/* 02.12.2026: Bei Todesnachrichten ein Foto der Person, kein Kursverlauf (Betreiber). */
+{
+  const buffett = {
+    titel: 'Warren Buffett gestorben',
+    text: 'Der Starinvestor und Gründer von Berkshire Hathaway ist im Alter von 96 Jahren gestorben.',
+  }
+  pruefe('Todesnachricht: „gestorben“ im Titel erkannt', todesnachricht(buffett))
+  pruefe(
+    'Todesnachricht: auch nur im ersten Satz erkannt',
+    todesnachricht({
+      titel: 'Abschied von einer Legende',
+      text: 'Der Gründer starb am Montag. Mehr folgt.',
+    })
+  )
+  /* Gegenprobe: Wörter, die nur ähnlich aussehen, lösen nichts aus. */
+  pruefe(
+    'Todesnachricht: „Todeszone“, „Totalausfall“, „tote Hose“ sind keine',
+    !todesnachricht({
+      titel: 'Aktie in der Todeszone',
+      text: 'Ein Totalausfall droht.',
+    }) &&
+      !todesnachricht({ titel: 'Tote Hose am Markt', text: 'Kaum Umsatz.' }) &&
+      !todesnachricht({
+        titel: 'Ford schließt Kölner Werk',
+        text: 'Ford beendet 2028 die Produktion.',
+      })
+  )
+  const bilder = bebildere([
+    buffett,
+    { titel: 'Berkshire Hathaway steigt', text: 'Die Aktie legte zu.' },
+  ])
+  pruefe(
+    'Todesnachricht: bebildere() gibt ihr keinen Kurs, der Nachbarkachel schon',
+    bilder[0].kurs === null && bilder[1].kurs !== null,
+    JSON.stringify(bilder)
   )
 }
 

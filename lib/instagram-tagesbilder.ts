@@ -682,7 +682,12 @@ export function taugt(
   if (einschraenkung.replace(/[\s|,]+/g, '').length) return false
   if (k.breite < 1200 || k.breite / k.hoehe < 1.25) return false
   if (!/\.jpe?g$/i.test(k.titel)) return false
-  if (KEIN_FOTO.test(k.titel)) return false
+  /*
+    „portrait“ steht in KEIN_FOTO, weil die Suche sonst Gemälde fand. Für eine
+    Person – von Hand gewählt, etwa das offizielle Porträt eines Verstorbenen
+    (02.12.2026) – ist das Porträt das richtige Bild.
+  */
+  if (KEIN_FOTO.test(person ? k.titel.replace(/portrait/gi, '') : k.titel)) return false
   if (!person && KEIN_SACHFOTO.test(k.titel)) return false
   if (mussEnthalten && !k.titel.toLowerCase().includes(mussEnthalten.toLowerCase()))
     return false
