@@ -1,0 +1,26 @@
+{
+  "zusammenfassung": "Warren Buffett ist gestorben, Nvidia-Chef Huang äußert sich vor dem US-Kongress, Ford schließt sein Kölner Werk, Lufthansa einigt sich mit der Flugbegleiter-Gewerkschaft, und Trade Republic lockt mit fünf Prozent Zinsen.",
+  "kacheln": [
+    {
+      "titel": "Warren Buffett gestorben",
+      "text": "Der Starinvestor und Gründer von Berkshire Hathaway ist im Alter von 96 Jahren gestorben. Das meldeten mehrere Nachrichtenagenturen übereinstimmend."
+    },
+    {
+      "titel": "Nvidia-Chef vor dem Kongress",
+      "text": "Jensen Huang wies vor einer Anhörung im US-Kongress einen Spionagevorwurf gegen eine Managerin zurück. Ein Senator droht zudem mit einer Vorladung von Handelsminister Lutnick."
+    },
+    {
+      "titel": "Ford schließt Kölner Werk",
+      "text": "Ford beendet 2028 die Autoproduktion in Köln und streicht rund 2.300 Stellen. Nach rund hundert Jahren endet damit die Ford-Fertigung in Deutschland."
+    },
+    {
+      "titel": "Lufthansa-Tarifstreit endet",
+      "text": "Lufthansa und die Flugbegleiter-Gewerkschaft UFO einigten sich nach mehreren Streiks. Das Kabinenpersonal bekommt mehr Lohn und mehr Schutz."
+    },
+    {
+      "titel": "Trade Republic lockt Kunden",
+      "text": "Die Neobank Trade Republic bietet neuen Kunden fünf Prozent Zinsen auf ihr Tagesgeld. Das Angebot ist zeitlich befristet und gedeckelt."
+    }
+  ],
+  "schlagworte": ["nvidia", "berkshire", "tagesgeld", "börse", "aktien"]
+}

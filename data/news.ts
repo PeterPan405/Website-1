@@ -101,6 +101,324 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    slug: 'warren-buffett-stirbt-96-jahre',
+    title: 'Warren Buffett stirbt im Alter von 96 Jahren',
+    teaser:
+      'Der frühere Chef von Berkshire Hathaway gilt als einer der erfolgreichsten Investoren der Geschichte. Mehrere Nachrichtenagenturen meldeten seinen Tod.',
+    category: 'Märkte',
+    publishedAt: '2026-12-02T07:50:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Warren Buffett', 'Berkshire Hathaway', 'Value Investing'],
+    relatedTopics: ['aktie', 'anlegerpsychologie'],
+    relatedSymbols: ['berkshire'],
+    sources: [
+      {
+        label:
+          'onvista, News-Ticker (dpa-AFX) vom 1.12.2026, 23:32 Uhr: „Legendärer US-Investor Warren Buffett gestorben“',
+        url: 'https://www.onvista.de/news/2026/12-01-legendaerer-us-investor-warren-buffett-gestorben-0-10-26584327',
+      },
+      {
+        label:
+          'CNBC, 2.12.2026, 00:04 Uhr GMT: „Warren Buffett, the billionaire sage of investing, dies at age 96“',
+        url: 'https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html',
+      },
+      {
+        label:
+          'wiwo.de, Geldanlage vom 1.12.2026, 23:23 Uhr (Reuters, dpa, AP): „Berkshire Hathaway: Legendärer US-Investor Warren Buffett gestorben“',
+        url: 'https://www.wiwo.de/finanzen/geldanlage/berkshire-hathaway-legendaerer-us-investor-warren-buffett-gestorben/100274272.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Warren Buffett ist tot. Der Gründer und frühere Chef von Berkshire Hathaway starb im Alter von 96 Jahren. Das berichteten mehrere Nachrichtenagenturen übereinstimmend, darunter dpa, Reuters und AP. Eine Todesursache nannten die Berichte nicht.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Ein Vermögen aus einfachen Entscheidungen',
+      },
+      {
+        type: 'paragraph',
+        text: 'Buffett baute Berkshire Hathaway über Jahrzehnte zu einem der größten Unternehmen der Welt aus. Sein Ruf gründete auf einem einfachen Versprechen: Er investierte vor allem in Geschäftsmodelle, die er selbst verstand, und hielt lange daran fest. Als seinen wichtigsten Erfolgsfaktor nannten Weggefährten laut Handelsblatt vor allem harte Arbeit.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Der Rückzug kam schon vor einem Jahr',
+      },
+      {
+        type: 'paragraph',
+        text: 'Buffett hatte die operative Führung von Berkshire Hathaway bereits zum Jahreswechsel 2025/2026 abgegeben. Sein langjähriger Vize Greg Abel wurde neuer Vorstandschef. Buffett selbst blieb Chairman des Verwaltungsrats.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Buffetts jahrzehntelanger Erfolg beruhte weniger auf einzelnen Entscheidungen als auf einem sehr langen Zeithorizont. Diese Lehre bleibt unabhängig davon gültig, wer Berkshire Hathaway künftig führt.',
+      },
+    ],
+  },
+  {
+    slug: 'jensen-huang-kongress-spionagevorwurf',
+    title: 'Jensen Huang weist vor dem US-Kongress Spionagevorwurf zurück',
+    teaser:
+      'Nvidia-Chef Jensen Huang äußerte sich vor einer Anhörung im Kongress zu einer Affäre. Ein Senator droht zudem mit einer Vorladung von Handelsminister Lutnick.',
+    category: 'Märkte',
+    publishedAt: '2026-12-02T07:45:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Nvidia', 'Jensen Huang', 'Kongress-Anhörung', 'Technologiekonzerne'],
+    relatedTopics: ['aktie'],
+    relatedSymbols: ['nvidia'],
+    sources: [
+      {
+        label:
+          'tagesschau.de, Wirtschaft vom 1.12.2026, 17:03 Uhr: „Vor Befragung im Kongress: Nvidia-Chef Huang weist Vorwürfe zurück“',
+        url: 'https://www.tagesschau.de/wirtschaft/digitales/huang-nvidia-anhoerungen-kongress-usa-102.html',
+      },
+      {
+        label:
+          "CNBC, 1.12.2026, 19:51 Uhr GMT: „Nvidia's Jensen Huang says he didn't believe Alice Huang was a Chinese spy“",
+        url: 'https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html',
+      },
+      {
+        label:
+          "CNBC, 1.12.2026, 22:36 Uhr GMT: „GOP Sen. says he'd subpoena Lutnick if he refuses to testify on Nvidia“",
+        url: 'https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Nvidia-Chef Jensen Huang hat vor seiner Anhörung im US-Kongress einen Spionagevorwurf zurückgewiesen. In einer schriftlichen Erklärung sagte er laut Tagesschau, er glaube nicht, einer ihm nahestehenden Frau vertrauliche Informationen verraten zu haben.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Eine Managerin, kein Geheimdienst',
+      },
+      {
+        type: 'paragraph',
+        text: 'Nach Angaben von CNBC ging es um eine Managerin des Unternehmens Megaspeed namens Alice Huang. Huang sagte, er glaube nicht, dass sie für einen chinesischen Geheimdienst spioniert habe. Die Affäre habe Unruhe in den Konzern gebracht, das Unternehmen halte sich aber an alle Regeln.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Ein zweiter Name steht unter Druck',
+      },
+      {
+        type: 'paragraph',
+        text: 'Parallel wächst der politische Druck auf US-Handelsminister Howard Lutnick. Ein republikanischer Senator drohte laut CNBC, Lutnick vorzuladen, sollte er sich einer Aussage zu seinem Umgang mit dem Fall Nvidia verweigern.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Nicht die erste Wendung in diesem Fall',
+      },
+      {
+        type: 'paragraph',
+        text: 'Huang war erst Mitte November wegen der Affäre zurückgetreten und rückte am 24. November wieder an die Konzernspitze. Ob dabei vertrauliche Informationen oder Chips unerlaubt nach China gelangt sein könnten, prüfen kalifornische Behörden nach früheren Berichten der Tagesschau weiter.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Nvidia zählt nach Börsenwert zu den größten Unternehmen der Welt. Wenn persönliche oder politische Fragen rund um eine einzelne Führungsperson öffentlich werden, trifft dieses Risiko den gesamten Markt mit – ein Klumpenrisiko, das in keiner Bilanz steht.',
+      },
+    ],
+  },
+  {
+    slug: 'ford-beendet-autoproduktion-koeln',
+    title: 'Ford beendet nach 100 Jahren die Autoproduktion in Köln',
+    teaser:
+      'Das Werk im Stadtteil Niehl stellt 2028 den Betrieb ein. Rund 2.300 Stellen sind betroffen, Ford nennt anhaltende Verluste als Grund.',
+    category: 'Märkte',
+    publishedAt: '2026-12-02T07:40:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['Ford', 'Automobilindustrie', 'Köln', 'Stellenabbau'],
+    relatedTopics: ['aktie'],
+    relatedSymbols: [],
+    sources: [
+      {
+        label:
+          'tagesschau.de, Wirtschaft vom 1.12.2026, 12:35 Uhr: „US-Autohersteller Ford beendet 2028 Autoproduktion in Köln“',
+        url: 'https://www.tagesschau.de/wirtschaft/unternehmen/ford-einstellung-produktion-koeln-100.html',
+      },
+      {
+        label:
+          'tagesschau.de, Wirtschaft vom 1.12.2026, 19:26 Uhr: „Was der Produktionsstopp bei Ford für Köln und die Region bedeutet“',
+        url: 'https://www.tagesschau.de/wirtschaft/unternehmen/ford-koeln-autoproduktion-stopp-100.html',
+      },
+      {
+        label:
+          'CNBC, 1.12.2026, 15:07 Uhr GMT: „Ford to end vehicle production in Germany, take up to $2.2 billion in charges“',
+        url: 'https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Ford stellt 2028 seine Fahrzeugproduktion in Köln ein. Das Werk im Stadtteil Niehl baut derzeit zwei Elektromodelle für den US-Autobauer. Rund 2.300 Stellen sind nach Angaben von CNBC betroffen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Hundert Jahre Geschichte enden',
+      },
+      {
+        type: 'paragraph',
+        text: 'Mit dem Schritt endet nach Angaben der Tagesschau die rund hundertjährige Geschichte der Ford-Fahrzeugproduktion in Deutschland. Als Grund nannte Ford anhaltende Verluste.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Eine Sonderbelastung von bis zu 2,2 Milliarden Dollar',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der Konzern rechnet laut CNBC mit Sonderbelastungen von bis zu 2,2 Milliarden Dollar im Zusammenhang mit dem Produktionsende.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Ein Schlag für die Region',
+      },
+      {
+        type: 'paragraph',
+        text: 'Für die Beschäftigten und die Stadt Köln ist der Schritt nach Einschätzung der Tagesschau ein Einschnitt. Mit dem Werk verschwindet ein Stück Industriegeschichte der Region.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Eine Sonderbelastung für eine Werksschließung schlägt sofort in der Bilanz zu Buche, auch wenn sich die tatsächlichen Kosten – etwa für Abfindungen – über Jahre verteilen. Das unterscheidet sie von laufenden operativen Verlusten.',
+      },
+    ],
+  },
+  {
+    slug: 'lufthansa-ufo-tarifeinigung',
+    title: 'Lufthansa und Kabinengewerkschaft UFO beenden Tarifstreit',
+    teaser:
+      'Nach mehreren Streikrunden haben sich Lufthansa und die Flugbegleitergewerkschaft UFO geeinigt. Das Kabinenpersonal soll mehr Lohn und mehr Schutz bekommen.',
+    category: 'Märkte',
+    publishedAt: '2026-12-02T07:35:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['Lufthansa', 'UFO', 'Tarifstreit', 'Flugbegleiter'],
+    relatedTopics: ['aktie'],
+    relatedSymbols: [],
+    sources: [
+      {
+        label:
+          'tagesschau.de, Wirtschaft vom 1.12.2026, 12:27 Uhr: „Lufthansa und Flugbegleitergewerkschaft UFO erzielen Tarifeinigung“',
+        url: 'https://www.tagesschau.de/wirtschaft/unternehmen/lufthansa-tarifeinigung-102.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Lufthansa und die Flugbegleitergewerkschaft UFO haben ihren Tarifkonflikt beendet. Das berichtete die Tagesschau – bislang die einzige verfügbare Quelle dafür. Mehrfach hatten Flugbegleiter zuvor gestreikt, bevor sich beide Seiten einigten.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Mehr Lohn und mehr Schutz',
+      },
+      {
+        type: 'paragraph',
+        text: 'Das Kabinenpersonal soll nach der Einigung mehr Lohn erhalten. Auch zusätzlicher Schutz für die Beschäftigten war Teil der Vereinbarung, berichtete die Tagesschau. Konkrete Zahlen zur Höhe nannte der Bericht nicht.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Mehrere Streikrunden gingen voraus',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der Tarifkonflikt hatte sich über mehrere Streikrunden hingezogen. Mit der Einigung endet nach Angaben der Tagesschau diese Phase der Auseinandersetzung zwischen Gewerkschaft und Fluggesellschaft.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Höhere Personalkosten durch einen Tarifabschluss schmälern kurzfristig die Marge einer Fluggesellschaft. Anders als etwa Treibstoffpreise zählen sie aber zu den planbaren Kosten, auf die sich ein Unternehmen im Voraus einstellen kann.',
+      },
+    ],
+  },
+  {
+    slug: 'trade-republic-fuenf-prozent-tagesgeld',
+    title: 'Trade Republic lockt Neukunden mit fünf Prozent aufs Tagesgeld',
+    teaser:
+      'Die Neobank bietet neuen Kunden einen befristeten Spitzenzins auf das Tagesgeld. Für wen sich das Angebot lohnt und worauf dabei zu achten ist.',
+    category: 'Geldanlage',
+    publishedAt: '2026-12-02T07:30:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['Trade Republic', 'Tagesgeld', 'Zinsen', 'Neobroker'],
+    relatedTopics: ['tagesgeld', 'einlagensicherung'],
+    relatedSymbols: [],
+    sources: [
+      {
+        label:
+          'wiwo.de, 1.12.2026, 11:37 Uhr: „Neobroker: Trade Republic verhält sich wie eine stinknormale Bank – im negativen Sinne“',
+        url: 'https://www.wiwo.de/finanzen/geldanlage/trade-republic-5-prozent-zinsen-fuer-sparer-doch-die-aktion-hat-haken/100274013.html',
+      },
+      {
+        label:
+          'handelsblatt.com, Altersvorsorge + Sparen vom 1.12.2026, 12:53 Uhr: „Sparcheck: Trade Republic bietet fünf Prozent Zinsen auf Tagesgeld – doch wie gut ist das Angebot?“',
+        url: 'https://www.handelsblatt.com/finanzen/vorsorge/altersvorsorge-sparen/tagesgeld-fuenf-prozent-zinsen-wie-gut-ist-das-angebot-von-trade-republic/100274054.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die Neobank Trade Republic bietet neuen Kunden ab sofort fünf Prozent Zinsen auf ihr Tagesgeld. Das Angebot ist zeitlich befristet und nach Angaben von WirtschaftsWoche und Handelsblatt gedeckelt.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Ein Lockangebot, kein Dauerzins',
+      },
+      {
+        type: 'paragraph',
+        text: 'Bislang hatte sich Trade Republic solche befristeten Lockangebote für Neukunden gespart. Mit der Aktion rückt der Neobroker nach einer Einschätzung der WirtschaftsWoche näher an das Geschäftsmodell klassischer Banken heran.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Für wen sich der Satz lohnt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Nach Einschätzung des Handelsblatts lohnt sich der Spitzenzins vor allem für Kunden, die ohnehin planen, größere Summen kurzfristig zu parken. Wie lange die Aktion läuft und bis zu welcher Summe der Zins gilt, hängt von den jeweiligen Bedingungen ab.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Befristete Lockzinsen für Neukunden sagen wenig über die dauerhafte Verzinsung eines Anbieters aus. Wer vergleicht, sollte deshalb vor allem auf die Konditionen nach Ablauf der Aktion achten – und auf die Einlagensicherung, die bei Tagesgeld in der EU bis 100.000 Euro pro Kunde und Bank greift.',
+      },
+    ],
+  },
+  {
     slug: 'inflation-deutschland-november-2-6-prozent',
     title: 'Inflation in Deutschland fällt im November auf 2,6 Prozent',
     teaser:
