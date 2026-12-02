@@ -1,5 +1,5 @@
 {
-  "abgerufenAm": "2026-11-30T17:15:26.044Z",
+  "abgerufenAm": "2026-12-02T00:05:53.382Z",
   "quelle": {
     "label": "US-Börsenaufsicht SEC – Formular 8-K, Punkt 2.02",
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany",
@@ -11,7 +11,7 @@
       "von": "2026-10-05",
       "bis": "2026-12-18",
       "zeilen": 3181,
-      "kommendGesamt": 220,
+      "kommendGesamt": 215,
       "spalten": [
         "９月に四半期末又は期末を迎えた決算発表予定会社の一覧 List of companies scheduled to announce earnings whose end of quarters or fiscal years in September 2026年11月5日 現在 As of 2026/11/5 決算発表予定日\r\nScheduled Dates for Earnings Announcements | コード\r\nCode | 会社名 | Issue Name | 決算期末\r\nFiscal Year-end | 業種名 | Industry | 種別 | Fiscal Year/Quarter | 市場区分 | Market Segment",
         "１０月に四半期末又は期末を迎えた決算発表予定会社の一覧 List of companies scheduled to announce earnings whose end of quarters or fiscal years in October 2026年11月19日 現在 As of 2026/11/19 決算発表予定日\r\nScheduled Dates for Earnings Announcements | コード\r\nCode | 会社名 | Issue Name | 決算期末\r\nFiscal Year-end | 業種名 | Industry | 種別 | Fiscal Year/Quarter | 市場区分 | Market Segment"
@@ -38,12 +38,12 @@
     },
     "nasdaq": {
       "tageAbgefragt": 50,
-      "tageMitZeilen": 33,
-      "letzterTag": "2027-01-22",
-      "zeilen": 528,
-      "imKatalog": 49,
+      "tageMitZeilen": 32,
+      "letzterTag": "2027-01-25",
+      "zeilen": 532,
+      "imKatalog": 52,
       "mitLage": 22,
-      "beigetragen": 49
+      "beigetragen": 52
     }
   },
   "unternehmen": {
@@ -1568,10 +1568,12 @@
       },
       "vorhersagen": [
         {
-          "erwartet": "2027-01-12",
+          "erwartet": "2027-01-14",
           "basis": "Dec/2026",
           "streuungTage": 0,
-          "herkunft": "nasdaq"
+          "herkunft": "nasdaq",
+          "angekuendigt": true,
+          "lage": "vorboerse"
         },
         {
           "erwartet": "2027-04-13",
@@ -3095,40 +3097,26 @@
     "MRVL": {
       "name": "Marvell Technology, Inc.",
       "bisher": [
+        "2026-12-01",
         "2026-11-02",
         "2026-08-27",
         "2026-05-27",
         "2026-03-05",
         "2025-12-02",
         "2025-08-28",
-        "2025-05-29",
-        "2025-05-06"
+        "2025-05-29"
       ],
       "bisherZeiten": {
+        "2026-12-01": "16:06",
         "2026-11-02": "08:06",
         "2026-08-27": "16:05",
         "2026-05-27": "16:06",
         "2026-03-05": "16:06",
         "2025-12-02": "16:11",
         "2025-08-28": "16:06",
-        "2025-05-29": "16:06",
-        "2025-05-06": "17:02"
+        "2025-05-29": "16:06"
       },
       "vorhersagen": [
-        {
-          "erwartet": "2026-12-01",
-          "basis": "Oct/2026",
-          "streuungTage": 0,
-          "herkunft": "nasdaq",
-          "angekuendigt": true,
-          "lage": "nachboerse"
-        },
-        {
-          "erwartet": "2027-03-04",
-          "basis": "2026-03-05",
-          "streuungTage": 1,
-          "newYorkerZeit": "16:06"
-        },
         {
           "erwartet": "2027-05-26",
           "basis": "2026-05-27",
@@ -3140,6 +3128,12 @@
           "basis": "2026-08-27",
           "streuungTage": 0,
           "newYorkerZeit": "16:05"
+        },
+        {
+          "erwartet": "2027-11-30",
+          "basis": "2026-12-01",
+          "streuungTage": 0,
+          "newYorkerZeit": "16:06"
         }
       ]
     },
@@ -6894,9 +6888,9 @@
       "vorhersagen": [
         {
           "erwartet": "2027-01-25",
-          "basis": "2026-01-26",
+          "basis": "Dec/2026",
           "streuungTage": 0,
-          "newYorkerZeit": "16:51"
+          "herkunft": "nasdaq"
         },
         {
           "erwartet": "2027-04-26",
@@ -11136,10 +11130,10 @@
       },
       "vorhersagen": [
         {
-          "erwartet": "2027-01-26",
-          "basis": "2026-01-27",
-          "streuungTage": 5,
-          "newYorkerZeit": "12:01"
+          "erwartet": "2027-01-25",
+          "basis": "Dec/2026",
+          "streuungTage": 0,
+          "herkunft": "nasdaq"
         },
         {
           "erwartet": "2027-04-20",
@@ -12284,8 +12278,9 @@
       "vorhersagen": [
         {
           "erwartet": "2027-01-25",
-          "basis": "2026-01-26",
-          "streuungTage": 3
+          "basis": "Dec/2026",
+          "streuungTage": 0,
+          "herkunft": "nasdaq"
         },
         {
           "erwartet": "2027-04-22",
@@ -17516,6 +17511,12 @@
           "herkunft": "nasdaq",
           "angekuendigt": true,
           "lage": "vorboerse"
+        },
+        {
+          "erwartet": "2027-01-25",
+          "basis": "Dec/2026",
+          "streuungTage": 0,
+          "herkunft": "nasdaq"
         }
       ]
     },
@@ -18412,7 +18413,7 @@
     "VNA.DE": "2026-11-28",
     "VOD.L": "2026-11-29",
     "VOE.VI": "2026-11-30",
-    "VOLV-B.ST": "2026-08-18",
+    "VOLV-B.ST": "2026-12-02",
     "VOW3.DE": "2026-08-18",
     "VWS.CO": "2026-08-18",
     "WAF.DE": "2026-08-18",
