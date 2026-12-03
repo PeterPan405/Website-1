@@ -101,6 +101,374 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    slug: 'deutsche-schulden-euroraum-zinsrisiko',
+    title: 'Wie deutsche Schulden auch Frankreich und Italien teurer kommen',
+    teaser:
+      'Der Bund will 2027 rund 210 Milliarden Euro neu leihen. Eine Studie zeigt: Das treibt die Zinsen auch für hochverschuldete Nachbarn nach oben.',
+    category: 'Geldpolitik',
+    publishedAt: '2026-12-03T07:50:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 5,
+    tags: ['Staatsschulden', 'Bundeshaushalt', 'Anleihen', 'Eurozone'],
+    relatedTopics: ['staatsanleihe', 'schulden-und-kredit'],
+    relatedSymbols: ['dax'],
+    sources: [
+      {
+        label:
+          'tagesschau.de, Konjunktur vom 2.12.2026, 13:13 Uhr: „Wie Deutschlands Schulden andere Eurostaaten belasten"',
+        url: 'https://www.tagesschau.de/wirtschaft/konjunktur/staatsschulden-deutschland-europa-zinsen-100.html',
+      },
+      {
+        label:
+          'ec.europa.eu, Economic Forecasts, Pressemitteilung vom 17.11.2026: „Autumn 2026 Economic Forecast shows continued growth amid higher inflation"',
+        url: 'https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/economic-forecasts/autumn-2026-economic-forecast-shows-continued-growth-amid-higher-inflation_en',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Der Bund nimmt im Haushalt 2027 rund 210 Milliarden Euro neue Schulden auf, Sondervermögen eingerechnet. Fast jeder dritte Euro, den der Bund im kommenden Jahr ausgibt, ist damit kreditfinanziert, zeigt eine Analyse der ARD-Finanzredaktion.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Ein Aufschwung auf Pump',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Rechnung soll zunächst aufgehen: Laut EU-Kommission wächst die deutsche Wirtschaft 2026 um 1,3 Prozent, so stark wie seit 2022 nicht mehr. Für 2027 erwartet Brüssel noch ein Plus von 1,0 Prozent, 2028 nur noch 0,7 Prozent. „Das sind die Investitionen in Infrastruktur, in Rüstung – ohne das Sondervermögen hätten wir ein viel geringeres Wirtschaftswachstum", sagte ING-Chefvolkswirt Carsten Brzeski der ARD-Finanzredaktion.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Frankreich und Italien haben weniger Spielraum',
+      },
+      {
+        type: 'paragraph',
+        text: 'Deutschlands Schuldenquote dürfte 2027 bei rund 66 Prozent liegen. Frankreich kommt laut EU-Kommission auf rund 122 Prozent, Italien auf knapp 140 Prozent. Italien erwirtschaftet dabei einen sogenannten Primärüberschuss – ohne Zinszahlungen nimmt der Staat mehr ein, als er ausgibt. Frankreich dagegen muss trotz schwacher Konjunktur seinen Haushalt konsolidieren, bei nur 0,6 Prozent erwartetem Wachstum für 2027. „Hochverschuldete Länder müssen eigentlich sparen – das heißt, sie nehmen Nachfrage aus dem Markt. Und das könnte natürlich diese Volkswirtschaften in eine Rezession stürzen", sagt LBBW-Chefökonom Moritz Kraemer.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Der Risikoaufschlag wandert mit',
+      },
+      {
+        type: 'paragraph',
+        text: 'Ausgerechnet Deutschlands Versuch, sich mit neuen Schulden aus der Wachstumsschwäche zu befreien, kann die Haushaltsprobleme anderer Eurostaaten verschärfen. Eine im Sommer veröffentlichte Studie des Rettungsfonds ESM erklärt, warum: Je mehr sichere Bundesanleihen am Markt sind, desto weniger Rendite verlangen Anleger dafür nicht – und andere Euroländer müssen Investoren meist die Bundrendite plus einen Risikoaufschlag bieten. Steigen also deutsche Zinsen, steigen auch die Kreditkosten von Frankreich oder Italien mit, selbst wenn sich deren eigene Bonität nicht verändert. Hielte der Effekt dauerhaft an, kämen laut ESM-Berechnung zu der Ankündigung des deutschen Finanzpakets vom März 2025 zusätzliche jährliche Zinskosten von rund 2,5 Milliarden Euro für Deutschland und rund 8,5 Milliarden Euro für die übrigen Eurostaaten zusammen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Ein Zinsentscheid kommt noch dazu',
+      },
+      {
+        type: 'paragraph',
+        text: 'Für die EZB-Sitzung am 17. Dezember erwarten Fachleute laut der Analyse die nächste Leitzinserhöhung. Ob danach weitere folgen, hängt nach Einschätzung von ING-Ökonom Brzeski davon ab, ob der Energiepreisschock auf andere Güter und Dienstleistungen übergreift – dann müsse die EZB 2027 noch ein- oder zweimal nachlegen, „egal, was das für Frankreich bedeutet".',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Eine Staatsanleihe gilt als sicherer Hafen, aber ihr Angebot ist nicht ohne Wirkung auf den Rest des Marktes. Wer viele sichere Anleihen ausgibt, verändert den Preis, den andere Schuldner für ihre eigene, weniger sichere Verschuldung zahlen müssen – eine Nebenwirkung, die in keiner nationalen Bilanz auftaucht, aber den gesamten Währungsraum betrifft.',
+      },
+    ],
+  },
+  {
+    slug: 'salesforce-snowflake-quartalszahlen-guidance',
+    title: 'Salesforce übertrifft die Erwartungen und verliert zehn Prozent',
+    teaser:
+      'Salesforce schlug Umsatz und Gewinn, doch die Prognose für das laufende Quartal blieb schwach. Snowflake zeigte das Gegenteil und sprang zweistellig.',
+    category: 'Märkte',
+    publishedAt: '2026-12-03T07:45:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Salesforce', 'Snowflake', 'Quartalszahlen', 'Guidance'],
+    relatedTopics: ['aktie', 'wie-funktioniert-der-markt'],
+    relatedSymbols: ['salesforce'],
+    sources: [
+      {
+        label:
+          'CNBC, 2.12.2026, 21:03 Uhr GMT: „Salesforce stock sinks 10% on weak earnings and revenue forecast"',
+        url: 'https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html',
+      },
+      {
+        label:
+          'CNBC, 2.12.2026, 21:29 Uhr GMT: „Snowflake pops 10% on Q3 revenue beat, strong forecast"',
+        url: 'https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Salesforce verdiente im dritten Geschäftsquartal 4,14 Dollar pro Aktie bei 11,63 Milliarden Dollar Umsatz – beides mehr, als von Analysten erwartet worden war. Die Aktie fiel im nachbörslichen Handel trotzdem um zehn Prozent.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Die Prognose enttäuschte',
+      },
+      {
+        type: 'paragraph',
+        text: 'Für das laufende vierte Quartal stellte Salesforce einen Gewinn von 3,39 bis 3,41 Dollar pro Aktie in Aussicht, Analysten hatten mit 3,55 Dollar gerechnet. Auch der angepeilte Umsatz von 12,14 bis 12,29 Milliarden Dollar blieb unter der Konsensschätzung von 12,34 Milliarden Dollar. Konzernchef Marc Benioff verwies auf wachsende Nachfrage nach KI-Produkten, Finanzchefin Robin Washington nannte zusätzlich einen Gegenwind von rund 50 Millionen Dollar aus Wechselkursen. Während des Quartals schloss Salesforce die 3,6 Milliarden Dollar teure Übernahme des Kundenservice-Anbieters Fin ab und kündigte den Kauf des Marketing-Unternehmens Braze für 5,66 Milliarden Dollar an.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Snowflake zeigt das Gegenteil',
+      },
+      {
+        type: 'paragraph',
+        text: 'Snowflake verfehlte den erwarteten bereinigten Gewinn knapp – 57 statt 60 Cent pro Aktie. Beim Umsatz übertraf das Unternehmen mit 1,74 Milliarden Dollar die Erwartung von 1,65 Milliarden Dollar deutlich, ein Plus von 43 Prozent gegenüber dem Vorjahr. Snowflake hob zugleich die Jahresprognose an: Die bereinigte operative Marge soll 2027 bei 15 statt zuvor 14,5 Prozent liegen, der Produktumsatz bei 6,23 statt 6,07 Milliarden Dollar. Die Aktie legte um zehn Prozent zu.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Zwei Reaktionen, ein Muster',
+      },
+      {
+        type: 'paragraph',
+        text: 'Beide Unternehmen schlugen Teile der Erwartungen und verfehlten andere. Entscheidend für die Kursreaktion war trotzdem nicht das abgelaufene Quartal, sondern der Ausblick: Salesforce senkte ihn der Sache nach, Snowflake hob ihn an. Ein Kurs verarbeitet vor allem, was als Nächstes erwartet wird – nicht das, was bereits feststeht und damit schon eingepreist war.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Wer nur auf Gewinn und Umsatz der vergangenen drei Monate schaut, versteht eine Kursreaktion oft nicht. Die Prognose für das kommende Quartal verrät, woran das Management selbst zweifelt oder worauf es setzt – und genau das bewegt den Kurs am stärksten.',
+      },
+    ],
+  },
+  {
+    slug: 'china-shanghai-boerse-staatseingriff',
+    title: 'China stützt seine Börse nach fünf Monaten im Minus',
+    teaser:
+      'Seit Ende Juni fallen die Kurse in Shanghai und Shenzhen fast ohne Pause. Nun griff die Regierung mit einer ungewöhnlichen Anordnung ein.',
+    category: 'Märkte',
+    publishedAt: '2026-12-03T07:40:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['China', 'Aktienmarkt', 'Shanghai', 'Technologiewerte'],
+    relatedTopics: ['aktie', 'wie-funktioniert-der-markt'],
+    relatedSymbols: [],
+    sources: [
+      {
+        label:
+          'tagesschau.de, Finanzen vom 1.12.2026, 13:52 Uhr: „Sorge vor Flächenbrand: Peking greift in Aktienmärkte ein"',
+        url: 'https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-china-eingriffe-100.html',
+      },
+      {
+        label:
+          'handelsblatt.com, Marktberichte vom 2.12.2026, 9:41 Uhr: „Nikkei, Topix, CSI 300: Asiens Börsen schließen uneinheitlich – KI-Werte erholen sich"',
+        url: 'https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-topix-csi-300-asiens-boersen-schliessen-uneinheitlich-ki-werte-erholen-sich/100274318.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Seit Ende Juni fallen die Aktienkurse in Shanghai und Shenzhen fast ohne Pause. Der Leitindex CSI 300 liegt inzwischen rund 20 Prozent unter seinem Juni-Hoch, der Technologieindex STAR50 fast 40 Prozent darunter.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Kein einzelner Auslöser',
+      },
+      {
+        type: 'paragraph',
+        text: 'Einen eindeutigen Grund für den Rückgang nennt die Tagesschau nicht. Er fiel zeitlich mit weltweiten Sorgen über eine Abschwächung der Ausgaben für Künstliche Intelligenz zusammen. Auch Exportbeschränkungen für chinesische Schlüsseltechnologien könnten eine Rolle gespielt haben, nachdem sich im Sommer zuvor Zeichen einer Überhitzung bei Technologieaktien gemehrt hatten.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Die Regierung schaltet sich ein',
+      },
+      {
+        type: 'paragraph',
+        text: 'Vergangenen Freitag forderte Chinas Ministerpräsident Li Qiang auf einer Kabinettssitzung die staatlich unterstützten Investoren des sogenannten „Nationalteams" auf, eine größere Rolle bei der Stabilisierung des Aktienmarkts zu spielen. Die Kurse erholten sich danach zunächst kräftig. Zusätzlich pumpte die Zentralbank Geld ins Bankensystem, und einige Banken bereiteten sich laut der Nachrichtenagentur Reuters darauf vor, ihre Einlagenzinsen zu senken.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Zwei Indizes, zwei Tempi',
+      },
+      {
+        type: 'paragraph',
+        text: 'Dass der breite CSI 300 deutlich weniger verlor als der auf Technologiewerte konzentrierte STAR50, zeigt, wie unterschiedlich ein Index dieselbe Volkswirtschaft abbilden kann. Ein breiter Index verteilt einen Schock auf viele Branchen, ein enger Technologieindex bündelt ihn. Am Mittwoch legte die Börse Shanghai laut Handelsblatt um 0,3 Prozent zu, während der Index der wichtigsten in Shanghai und Shenzhen notierten Unternehmen 0,2 Prozent verlor – nach zwei Gewinntagen in Folge kam es laut Tagesschau zuletzt wieder zu Rückgängen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Analysten bleiben skeptisch',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die derart hochrangige Anordnung werteten Analysten von Citi als Signal, dass 2027 weitere wirtschaftliche Unterstützungsmaßnahmen folgen könnten. Barclays-Analysten erklärten, der ungewöhnliche Appell der Regierung zeige, wie sehr das Risiko einer weiteren scharfen Börsenkorrektur die Behörden beunruhige. Eine nachhaltigere Erholung brauche aber eine echte Verbesserung der Wirtschaftsaussichten, der Gewinnerwartungen und des Vertrauens im Privatsektor.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Ein staatlicher Eingriff kann einen Kursrutsch kurzfristig bremsen, ersetzt aber keine wirtschaftliche Erholung. Ob die Stabilisierung hält, zeigt sich erst, wenn die Stützungskäufe nachlassen und die Kurse wieder auf eigenen Beinen stehen müssen.',
+      },
+    ],
+  },
+  {
+    slug: 'usa-adp-arbeitsmarktbericht-november',
+    title: 'Private US-Arbeitgeber schaffen 76.000 neue Stellen',
+    teaser:
+      'Der ADP-Bericht gilt als Vorbote der offiziellen Zahl. Sie erscheint am Freitag und zeigt, wie viel Spielraum die US-Notenbank bei den Zinsen hat.',
+    category: 'Geldpolitik',
+    publishedAt: '2026-12-03T07:35:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Arbeitsmarkt', 'Notenbank', 'ADP', 'Lohnentwicklung'],
+    relatedTopics: ['notenbanken-geldpolitik'],
+    relatedSymbols: ['sp500'],
+    sources: [
+      {
+        label:
+          'CNBC, 2.12.2026, 13:15 Uhr GMT: „Private companies added 76,000 jobs in November, close to expectations"',
+        url: 'https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Private Arbeitgeber in den USA schufen im November 76.000 neue Stellen, meldete der Zahlungsdienstleister ADP. Das waren mehr als die nach unten revidierten 67.000 Stellen im Oktober und knapp über der Markterwartung.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Wer die Jobs schafft',
+      },
+      {
+        type: 'paragraph',
+        text: 'Bildung und Gesundheit lieferten mit 40.000 neuen Stellen den größten Zuwachs, gefolgt von Freizeit und Gastgewerbe mit 18.000 sowie Finanzdienstleistungen mit 13.000 und dem Baugewerbe mit 12.000. Dagegen bauten Unternehmensdienstleister und das verarbeitende Gewerbe je 5.000 Stellen ab, der Rohstoff- und Bergbausektor 4.000. Unternehmen mit mehr als 500 Beschäftigten trugen nur 13.000 der neuen Stellen bei, die Südstaaten verzeichneten mit 52.000 den größten regionalen Zuwachs.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Ein Vorbote, keine amtliche Zahl',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der ADP-Bericht gilt als Vorbote des offiziellen Berichts, den das US-Arbeitsministerium an diesem Freitag veröffentlicht. Dort erwartet die Wall Street ein Plus von 86.000 Stellen bei einer Arbeitslosenquote von weiterhin 4,1 Prozent. „Der Arbeitsmarkt folgt einem vertrauten Muster, und kurzfristig ist das etwas Gutes", sagte ADP-Chefökonomin Nela Richardson. Langfristig wünsche sie sich mehr Dynamik.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Die Notenbank schaut woanders hin',
+      },
+      {
+        type: 'paragraph',
+        text: 'Entlassungen liegen derzeit nahe ihrem niedrigsten Stand seit den späten 1960er-Jahren, Neueinstellungen seit 2025 ebenfalls unter dem langjährigen Trend. Die US-Notenbank bezeichnet den Arbeitsmarkt deshalb als solide und richtet ihre Aufmerksamkeit vor allem auf die Inflation, die seit rund fünf-einhalb Jahren über dem Zielwert von 2 Prozent liegt. Die Löhne stiegen laut ADP zuletzt kaum stärker: Das Grundgehalt legte um 3,3 Prozent zum Vorjahr zu, der Bruttolohn um 4,8 Prozent – beides lieferte damit keinen zusätzlichen Preisdruck.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Ein privater Frühindikator ist schneller verfügbar als die amtliche Statistik, aber auch ungenauer – ADP und die offizielle Zahl weichen in einzelnen Monaten deutlich voneinander ab. Wer die Zinserwartung verstehen will, sollte deshalb beide Berichte zusammen lesen, nicht nur den ersten.',
+      },
+    ],
+  },
+  {
+    slug: 'nvidia-huang-senat-anhoerung-chipumleitung',
+    title: 'Nvidia-Chef Huang räumt vor dem Senat Chip-Umleitung nach China ein',
+    metaTitle: 'Huang räumt Chip-Umleitung nach China ein',
+    teaser:
+      'Nvidias eigener Justiziar widersprach laut einem Abgeordneten der Aussage des Vorstandschefs. Am Donnerstag sagt Huang nun öffentlich im Senat aus.',
+    category: 'Märkte',
+    publishedAt: '2026-12-03T07:30:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 5,
+    tags: ['Nvidia', 'Jensen Huang', 'US-Kongress', 'Chipexport'],
+    relatedTopics: ['aktie'],
+    relatedSymbols: ['nvidia'],
+    sources: [
+      {
+        label:
+          'handelsblatt.com, Marktberichte vom 2.12.2026, 22:30 Uhr: „Wall Street: US-Börsen schließen uneinheitlich – Tech-Aktien verlieren"',
+        url: 'https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-uneinheitlich-tech-aktien-verlieren/100274452.html',
+      },
+      {
+        label:
+          'CNBC, 2.12.2026, 23:49 Uhr GMT: „Nvidia lawyer Tim Teter contradicted CEO Jensen Huang in testimony, Rep. Mast says"',
+        url: 'https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html',
+      },
+      {
+        label:
+          "CNBC, 2.12.2026, 16:33 Uhr GMT: „Lutnick says he's OK with public Senate hearing on Dec. 17: 'I have nothing to hide'\"",
+        url: 'https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html',
+      },
+      {
+        label:
+          'CNBC, 2.12.2026, 18:57 Uhr GMT: „Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales"',
+        url: 'https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Nvidia-Chef Jensen Huang hat bei seiner Anhörung am Dienstag vor Ausschüssen des US-Repräsentantenhauses nach Angaben des Handelsblatts erstmals eingeräumt, von der Umleitung firmeneigener KI-Chips nach China gewusst zu haben. Mitglieder des Kongresses warfen ihm danach „vorsätzliche Blindheit" gegenüber der nationalen Sicherheit vor.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Der eigene Justiziar widerspricht',
+      },
+      {
+        type: 'paragraph',
+        text: "Am Mittwoch sagte Nvidias Chefjustiziar Tim Teter hinter verschlossenen Türen vor denselben Ausschüssen aus. Das widersprach nach Angaben des Ausschussvorsitzenden Brian Mast an mehreren Stellen dem, was Huang tags zuvor gesagt hatte. „Ich würde sagen, an etlichen Stellen hätte die Antwort 'Ich weiß es nicht' oder 'Ich kann mich nicht erinnern' nicht die Antwort des Vorstandschefs sein dürfen\", sagte Mast laut CNBC. Teter sei dagegen sehr direkt gewesen und nie ausweichend aufgetreten.",
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Der Druck wächst auf mehreren Ebenen',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Senatorinnen und Senatoren Elizabeth Warren und Ron Wyden fragten laut CNBC in einem Brief an Huang, warum Nvidia 2025 aufgehört habe, Milliarden an Verkäufen nach Singapur separat auszuweisen – kurz nachdem Ermittler im Mai 2025 Nvidias Geschäfte mit dem verdächtigten Chip-Schmuggler Megaspeed zu prüfen begonnen hatten. Huang hat bis zum 14. Dezember Zeit zu antworten. Zugleich sagte US-Handelsminister Howard Lutnick zu, am 17. Dezember nun doch öffentlich vor dem Bankenausschuss des Senats auszusagen statt wie zunächst geplant nur hinter verschlossenen Türen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Der Markt reagierte verhalten',
+      },
+      {
+        type: 'paragraph',
+        text: 'An der Wall Street gab die Nvidia-Aktie am Mittwoch rund 2,2 Prozent nach, nachdem sie zuvor drei Tage in Folge gestiegen war. Der Dow-Jones-Index gewann laut Handelsblatt rund 0,6 Prozent auf 51.257 Punkte, der S&P 500 schloss unverändert bei 7.401 Punkten, während die Technologiebörse Nasdaq 0,45 Prozent nachgab. „Die Aussagen von Huang waren nicht der von Investoren erhoffte Schlussstrich unter die Spionageaffäre", sagte Consorsbank-Analyst Jochen Stanzl dem Handelsblatt.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Heute die nächste Anhörung',
+      },
+      {
+        type: 'paragraph',
+        text: 'An diesem Donnerstag sagt Huang nun öffentlich vor dem Bankenausschuss des Senats aus. US-Präsident Donald Trump hatte am Dienstag zudem eine staatliche Beteiligung an Nvidia ins Spiel gebracht, ohne dass dieser Vorschlag laut Handelsblatt mit dem Unternehmen abgesprochen war.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Der Kursrückgang bei Nvidia hatte diesmal keine Geschäftszahl als Ursache, sondern eine Anhörung. Bei einem der größten Unternehmen der Welt nach Börsenwert kann ein politisches oder rechtliches Risiko den Kurs genauso bewegen wie eine Bilanz – nur ist es deutlich schwerer vorherzusehen, wann es sich auflöst.',
+      },
+    ],
+  },
+  {
     slug: 'warren-buffett-stirbt-96-jahre',
     title: 'Warren Buffett stirbt im Alter von 96 Jahren',
     teaser:

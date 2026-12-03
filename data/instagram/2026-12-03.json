@@ -1,0 +1,26 @@
+{
+  "zusammenfassung": "Deutsche Schulden drücken auf die Zinsen in Europa, Salesforce und Snowflake bewegen sich entgegengesetzt, China stützt seine Börse, die USA schaffen neue Jobs, und Nvidia-Chef Huang steht vor dem Senat.",
+  "kacheln": [
+    {
+      "titel": "Bund braucht mehr Schulden",
+      "text": "Die Bundesregierung will 2027 rund 210 Milliarden Euro neue Schulden aufnehmen. Das könnte auch die Zinsen in Frankreich und Italien steigen lassen."
+    },
+    {
+      "titel": "Salesforce verliert Boden",
+      "text": "Salesforce übertraf Umsatz und Gewinn, doch die Aktie fiel wegen einer schwachen Prognose um zehn Prozent. Snowflake sprang im Gegenzug ebenfalls um zehn Prozent."
+    },
+    {
+      "titel": "China stützt seine Börse",
+      "text": "Nach fünf Monaten mit fallenden Kursen rief Chinas Regierung staatliche Investoren auf, die Börse zu stützen. Die Zentralbank spritzte zusätzlich Geld ins Bankensystem."
+    },
+    {
+      "titel": "Mehr Jobs in den USA",
+      "text": "US-Firmen schufen im November 76.000 neue Stellen, mehr als im Oktober. Der offizielle Bericht zum Arbeitsmarkt folgt am Freitag."
+    },
+    {
+      "titel": "Huang jetzt vor dem Senat",
+      "text": "Nvidia-Chef Jensen Huang räumte vor dem Kongress ein, von einer Chip-Umleitung nach China gewusst zu haben. Am Donnerstag sagt er nun auch vor dem Senat aus."
+    }
+  ],
+  "schlagworte": ["zinsen", "nvidia", "börse", "aktien", "wirtschaft"]
+}
