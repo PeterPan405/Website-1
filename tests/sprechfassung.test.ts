@@ -304,10 +304,20 @@ pruefe('06.08. ist Folge 6', folgennummer('2026-08-06'), 6)
 pruefe('07.08. ist Folge 7', folgennummer('2026-08-07'), 7)
 pruefe('10.08. (Montag) ist Folge 8', folgennummer('2026-08-10'), 8)
 
+/*
+  Seit dem 29.11.2026 ist der Podcast eingestellt. Bis dahin las dieser Teil
+  die jeweils jüngste Ausgabe – und hielt damit die Nachrichten auf: Am
+  03.12.2026 verwarf `nachrichten.yml` die Ausgabe, weil im Sprechtext eines
+  Podcasts, den es nicht mehr gibt, „STAR50“ stand. Geprüft wird deshalb die
+  letzte Ausgabe, aus der noch eine Folge entstand; die Regeln des
+  Sprechtexts bleiben so bewacht, ohne die Nachrichten an sie zu binden.
+*/
 const dateien = readdirSync('data/editions').filter((n) =>
   /^\d{4}-\d{2}-\d{2}\.ts$/.test(n)
 )
-const juengste = dateien.sort().at(-1)!
+const juengste = dateien.includes('2026-11-29.ts')
+  ? '2026-11-29.ts'
+  : dateien.sort().at(-1)!
 const { edition } = (await import(pathToFileURL(`data/editions/${juengste}`).href)) as {
   edition: DailyEdition
 }
