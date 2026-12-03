@@ -33,6 +33,8 @@ import {
 import { prozentGenau, tage, wert as wertZyklus } from '@/lib/instagram/arten/zyklus'
 import { BITCOIN_WENDEPUNKTE } from '@/data/instagram-reihen-bitcoin'
 import { dauer, rueckgang } from '@/lib/instagram/arten/abstuerze'
+import { plaetze } from '@/lib/instagram/arten/rangwechsel'
+import { ZEHN_JAHRE, ZEHN_JAHRE_STURZ } from '@/data/instagram-reihen-zehn-jahre'
 import { dauerText, tageBis } from '@/lib/instagram/arten/erholung'
 import { SILBER_WOCHEN } from '@/data/instagram-reihen-silber'
 import { NVIDIA_COMEBACK } from '@/data/instagram-reihen-nvidia-comeback'
@@ -3439,6 +3441,93 @@ for (let i = 1; i < nachDatum.length; i++)
           .sort()
           .join(',') === '04,11'
     )
+  }
+}
+
+/* 03.12.2026: Zehn Jahre später – Karussell damalsheute, abstuerze, rangwechsel. */
+{
+  const k = karteVom('2026-12-03')
+  pruefe('Zehn Jahre: Karte für den 03.12. ist ein Dossier', k?.art === 'dossier')
+  if (k?.art === 'dossier') {
+    pruefe(
+      'Zehn Jahre: keine Beanstandung',
+      pruefeZahlenkarte(k).length === 0,
+      pruefeZahlenkarte(k).join(' | ')
+    )
+    pruefe('Zehn Jahre: drei Seiten', zahlenkarteSeiten(k) === 3)
+    pruefe(
+      'Zehn Jahre: Form anders als am Vortag',
+      form(k) !== form(karteVom('2026-12-02')!)
+    )
+    const [dh, st, rw] = k.teile
+    pruefe(
+      'Zehn Jahre: Arten damalsheute, abstuerze, rangwechsel',
+      dh.art === 'damalsheute' && st.art === 'abstuerze' && rw.art === 'rangwechsel'
+    )
+    const faktor = ZEHN_JAHRE.Bitcoin[5] / ZEHN_JAHRE.Bitcoin[0]
+    pruefe(
+      'Zehn Jahre: „fast 76-mal“ stimmt (75,5 bis 76)',
+      faktor > 75.5 && faktor < 76,
+      String(faktor)
+    )
+    /* Gegenprobe: Kein anderer Wert kommt auch nur auf das Zehnfache. */
+    pruefe(
+      'Zehn Jahre: Bitcoin ist der einzige über dem Zehnfachen',
+      Object.entries(ZEHN_JAHRE)
+        .filter(([, r]) => r[5] / r[0] > 10)
+        .map(([n]) => n)
+        .join() === 'Bitcoin'
+    )
+    if (dh.art === 'damalsheute') {
+      for (const z of dh.zeilen) {
+        const pz = ((z.werte[1] / z.werte[0] - 1) * 100).toLocaleString('de-DE', {
+          minimumFractionDigits: 1,
+          maximumFractionDigits: 1,
+        })
+        pruefe(
+          `Zehn Jahre: ${z.name} +${pz} % steht im Text`,
+          z.name === 'Bitcoin' || k.text.includes(`+${pz} %`)
+        )
+      }
+    }
+    if (st.art === 'abstuerze') {
+      const tiefe = st.zeilen.map((z) => rueckgang(z))
+      pruefe(
+        'Zehn Jahre: Stürze absteigend sortiert',
+        tiefe.every((v, i) => i === 0 || v >= tiefe[i - 1])
+      )
+      pruefe(
+        'Zehn Jahre: Bitcoin −83,4 % wie im Titel',
+        rueckgang(st.zeilen[0]).toFixed(1) === '-83.4' &&
+          st.titel.some((t) => t.text.includes('83,4'))
+      )
+      /* Gegenprobe: Der Euro (−23,3 %) ist der flachste und fehlt deshalb – fünf Zeilen sind das Höchste. */
+      const euro = ZEHN_JAHRE_STURZ.Euro
+      pruefe(
+        'Zehn Jahre: Euro-Sturz flacher als alle gezeigten',
+        (euro.tief[1] / euro.hoch[1] - 1) * 100 > Math.max(...tiefe)
+      )
+      pruefe(
+        'Zehn Jahre: Gold ist der laufende, Tief vor dem Stand',
+        st.zeilen
+          .filter((z) => z.laufend)
+          .map((z) => z.name)
+          .join() === 'Gold in $' && ZEHN_JAHRE.Gold[5] > ZEHN_JAHRE_STURZ.Gold.tief[1]
+      )
+    }
+    if (rw.art === 'rangwechsel') {
+      const gold = plaetze(rw)[0]
+      pruefe(
+        'Zehn Jahre: Gold von Platz 6 auf 3',
+        rw.reihen[0].name === 'Gold' && gold[0] === 6 && gold.at(-1) === 3,
+        gold.join()
+      )
+      /* Gegenprobe: 2022 war Gold Vierter – „seit 2024“ im Text, nicht „seit 2020“. */
+      pruefe(
+        'Zehn Jahre: 2022 Platz 4, Text sagt „seit 2024“',
+        gold[2] === 4 && k.text.includes('seit 2024 auf dem dritten')
+      )
+    }
   }
 }
 

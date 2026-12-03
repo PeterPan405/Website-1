@@ -52,8 +52,137 @@ import {
 import { DAX_NUR_SOMMER, DAX_NUR_WINTER } from './instagram-reihen-dax-halbjahre.ts'
 import { NASDAQ100_WOCHEN } from './instagram-reihen-nasdaq-wochen.ts'
 import { DAX_MONATE } from './instagram-reihen-dax-monate.ts'
+import { ZEHN_JAHRE, ZEHN_JAHRE_STURZ } from './instagram-reihen-zehn-jahre.ts'
 
 export const zahlenkarten: Zahlenkarte[] = [
+  {
+    /*
+      Zahlenkarte 03.12.2026, „Zehn Jahre später: Bitcoin fast 76-mal“ –
+      vollautomatisch, Ideenpool Nr. 12 („Damals/heute“), Aufhänger-Typ
+      „Damals/heute“ – in den sieben Tagen davor nicht vergeben (27.11.
+      Schätzfrage, 28.11. Weltkarte, 29.11. Barometer, 30.11. Rangliste,
+      01.12. Geschichte, 02.12. Kalender). Karussell nach zwei Einseitern
+      (01./02.12.). Arten damalsheute, abstuerze, rangwechsel – keine davon
+      in den sieben Tagen davor; Form anders als am Vortag (jahreskacheln).
+
+      Daily News des Tages: Bundeshaushalt, Salesforce, China, US-Jobs,
+      Huang vor dem Senat – keine Überschneidung.
+
+      Zahlen: Yahoo-Chart-Schnittstelle, Tagesschlüsse 28.11.2016 bis
+      02.12.2026, gelesen am 03.12.2026 über quellen-holen.yml, eingefroren
+      in data/instagram-reihen-zehn-jahre.ts. Bitcoin am 02.12.2016: 777,94 $
+      (CoinDesk nannte für den Tag ein Hoch von 778,14 $ – passt). Kein Warum
+      und keine Prognose: Die Reihen nennen keine Gründe.
+    */
+    art: 'dossier',
+    datum: '2026-12-03',
+    freigabe: '2026-12-03',
+    titel: [
+      { text: 'Zehn Jahre später:' },
+      { text: 'Bitcoin fast 76-mal.', gruen: true },
+    ],
+    unterzeile: 'Schlusskurse am 2.12.2016 und am 2.12.2026.',
+    teile: [
+      {
+        art: 'damalsheute',
+        datum: '2026-12-03',
+        titel: [
+          { text: 'Zehn Jahre später:' },
+          { text: 'Bitcoin fast 76-mal.', gruen: true },
+        ],
+        unterzeile: 'Schlusskurse am 2.12.2016 und am 2.12.2026.',
+        damals: '02.12.2016',
+        heute: '02.12.2026',
+        zeilen: (['DAX', 'S&P 500', 'Gold', 'Bitcoin', 'Brent', 'Euro'] as const).map(
+          (name) => {
+            const r = ZEHN_JAHRE[name]
+            const werte: [number, number] = [r[0], r[5]]
+            const st = name === 'Euro' ? 2 : 0
+            const endung =
+              { DAX: ' Pkt.', 'S&P 500': ' Pkt.', Euro: ' $' }[name as string] ?? ' $'
+            const f = (v: number) =>
+              v.toLocaleString('de-DE', {
+                minimumFractionDigits: st,
+                maximumFractionDigits: st,
+              }) + endung
+            return {
+              name:
+                name === 'Brent' ? 'Öl (Brent)' : name === 'Euro' ? 'Euro in $' : name,
+              werte,
+              anzeige: [f(werte[0]), f(werte[1])] as [string, string],
+            }
+          }
+        ),
+        fusszeile:
+          'Stand: 02.12.2026 | Quelle: Yahoo Finance (Gold, Brent: Futures); eigene Rechnung',
+        text: '',
+        schlagworte: [],
+      },
+      {
+        art: 'abstuerze',
+        datum: '2026-12-03',
+        titel: [
+          { text: 'Unterwegs ging es tief:' },
+          { text: 'Bitcoin −83,4\u00a0%.', gruen: true },
+        ],
+        unterzeile: '',
+        einheit: '',
+        stellen: 0,
+        zeilen: (['Bitcoin', 'Brent', 'DAX', 'S&P 500', 'Gold'] as const).map((name) => {
+          const s = ZEHN_JAHRE_STURZ[name]
+          return {
+            name: `${name === 'Brent' ? 'Öl (Brent)' : name} in ${name === 'DAX' || name === 'S&P 500' ? 'Pkt.' : '$'}`,
+            hoch: [s.hoch[0], s.hoch[1]] as [string, number],
+            tief: [s.tief[0], s.tief[1]] as [string, number],
+            laufend: name === 'Gold',
+          }
+        }),
+        satz: 'Größter Sturz je Wert in den zehn Jahren, Schluss bis Schluss.',
+        fusszeile:
+          'Stand: 02.12.2026 | Quelle: Yahoo Finance, Hoch bis Tief; eigene Rechnung',
+        text: '',
+        schlagworte: [],
+      },
+      {
+        art: 'rangwechsel',
+        datum: '2026-12-03',
+        titel: [
+          { text: 'Zuwachs seit 2016:' },
+          { text: 'Gold von Platz 6 auf 3.', gruen: true },
+        ],
+        unterzeile: '',
+        zeitpunkte: ['2018', '2020', '2022', '2024', '2026'],
+        reihen: (['Gold', 'Bitcoin', 'S&P 500', 'DAX', 'Brent', 'Euro'] as const).map(
+          (name) => ({
+            name: name === 'Brent' ? 'Öl (Brent)' : name,
+            werte: ZEHN_JAHRE[name]
+              .slice(1)
+              .map((v) => Number(((v / ZEHN_JAHRE[name][0]) * 100).toFixed(1))),
+          })
+        ),
+        fusszeile:
+          'Stand: je Anfang Dezember, 2.12.2016 = 100 | Quelle: Yahoo Finance; eigene Rechnung',
+        text: '',
+        schlagworte: [],
+      },
+    ],
+    fusszeile:
+      'Stand: 02.12.2026 | Quelle: Yahoo Finance (Gold, Brent: Futures); eigene Rechnung',
+    text:
+      'Zehn Jahre an der Börse – was ist aus den Kursen von Dezember 2016 geworden? ⏳\n\n' +
+      'Schlusskurse am 2.12.2016 und am 2.12.2026:\n' +
+      '• Bitcoin: 778 $ → 58.868 $ – fast 76-mal so viel\n' +
+      '• S&P 500: 2.192 → 7.401 Punkte (+237,7 %)\n' +
+      '• Gold: 1.175 $ → 3.680 $ (+213,1 %)\n' +
+      '• DAX: 10.513 → 25.801 Punkte (+145,4 %)\n' +
+      '• Öl (Brent): 54 $ → 95 $ (+75,0 %)\n' +
+      '• Euro: 1,07 $ → 1,09 $ (+1,8 %)\n\n' +
+      'Geradlinig war das nie. Bitcoin fiel 2017/18 um 83,4 %, Öl bis April 2020 um 77,6 %, DAX und S&P 500 im Corona-Crash 2020 um 38,8 und 33,9 %. Gold liegt seit dem Hoch vom 29.1.2026 bis zu 33,9 % im Minus (Tief bisher am 20.11.).\n\n' +
+      'Nach Zuwachs seit 2016 lag Gold Anfang Dezember 2018 auf dem letzten Platz der sechs, seit 2024 auf dem dritten – hinter Bitcoin und dem S&P 500.\n\n' +
+      'Kursverläufe der Vergangenheit sind keine Prognose. Gerechnet ohne Dividenden, Kosten und Wechselkurs.\n\n' +
+      'Quelle: Yahoo Finance (Schlusskurse; Gold und Brent: Futures); eigene Rechnung',
+    schlagworte: ['bitcoin', 'gold', 'dax', 'langfristig', 'boersengeschichte'],
+  },
   {
     /*
       Zahlenkarte 02.12.2026, „Der Dezember im DAX: 18 von 25 im Plus“ –
