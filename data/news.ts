@@ -101,6 +101,297 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    slug: 'bitcoin-crash-quantencomputer-warnung-nsa',
+    title: 'Bitcoin fällt um zwölf Prozent nach Warnung vor Quantencomputern',
+    teaser:
+      'Die NSA warnte vor Quantencomputer-Risiken für Kryptografie. Bitcoin fiel daraufhin auf den tiefsten Stand seit August 2024, andere Anlagen legten zu.',
+    category: 'Märkte',
+    publishedAt: '2026-12-04T07:50:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 5,
+    tags: ['Bitcoin', 'Kryptowährungen', 'Cybersicherheit', 'NSA'],
+    relatedTopics: ['bitcoin-krypto', 'risiko-und-rendite'],
+    relatedSymbols: ['bitcoin'],
+    sources: [
+      {
+        label:
+          "CNBC, 3.12.2026, 16:00 Uhr MEZ (15:00 Uhr GMT): „'Do not ignore this': Tech giants urge post-quantum encryption after NSA cybersecurity warning\"",
+        url: 'https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html',
+      },
+      {
+        label:
+          'CNBC, 3.12.2026, 22:49 Uhr MEZ (21:49 Uhr GMT): „Bitcoin drops 12% as quantum security worries grow"',
+        url: 'https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html',
+      },
+      {
+        label:
+          'CNBC Investing Club, 3.12.2026, 21:31 Uhr MEZ (20:31 Uhr GMT): „Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto"',
+        url: 'https://www.cnbc.com/investingclub/2026/12/03/cyber-stocks-soar-on-new-ai-fears-how-we-view-crowdstrike-palo-alto.html',
+      },
+      {
+        label:
+          'handelsblatt.com, Devisen + Rohstoffe vom 3.12.2026, 15:00 Uhr: „Cyberdevisen: KI-Sorgen erreichen den Kryptomarkt – Bitcoin bricht an einem Tag um 15 Prozent ein"',
+        url: 'https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/kryptowaehrung-bitcoin-faellt-auf-zwei-jahres-tief/100274676.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Bitcoin fiel am Donnerstag um rund zwölf Prozent auf etwa 52.124 Dollar, zwischenzeitlich sogar auf 50.910 Dollar. Das ist der tiefste Stand seit August 2024. Auch Ether, XRP und Solana verloren deutlich. Nach Angaben von CNBC kamen in nur 24 Stunden Zwangsliquidationen von mehr als zwei Milliarden Dollar hinzu, vor allem bei Wetten auf steigende Kurse.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Eine Warnung mit vielen Unterschriften',
+      },
+      {
+        type: 'paragraph',
+        text: 'Auslöser war eine gemeinsame Erklärung der NSA, der Cybersicherheitsbehörde CISA und des Office of the National Cyber Director vom Mittwoch. Sie warnten, Fortschritte bei künstlicher Intelligenz hätten Fähigkeiten gezeigt, die „am schwierigsten“ ungelöste Probleme der Kryptografie zu lösen – mit möglichen Folgen für heutige Verschlüsselungsverfahren. Eine unmittelbare, breite Bedrohung sehe die Behörde aber nicht.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Am Donnerstag schlossen sich Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI und Oracle der Warnung in einer gemeinsamen Erklärung an und riefen zu einem schnelleren Umstieg auf quantenresistente Verschlüsselung auf. Anthropic hatte schon am Montag mitgeteilt, ein unveröffentlichtes Modell habe theoretische Schwächen in Post-Quanten-Verfahren aufgezeigt – diese hätten jedoch keine unmittelbaren, praktischen Folgen für heutige Sicherheitssysteme.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Dieselbe Nachricht, entgegengesetzte Richtungen',
+      },
+      {
+        type: 'paragraph',
+        text: 'Während Bitcoin fiel, legten deutsche Bundesanleihen deutlich zu – Anleger suchten nach den Kursverlusten bei Kryptowährungen sichere Anlagen. Gleichzeitig stiegen Cybersicherheits-Aktien: CrowdStrike gewann am Donnerstag rund 14 Prozent, Palo Alto Networks rund 15 Prozent. Dieselbe Meldung wirkte damit auf drei Anlageklassen in drei verschiedene Richtungen – ein Beispiel dafür, dass eine Nachricht nicht automatisch alle Kurse gleich bewegt, sondern je nachdem, wessen Geschäftsmodell sie trifft und wessen sie stärkt.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Ob die beschriebene kryptografische Schwäche je praktische Folgen für bestehende Bitcoin-Wallets hat, ist nach den vorliegenden Quellen offen – Anthropic selbst verneint das für heute. Der Kurseinbruch zeigt vor allem, wie empfindlich ein Markt auf die bloße Möglichkeit eines Vertrauensverlusts in seine technische Grundlage reagiert, noch bevor ein Schaden überhaupt eingetreten ist.',
+      },
+    ],
+  },
+  {
+    slug: 'us-arbeitsmarktbericht-vor-fed-sitzung',
+    title: 'US-Arbeitsmarktbericht erscheint fünf Tage vor der Fed-Sitzung',
+    teaser:
+      'Das US-Arbeitsministerium veröffentlicht die Daten zum Jobwachstum heute um 14:30 Uhr – fünf Tage vor der Zinsentscheidung der Fed am Mittwoch.',
+    category: 'Geldpolitik',
+    publishedAt: '2026-12-04T07:45:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Arbeitsmarkt', 'Fed', 'USA', 'Zinsen'],
+    relatedTopics: ['notenbanken-geldpolitik'],
+    relatedSymbols: ['sp500'],
+    sources: [
+      {
+        label:
+          'CNBC, 3.12.2026, 22:28 Uhr MEZ (21:28 Uhr GMT): „The big November jobs report will be released Friday. Here\'s what to expect"',
+        url: 'https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html',
+      },
+      {
+        label:
+          'CNBC, 3.12.2026, 22:08 Uhr MEZ (16:08 Uhr EST): „Trump says he received phone call from Warsh ahead of Fed meeting"',
+        url: 'https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html',
+      },
+      {
+        label:
+          'wallstreet-online.de, Meldung vom 3.12.2026, 21:00 Uhr: „Silberpreis: Warum der US-Arbeitsmarktbericht am Freitag brandgefährlich wird"',
+        url: 'https://www.wallstreet-online.de/nachricht/21789032-silber-knallen-silberpreis-us-arbeitsmarktbericht-freitag-brandgefaehrlich',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Das US-Arbeitsministerium veröffentlicht heute um 14:30 Uhr deutscher Zeit (8:30 Uhr Ortszeit) den Arbeitsmarktbericht für November. Nach Dow-Jones-Konsens erwarten Ökonomen rund 86.000 neue Stellen außerhalb der Landwirtschaft – deutlich weniger als die 165.000 im Oktober. Die Arbeitslosenquote soll unverändert bei 4,1 Prozent liegen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Die letzte große Zahl vor der Zinsentscheidung',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Daten erscheinen fünf Tage vor der geldpolitischen Sitzung der Fed am 9. Dezember, bei der die Notenbank auch neue Projektionen veröffentlicht. Investoren erwarten dort eine Zinserhöhung um einen Viertelprozentpunkt. wallstreet-online bezeichnet den Bericht deshalb als besonders schwankungsanfällig für Gold, Silber und Aktienindizes: Fällt er stärker aus als erwartet, könnte das die Erholung bei Edelmetallen und Aktien belasten; schwächere Daten würden dagegen die Zinssorgen dämpfen.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Am Donnerstag sagte Donald Trump, der designierte künftige Fed-Chef Kevin Warsh habe ihn angerufen und von einer Wirtschaft gesprochen, wie er sie noch nie gesehen habe – unter anderem wegen der Beschäftigungszahlen und des schnellen Baus neuer Fabriken. Trump selbst forderte dagegen niedrigere statt höhere Zinsen; die Fed wollte den Anruf nicht kommentieren.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Warum die Erwartung mehr zählt als die Zahl selbst',
+      },
+      {
+        type: 'paragraph',
+        text: 'An der Börse reagiert ein Kurs selten auf die absolute Zahl, sondern auf die Abweichung von der eingepreisten Erwartung. Liegen die neuen Stellen klar über den erwarteten 86.000, spricht das für eine robustere Konjunktur und könnte die Zinserhöhung wahrscheinlicher machen; eine deutlich schwächere Zahl würde das Gegenteil nahelegen. Schon die Konsensschätzungen selbst schwanken: Ein Ökonom der Firma Yardeni Research wird mit 80.000 statt 86.000 zitiert – ein Hinweis darauf, dass auch der „Konsens“ aus mehreren Einzelschätzungen zusammengesetzt ist.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Wie die Fed eine einzelne Arbeitsmarktzahl gegen den politischen Druck aus dem Weißen Haus und gegen die eigene Dezember-Sitzung gewichtet, lässt sich aus den Quellen nicht ablesen – beides sind nach jetzigem Stand offene Fragen, keine Tatsachen.',
+      },
+    ],
+  },
+  {
+    slug: 'unicredit-misstrauensvotum-commerzbank-vorstand',
+    title:
+      'Unicredit lässt über Vertrauensentzug für ganzen Commerzbank-Vorstand abstimmen',
+    metaTitle: 'Unicredit: Abstimmung über ganzen Commerzbank-Vorstand',
+    teaser:
+      'Unicredit beantragte eine außerordentliche Hauptversammlung der Commerzbank. Am 4. Februar stimmen Aktionäre über jedes Vorstandsmitglied einzeln ab.',
+    category: 'Märkte',
+    publishedAt: '2026-12-04T07:40:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Unicredit', 'Commerzbank', 'Übernahme', 'Vorstand'],
+    relatedTopics: ['aktie'],
+    relatedSymbols: ['dax'],
+    sources: [
+      {
+        label:
+          'handelsblatt.com, Banken vom 3.12.2026, 17:27 Uhr: „Übernahme: Unicredit will über Vertrauensentzug für alle Commerzbank-Vorstände abstimmen"',
+        url: 'https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/commerzbank-unicredit-laesst-ueber-alle-sieben-vorstaende-abstimmen/100274849.html',
+      },
+      {
+        label:
+          'tagesschau.de, Meldung vom 3.12.2026, 18:04 Uhr: „UniCredit will Misstrauensvotum gegen ganzen Commerzbank-Vorstand"',
+        url: 'https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-hauptversammlung-100.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die italienische Großbank Unicredit hat eine außerordentliche Hauptversammlung der Commerzbank beantragt. Am 4. Februar soll virtuell getrennt über einen Vertrauensentzug für jedes der sieben Vorstandsmitglieder abgestimmt werden. Unicredit ist nach eigenen Angaben von Anfang an diesen Weg gegangen – ein Sprecher nannte den Schritt „keine Eskalation, sondern den von uns von Anfang an angekündigten Verfahrensschritt“.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was ein Vertrauensentzug rechtlich bewirkt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Commerzbank bezeichnet den Antrag als „unnötige Eskalation“. Nach deutschem Aktienrecht ist ein solcher Beschluss der Hauptversammlung für den Aufsichtsrat nicht bindend – er liefert aber einen Grund, auf dessen Basis der Aufsichtsrat Vorstandsmitglieder vorzeitig abberufen kann. Laut Handelsblatt gibt es bereits Gespräche über mögliche Aufhebungsverträge, intern aber Zweifel, ob diese noch vor der Hauptversammlung unterschriftsreif wären. Welche Vorstandsmitglieder konkret betroffen wären oder wer nachfolgen soll, wollte Unicredit nicht sagen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Ein Großaktionär ohne Mehrheit im Vorstand',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der Vorgang zeigt den Unterschied zwischen Eigentum und Kontrolle: Ein Großaktionär kann über seine Stimmrechte Druck auf das Management ausüben, ohne dass ihm das allein schon die Mehrheit im Vorstand verschafft – dafür braucht es erst den Umweg über den Aufsichtsrat, der die Vorstandsmitglieder bestellt und abberuft.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Ob die Hauptversammlung im Februar tatsächlich mehrheitlich für einen Vertrauensentzug stimmt und wie der Aufsichtsrat darauf reagiert, ist nach den vorliegenden Quellen offen.',
+      },
+    ],
+  },
+  {
+    slug: 'repraesentantenhaus-gesetzentwurf-chinesische-autos',
+    title: 'Republikaner und Demokraten legen Gesetzentwurf gegen chinesische Autos vor',
+    metaTitle: 'Gesetzentwurf im US-Repräsentantenhaus gegen China-Autos',
+    teaser:
+      'Republikaner und Demokraten legten einen Entwurf vor, der Fahrzeuge mit China-Bezug vom US-Markt verbannen soll. Das Repräsentantenhaus stimmt nächste Woche ab.',
+    category: 'Märkte',
+    publishedAt: '2026-12-04T07:35:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['China', 'Autoindustrie', 'Handelspolitik', 'USA'],
+    relatedTopics: ['aktien-laender-branchen'],
+    relatedSymbols: ['mercedes-benz'],
+    sources: [
+      {
+        label:
+          'wallstreet-online.de, Meldung vom 3.12.2026, 21:29 Uhr: „USA & China: Die Tür ist zu: Die USA verbieten alle China-Autos"',
+        url: 'https://www.wallstreet-online.de/nachricht/21788141-usa-china-tuer-zu-usa-verbieten-china-autos',
+      },
+      {
+        label:
+          'onvista.de, Meldung vom 3.12.2026, 16:08 Uhr: „BYD: Ein Verbot könnte den Zugang zum US-Automarkt versperren"',
+        url: 'https://www.onvista.de/news/2026/12-03-byd-ein-verbot-koennte-den-zugang-zum-us-automarkt-versperren-40338625-19-26585929',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Eine überparteiliche Gruppe von Abgeordneten aus Republikanern und Demokraten hat am Donnerstag einen Gesetzentwurf vorgestellt, den „Connected Vehicle Security Act“. Er soll Einfuhr, Herstellung und Verkauf von Fahrzeugen mit China-Bezug in den USA verbieten – ebenso in China entwickelte Software und Datensysteme für vernetzte Autos. Das Repräsentantenhaus will nach Angaben der Abgeordneten in der kommenden Woche darüber abstimmen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Noch ein Entwurf, kein Gesetz',
+      },
+      {
+        type: 'paragraph',
+        text: 'Wichtig für die Einordnung: Beschlossen ist bislang nichts. Es handelt sich um einen Gesetzentwurf, über den das Repräsentantenhaus erst abstimmen muss – anschließend bräuchte er noch den Senat und die Unterschrift des Präsidenten. Laut onvista würde Donald Trump den Entwurf aller Voraussicht nach schnell unterschreiben, sollte er beide Kammern passieren.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Verbot und Zoll sind zwei verschiedene Werkzeuge',
+      },
+      {
+        type: 'paragraph',
+        text: 'Schon jetzt verhindern Richtlinien aus der Amtszeit von Joe Biden faktisch, dass die meisten chinesischen Hersteller in den USA verkaufen oder bauen, und auf chinesische Elektroautos liegen Zölle von mehr als 100 Prozent. Ein Zoll verteuert den Import, lässt ihn aber grundsätzlich zu; ein Verbot schließt den Markt unabhängig vom Preis vollständig. Der Entwurf wäre damit eine Verschärfung, keine Wiederholung bestehender Maßnahmen. Nach onvista könnten je nach endgültigem Text auch nicht-chinesische Hersteller betroffen sein, etwa wegen Obergrenzen für chinesische Kapitalanteile – als Beispiel nennt der Artikel Mercedes-Benz, an dem ein chinesischer Investor rund zehn Prozent hält.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Ob der Entwurf die nötigen Mehrheiten in beiden Kammern findet und wie der endgültige Gesetzestext aussehen würde, ist nach den vorliegenden Quellen offen.',
+      },
+    ],
+  },
+  {
+    slug: 'ubs-studie-milliardaere-rekordhoch-2026',
+    title: 'Zahl der Milliardäre steigt laut UBS-Studie auf Rekordhoch',
+    teaser:
+      'Die UBS zählt weltweit erstmals mehr als 3.000 Milliardäre mit zusammen 19,7 Billionen Dollar Vermögen – ein Fünftel mehr Personen als im Vorjahr.',
+    category: 'Geldanlage',
+    publishedAt: '2026-12-04T07:30:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Milliardäre', 'UBS', 'Vermögen', 'Studie'],
+    relatedTopics: ['risiko-und-rendite'],
+    relatedSymbols: [],
+    sources: [
+      {
+        label:
+          'wiwo.de, Meldung vom 3.12.2026, 10:14 Uhr: „Superreiche: Milliardärsvermögen steigen weltweit auf Rekordhoch"',
+        url: 'https://www.wiwo.de/finanzen/superreiche-milliardaersvermoegen-steigen-weltweit-auf-rekordhoch/100274725.html',
+      },
+      {
+        label:
+          'tagesschau.de, Meldung vom 3.12.2026, 17:41 Uhr: „Zahl der Milliardäre laut Großbank UBS weltweit auf Rekordhoch"',
+        url: 'https://www.tagesschau.de/wirtschaft/weltwirtschaft/zahl-milliardaere-rekordhoch-100.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die Großbank UBS zählt in einer am Donnerstag veröffentlichten Studie weltweit 3.302 Milliardäre in den 47 untersuchten Märkten – 13,1 Prozent mehr als im Vorjahr und erstmals überhaupt mehr als 3.000. Ihr gemeinsames Vermögen stieg um fast 25 Prozent auf knapp 19,7 Billionen Dollar.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Deutschland und die USA legen zu',
+      },
+      {
+        type: 'paragraph',
+        text: 'In Deutschland zählt die Studie 193 Milliardäre, nach 156 im Vorjahr. In den USA stieg die Zahl von 924 auf 1.009. Die UBS führt den Zuwachs vor allem auf Kursgewinne an den Aktienmärkten und außergewöhnliche Gewinne in Technologie und künstlicher Intelligenz zurück.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Mehr als der breite Markt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Seit 2017 hat sich das Gesamtvermögen der Milliardäre mehr als verdoppelt, von 8,9 Billionen Dollar auf heute fast 19,7 Billionen Dollar – ein Plus von rund 120 Prozent. Der MSCI ACWI, ein Weltaktienindex für Industrie- und Schwellenländer zusammen, legte im selben Zeitraum nach der WiWo-Berechnung um etwa 115 Prozent zu. Die Vermögen der Milliardäre wuchsen damit minimal schneller als der breite Aktienmarkt selbst – obwohl ein Teil dieses Vermögens in nicht börsennotierten Unternehmensanteilen steckt, die in keinem Aktienindex auftauchen.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Dass Milliardärsvermögen ähnlich stark wuchsen wie ein breiter Weltaktienindex, heißt nicht, dass jeder Einzelne den Markt „geschlagen“ hat – die Studie bildet eine wachsende Gruppe insgesamt ab, keine einzelne Anlagestrategie.',
+      },
+    ],
+  },
+  {
     slug: 'deutsche-schulden-euroraum-zinsrisiko',
     title: 'Wie deutsche Schulden auch Frankreich und Italien teurer kommen',
     teaser:

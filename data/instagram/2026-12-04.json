@@ -1,0 +1,26 @@
+{
+  "zusammenfassung": "Bitcoin stürzt nach einer Quantencomputer-Warnung ab, Unicredit stellt den Commerzbank-Vorstand zur Abstimmung, die USA planen ein Gesetz gegen China-Autos, der US-Jobbericht kommt vor der Fed-Sitzung, und die UBS zählt mehr Milliardäre als je zuvor.",
+  "kacheln": [
+    {
+      "titel": "Bitcoin stürzt ab",
+      "text": "Bitcoin fiel binnen eines Tages um zwölf Prozent, nachdem die NSA vor Risiken für die Verschlüsselung von Kryptowährungen gewarnt hatte. Cybersicherheits-Aktien legten deutlich zu."
+    },
+    {
+      "titel": "Jobbericht vor Fed-Sitzung",
+      "text": "Die USA veröffentlichen heute den Arbeitsmarktbericht für November, fünf Tage vor der nächsten Fed-Sitzung. Erwartet werden rund 86.000 neue Stellen nach 165.000 im Oktober."
+    },
+    {
+      "titel": "Commerzbank-Vorstand wackelt",
+      "text": "Unicredit lässt die Commerzbank-Aktionäre im Februar über einen Vertrauensentzug für den gesamten Vorstand abstimmen. Die Commerzbank spricht von einer unnötigen Eskalation."
+    },
+    {
+      "titel": "So viele Milliardäre wie nie",
+      "text": "Laut einer UBS-Studie gibt es weltweit erstmals mehr als 3.000 Milliardäre mit zusammen 19,7 Billionen Dollar Vermögen. In Deutschland sind es inzwischen 193."
+    },
+    {
+      "titel": "China-Autos vor US-Verbot",
+      "text": "Ein überparteilicher Gesetzentwurf im US-Repräsentantenhaus soll Einfuhr, Bau und Verkauf von Fahrzeugen mit China-Bezug verbieten. Die Abstimmung ist für nächste Woche geplant."
+    }
+  ],
+  "schlagworte": ["bitcoin", "fed", "zinsen", "börse", "aktien"]
+}
