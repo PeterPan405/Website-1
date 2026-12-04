@@ -8,6 +8,12 @@
  * Dazu je Wert der tiefste Sturz innerhalb der zehn Jahre: höchster
  * Schlusskurs davor bis tiefster danach, gerechnet über alle Tagesschlüsse
  * vom 28.11.2016 bis 02.12.2026.
+ *
+ * Futures (GC=F, BZ=F): Yahoo stempelt den Tag mit dem Beginn der Sitzung am
+ * Vorabend; im Sommer (EDT) landete der Tag mit dem Winter-Versatz auf dem
+ * Vortag. Richtig ist der Zeitstempel plus 12 Stunden (04.12.2026: Brent-Hoch
+ * 03.10.2018, nicht 02.10.; Tief 21.04.2020, nicht 20.04. – die Werte und die
+ * Tage dazwischen bleiben gleich, die Dezembertage stimmten).
  */
 export const ZEHN_JAHRE_TAGE = [
   '2016-12-02',
@@ -34,7 +40,7 @@ export const ZEHN_JAHRE: Record<
 /** Tiefster Sturz je Wert in den zehn Jahren: [Tag, Schlusskurs] des Hochs und des Tiefs. */
 export const ZEHN_JAHRE_STURZ = {
   Bitcoin: { hoch: ['2017-12-16', 19497.4], tief: ['2018-12-15', 3236.76] },
-  Brent: { hoch: ['2018-10-02', 86.29], tief: ['2020-04-20', 19.33] },
+  Brent: { hoch: ['2018-10-03', 86.29], tief: ['2020-04-21', 19.33] },
   DAX: { hoch: ['2020-02-19', 13789.0], tief: ['2020-03-18', 8441.71] },
   'S&P 500': { hoch: ['2020-02-19', 3386.15], tief: ['2020-03-23', 2237.4] },
   /* Noch nicht erholt: Schluss 02.12.2026 3.679,5 $ – das Tief ist „bisher“. */

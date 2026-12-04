@@ -53,8 +53,136 @@ import { DAX_NUR_SOMMER, DAX_NUR_WINTER } from './instagram-reihen-dax-halbjahre
 import { NASDAQ100_WOCHEN } from './instagram-reihen-nasdaq-wochen.ts'
 import { DAX_MONATE } from './instagram-reihen-dax-monate.ts'
 import { ZEHN_JAHRE, ZEHN_JAHRE_STURZ } from './instagram-reihen-zehn-jahre.ts'
+import {
+  SP500_RUECKSCHLAEGE,
+  SP500_SCHWARZE_TAGE,
+} from './instagram-reihen-gold-aktien.ts'
 
 export const zahlenkarten: Zahlenkarte[] = [
+  {
+    /*
+      Zahlenkarte 04.12.2026, „Fallen Aktien, steigt Gold? Mythos oder Fakt.“ –
+      vollautomatisch, Aufhänger-Typ „Mythos/Fakt“ – zuletzt am 24.11., also
+      außerhalb der sieben Tage (28.11. Weltkarte, 29.11. Barometer, 30.11.
+      Rangliste, 01.12. Geschichte, 02.12. Kalender, 03.12. Damals/heute).
+      Karussell (drei in sieben Tagen: 30.11., 03.12., 04.12.). Arten
+      kurszettel, punktraster, ampel – keine in den sieben Tagen davor; Form
+      anders als am Vortag (damalsheute).
+
+      Anregung: Pool Nr. 10 („Was läuft mit … mit?“, Zusammenhänge) – hier als
+      Mythos-Frage zu Gold, das 2026 erst bis 5.318 $ stieg und dann um ein
+      Drittel fiel. Daily News des Tages: Bitcoin, Commerzbank, China-Autos,
+      US-Jobs, UBS-Milliardäre – kein Gold.
+
+      Zahlen: Yahoo-Chart-Schnittstelle (^GSPC, GC=F), Tagesschlüsse, gelesen
+      am 03.12.2026 über quellen-holen.yml, eingefroren in
+      data/instagram-reihen-gold-aktien.ts. Kein Warum: Keine gelesene Quelle
+      sagt, weshalb Gold an diesen Tagen fiel. Keine Prognose.
+    */
+    art: 'dossier',
+    datum: '2026-12-04',
+    freigabe: '2026-12-04',
+    titel: [
+      { text: 'Fallen Aktien, steigt' },
+      { text: 'Gold? Mythos oder Fakt.', gruen: true },
+    ],
+    unterzeile:
+      'Die acht schwärzesten Tage des S&P 500 seit 2016 – und Gold am selben Tag.',
+    teile: [
+      {
+        art: 'kurszettel',
+        datum: '2026-12-04',
+        titel: [
+          { text: 'Fallen Aktien, steigt' },
+          { text: 'Gold? Mythos oder Fakt.', gruen: true },
+        ],
+        unterzeile:
+          'Die acht schwärzesten Tage des S&P 500 seit 2016 – und Gold am selben Tag.',
+        zeilen: SP500_SCHWARZE_TAGE.slice(0, 8).map((t) => ({
+          name: t.tag.split('-').reverse().join('.'),
+          zusatz: `S&P 500 ${t.sp500.toLocaleString('de-DE', { minimumFractionDigits: 1, maximumFractionDigits: 1 }).replace('-', '−')} %`,
+          kurs: `Gold ${t.goldSchluss.toLocaleString('de-DE', { minimumFractionDigits: 1, maximumFractionDigits: 1 })} $`,
+          aenderung: Math.round(t.gold * 10) / 10,
+        })),
+        fusszeile:
+          'Stand: 02.12.2026 | Quelle: Yahoo Finance (^GSPC, Gold-Future GC=F); eigene Rechnung',
+        text: '',
+        schlagworte: [],
+      },
+      {
+        art: 'punktraster',
+        datum: '2026-12-04',
+        titel: [
+          { text: 'Alle 34 Tage unter −3 %:' },
+          { text: 'Gold 20-mal im Minus.', gruen: true },
+        ],
+        unterzeile: '',
+        teile: [
+          { name: 'Gold im Minus', punkte: 59, anzeige: '20 Tage' },
+          { name: 'Gold im Plus', punkte: 38, anzeige: '13 Tage' },
+          { name: 'Gold unverändert', punkte: 3, anzeige: '1 Tag' },
+        ],
+        satz: 'Ein Punkt = rund 1 % der Tage. S&P 500 ab 05.12.2016.',
+        fusszeile:
+          'Stand: 02.12.2026 | Quelle: Yahoo Finance (^GSPC, GC=F), Schluss gegen Vortag',
+        text: '',
+        schlagworte: [],
+      },
+      {
+        art: 'ampel',
+        datum: '2026-12-04',
+        titel: [
+          { text: 'Die großen Rückschläge:' },
+          { text: 'Gold zweimal im Plus.', gruen: true },
+        ],
+        unterzeile: '',
+        regel: { gruenBis: 0.5, gelbBis: -0.5, hochIstGut: true },
+        zeilen: SP500_RUECKSCHLAEGE.map((r) => {
+          const MONAT_KURZ = [
+            'Jan.',
+            'Feb.',
+            'März',
+            'Apr.',
+            'Mai',
+            'Juni',
+            'Juli',
+            'Aug.',
+            'Sept.',
+            'Okt.',
+            'Nov.',
+            'Dez.',
+          ]
+          const sp = (r.sp500[1] / r.sp500[0] - 1) * 100
+          const gold = (r.gold[1] / r.gold[0] - 1) * 100
+          const pz = (v: number) =>
+            `${v < 0 ? '−' : '+'}${Math.abs(v).toLocaleString('de-DE', { minimumFractionDigits: 1, maximumFractionDigits: 1 })} %`
+          return {
+            name: `Gold ${r.hoch.slice(0, 4)}`,
+            wert: Math.round(gold * 10) / 10,
+            anzeige: pz(gold),
+            zusatz: `S&P 500 ${pz(sp)} · ${MONAT_KURZ[Number(r.hoch.slice(5, 7)) - 1]}–${MONAT_KURZ[Number(r.tief.slice(5, 7)) - 1]}`,
+          }
+        }),
+        fusszeile:
+          'Stand: 02.12.2026 | Quelle: Yahoo Finance; S&P 500 Hoch bis Tief, Gold dieselben Tage',
+        text: '',
+        schlagworte: [],
+      },
+    ],
+    fusszeile:
+      'Stand: 02.12.2026 | Quelle: Yahoo Finance (^GSPC, Gold-Future GC=F); eigene Rechnung',
+    text:
+      'Fallen die Aktien, steigt Gold – stimmt das? 🥇\n\n' +
+      'Nachgerechnet mit dem S&P 500 und Gold, Dezember 2016 bis Dezember 2026:\n\n' +
+      '• An den acht schwärzesten Tagen des S&P 500 fiel Gold sechsmal mit. Am 12.3.2020 (S&P 500 −9,5 %) verlor Gold 3,2 %.\n' +
+      '• An allen 34 Tagen mit mehr als −3 % im S&P 500: Gold 20-mal im Minus, 13-mal im Plus, einmal unverändert.\n' +
+      '• In den vier großen Rückschlägen (mehr als −15 %) lag Gold zweimal im Plus (2018: +3,9 %, 2025: +1,8 %) und zweimal im Minus (2020: −2,5 %, 2022: −6,8 %).\n\n' +
+      'Über alle 2.490 gemeinsamen Handelstage hängen die Tagesbewegungen kaum zusammen (Korrelation 0,10).\n\n' +
+      'Fazit: Als Regel ist es ein Mythos. Gold ist an schwarzen Tagen kein sicheres Gegenstück – in manchen Rückschlägen hielt es sich, in anderen nicht. Warum, sagt die Kursreihe nicht.\n\n' +
+      'Vergangene Kurse sind keine Prognose. Gerechnet: Schluss gegen Vortagsschluss; Gold = Gold-Future (GC=F) in US-Dollar. 2018 bis 21.12. – für den 24.12. hat die Gold-Reihe keinen Schluss.\n\n' +
+      'Quelle: Yahoo Finance (^GSPC, GC=F), Tagesschlüsse; eigene Rechnung',
+    schlagworte: ['gold', 'sp500', 'mythos', 'crash', 'boersengeschichte'],
+  },
   {
     /*
       Zahlenkarte 03.12.2026, „Zehn Jahre später: Bitcoin fast 76-mal“ –
