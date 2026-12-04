@@ -7,9 +7,19 @@
 import { existsSync } from 'node:fs'
 
 import { marketDefinitions } from '@/data/markets'
-import { bebildere, MOTIVE, motiveVomVortag } from '@/lib/instagram-motive'
+import {
+  bebildere,
+  bildart,
+  istMarkt,
+  kursZurKachel,
+  MOTIVE,
+  motiveVomVortag,
+} from '@/lib/instagram-motive'
 import {
   deckblattSuchen,
+  logoName,
+  logoPasst,
+  themaPasst,
   type Kandidat,
   dateiname,
   doppelteBilder,
@@ -512,6 +522,114 @@ pruefe(
       `Logo-Name aus „${titel}" ist ${erwartet ?? 'keiner'}`,
       logoName(titel) === erwartet
     )
+}
+
+/*
+  Bildwahl je Thema, ein Bild je Folie (Betreiber, 02.–04.12.2026). Jeder
+  bekannte Fehltreffer ist ein Fall; Gegenprobe: das passende Bild gilt.
+*/
+{
+  const foto = (titel: string, kategorien = ''): Kandidat => ({
+    ...gut,
+    titel,
+    kategorien,
+  })
+  /* Buffett → „Alex Warren (logo)", Ford → „Ford GoBike", Bund → Medizinischer Dienst. */
+  pruefe(
+    'Buffett: „Alex Warren (logo)" ist kein Logo zur Kachel',
+    !logoPasst('File:Alex Warren (logo).svg', 'Warren Buffett gestorben', 'Warren')
+  )
+  pruefe(
+    'Ford: „Ford GoBike logo" ist kein Logo zur Kachel',
+    !logoPasst('File:Ford GoBike logo.svg', 'Ford schließt Kölner Werk', 'Ford')
+  )
+  pruefe(
+    'Bund: kein Logo-Name, und „Medizinischer Dienst Bund logo" passt nicht',
+    logoName('Bund braucht mehr Schulden') === null &&
+      !logoPasst(
+        'File:Medizinischer Dienst Bund logo.svg',
+        'Bund braucht mehr Schulden',
+        'Bund'
+      )
+  )
+  for (const [datei, titel, name] of [
+    ['File:OPEC Logo.svg', 'OPEC streitet über Quoten', 'OPEC'],
+    ['File:Ceconomy 2017 logo.svg', 'Ceconomy soll von der Börse', 'Ceconomy'],
+    ['File:Trade Republic logo 2021.svg', 'Trade Republic lockt Kunden', 'Trade'],
+    ['File:Commerzbank-Logo.svg', 'Commerzbank-Vorstand wackelt', 'Commerzbank'],
+    ['File:Lufthansa Logo 2018.svg', 'Lufthansa-Tarifstreit endet', 'Lufthansa'],
+  ])
+    pruefe(`Gegenprobe: ${datei} passt zu „${titel}"`, logoPasst(datei, titel, name))
+
+  /* Wall Street → Schild in Caernarfon. */
+  const wallStreet = suchenFuer('Wall Street im Aufwind', 'boerse').find(
+    (s) => s.begriff === 'Wall Street sign'
+  )
+  const taugtFuer = (k: Kandidat, s = wallStreet!) =>
+    taugt(k, leer, s.mussEnthalten, s.stichwoerter, s.person, s.thema)
+  pruefe(
+    'Wall Street: Schild in Caernarfon taugt nicht',
+    !taugtFuer(
+      foto('File:Wall Street sign, Caernarfon.jpg', 'Caernarfon|Street signs in Wales')
+    )
+  )
+  pruefe(
+    'Gegenprobe: Wall-Street-Schild in Manhattan taugt',
+    taugtFuer(foto('File:Wall Street sign.jpg', 'Wall Street|Street signs in Manhattan'))
+  )
+  /* Euro-Scheine zu US-Jobs. */
+  const usJobs = suchenFuer('Mehr Jobs in den USA', 'euro')
+  pruefe(
+    'US-Jobs: keine Suche lässt Euro-Scheine ohne Bezug zu den USA zu',
+    usJobs.every(
+      (s) =>
+        !taugt(
+          foto('File:Euro banknotes 2013.jpg', 'Euro banknotes|Money of the Eurozone'),
+          leer,
+          s.mussEnthalten,
+          s.stichwoerter,
+          s.person,
+          s.thema
+        )
+    )
+  )
+  pruefe(
+    'Thema steht in der Kategorie: zählt',
+    themaPasst(foto('File:Piggy bank.jpg', 'Savings in the United States'), [
+      'United States',
+    ])
+  )
+
+  /* Bitcoin → Frau mit Tresor und darunter das Kurskästchen. */
+  pruefe('Bitcoin ist ein Markt', istMarkt(kursZurKachel('Bitcoin stürzt ab')))
+  pruefe(
+    'Gold, Dax, Yen sind Märkte',
+    ['Gold auf Rekord', 'Dax im Minus', 'Yen fällt weiter'].every((t) =>
+      istMarkt(kursZurKachel(t))
+    )
+  )
+  pruefe(
+    'Gegenprobe: Commerzbank ist kein Markt',
+    !istMarkt(kursZurKachel('Commerzbank-Vorstand wackelt'))
+  )
+  const alle = { verlauf: false, markt: false, tagesbild: true, kurs: true, motiv: true }
+  pruefe(
+    'Markt: nur der Kurs, auch mit Foto im Register',
+    bildart({ ...alle, markt: true }) === 'kurs'
+  )
+  pruefe(
+    'Markt ohne Kurs: kein Stockfoto',
+    bildart({ ...alle, markt: true, kurs: false }) === null
+  )
+  pruefe('Foto und Kurs: nur das Foto', bildart(alle) === 'tagesbild')
+  pruefe(
+    'Unternehmen ohne Foto: der Kurs, nicht das feste Motiv',
+    bildart({ ...alle, tagesbild: false }) === 'kurs'
+  )
+  pruefe(
+    'Nichts gefunden: das feste Motiv',
+    bildart({ ...alle, tagesbild: false, kurs: false }) === 'motiv'
+  )
 }
 
 console.log(

@@ -8,7 +8,9 @@ import {
 import { kachelKurs } from '@/lib/instagram-kurs'
 import {
   bebildere,
+  bildart,
   deckblattMotiv,
+  istMarkt,
   kachelnVomVortag,
   motiveVomVortag,
   todesnachricht,
@@ -116,14 +118,21 @@ export async function GET(_anfrage: Request, ctx: { params: Promise<{ nr: string
     /* Bei einem Todesfall auch kein von Hand eingetragener Verlauf (02.12.2026). */
     const nurKurs = todesnachricht(kachel) ? null : tageskurs(stand.datum, stelle)
     const verlauf = nurKurs ? await kachelKurs(nurKurs, kachel, stand.datum) : null
-    const foto = verlauf
-      ? null
-      : (tagesbild(stand.datum, stelle) ?? (bild.motiv ? motivJpeg(bild.motiv) : null))
+    const tages = verlauf ? null : tagesbild(stand.datum, stelle)
+    const kurs =
+      !verlauf && bild.kurs ? await kachelKurs(bild.kurs, kachel, stand.datum) : null
+    /* Genau ein Bild je Folie (04.12.2026) – siehe `bildart()`. */
+    const art = bildart({
+      verlauf: !!verlauf,
+      markt: istMarkt(bild.kurs),
+      tagesbild: !!tages,
+      kurs: !!kurs && kurs.punkte.length >= 2,
+      motiv: !!bild.motiv,
+    })
     const png = await meldungskachel(kachel.titel, kachel.text, {
-      foto,
+      foto: art === 'tagesbild' ? tages : art === 'motiv' ? motivJpeg(bild.motiv!) : null,
       zaehler: { nr: stelle, von: hoechstens },
-      kurs:
-        verlauf ?? (bild.kurs ? await kachelKurs(bild.kurs, kachel, stand.datum) : null),
+      kurs: art === 'verlauf' ? verlauf : art === 'kurs' ? kurs : null,
     })
     const { default: sharp } = await import('sharp')
     jpeg = await sharp(png).jpeg({ quality: 90, mozjpeg: true }).toBuffer()

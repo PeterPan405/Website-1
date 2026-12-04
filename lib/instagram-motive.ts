@@ -507,11 +507,72 @@ const BEINAMEN: [RegExp, string][] = [
   [woerter('Nasdaq'), 'nasdaq-100'],
   [woerter('S&P', 'S&P 500'), 'sp500'],
   [woerter('Dow', 'Dow Jones'), 'dow-jones'],
-  [woerter('Bitcoin'), 'bitcoin'],
+  [
+    woerter('Bitcoin', 'BTC', 'Kryptowährung*', 'Kryptomarkt*', 'Krypto-Markt*'),
+    'bitcoin',
+  ],
   [woerter('Berkshire', 'Buffett'), 'berkshire'],
+  /*
+    Währungen (04.12.2026: Währungen zeigen nur den Kurs). Nicht das bloße
+    „Euro" oder „Dollar" – das steht in fast jeder Meldung als Betrag
+    („5 Mrd. Euro") oder in „Euro-Zone".
+  */
+  [
+    woerter(
+      'Euro-Dollar*',
+      'EUR/USD',
+      'Eurokurs*',
+      'Euro-Kurs*',
+      'Dollarkurs*',
+      'Devisen*'
+    ),
+    'eur-usd',
+  ],
+  [woerter('Yen'), 'eur-jpy'],
+  [woerter('Franken'), 'eur-chf'],
+  [woerter('Pfund'), 'eur-gbp'],
+  [woerter('Yuan', 'Renminbi'), 'eur-cny'],
 ]
 
 const SYMBOLE = new Set(marketDefinitions.map((m) => m.symbol))
+
+/*
+  Märkte ohne Gesicht und ohne Bauwerk – Krypto, Rohstoffe, Indizes,
+  Währungen, Fonds – zeigen nur ihren Kurs, nie ein Stockfoto (Betreiber,
+  04.12.2026). Unternehmen (`stock`) behalten die Bildsuche.
+*/
+const MAERKTE = new Set(
+  marketDefinitions.filter((m) => m.kind !== 'stock').map((m) => m.symbol)
+)
+export function istMarkt(symbol: string | null | undefined): boolean {
+  return !!symbol && MAERKTE.has(symbol)
+}
+
+/**
+ * Was eine Meldungsfolie zeigt – genau EIN Bild (Betreiber, 04.12.2026: „zwei
+ * Bilder auf einer Folie wirken zu viel"). Nie ein Foto und darunter das
+ * Kurskästchen.
+ *
+ * 1. `verlauf` – der Kurs, den der Morgenlauf oder die Wahl von Hand eintrug;
+ * 2. ein Markt (`istMarkt`) zeigt nur seinen Kurs – gibt es keinen, nichts;
+ * 3. das Tagesbild (gesucht oder von Hand);
+ * 4. sonst der Kurs der Kachel – ein Unternehmen ohne Foto bekommt seinen
+ *    Verlauf (24.10.2026: „dann einfach ein Chart");
+ * 5. erst dann das feste Motiv.
+ */
+export function bildart(a: {
+  verlauf: boolean
+  markt: boolean
+  tagesbild: boolean
+  kurs: boolean
+  motiv: boolean
+}): 'verlauf' | 'kurs' | 'tagesbild' | 'motiv' | null {
+  if (a.verlauf) return 'verlauf'
+  if (a.markt) return a.kurs ? 'kurs' : null
+  if (a.tagesbild) return 'tagesbild'
+  if (a.kurs) return 'kurs'
+  return a.motiv ? 'motiv' : null
+}
 
 /*
   Unternehmen beim Namen: „Commerzbank", „UniCredit", „UBS". Abgeschnitten
