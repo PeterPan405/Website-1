@@ -35,6 +35,10 @@ import { BITCOIN_WENDEPUNKTE } from '@/data/instagram-reihen-bitcoin'
 import { dauer, rueckgang } from '@/lib/instagram/arten/abstuerze'
 import { plaetze } from '@/lib/instagram/arten/rangwechsel'
 import { ZEHN_JAHRE, ZEHN_JAHRE_STURZ } from '@/data/instagram-reihen-zehn-jahre'
+import {
+  SP500_RUECKSCHLAEGE,
+  SP500_SCHWARZE_TAGE,
+} from '@/data/instagram-reihen-gold-aktien'
 import { dauerText, tageBis } from '@/lib/instagram/arten/erholung'
 import { SILBER_WOCHEN } from '@/data/instagram-reihen-silber'
 import { NVIDIA_COMEBACK } from '@/data/instagram-reihen-nvidia-comeback'
@@ -3528,6 +3532,88 @@ for (let i = 1; i < nachDatum.length; i++)
         gold[2] === 4 && k.text.includes('seit 2024 auf dem dritten')
       )
     }
+  }
+}
+
+/* 04.12.2026: Fallen Aktien, steigt Gold? – Karussell kurszettel, punktraster, ampel. */
+{
+  const k = karteVom('2026-12-04')
+  pruefe('Gold-Mythos: Karte für den 04.12. ist ein Dossier', k?.art === 'dossier')
+  if (k?.art === 'dossier') {
+    pruefe(
+      'Gold-Mythos: keine Beanstandung',
+      pruefeZahlenkarte(k).length === 0,
+      pruefeZahlenkarte(k).join(' | ')
+    )
+    pruefe('Gold-Mythos: drei Seiten', zahlenkarteSeiten(k) === 3)
+    pruefe(
+      'Gold-Mythos: Form anders als am Vortag',
+      form(k) !== form(karteVom('2026-12-03')!)
+    )
+    const t = SP500_SCHWARZE_TAGE
+    pruefe(
+      'Gold-Mythos: 34 Tage, alle unter −3 %, absteigend sortiert',
+      t.length === 34 &&
+        t.every((x) => x.sp500 < -3) &&
+        t.every((x, i) => i === 0 || x.sp500 >= t[i - 1].sp500)
+    )
+    const minus = t.filter((x) => x.gold < 0).length
+    const plus = t.filter((x) => x.gold > 0).length
+    pruefe(
+      'Gold-Mythos: 20 im Minus, 13 im Plus, 1 unverändert',
+      minus === 20 && plus === 13 && t.length - minus - plus === 1
+    )
+    const acht = t.slice(0, 8)
+    pruefe(
+      'Gold-Mythos: an sechs der acht schwärzesten Tage Gold im Minus (Text)',
+      acht.filter((x) => x.gold < 0).length === 6 &&
+        k.text.includes('fiel Gold sechsmal mit')
+    )
+    /* Gegenprobe: Bei −2 % statt −3 % kippt das Bild nicht ins Gegenteil, ist aber knapper – die Karte nennt −3 %. */
+    const [s1, s2, s3] = k.teile
+    if (s2.art === 'punktraster') {
+      pruefe(
+        'Gold-Mythos: Punkte = Anteile der 34 Tage, gerundet',
+        Math.abs(s2.teile[0].punkte - (minus / 34) * 100) < 1 &&
+          Math.abs(s2.teile[1].punkte - (plus / 34) * 100) < 1 &&
+          s2.teile[0].anzeige === `${minus} Tage`
+      )
+    }
+    if (s1.art === 'kurszettel') {
+      pruefe(
+        'Gold-Mythos: Seite 1 zeigt die acht schwärzesten, 16.03.2020 zuerst',
+        s1.zeilen.length === 8 &&
+          s1.zeilen[0].name === '16.03.2020' &&
+          s1.zeilen[0].aenderung === -2
+      )
+    }
+    if (s3.art === 'ampel') {
+      const gruen = s3.zeilen.filter((z) => z.wert > 0)
+      pruefe(
+        'Gold-Mythos: Rückschläge – zweimal Plus (2018, 2025), zweimal Minus',
+        gruen.map((z) => z.name).join() === 'Gold 2018,Gold 2025' &&
+          s3.zeilen.length === 4
+      )
+      for (const r of SP500_RUECKSCHLAEGE) {
+        const sp = (r.sp500[1] / r.sp500[0] - 1) * 100
+        pruefe(
+          `Gold-Mythos: Rückschlag ${r.hoch.slice(0, 4)} über 15 %`,
+          sp < -15,
+          sp.toFixed(1)
+        )
+      }
+      /* Gegenprobe: 2018 rechnet Gold bis 21.12. – das steht im Text. */
+      pruefe(
+        'Gold-Mythos: 2018 bis 21.12. benannt',
+        SP500_RUECKSCHLAEGE[0].goldBis === '2018-12-21' &&
+          k.text.includes('2018 bis 21.12.')
+      )
+    }
+    pruefe(
+      'Gold-Mythos: Beschreibung unter 2.150 Zeichen samt Rechtshinweis',
+      (k.text + RECHTSHINWEIS).length < 2150,
+      String((k.text + RECHTSHINWEIS).length)
+    )
   }
 }
 
