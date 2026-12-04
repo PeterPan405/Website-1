@@ -2231,12 +2231,12 @@
     },
     {
       "stelle": 3,
-      "datei": "2026-12-04-3-9b09b5fd.jpg",
-      "titel": "File:Federal Reserve Police car.jpg",
-      "seite": "https://commons.wikimedia.org/wiki/File:Federal_Reserve_Police_car.jpg",
-      "lizenz": "CC BY-SA 4.0",
-      "urheber": "Daniel Schwen",
-      "suche": "Federal Reserve"
+      "datei": "2026-12-04-3-8451d30b.jpg",
+      "titel": "File:US Federal Reserve Eccles Building 1937.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:US_Federal_Reserve_Eccles_Building_1937.jpg",
+      "lizenz": "Public domain",
+      "urheber": "Federalreserve",
+      "suche": "von Hand gewählt"
     },
     {
       "stelle": 4,
@@ -2249,13 +2249,22 @@
       "kurs": "commerzbank"
     },
     {
-      "stelle": 6,
-      "datei": "2026-12-04-6-8ba3cf3d.jpg",
-      "titel": "File:Container ship in Kronstadt.jpg",
-      "seite": "https://commons.wikimedia.org/wiki/File:Container_ship_in_Kronstadt.jpg",
+      "stelle": 5,
+      "datei": "2026-12-04-5-15bba49d.jpg",
+      "titel": "File:UBS AG headquarters , Paradeplatz 6, Zürich, Switzerland (Ank Kumar, Infosys Limited) 04.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:UBS_AG_headquarters_,_Paradeplatz_6,_Z%C3%BCrich,_Switzerland_(Ank_Kumar,_Infosys_Limited)_04.jpg",
       "lizenz": "CC BY-SA 4.0",
-      "urheber": "Florstein (Telegram:WikiPhoto.Space)",
-      "suche": "container ship"
+      "urheber": "Ank Kumar",
+      "suche": "von Hand gewählt"
+    },
+    {
+      "stelle": 6,
+      "datei": "2026-12-04-6-76a45d57.jpg",
+      "titel": "File:2024 BYD Tang GIMS 2024 1X7A2342.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:2024_BYD_Tang_GIMS_2024_1X7A2342.jpg",
+      "lizenz": "CC BY-SA 4.0",
+      "urheber": "Alexander-93",
+      "suche": "von Hand gewählt"
     }
   ]
 }
