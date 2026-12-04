@@ -102,6 +102,7 @@ export function kandidatVon(seite: Seite): Kandidat | null {
     hoehe: info.height,
     lizenz: ohneHtml(meta.LicenseShortName?.value),
     einschraenkung: ohneHtml(meta.Restrictions?.value),
+    kategorien: ohneHtml(meta.Categories?.value),
   }
 }
 

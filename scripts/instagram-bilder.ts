@@ -25,7 +25,12 @@ import {
 } from '@/lib/commons-suche'
 import { DECKBLATT_FOTO_OBEN } from '@/lib/instagram-bild'
 import { kachelKurs } from '@/lib/instagram-kurs'
-import { bebildere, kursZurKachel, todesnachricht } from '@/lib/instagram-motive'
+import {
+  bebildere,
+  istMarkt,
+  kursZurKachel,
+  todesnachricht,
+} from '@/lib/instagram-motive'
 import {
   dateiname,
   deckblattSuchen,
@@ -33,6 +38,7 @@ import {
   type Tagesbild,
   leseRegister,
   logoName,
+  logoPasst,
   MARKENBILD,
   REGISTER,
   suchenFuer,
@@ -100,6 +106,18 @@ const themen = bebildere(plan.kacheln)
 for (const [i, kachel] of plan.kacheln.entries()) {
   const stelle = i + 2
   if (nur.length && !nur.includes(stelle)) continue
+  /*
+    Krypto, Rohstoffe, Indizes, Währungen: nur der Kurs, kein Foto
+    (Betreiber, 04.12.2026 – „Bitcoin stürzt ab" bekam eine Frau mit Tresor
+    und darunter das Kurskästchen). Die Kachel zeichnet den Verlauf selbst
+    (`bildart()` in `lib/instagram-motive.ts`), hier wird nichts gesucht.
+  */
+  if (istMarkt(themen[i].kurs)) {
+    console.log(
+      `Kachel ${stelle} „${kachel.titel}": Markt ${themen[i].kurs} – nur Kursverlauf, kein Foto.`
+    )
+    continue
+  }
   let gefunden = false
   const suchen = suchenFuer(kachel.titel, themen[i].motiv ?? 'boerse', kachel.text)
   /*
@@ -160,7 +178,7 @@ for (const [i, kachel] of plan.kacheln.entries()) {
       const kandidat = kandidatVon(seite)
       if (
         !kandidat ||
-        !taugt(kandidat, verwendet, s.mussEnthalten, s.stichwoerter, s.person)
+        !taugt(kandidat, verwendet, s.mussEnthalten, s.stichwoerter, s.person, s.thema)
       )
         continue
       if (s.marke && !MARKENBILD.test(seite.title)) continue
@@ -200,11 +218,9 @@ for (const [i, kachel] of plan.kacheln.entries()) {
       try {
         for (const seite of await sucheLogo(name)) {
           const k = kandidatVon(seite)
-          const titel = seite.title.toLowerCase()
           if (
             !k ||
-            !titel.includes(name.toLowerCase()) ||
-            !titel.includes('logo') ||
+            !logoPasst(seite.title, kachel.titel, name) ||
             verwendet.has(seite.title) ||
             !/^(Public domain|CC0|PD\b|PDM|CC BY(-SA)? \d)/i.test(k.lizenz)
           )
@@ -259,7 +275,7 @@ if (!nur.length || nur.includes(1)) {
       const kandidat = kandidatVon(seite)
       if (
         !kandidat ||
-        !taugt(kandidat, verwendet, s.mussEnthalten, s.stichwoerter, s.person)
+        !taugt(kandidat, verwendet, s.mussEnthalten, s.stichwoerter, s.person, s.thema)
       )
         continue
       const jpeg = await zuschnitt(seite, 1080, 1350 - DECKBLATT_FOTO_OBEN)

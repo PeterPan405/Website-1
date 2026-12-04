@@ -288,6 +288,68 @@ export interface Suche {
    * nicht: Er betrifft Werbung, nicht die Nachricht über ein Amt.
    */
   person?: boolean
+  /**
+   * Das Thema der Kachel: eins dieser Wörter muss als ganzes Wort im
+   * Dateititel oder in einer Commons-Kategorie stehen, sonst gilt der Treffer
+   * nicht. Gegen Wortteil-Treffer (Betreiber, 02.–04.12.2026): „Wall Street
+   * sign" fand ein Schild in Caernarfon, Euro-Scheine kamen zu US-Jobs – die
+   * Wörter der Suche standen im Titel, das Thema nicht.
+   */
+  thema?: string[]
+}
+
+/** Das Thema eines Suchbegriffs, wo seine Wörter allein mehrdeutig sind. */
+export const THEMA_DER_SUCHE: Record<string, string[]> = {
+  'Wall Street sign': ['New York', 'Manhattan', 'New York City'],
+  'Wall Street New York': ['New York', 'Manhattan'],
+}
+
+/** Wie ein Land in Titeln und Kategorien von Commons heißt. */
+const LANDTHEMA: Record<string, string[]> = {
+  'United States': ['United States', 'USA', 'U.S.', 'American', 'New York', 'Washington'],
+  'United Kingdom': ['United Kingdom', 'UK', 'England', 'London', 'British', 'Scotland'],
+  Germany: ['Germany', 'Deutschland', 'German', 'Berlin', 'Frankfurt'],
+}
+
+/** Steht eins der Themenwörter als ganzes Wort in Titel oder Kategorien? */
+export function themaPasst(k: Kandidat, thema: string[]): boolean {
+  const wo = `${k.titel} ${k.kategorien ?? ''}`.replace(/_/g, ' ')
+  return thema.some((w) =>
+    new RegExp(
+      `(?<![\\p{L}])${w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\p{L}])`,
+      'iu'
+    ).test(wo)
+  )
+}
+
+/**
+ * Passt eine Logo-Datei zur Kachel? Der Dateiname muss MIT dem Namen
+ * beginnen und gleich danach „logo" tragen (höchstens eine Jahreszahl
+ * dazwischen). Der Name darf um das zweite Wort der Überschrift wachsen,
+ * wenn es groß geschrieben ist („Trade Republic"). Fehltreffer, die das
+ * abhält (Betreiber, 02./03.12.2026): „Warren Buffett gestorben" →
+ * „Alex Warren (logo)", „Ford schließt Kölner Werk" → „Ford GoBike logo",
+ * „Bund braucht mehr Schulden" → „Medizinischer Dienst Bund logo".
+ */
+export function logoPasst(
+  dateititel: string,
+  kacheltitel: string,
+  name: string
+): boolean {
+  const kern = dateititel
+    .replace(/^File:/i, '')
+    .replace(/\.[a-z]+$/i, '')
+    .replace(/_/g, ' ')
+  const woerter = kacheltitel.trim().split(/[\s:,]+/)
+  const namen = [name]
+  if (woerter[1] && /^[A-ZÄÖÜ]/.test(woerter[1])) namen.push(`${name} ${woerter[1]}`)
+  const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+  return namen.some((n) =>
+    new RegExp(
+      `^${esc(n)}[\\s_-]*(?:\\(?\\d{4}\\)?[\\s_-]*)?logo(?![\\p{L}])`,
+      'iu'
+    ).test(kern)
+  )
 }
 
 /** Die tragenden Wörter eines Suchbegriffs – ab vier Buchstaben. */
@@ -496,15 +558,27 @@ export function suchenFuer(titel: string, motiv: string, text = ''): Suche[] {
   if (land && ALLGEMEIN.has(motiv))
     for (const w of WAHRZEICHEN[land] ?? [])
       liste.push({ begriff: w, stichwoerter: stichwoerterVon(w), nurAusgezeichnet: true })
+  /*
+    Je Thema, nicht je Wort (04.12.2026): Steht ein Land in der Überschrift,
+    muss es auch am Bild stehen – im Titel oder in einer Kategorie. Sonst
+    kamen Euro-Scheine zu „Mehr Jobs in den USA".
+  */
+  const landThema = land ? (LANDTHEMA[land] ?? [land]) : undefined
   if (land)
     for (const b of begriffe)
       liste.push({
         begriff: `${land} ${b}`,
         stichwoerter: stichwoerterVon(b),
         nurAusgezeichnet: true,
+        thema: landThema,
       })
   for (const b of begriffe)
-    liste.push({ begriff: b, stichwoerter: stichwoerterVon(b), nurAusgezeichnet: true })
+    liste.push({
+      begriff: b,
+      stichwoerter: stichwoerterVon(b),
+      nurAusgezeichnet: true,
+      thema: landThema ?? THEMA_DER_SUCHE[b],
+    })
   return liste
 }
 
@@ -515,6 +589,8 @@ export interface Kandidat {
   hoehe: number
   lizenz: string
   einschraenkung: string
+  /** Die Commons-Kategorien, durch „|" getrennt – siehe `Suche.thema`. */
+  kategorien?: string
 }
 
 /*
@@ -657,9 +733,11 @@ export function taugt(
   verwendet: Set<string>,
   mussEnthalten?: string,
   stichwoerter?: string[],
-  person = false
+  person = false,
+  thema?: string[]
 ): boolean {
   if (verwendet.has(k.titel)) return false
+  if (thema?.length && !themaPasst(k, thema)) return false
   const kerne = new Set([...verwendet].map(kern))
   if (kerne.has(kern(k.titel))) return false
   if (
@@ -744,6 +822,7 @@ const KEIN_UNTERNEHMEN = new Set([
   'tech',
   'chips',
   'aktien',
+  'bund',
 ])
 
 /**
