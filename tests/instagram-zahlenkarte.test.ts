@@ -34,6 +34,7 @@ import { prozentGenau, tage, wert as wertZyklus } from '@/lib/instagram/arten/zy
 import { BITCOIN_WENDEPUNKTE } from '@/data/instagram-reihen-bitcoin'
 import { dauer, rueckgang } from '@/lib/instagram/arten/abstuerze'
 import { plaetze } from '@/lib/instagram/arten/rangwechsel'
+import { BIP_JE_KOPF_KKP_2025 } from '@/data/instagram-reihen-bip-kopf'
 import { ZEHN_JAHRE, ZEHN_JAHRE_STURZ } from '@/data/instagram-reihen-zehn-jahre'
 import {
   SP500_RUECKSCHLAEGE,
@@ -3614,6 +3615,52 @@ for (let i = 1; i < nachDatum.length; i++)
       (k.text + RECHTSHINWEIS).length < 2150,
       String((k.text + RECHTSHINWEIS).length)
     )
+  }
+}
+
+/* 05.12.2026: BIP je Einwohner – Deutschland Platz 9. Einseiter, laenderkarte. */
+{
+  const k = karteVom('2026-12-05')
+  pruefe(
+    'BIP je Kopf: Karte für den 05.12. ist eine Länderkarte',
+    k?.art === 'laenderkarte'
+  )
+  if (k?.art === 'laenderkarte') {
+    pruefe(
+      'BIP je Kopf: keine Beanstandung',
+      pruefeZahlenkarte(k).length === 0,
+      pruefeZahlenkarte(k).join(' | ')
+    )
+    pruefe(
+      'BIP je Kopf: Form anders als am Vortag',
+      form(k) !== form(karteVom('2026-12-04')!)
+    )
+    const rang = Object.entries(BIP_JE_KOPF_KKP_2025).sort((a, b) => b[1] - a[1])
+    pruefe(
+      'BIP je Kopf: 31 Länder, Deutschland Platz 9',
+      rang.length === 31 && rang.findIndex(([l]) => l === 'DEU') === 8
+    )
+    /* Gegenprobe: Gerundet stehen Deutschland und Belgien beide bei 75 – der Platz kommt aus den ungerundeten Werten. */
+    pruefe(
+      'BIP je Kopf: Belgien knapp hinter Deutschland (gerundet gleich)',
+      k.werte.DEU === k.werte.BEL && BIP_JE_KOPF_KKP_2025.DEU > BIP_JE_KOPF_KKP_2025.BEL
+    )
+    pruefe(
+      'BIP je Kopf: Luxemburg vorn, Bulgarien hinten, gut das 3,5-Fache',
+      rang[0][0] === 'LUX' &&
+        rang.at(-1)![0] === 'BGR' &&
+        rang[0][1] / rang.at(-1)![1] > 3.5 &&
+        rang[0][1] / rang.at(-1)![1] < 3.6
+    )
+    for (const [land, name] of [
+      ['LUX', 'Luxemburg'],
+      ['IRL', 'Irland'],
+      ['DEU', 'Deutschland'],
+      ['BGR', 'Bulgarien'],
+    ] as const) {
+      const z = BIP_JE_KOPF_KKP_2025[land].toLocaleString('de-DE')
+      pruefe(`BIP je Kopf: ${name} ${z} $ im Text`, k.text.includes(`${name}: ${z} $`))
+    }
   }
 }
 
