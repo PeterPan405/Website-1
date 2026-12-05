@@ -1,5 +1,5 @@
 {
-  "abgerufenAm": "2026-11-28T15:30:06.582Z",
+  "abgerufenAm": "2026-12-05T16:35:02.098Z",
   "quelle": {
     "label": "US-Börsenaufsicht SEC, XBRL-Pflichtmeldungen",
     "url": "https://www.sec.gov/edgar/sec-api-documentation",
@@ -162,11 +162,11 @@
     },
     "AAL.L": {
       "waehrung": "USD",
-      "umsatz": 35118000000,
-      "gewinn": 4514000000,
-      "cashflow": 9765000000,
-      "eigenkapital": 34024000000,
-      "aktien": 1213440860
+      "umsatz": 30652000000,
+      "gewinn": 283000000,
+      "cashflow": 6496000000,
+      "eigenkapital": 31617000000,
+      "aktien": 1230434783
     },
     "AAPL": {
       "umsatz": 416161000000,
@@ -222,18 +222,18 @@
     },
     "AC.PA": {
       "waehrung": "EUR",
-      "umsatz": 4224000000,
-      "gewinn": 402000000,
-      "cashflow": 511000000,
-      "eigenkapital": 5456000000,
-      "aktien": 263031794
+      "umsatz": 5056000000,
+      "gewinn": 633000000,
+      "cashflow": 669000000,
+      "eigenkapital": 5311000000,
+      "aktien": 252289352
     },
     "ACA.PA": {
       "waehrung": "EUR",
-      "gewinn": 5437000000,
-      "cashflow": 594000000,
-      "eigenkapital": 73480000000,
-      "aktien": 3234384295
+      "gewinn": 6348000000,
+      "cashflow": -36512000000,
+      "eigenkapital": 79919000000,
+      "aktien": 3267112712
     },
     "ACN": {
       "umsatz": 69672977000,
@@ -279,11 +279,11 @@
     },
     "ADYEN.AS": {
       "waehrung": "EUR",
-      "umsatz": 8935611000,
-      "gewinn": 564139000,
-      "cashflow": 2021158000,
-      "eigenkapital": 2412118000,
-      "aktien": 30979627
+      "umsatz": 1863406000,
+      "gewinn": 698322000,
+      "cashflow": 1870040000,
+      "eigenkapital": 3150867000,
+      "aktien": 31008970
     },
     "AEM.TO": {
       "umsatz": 11907851000,
@@ -301,11 +301,11 @@
     },
     "AF.PA": {
       "waehrung": "EUR",
-      "umsatz": 14315000000,
-      "gewinn": -3292000000,
-      "cashflow": 1534000000,
-      "eigenkapital": -3816000000,
-      "aktien": 553277311
+      "umsatz": 26393000000,
+      "gewinn": 728000000,
+      "cashflow": 4856000000,
+      "eigenkapital": -2480000000,
+      "aktien": 2570536136
     },
     "AIG": {
       "umsatz": 26775000000,
@@ -316,19 +316,19 @@
     },
     "AIR.PA": {
       "waehrung": "EUR",
-      "umsatz": 58763000000,
-      "gewinn": 4247000000,
-      "cashflow": 6288000000,
-      "eigenkapital": 12982000000,
-      "aktien": 786481481
+      "umsatz": 69230000000,
+      "gewinn": 4232000000,
+      "cashflow": 7402000000,
+      "eigenkapital": 19696000000,
+      "aktien": 789552239
     },
     "AKE.PA": {
       "waehrung": "EUR",
-      "umsatz": 11550000000,
-      "gewinn": 965000000,
-      "cashflow": 1496000000,
-      "eigenkapital": 7339000000,
-      "aktien": 75331772
+      "umsatz": 9514000000,
+      "gewinn": 418000000,
+      "cashflow": 1272000000,
+      "eigenkapital": 7455000000,
+      "aktien": 77551020
     },
     "ALB": {
       "umsatz": 5142733000,
@@ -347,11 +347,11 @@
     },
     "ALFA.ST": {
       "waehrung": "SEK",
-      "umsatz": 40911000000,
-      "gewinn": 4759000000,
-      "cashflow": 5264000000,
-      "eigenkapital": 32344000000,
-      "aktien": 418021440
+      "umsatz": 63598000000,
+      "gewinn": 6330000000,
+      "cashflow": 9169000000,
+      "eigenkapital": 37378000000,
+      "aktien": 413326315
     },
     "ALL": {
       "umsatz": 67685000000,
@@ -366,6 +366,14 @@
       "cashflow": 524080000,
       "eigenkapital": 3603852000,
       "aktien": 133937576
+    },
+    "ALO.PA": {
+      "waehrung": "EUR",
+      "umsatz": 17619000000,
+      "gewinn": -309000000,
+      "cashflow": -82000000,
+      "eigenkapital": 8778000000,
+      "aktien": 384291068
     },
     "ALV": {
       "umsatz": 10815000000,
@@ -404,11 +412,11 @@
     },
     "AMS.MC": {
       "waehrung": "EUR",
-      "umsatz": 2670000000,
-      "gewinn": -142400000,
-      "cashflow": 636300000,
-      "eigenkapital": 3745000000,
-      "aktien": 445000000
+      "umsatz": 5441200000,
+      "gewinn": 1117600000,
+      "cashflow": 1794900000,
+      "eigenkapital": 4482500000,
+      "aktien": 447040000
     },
     "AMT": {
       "umsatz": 935900000,
@@ -433,11 +441,11 @@
     },
     "ANDR.VI": {
       "waehrung": "EUR",
-      "umsatz": 7542900000,
-      "gewinn": 409600000,
-      "cashflow": 710800000,
-      "eigenkapital": 1834700000,
-      "aktien": 98937198
+      "umsatz": 8660000000,
+      "gewinn": 510200000,
+      "cashflow": 375000000,
+      "eigenkapital": 2157500000,
+      "aktien": 99067961
     },
     "ANET": {
       "umsatz": 9005700000,
@@ -469,18 +477,18 @@
     },
     "ARCAD.AS": {
       "waehrung": "EUR",
-      "umsatz": 4028935000,
-      "gewinn": 135530000,
-      "cashflow": 284024000,
-      "eigenkapital": 1039348000,
-      "aktien": 89164474
+      "umsatz": 4995000000,
+      "gewinn": 243000000,
+      "cashflow": 350000000,
+      "eigenkapital": 1230000000,
+      "aktien": 90000000
     },
     "ARGX.BR": {
       "waehrung": "USD",
-      "gewinn": -709594000,
-      "cashflow": -862807000,
-      "eigenkapital": 2813699000,
-      "aktien": 54381371
+      "gewinn": -295053000,
+      "cashflow": -420327000,
+      "eigenkapital": 4097507000,
+      "aktien": 57169253
     },
     "ARM": {
       "umsatz": 4920000000,
@@ -491,11 +499,11 @@
     },
     "ASM.AS": {
       "waehrung": "EUR",
-      "umsatz": 2410927000,
-      "gewinn": 389113000,
-      "cashflow": 541488000,
-      "eigenkapital": 2749319000,
-      "aktien": 48820000
+      "umsatz": 2634331000,
+      "gewinn": 752073000,
+      "cashflow": 735887000,
+      "eigenkapital": 3226811000,
+      "aktien": 49286000
     },
     "ASML": {
       "umsatz": 32667300000,
@@ -505,20 +513,35 @@
       "waehrung": "EUR",
       "aktien": 385417665
     },
+    "ASSA-B.ST": {
+      "waehrung": "SEK",
+      "umsatz": 140716000000,
+      "gewinn": 13633000000,
+      "cashflow": 21294000000,
+      "eigenkapital": 91644000000,
+      "aktien": 1111083945
+    },
+    "AT1.DE": {
+      "waehrung": "EUR",
+      "umsatz": 1602800000,
+      "gewinn": -1987600000,
+      "cashflow": 772100000,
+      "eigenkapital": 15149700000,
+      "aktien": 1092087912
+    },
     "ATCO-A.ST": {
       "waehrung": "SEK",
-      "umsatz": 110912000000,
-      "gewinn": 18130000000,
-      "cashflow": 23152000000,
-      "eigenkapital": 67634000000,
-      "aktien": 1217595702
+      "umsatz": 172664000000,
+      "gewinn": 28040000000,
+      "cashflow": 28084000000,
+      "eigenkapital": 91500000000,
+      "aktien": 4868055556
     },
     "AV.L": {
       "waehrung": "GBP",
-      "umsatz": 33184000000,
-      "gewinn": 1966000000,
-      "cashflow": -2858000000,
-      "eigenkapital": 19454000000,
+      "gewinn": 1085000000,
+      "cashflow": -2732000000,
+      "eigenkapital": 9600000000,
       "aktien": 3924151697
     },
     "AVGO": {
@@ -565,11 +588,11 @@
     },
     "BA.L": {
       "waehrung": "GBP",
-      "umsatz": 21258000000,
-      "gewinn": 1591000000,
-      "cashflow": 2839000000,
-      "eigenkapital": 11400000000,
-      "aktien": 3113502935
+      "umsatz": 26312000000,
+      "gewinn": 1956000000,
+      "cashflow": 3925000000,
+      "eigenkapital": 11777000000,
+      "aktien": 3013867488
     },
     "BABA": {
       "umsatz": 148401000000,
@@ -623,11 +646,11 @@
     },
     "BESI.AS": {
       "waehrung": "EUR",
-      "umsatz": 722870000,
-      "gewinn": 240647000,
-      "cashflow": 271871000,
-      "eigenkapital": 628535000,
-      "aktien": 79311366
+      "umsatz": 607473000,
+      "gewinn": 181992000,
+      "cashflow": 201083000,
+      "eigenkapital": 501264000,
+      "aktien": 78877471
     },
     "BG": {
       "umsatz": 16944000000,
@@ -652,11 +675,11 @@
     },
     "BKG.L": {
       "waehrung": "GBP",
-      "umsatz": 2348000000,
-      "gewinn": 482400000,
-      "cashflow": -129500000,
-      "eigenkapital": 3136100000,
-      "aktien": 95989144
+      "umsatz": 2464300000,
+      "gewinn": 397600000,
+      "cashflow": 233400000,
+      "eigenkapital": 3560500000,
+      "aktien": 106338593
     },
     "BKNG": {
       "umsatz": 26917000000,
@@ -696,25 +719,18 @@
     },
     "BN.PA": {
       "waehrung": "EUR",
-      "umsatz": 27661000000,
-      "gewinn": 959000000,
-      "cashflow": 2964000000,
-      "eigenkapital": 17992000000,
-      "aktien": 647972973
-    },
-    "BN.TO": {
-      "umsatz": 75100000000,
-      "gewinn": 1307000000,
-      "cashflow": 10958000000,
-      "eigenkapital": 166194000000,
-      "waehrung": "USD"
+      "umsatz": 27619000000,
+      "gewinn": 881000000,
+      "cashflow": 3442000000,
+      "eigenkapital": 16222000000,
+      "aktien": 647794118
     },
     "BNP.PA": {
       "waehrung": "EUR",
-      "gewinn": 10196000000,
-      "cashflow": -52837000000,
-      "eigenkapital": 126555000000,
-      "aktien": 1307179487
+      "gewinn": 10975000000,
+      "cashflow": -34241000000,
+      "eigenkapital": 128867000000,
+      "aktien": 1279137529
     },
     "BNS.TO": {
       "umsatz": 37741000000,
@@ -741,11 +757,11 @@
     },
     "BNZL.L": {
       "waehrung": "GBP",
-      "umsatz": 12039500000,
-      "gewinn": 474400000,
-      "cashflow": 951600000,
-      "eigenkapital": 2720900000,
-      "aktien": 334791814
+      "umsatz": 11797100000,
+      "gewinn": 526200000,
+      "cashflow": 904000000,
+      "eigenkapital": 2966300000,
+      "aktien": 334945894
     },
     "BP.L": {
       "umsatz": 192549000000,
@@ -762,19 +778,19 @@
     },
     "BT-A.L": {
       "waehrung": "GBP",
-      "umsatz": 20850000000,
-      "gewinn": 1274000000,
-      "cashflow": 5910000000,
-      "eigenkapital": 15296000000,
-      "aktien": 9875968992
+      "umsatz": 20797000000,
+      "gewinn": 855000000,
+      "cashflow": 5953000000,
+      "eigenkapital": 12518000000,
+      "aktien": 9827586207
     },
     "BVI.PA": {
       "waehrung": "EUR",
-      "umsatz": 5650600000,
-      "gewinn": 466700000,
-      "cashflow": 834900000,
-      "eigenkapital": 1928000000,
-      "aktien": 453106796
+      "umsatz": 5867800000,
+      "gewinn": 503700000,
+      "cashflow": 819700000,
+      "eigenkapital": 1993800000,
+      "aktien": 453783784
     },
     "BWA": {
       "umsatz": 14316000000,
@@ -792,11 +808,11 @@
     },
     "CA.PA": {
       "waehrung": "EUR",
-      "umsatz": 72958000000,
-      "gewinn": 1072000000,
-      "cashflow": 3661000000,
-      "eigenkapital": 11830000000,
-      "aktien": 775895892
+      "umsatz": 83270000000,
+      "gewinn": 1659000000,
+      "cashflow": 4650000000,
+      "eigenkapital": 13387000000,
+      "aktien": 708790816
     },
     "CAP.PA": {
       "waehrung": "EUR",
@@ -850,11 +866,11 @@
     },
     "CDR.WA": {
       "waehrung": "PLN",
-      "umsatz": 888172000,
-      "gewinn": 208908000,
-      "cashflow": 967825000,
-      "eigenkapital": 1894356000,
-      "aktien": 100921739
+      "umsatz": 952576000,
+      "gewinn": 347093000,
+      "cashflow": 406031000,
+      "eigenkapital": 2033404000,
+      "aktien": 100606667
     },
     "CEG": {
       "umsatz": 22663000000,
@@ -964,11 +980,11 @@
     },
     "COLO-B.CO": {
       "waehrung": "DKK",
-      "umsatz": 27874000000,
-      "gewinn": 3636000000,
-      "cashflow": 6645000000,
-      "eigenkapital": 16122000000,
-      "aktien": 225418475
+      "umsatz": 27030000000,
+      "gewinn": 5052000000,
+      "cashflow": 2766000000,
+      "eigenkapital": 17942000000,
+      "aktien": 224933215
     },
     "COP": {
       "umsatz": 51824000000,
@@ -1001,19 +1017,19 @@
     },
     "CPG.L": {
       "waehrung": "USD",
-      "umsatz": 46070000000,
-      "gewinn": 1868000000,
-      "cashflow": 3366000000,
-      "eigenkapital": 7760000000,
-      "aktien": 1696639419
+      "umsatz": 42002000000,
+      "gewinn": 1404000000,
+      "cashflow": 3135000000,
+      "eigenkapital": 6906000000,
+      "aktien": 1705953827
     },
     "CRDA.L": {
       "waehrung": "GBP",
-      "umsatz": 2089300000,
-      "gewinn": 649300000,
-      "cashflow": 308200000,
-      "eigenkapital": 2431100000,
-      "aktien": 139394590
+      "umsatz": 1694500000,
+      "gewinn": 171000000,
+      "cashflow": 337500000,
+      "eigenkapital": 2368100000,
+      "aktien": 139591837
     },
     "CRH": {
       "umsatz": 37447000000,
@@ -1026,7 +1042,7 @@
       "umsatz": 41525000000,
       "gewinn": 7457000000,
       "cashflow": 14996000000,
-      "eigenkapital": 38378000000,
+      "eigenkapital": 40963000000,
       "aktien": 823000000
     },
     "CRWD": {
@@ -1037,11 +1053,11 @@
     },
     "CS.PA": {
       "waehrung": "EUR",
-      "umsatz": 102345000000,
-      "gewinn": 6675000000,
-      "cashflow": 7881000000,
-      "eigenkapital": 48378000000,
-      "aktien": 2351771000
+      "umsatz": 83627000000,
+      "gewinn": 7189000000,
+      "cashflow": 6437000000,
+      "eigenkapital": 52398000000,
+      "aktien": 2270189000
     },
     "CSCO": {
       "umsatz": 56654000000,
@@ -1151,26 +1167,26 @@
     },
     "DEMANT.CO": {
       "waehrung": "DKK",
-      "umsatz": 19705000000,
-      "gewinn": 2082000000,
-      "cashflow": 2622000000,
-      "eigenkapital": 8562000000,
-      "aktien": 226058632
+      "umsatz": 21601000000,
+      "gewinn": 1795000000,
+      "cashflow": 4458000000,
+      "eigenkapital": 9338000000,
+      "aktien": 223258706
     },
     "DG": {
       "umsatz": 42724369000,
       "gewinn": 1512311000,
       "cashflow": 3634500000,
-      "eigenkapital": 9288648000,
+      "eigenkapital": 9206840000,
       "aktien": 220616790
     },
     "DG.PA": {
       "waehrung": "EUR",
-      "umsatz": 62265000000,
-      "gewinn": 4259000000,
-      "cashflow": 9387000000,
-      "eigenkapital": 29409000000,
-      "aktien": 564105960
+      "umsatz": 72459000000,
+      "gewinn": 4863000000,
+      "cashflow": 11714000000,
+      "eigenkapital": 34032000000,
+      "aktien": 570105510
     },
     "DGE.L": {
       "umsatz": 27964000000,
@@ -1181,7 +1197,7 @@
     },
     "DHI": {
       "umsatz": 34250400000,
-      "gewinn": 3585200000,
+      "gewinn": 3620900000,
       "cashflow": 3420900000,
       "eigenkapital": 23109500000,
       "aktien": 267595589
@@ -1214,6 +1230,13 @@
       "eigenkapital": 23368753000,
       "aktien": 351406070
     },
+    "DNB.OL": {
+      "waehrung": "NOK",
+      "gewinn": 38166000000,
+      "cashflow": 4124000000,
+      "eigenkapital": 269296000000,
+      "aktien": 1537092227
+    },
     "DOW": {
       "umsatz": 39968000000,
       "cashflow": 1032000000,
@@ -1222,11 +1245,11 @@
     },
     "DSY.PA": {
       "waehrung": "EUR",
-      "umsatz": 5665300000,
-      "gewinn": 931500000,
-      "cashflow": 1525200000,
-      "eigenkapital": 7324800000,
-      "aktien": 1311971831
+      "umsatz": 5951400000,
+      "gewinn": 1050900000,
+      "cashflow": 1565200000,
+      "eigenkapital": 7846100000,
+      "aktien": 1313625000
     },
     "DUK": {
       "gewinn": 4968000000,
@@ -1257,10 +1280,10 @@
     },
     "EBS.VI": {
       "waehrung": "EUR",
-      "gewinn": 2164700000,
-      "cashflow": -8815400000,
-      "eigenkapital": 25304700000,
-      "aktien": 427019261
+      "gewinn": 2998000000,
+      "cashflow": 2586000000,
+      "eigenkapital": 28502000000,
+      "aktien": 425951928
     },
     "ECL": {
       "umsatz": 16081200000,
@@ -1271,11 +1294,11 @@
     },
     "EDEN.PA": {
       "waehrung": "EUR",
-      "umsatz": 2031000000,
-      "gewinn": 386000000,
-      "cashflow": 1013000000,
-      "eigenkapital": -613000000,
-      "aktien": 249032258
+      "umsatz": 2514000000,
+      "gewinn": 267000000,
+      "cashflow": 1052000000,
+      "eigenkapital": -569000000,
+      "aktien": 249532710
     },
     "EL": {
       "umsatz": 14326000000,
@@ -1286,11 +1309,11 @@
     },
     "EL.PA": {
       "waehrung": "EUR",
-      "umsatz": 24494000000,
-      "gewinn": 2152000000,
-      "cashflow": 4783000000,
-      "eigenkapital": 38147000000,
-      "aktien": 442049822
+      "umsatz": 25395000000,
+      "gewinn": 2289000000,
+      "cashflow": 4861000000,
+      "eigenkapital": 38891000000,
+      "aktien": 448066944
     },
     "ELV": {
       "umsatz": 199125000000,
@@ -1314,13 +1337,21 @@
       "waehrung": "CAD",
       "aktien": 2228888088
     },
+    "ENEL.MI": {
+      "waehrung": "EUR",
+      "umsatz": 95565000000,
+      "gewinn": 3438000000,
+      "cashflow": 14620000000,
+      "eigenkapital": 45109000000,
+      "aktien": 10743750000
+    },
     "ENGI.PA": {
       "waehrung": "EUR",
-      "umsatz": 93865000000,
-      "gewinn": 216000000,
-      "cashflow": 8586000000,
-      "eigenkapital": 39285000000,
-      "aktien": 2700000000
+      "umsatz": 82565000000,
+      "gewinn": 2208000000,
+      "cashflow": 13117000000,
+      "eigenkapital": 35724000000,
+      "aktien": 2509090909
     },
     "ENI.MI": {
       "umsatz": 76938000000,
@@ -1339,11 +1370,11 @@
     },
     "ENX.PA": {
       "waehrung": "EUR",
-      "umsatz": 1418774000,
-      "gewinn": 437827000,
-      "cashflow": 616486000,
-      "eigenkapital": 4040306000,
-      "aktien": 106787073
+      "umsatz": 1426876000,
+      "gewinn": 513567000,
+      "cashflow": 826073000,
+      "eigenkapital": 4085346000,
+      "aktien": 106108884
     },
     "EOG": {
       "umsatz": 22632000000,
@@ -1354,11 +1385,11 @@
     },
     "EPI-A.ST": {
       "waehrung": "SEK",
-      "umsatz": 39645000000,
-      "gewinn": 7058000000,
-      "cashflow": 7607000000,
-      "eigenkapital": 25785000000,
-      "aktien": 1206495726
+      "umsatz": 60343000000,
+      "gewinn": 9431000000,
+      "cashflow": 7143000000,
+      "eigenkapital": 37210000000,
+      "aktien": 1206010230
     },
     "EQIX": {
       "umsatz": 9217000000,
@@ -1377,11 +1408,11 @@
     },
     "ERF.PA": {
       "waehrung": "EUR",
-      "umsatz": 6717700000,
-      "gewinn": 783000000,
-      "cashflow": 1509800000,
-      "eigenkapital": 4677200000,
-      "aktien": 191500000
+      "umsatz": 6712100000,
+      "gewinn": 605800000,
+      "cashflow": 1136300000,
+      "eigenkapital": 4851000000,
+      "aktien": 192500000
     },
     "ERIC-B.ST": {
       "umsatz": 236681000000,
@@ -1400,10 +1431,10 @@
     },
     "ESSITY-B.ST": {
       "waehrung": "SEK",
-      "umsatz": 121867000000,
-      "gewinn": 8620000000,
-      "cashflow": 14667000000,
-      "eigenkapital": 68507000000,
+      "umsatz": 156173000000,
+      "gewinn": 5567000000,
+      "cashflow": 12874000000,
+      "eigenkapital": 76564000000,
       "aktien": 700300000
     },
     "ETN": {
@@ -1429,19 +1460,19 @@
     },
     "EXPN.L": {
       "waehrung": "USD",
-      "umsatz": 6288000000,
-      "gewinn": 1165000000,
-      "cashflow": 1797000000,
-      "eigenkapital": 4007000000,
-      "aktien": 913725490
+      "umsatz": 7097000000,
+      "gewinn": 1199000000,
+      "cashflow": 1747000000,
+      "eigenkapital": 4669000000,
+      "aktien": 913175933
     },
     "EZJ.L": {
       "waehrung": "GBP",
-      "umsatz": 5769000000,
-      "gewinn": -169000000,
-      "cashflow": 776000000,
-      "eigenkapital": 2533000000,
-      "aktien": 754464286
+      "umsatz": 9309000000,
+      "gewinn": 452000000,
+      "cashflow": 1465000000,
+      "eigenkapital": 2973000000,
+      "aktien": 749585406
     },
     "F": {
       "umsatz": 187267000000,
@@ -1481,11 +1512,11 @@
     },
     "FGR.PA": {
       "waehrung": "EUR",
-      "umsatz": 20867000000,
-      "gewinn": 896000000,
-      "cashflow": 2950000000,
-      "eigenkapital": 7424000000,
-      "aktien": 94714588
+      "umsatz": 22369000000,
+      "gewinn": 1013000000,
+      "cashflow": 3324000000,
+      "eigenkapital": 7941000000,
+      "aktien": 95117371
     },
     "FICO": {
       "umsatz": 1990869000,
@@ -1534,6 +1565,20 @@
       "cashflow": 2590600000,
       "eigenkapital": 2246800000,
       "aktien": 734709741
+    },
+    "GALP.LS": {
+      "waehrung": "EUR",
+      "gewinn": 1242000000,
+      "cashflow": 2628000000,
+      "eigenkapital": 5329000000,
+      "aktien": 796153846
+    },
+    "GAW.L": {
+      "waehrung": "GBP",
+      "umsatz": 525700000,
+      "gewinn": 151100000,
+      "eigenkapital": 251400000,
+      "aktien": 329337
     },
     "GD": {
       "umsatz": 52550000000,
@@ -1585,18 +1630,18 @@
     },
     "GLE.PA": {
       "waehrung": "EUR",
-      "gewinn": 2018000000,
-      "cashflow": 39092000000,
-      "eigenkapital": 72782000000,
-      "aktien": 1166473988
+      "gewinn": 2493000000,
+      "cashflow": 37423000000,
+      "eigenkapital": 76247000000,
+      "aktien": 1148847926
     },
     "GLEN.L": {
       "waehrung": "USD",
-      "umsatz": 255984000000,
-      "gewinn": 17320000000,
-      "cashflow": 13659000000,
-      "eigenkapital": 45219000000,
-      "aktien": 13022556391
+      "umsatz": 217829000000,
+      "gewinn": 4280000000,
+      "cashflow": 11036000000,
+      "eigenkapital": 38237000000,
+      "aktien": 12588235294
     },
     "GLW": {
       "umsatz": 15629000000,
@@ -1690,11 +1735,11 @@
     },
     "HEIO.AS": {
       "waehrung": "EUR",
-      "umsatz": 34676000000,
-      "gewinn": 1343000000,
-      "cashflow": 4496000000,
-      "eigenkapital": 21920000000,
-      "aktien": 288030168
+      "umsatz": 35955000000,
+      "gewinn": 498000000,
+      "cashflow": 5503000000,
+      "eigenkapital": 22104000000,
+      "aktien": 282873387
     },
     "HII": {
       "umsatz": 12484000000,
@@ -1736,7 +1781,7 @@
       "umsatz": 55295000000,
       "gewinn": 2529000000,
       "cashflow": 3697000000,
-      "eigenkapital": -92000000,
+      "eigenkapital": 527000000,
       "aktien": 901790969
     },
     "HSBA.L": {
@@ -1795,13 +1840,21 @@
       "eigenkapital": 3145000000,
       "aktien": 151200000
     },
+    "IMB.L": {
+      "waehrung": "GBP",
+      "umsatz": 32411000000,
+      "gewinn": 2613000000,
+      "cashflow": 3307000000,
+      "eigenkapital": 6029000000,
+      "aktien": 868972398
+    },
     "INF.L": {
       "waehrung": "GBP",
-      "umsatz": 1798700000,
-      "gewinn": 77900000,
-      "cashflow": 471600000,
-      "eigenkapital": 6045900000,
-      "aktien": 1498076923
+      "umsatz": 3189600000,
+      "gewinn": 419000000,
+      "cashflow": 620200000,
+      "eigenkapital": 7184600000,
+      "aktien": 1392026578
     },
     "INFY.NS": {
       "umsatz": 10939000000,
@@ -1827,11 +1880,11 @@
     },
     "INVE-B.ST": {
       "waehrung": "SEK",
-      "umsatz": 63196000000,
-      "gewinn": 113338000000,
-      "cashflow": 23582000000,
-      "eigenkapital": 819752000000,
-      "aktien": 3063189189
+      "umsatz": 51812000000,
+      "gewinn": -74681000000,
+      "cashflow": 16610000000,
+      "eigenkapital": 605653000000,
+      "aktien": 3063207547
     },
     "IP": {
       "umsatz": 23634000000,
@@ -1899,11 +1952,11 @@
     },
     "JMAT.L": {
       "waehrung": "GBP",
-      "umsatz": 16025000000,
-      "gewinn": -101000000,
-      "cashflow": 605000000,
-      "eigenkapital": 2441000000,
-      "aktien": 192015209
+      "umsatz": 12843000000,
+      "gewinn": 108000000,
+      "cashflow": 592000000,
+      "eigenkapital": 2380000000,
+      "aktien": 184300341
     },
     "JNJ": {
       "umsatz": 94193000000,
@@ -1928,11 +1981,11 @@
     },
     "KER.PA": {
       "waehrung": "EUR",
-      "umsatz": 20351000000,
-      "gewinn": 3614000000,
-      "cashflow": 4278000000,
-      "eigenkapital": 14783000000,
-      "aktien": 122220370
+      "umsatz": 19566000000,
+      "gewinn": 2983000000,
+      "cashflow": 4459000000,
+      "eigenkapital": 16010000000,
+      "aktien": 122580181
     },
     "KEYS": {
       "umsatz": 5375000000,
@@ -1977,11 +2030,11 @@
     },
     "KNEBV.HE": {
       "waehrung": "EUR",
-      "umsatz": 10906700000,
-      "gewinn": 774500000,
-      "cashflow": 531500000,
-      "eigenkapital": 2866500000,
-      "aktien": 516333333
+      "umsatz": 11098400000,
+      "gewinn": 951300000,
+      "cashflow": 1249300000,
+      "eigenkapital": 2893100000,
+      "aktien": 517010870
     },
     "KO": {
       "umsatz": 47941000000,
@@ -1992,11 +2045,11 @@
     },
     "KOG.OL": {
       "waehrung": "NOK",
-      "umsatz": 27449000000,
-      "gewinn": 2159000000,
-      "cashflow": 4970000000,
-      "eigenkapital": 13618000000,
-      "aktien": 179021559
+      "umsatz": 40617000000,
+      "gewinn": 3712000000,
+      "cashflow": 5827000000,
+      "eigenkapital": 16465000000,
+      "aktien": 176091082
     },
     "KR": {
       "umsatz": 147642000000,
@@ -2015,11 +2068,18 @@
     },
     "KYGA.IR": {
       "waehrung": "EUR",
-      "umsatz": 8771900000,
-      "gewinn": 606400000,
-      "cashflow": 721800000,
-      "eigenkapital": 6223600000,
-      "aktien": 177361802
+      "umsatz": 8020300000,
+      "gewinn": 728300000,
+      "cashflow": 1037800000,
+      "eigenkapital": 6522800000,
+      "aktien": 177461014
+    },
+    "LDO.MI": {
+      "waehrung": "EUR",
+      "umsatz": 15291000000,
+      "gewinn": 658000000,
+      "eigenkapital": 8561000000,
+      "aktien": 575174825
     },
     "LDOS": {
       "umsatz": 17107000000,
@@ -2037,11 +2097,11 @@
     },
     "LGEN.L": {
       "waehrung": "GBP",
-      "umsatz": 2167000000,
-      "gewinn": 592000000,
-      "cashflow": 4548000000,
-      "eigenkapital": 2312000000,
-      "aktien": 5925925926
+      "umsatz": 1725000000,
+      "gewinn": 457000000,
+      "cashflow": -14244000000,
+      "eigenkapital": 4784000000,
+      "aktien": 6217687075
     },
     "LH": {
       "umsatz": 13951700000,
@@ -2059,11 +2119,11 @@
     },
     "LIGHT.AS": {
       "waehrung": "EUR",
-      "umsatz": 7514000000,
-      "gewinn": 523000000,
-      "cashflow": 376000000,
-      "eigenkapital": 3065000000,
-      "aktien": 125004000
+      "umsatz": 6143000000,
+      "gewinn": 328000000,
+      "cashflow": 514000000,
+      "eigenkapital": 3267000000,
+      "aktien": 126222000
     },
     "LIN": {
       "umsatz": 33986000000,
@@ -2103,11 +2163,11 @@
     },
     "LOTB.BR": {
       "waehrung": "EUR",
-      "umsatz": 877451000,
-      "gewinn": 103240000,
-      "cashflow": 110812000,
-      "eigenkapital": 572141000,
-      "aktien": 810858
+      "umsatz": 1062962000,
+      "gewinn": 129261000,
+      "cashflow": 154375000,
+      "eigenkapital": 656207000,
+      "aktien": 811364
     },
     "LOW": {
       "umsatz": 86286000000,
@@ -2118,18 +2178,19 @@
     },
     "LPP.WA": {
       "waehrung": "PLN",
-      "umsatz": 14029674000,
-      "cashflow": 3003748000,
-      "eigenkapital": 3272097000,
-      "aktien": 1838066
+      "umsatz": 15926504000,
+      "gewinn": 1095163000,
+      "cashflow": 622364000,
+      "eigenkapital": 3984377000,
+      "aktien": 1853738
     },
     "LR.PA": {
       "waehrung": "EUR",
-      "umsatz": 6994200000,
-      "gewinn": 904500000,
-      "cashflow": 1112700000,
-      "eigenkapital": 5720300000,
-      "aktien": 266892889
+      "umsatz": 8416900000,
+      "gewinn": 1148500000,
+      "cashflow": 1836400000,
+      "eigenkapital": 6734700000,
+      "aktien": 265058851
     },
     "LRCX": {
       "umsatz": 23232690000,
@@ -2140,11 +2201,11 @@
     },
     "LSEG.L": {
       "waehrung": "GBP",
-      "umsatz": 7454000000,
-      "gewinn": 1491000000,
-      "cashflow": 2737000000,
-      "eigenkapital": 28151000000,
-      "aktien": 637724551
+      "umsatz": 8061000000,
+      "gewinn": 948000000,
+      "cashflow": 2942000000,
+      "eigenkapital": 25944000000,
+      "aktien": 682505400
     },
     "LULU": {
       "umsatz": 11102600000,
@@ -2220,7 +2281,7 @@
       "umsatz": 36364000000,
       "gewinn": 4801,
       "cashflow": 7330000000,
-      "eigenkapital": 50232000000,
+      "eigenkapital": 47228000000,
       "aktien": 1279137890
     },
     "MET": {
@@ -2253,11 +2314,11 @@
     },
     "MKS.L": {
       "waehrung": "GBP",
-      "umsatz": 10885100000,
-      "gewinn": 306600000,
-      "cashflow": 1378000000,
-      "eigenkapital": 2917900000,
-      "aktien": 1952866242
+      "umsatz": 11931300000,
+      "gewinn": 363400000,
+      "cashflow": 1029900000,
+      "eigenkapital": 2814900000,
+      "aktien": 1964324324
     },
     "MMM": {
       "umsatz": 24948000000,
@@ -2286,12 +2347,28 @@
       "eigenkapital": -2225000000,
       "aktien": 1663436915
     },
+    "MONC.MI": {
+      "waehrung": "EUR",
+      "umsatz": 2984217000,
+      "gewinn": 611931000,
+      "cashflow": 914865000,
+      "eigenkapital": 3214429000,
+      "aktien": 269573128
+    },
     "MOS": {
       "umsatz": 12052400000,
       "gewinn": 541000000,
       "cashflow": 824800000,
       "eigenkapital": 11298600000,
       "aktien": 317903655
+    },
+    "MOWI.OL": {
+      "waehrung": "EUR",
+      "umsatz": 5478300000,
+      "gewinn": 444400000,
+      "cashflow": 992200000,
+      "eigenkapital": 3754700000,
+      "aktien": 516744186
     },
     "MPC": {
       "umsatz": 132699000000,
@@ -2325,7 +2402,7 @@
       "umsatz": 8194600000,
       "gewinn": 2670100000,
       "cashflow": 1750500000,
-      "eigenkapital": 18531600000,
+      "eigenkapital": 19065200000,
       "aktien": 876900000
     },
     "MS": {
@@ -2357,11 +2434,11 @@
     },
     "MT.AS": {
       "waehrung": "USD",
-      "umsatz": 76571000000,
-      "gewinn": 14956000000,
-      "cashflow": 9905000000,
-      "eigenkapital": 51344000000,
-      "aktien": 910893202
+      "umsatz": 68275000000,
+      "gewinn": 919000000,
+      "cashflow": 7645000000,
+      "eigenkapital": 56068000000,
+      "aktien": 819271756
     },
     "MU": {
       "umsatz": 37378000000,
@@ -2370,11 +2447,18 @@
       "eigenkapital": 138378000000,
       "aktien": 1131423212
     },
+    "NAB.AX": {
+      "waehrung": "AUD",
+      "gewinn": 7414000000,
+      "cashflow": -26699000000,
+      "eigenkapital": 61503000000,
+      "aktien": 313620981
+    },
     "NDA-FI.HE": {
       "waehrung": "EUR",
-      "gewinn": 3576000000,
-      "eigenkapital": 31404000000,
-      "aktien": 3654000000
+      "gewinn": 5033000000,
+      "eigenkapital": 32436000000,
+      "aktien": 3503000000
     },
     "NDAQ": {
       "umsatz": 8262000000,
@@ -2398,11 +2482,11 @@
     },
     "NESTE.HE": {
       "waehrung": "EUR",
-      "umsatz": 25707000000,
-      "gewinn": 1888000000,
-      "cashflow": 1197000000,
-      "eigenkapital": 8327000000,
-      "aktien": 767479675
+      "umsatz": 20635000000,
+      "gewinn": -95000000,
+      "cashflow": 1183000000,
+      "eigenkapital": 7417000000,
+      "aktien": 791666667
     },
     "NET": {
       "umsatz": 2167937000,
@@ -2413,11 +2497,11 @@
     },
     "NEX.PA": {
       "waehrung": "EUR",
-      "umsatz": 8369000000,
-      "gewinn": 245000000,
-      "cashflow": 544000000,
-      "eigenkapital": 1667000000,
-      "aktien": 43460978
+      "umsatz": 7790000000,
+      "gewinn": 221000000,
+      "cashflow": 700000000,
+      "eigenkapital": 1711000000,
+      "aktien": 43633522
     },
     "NFLX": {
       "umsatz": 45183036000,
@@ -2483,6 +2567,14 @@
       "eigenkapital": 16730000000,
       "aktien": 224616686
     },
+    "NTGY.MC": {
+      "waehrung": "EUR",
+      "umsatz": 22617000000,
+      "gewinn": 1986000000,
+      "cashflow": 4857000000,
+      "eigenkapital": 11929000000,
+      "aktien": 959420290
+    },
     "NTR.TO": {
       "umsatz": 26885000000,
       "gewinn": 2267000000,
@@ -2520,11 +2612,11 @@
     },
     "NXT.L": {
       "waehrung": "GBP",
-      "umsatz": 4376500000,
-      "gewinn": 677500000,
-      "cashflow": 971400000,
-      "eigenkapital": 1010000000,
-      "aktien": 127637528
+      "umsatz": 5491000000,
+      "gewinn": 802300000,
+      "cashflow": 1120300000,
+      "eigenkapital": 1638800000,
+      "aktien": 121266626
     },
     "O": {
       "umsatz": 5749377000,
@@ -2548,11 +2640,11 @@
     },
     "OMV.VI": {
       "waehrung": "EUR",
-      "umsatz": 62298000000,
-      "gewinn": 3634000000,
-      "cashflow": 7758000000,
-      "eigenkapital": 26628000000,
-      "aktien": 326798561
+      "umsatz": 39463000000,
+      "gewinn": 1480000000,
+      "cashflow": 5709000000,
+      "eigenkapital": 25369000000,
+      "aktien": 326710817
     },
     "ON": {
       "umsatz": 5995400000,
@@ -2563,19 +2655,19 @@
     },
     "OR.PA": {
       "waehrung": "EUR",
-      "umsatz": 38260600000,
-      "gewinn": 5706600000,
-      "cashflow": 6278300000,
-      "eigenkapital": 27186500000,
-      "aktien": 535186562
+      "umsatz": 41182500000,
+      "gewinn": 6184000000,
+      "cashflow": 7604600000,
+      "eigenkapital": 29081600000,
+      "aktien": 534725475
     },
     "ORA.PA": {
       "waehrung": "EUR",
-      "umsatz": 43471000000,
-      "gewinn": 2146000000,
-      "cashflow": 11235000000,
-      "eigenkapital": 34956000000,
-      "aktien": 2939726027
+      "umsatz": 44122000000,
+      "gewinn": 2440000000,
+      "cashflow": 12054000000,
+      "eigenkapital": 35098000000,
+      "aktien": 2870588235
     },
     "ORCL": {
       "umsatz": 67357000000,
@@ -2593,11 +2685,11 @@
     },
     "ORSTED.CO": {
       "waehrung": "DKK",
-      "umsatz": 132277000000,
-      "gewinn": 14549000000,
-      "cashflow": 11924000000,
-      "eigenkapital": 95532000000,
-      "aktien": 420491329
+      "umsatz": 79255000000,
+      "gewinn": -21059000000,
+      "cashflow": 28532000000,
+      "eigenkapital": 77791000000,
+      "aktien": 420339321
     },
     "OTIS": {
       "umsatz": 14431000000,
@@ -2684,6 +2776,14 @@
       "eigenkapital": 3104323000,
       "aktien": 588708000
     },
+    "PKN.WA": {
+      "waehrung": "PLN",
+      "umsatz": 372767000000,
+      "gewinn": 20680000000,
+      "cashflow": 41914000000,
+      "eigenkapital": 153180000000,
+      "aktien": 1161145424
+    },
     "PLD": {
       "umsatz": 8790127000,
       "gewinn": 3328231000,
@@ -2734,11 +2834,19 @@
     },
     "PRX.AS": {
       "waehrung": "USD",
-      "umsatz": 6866000000,
-      "gewinn": 18733000000,
-      "cashflow": -605000000,
-      "eigenkapital": 50523000000,
-      "aktien": 1507079646
+      "umsatz": 5467000000,
+      "gewinn": 6606000000,
+      "cashflow": 1045000000,
+      "eigenkapital": 41292000000,
+      "aktien": 2590588235
+    },
+    "PRY.MI": {
+      "waehrung": "EUR",
+      "umsatz": 16107000000,
+      "gewinn": 504000000,
+      "cashflow": 1038000000,
+      "eigenkapital": 3771000000,
+      "aktien": 263874346
     },
     "PSX": {
       "umsatz": 132376000000,
@@ -2749,11 +2857,11 @@
     },
     "PUB.PA": {
       "waehrung": "EUR",
-      "umsatz": 11738000000,
-      "gewinn": 1027000000,
-      "cashflow": 1792000000,
-      "eigenkapital": 8555000000,
-      "aktien": 249600509
+      "umsatz": 14802000000,
+      "gewinn": 1312000000,
+      "cashflow": 2048000000,
+      "eigenkapital": 9748000000,
+      "aktien": 250574493
     },
     "PWR": {
       "umsatz": 28479697000,
@@ -2786,11 +2894,11 @@
     },
     "QQ.L": {
       "waehrung": "GBP",
-      "umsatz": 1320400000,
-      "gewinn": 90000000,
-      "cashflow": 188700000,
-      "eigenkapital": 1043400000,
-      "aktien": 573248408
+      "umsatz": 1912100000,
+      "gewinn": 139600000,
+      "cashflow": 243100000,
+      "eigenkapital": 926100000,
+      "aktien": 576859504
     },
     "RACE": {
       "umsatz": 7145768000,
@@ -2801,11 +2909,11 @@
     },
     "RAND.AS": {
       "waehrung": "EUR",
-      "umsatz": 27568000000,
-      "gewinn": 929000000,
-      "cashflow": 1073000000,
-      "eigenkapital": 4915000000,
-      "aktien": 184325397
+      "umsatz": 24122000000,
+      "gewinn": 123000000,
+      "cashflow": 649000000,
+      "eigenkapital": 4133000000,
+      "aktien": 189230769
     },
     "RCL": {
       "umsatz": 17935000000,
@@ -2838,18 +2946,18 @@
     },
     "REP.MC": {
       "waehrung": "EUR",
-      "gewinn": 2499000000,
-      "cashflow": 4677000000,
-      "eigenkapital": 22794000000,
-      "aktien": 1523780488
+      "gewinn": 3168000000,
+      "cashflow": 6511000000,
+      "eigenkapital": 29070000000,
+      "aktien": 1287804878
     },
     "RI.PA": {
       "waehrung": "EUR",
-      "umsatz": 10701000000,
-      "gewinn": 1996000000,
-      "cashflow": 2294000000,
-      "eigenkapital": 16253000000,
-      "aktien": 258884565
+      "umsatz": 11598000000,
+      "gewinn": 1476000000,
+      "cashflow": 1727000000,
+      "eigenkapital": 16797000000,
+      "aktien": 252739726
     },
     "RIVN": {
       "umsatz": 5387000000,
@@ -2860,11 +2968,11 @@
     },
     "RKT.L": {
       "waehrung": "GBP",
-      "umsatz": 14453000000,
-      "gewinn": 2330000000,
-      "cashflow": 2397000000,
-      "eigenkapital": 9483000000,
-      "aktien": 715382254
+      "umsatz": 14607000000,
+      "gewinn": 1643000000,
+      "cashflow": 2636000000,
+      "eigenkapital": 8469000000,
+      "aktien": 716841187
     },
     "RMD": {
       "umsatz": 5146327000,
@@ -2875,11 +2983,11 @@
     },
     "RMS.PA": {
       "waehrung": "EUR",
-      "umsatz": 11602000000,
-      "gewinn": 3367000000,
-      "cashflow": 4184000000,
-      "eigenkapital": 12457000000,
-      "aktien": 104565217
+      "umsatz": 13427000000,
+      "gewinn": 4311000000,
+      "cashflow": 4328000000,
+      "eigenkapital": 15203000000,
+      "aktien": 104661326
     },
     "ROK": {
       "umsatz": 8342000000,
@@ -2897,11 +3005,11 @@
     },
     "RR.L": {
       "waehrung": "GBP",
-      "umsatz": 13520000000,
-      "gewinn": -1269000000,
-      "cashflow": 1850000000,
-      "eigenkapital": -6016000000,
-      "aktien": 8348684211
+      "umsatz": 16486000000,
+      "gewinn": 2412000000,
+      "cashflow": 2485000000,
+      "eigenkapital": -3629000000,
+      "aktien": 8360485269
     },
     "RSG": {
       "umsatz": 16591000000,
@@ -2927,11 +3035,11 @@
     },
     "RXL.PA": {
       "waehrung": "EUR",
-      "umsatz": 18701600000,
-      "gewinn": 922300000,
-      "cashflow": 840100000,
-      "eigenkapital": 5281800000,
-      "aktien": 303388158
+      "umsatz": 19153400000,
+      "gewinn": 774700000,
+      "cashflow": 942100000,
+      "eigenkapital": 5531100000,
+      "aktien": 301439689
     },
     "RY.TO": {
       "umsatz": 66605000000,
@@ -2951,25 +3059,26 @@
     },
     "S32.AX": {
       "waehrung": "USD",
-      "umsatz": 9269000000,
-      "gewinn": 2669000000,
-      "cashflow": 3070000000,
-      "eigenkapital": 10779000000,
-      "aktien": 4649825784
+      "umsatz": 5479000000,
+      "gewinn": -203000000,
+      "cashflow": 1119000000,
+      "eigenkapital": 8971000000,
+      "aktien": 4511111111
     },
     "SAF.PA": {
       "waehrung": "EUR",
-      "umsatz": 19523000000,
-      "gewinn": -2459000000,
-      "eigenkapital": 10866000000,
-      "aktien": 426909722
+      "umsatz": 23651000000,
+      "gewinn": 3444000000,
+      "cashflow": 4270000000,
+      "eigenkapital": 12088000000,
+      "aktien": 417961165
     },
     "SAMPO.HE": {
       "waehrung": "EUR",
-      "gewinn": 1427000000,
-      "cashflow": 33000000,
-      "eigenkapital": 9543000000,
-      "aktien": 530483271
+      "gewinn": 1323000000,
+      "cashflow": 970000000,
+      "eigenkapital": 7687000000,
+      "aktien": 504961832
     },
     "SAN.MC": {
       "umsatz": 74182000000,
@@ -2988,11 +3097,10 @@
     },
     "SAND.ST": {
       "waehrung": "SEK",
-      "umsatz": 99105000000,
-      "gewinn": 14461000000,
-      "cashflow": 13177000000,
-      "eigenkapital": 77332000000,
-      "aktien": 1254206418
+      "umsatz": 126503000000,
+      "gewinn": 15300000000,
+      "eigenkapital": 87697000000,
+      "aktien": 1254098361
     },
     "SAP": {
       "umsatz": 36800000000,
@@ -3033,11 +3141,11 @@
     },
     "SDR.L": {
       "waehrung": "GBP",
-      "umsatz": 2891700000,
-      "gewinn": 486200000,
-      "cashflow": 972800000,
-      "eigenkapital": 4479700000,
-      "aktien": 1599342105
+      "umsatz": 2936700000,
+      "gewinn": 402600000,
+      "cashflow": -238100000,
+      "eigenkapital": 4463700000,
+      "aktien": 1636585366
     },
     "SE": {
       "umsatz": 19625021000,
@@ -3048,19 +3156,19 @@
     },
     "SGE.L": {
       "waehrung": "GBP",
-      "umsatz": 1947000000,
-      "gewinn": 260000000,
-      "cashflow": 285000000,
-      "eigenkapital": 1397000000,
-      "aktien": 1020808795
+      "umsatz": 2332000000,
+      "gewinn": 323000000,
+      "cashflow": 491000000,
+      "eigenkapital": 1093000000,
+      "aktien": 1006230530
     },
     "SGRO.L": {
       "waehrung": "GBP",
-      "umsatz": 669000000,
-      "gewinn": -1927000000,
-      "cashflow": 213000000,
-      "eigenkapital": 11373000000,
-      "aktien": 1206637445
+      "umsatz": 749000000,
+      "gewinn": -253000000,
+      "cashflow": 431000000,
+      "eigenkapital": 10904000000,
+      "aktien": 1222222222
     },
     "SHEL.L": {
       "umsatz": 266886000000,
@@ -3092,11 +3200,11 @@
     },
     "SKF-B.ST": {
       "waehrung": "SEK",
-      "umsatz": 81732000000,
-      "gewinn": 7331000000,
-      "cashflow": 5248000000,
-      "eigenkapital": 45365000000,
-      "aktien": 455274262
+      "umsatz": 103881000000,
+      "gewinn": 6395000000,
+      "cashflow": 13783000000,
+      "eigenkapital": 54956000000,
+      "aktien": 455484330
     },
     "SLB": {
       "umsatz": 35708000000,
@@ -3112,13 +3220,21 @@
       "eigenkapital": 16068632000,
       "aktien": 659227367
     },
+    "SMIN.L": {
+      "waehrung": "GBP",
+      "umsatz": 3132000000,
+      "gewinn": 251000000,
+      "cashflow": 418000000,
+      "eigenkapital": 2252000000,
+      "aktien": 347164592
+    },
     "SN.L": {
       "waehrung": "USD",
-      "umsatz": 5215000000,
-      "gewinn": 223000000,
-      "cashflow": 468000000,
-      "eigenkapital": 5259000000,
-      "aktien": 874509804
+      "umsatz": 5549000000,
+      "gewinn": 263000000,
+      "cashflow": 608000000,
+      "eigenkapital": 5217000000,
+      "aktien": 870860927
     },
     "SNAP": {
       "umsatz": 5931447000,
@@ -3150,19 +3266,19 @@
     },
     "SOLB.BR": {
       "waehrung": "EUR",
-      "umsatz": 11434000000,
-      "gewinn": 948000000,
-      "cashflow": 1499000000,
-      "eigenkapital": 8851000000,
-      "aktien": 103606557
+      "umsatz": 6024000000,
+      "gewinn": 2105000000,
+      "cashflow": 1911000000,
+      "eigenkapital": 1305000000,
+      "aktien": 104778497
     },
     "SOP.PA": {
       "waehrung": "EUR",
-      "umsatz": 5101200000,
-      "gewinn": 247800000,
-      "cashflow": 503600000,
-      "eigenkapital": 1893400000,
-      "aktien": 20261652
+      "umsatz": 5805300000,
+      "gewinn": 183700000,
+      "cashflow": 622600000,
+      "eigenkapital": 1925100000,
+      "aktien": 20231278
     },
     "SPGI": {
       "umsatz": 15336000000,
@@ -3181,11 +3297,11 @@
     },
     "SPX.L": {
       "waehrung": "GBP",
-      "umsatz": 1610600000,
-      "gewinn": 224700000,
-      "cashflow": 241100000,
-      "eigenkapital": 1169800000,
-      "aktien": 73647984
+      "umsatz": 1682600000,
+      "gewinn": 183600000,
+      "cashflow": 298600000,
+      "eigenkapital": 1157700000,
+      "aktien": 73587174
     },
     "SQM": {
       "umsatz": 4528761000,
@@ -3203,19 +3319,19 @@
     },
     "SSE.L": {
       "waehrung": "GBP",
-      "umsatz": 8608200000,
-      "gewinn": 3082100000,
-      "cashflow": 1627900000,
-      "eigenkapital": 9173800000,
-      "aktien": 1072781065
+      "umsatz": 10457200000,
+      "gewinn": 1884400000,
+      "cashflow": 3860000000,
+      "eigenkapital": 11803100000,
+      "aktien": 1202552648
     },
     "STERV.HE": {
       "waehrung": "EUR",
-      "umsatz": 11680000000,
-      "gewinn": 1550000000,
-      "cashflow": 1582000000,
-      "eigenkapital": 12502000000,
-      "aktien": 786802030
+      "umsatz": 9049000000,
+      "gewinn": -136000000,
+      "cashflow": 952000000,
+      "eigenkapital": 9989000000,
+      "aktien": 800000000
     },
     "STLA": {
       "umsatz": 153508000000,
@@ -3262,11 +3378,11 @@
     },
     "SU.PA": {
       "waehrung": "EUR",
-      "umsatz": 34176000000,
-      "gewinn": 3477000000,
-      "cashflow": 4354000000,
-      "eigenkapital": 26094000000,
-      "aktien": 571093000
+      "umsatz": 35902000000,
+      "gewinn": 4003000000,
+      "cashflow": 5907000000,
+      "eigenkapital": 27168000000,
+      "aktien": 572836000
     },
     "SU.TO": {
       "umsatz": 32176000000,
@@ -3283,6 +3399,14 @@
       "waehrung": "BRL",
       "aktien": 1264117615
     },
+    "SVT.L": {
+      "waehrung": "GBP",
+      "umsatz": 2338200000,
+      "gewinn": 140200000,
+      "cashflow": 813300000,
+      "eigenkapital": 1834000000,
+      "aktien": 274901961
+    },
     "SW": {
       "umsatz": 31179000000,
       "gewinn": 699000000,
@@ -3292,17 +3416,18 @@
     },
     "SW.PA": {
       "waehrung": "EUR",
-      "umsatz": 21125000000,
-      "gewinn": 695000000,
-      "cashflow": 1035000000,
-      "eigenkapital": 4425000000,
+      "umsatz": 23798000000,
+      "gewinn": 168000000,
+      "cashflow": 1320000000,
+      "eigenkapital": 3798000000,
       "aktien": 147454887
     },
     "SWED-A.ST": {
       "waehrung": "SEK",
-      "gewinn": 20871000000,
-      "eigenkapital": 161696000000,
-      "aktien": 1120891515
+      "gewinn": 34128000000,
+      "cashflow": -145148000000,
+      "eigenkapital": 198790000000,
+      "aktien": 1124481054
     },
     "SWKS": {
       "umsatz": 4086900000,
@@ -3369,19 +3494,19 @@
     },
     "TEL.OL": {
       "waehrung": "NOK",
-      "umsatz": 110241000000,
-      "gewinn": 1528000000,
-      "cashflow": 42272000000,
-      "eigenkapital": 31500000000,
-      "aktien": 1401834862
+      "umsatz": 80452000000,
+      "gewinn": 13734000000,
+      "cashflow": 29120000000,
+      "eigenkapital": 70434000000,
+      "aktien": 1387272727
     },
     "TEP.PA": {
       "waehrung": "EUR",
-      "umsatz": 8154000000,
-      "gewinn": 645000000,
-      "cashflow": 1294000000,
-      "eigenkapital": 3672000000,
-      "aktien": 58904110
+      "umsatz": 8345000000,
+      "gewinn": 602000000,
+      "cashflow": 1375000000,
+      "eigenkapital": 4237000000,
+      "aktien": 58617332
     },
     "TER": {
       "umsatz": 3190024000,
@@ -3415,7 +3540,7 @@
     "TJX": {
       "gewinn": 5493706000,
       "cashflow": 6874000000,
-      "eigenkapital": 10651000000,
+      "eigenkapital": 10733000000,
       "aktien": 1099974061
     },
     "TMO": {
@@ -3441,11 +3566,11 @@
     },
     "TRN.MI": {
       "waehrung": "EUR",
-      "umsatz": 2534500000,
-      "gewinn": 789400000,
-      "cashflow": 832300000,
-      "eigenkapital": 4713000000,
-      "aktien": 2008651399
+      "umsatz": 3122800000,
+      "gewinn": 885400000,
+      "cashflow": 1084900000,
+      "eigenkapital": 6343300000,
+      "aktien": 2007709751
     },
     "TROW": {
       "umsatz": 7314800000,
@@ -3463,11 +3588,11 @@
     },
     "TSCO.L": {
       "waehrung": "GBP",
-      "umsatz": 61344000000,
-      "gewinn": 1481000000,
-      "cashflow": 3757000000,
-      "eigenkapital": 15644000000,
-      "aktien": 7657704240
+      "umsatz": 68187000000,
+      "gewinn": 1188000000,
+      "cashflow": 3839000000,
+      "eigenkapital": 11665000000,
+      "aktien": 7096774194
     },
     "TSLA": {
       "umsatz": 94827000000,
@@ -3486,7 +3611,7 @@
     },
     "TSN": {
       "umsatz": 54441000000,
-      "gewinn": 474000000,
+      "gewinn": 822000000,
       "cashflow": 2155000000,
       "eigenkapital": 17614000000,
       "aktien": 354000000
@@ -3543,11 +3668,11 @@
     },
     "UBI.PA": {
       "waehrung": "EUR",
-      "umsatz": 2125200000,
-      "gewinn": 79100000,
-      "cashflow": 705700000,
-      "eigenkapital": 1809000000,
-      "aktien": 119848485
+      "umsatz": 2300900000,
+      "gewinn": 157800000,
+      "cashflow": 537600000,
+      "eigenkapital": 1879300000,
+      "aktien": 124251969
     },
     "UBSG.SW": {
       "umsatz": 35393000000,
@@ -3561,7 +3686,7 @@
       "umsatz": 12392820000,
       "gewinn": 1153000000,
       "cashflow": 1502780000,
-      "eigenkapital": 2643741000,
+      "eigenkapital": 2531389000,
       "aktien": 42757471
     },
     "ULVR.L": {
@@ -3591,11 +3716,11 @@
     },
     "UPM.HE": {
       "waehrung": "EUR",
-      "umsatz": 11720000000,
-      "gewinn": 1526000000,
-      "cashflow": 508000000,
-      "eigenkapital": 12879000000,
-      "aktien": 533566434
+      "umsatz": 10460000000,
+      "gewinn": 388000000,
+      "cashflow": 2269000000,
+      "eigenkapital": 11531000000,
+      "aktien": 531506849
     },
     "UPS": {
       "umsatz": 88661000000,
@@ -3613,11 +3738,11 @@
     },
     "UU.L": {
       "waehrung": "GBP",
-      "umsatz": 1862700000,
-      "gewinn": -56800000,
-      "cashflow": 934400000,
-      "eigenkapital": 2957400000,
-      "aktien": 681533101
+      "umsatz": 1949500000,
+      "gewinn": 126900000,
+      "cashflow": 745100000,
+      "eigenkapital": 2056100000,
+      "aktien": 682258065
     },
     "V": {
       "umsatz": 40000000000,
@@ -3629,32 +3754,32 @@
       "umsatz": 3195311000,
       "gewinn": 908906000,
       "cashflow": 1415225000,
-      "eigenkapital": 7431449000,
+      "eigenkapital": 8128872000,
       "aktien": 161908850
     },
     "VER.VI": {
       "waehrung": "EUR",
-      "umsatz": 4776633000,
-      "gewinn": 873556000,
-      "cashflow": 98162000,
-      "eigenkapital": 6362949000,
-      "aktien": 348030279
+      "umsatz": 10449504000,
+      "gewinn": 2266145000,
+      "cashflow": 5082969000,
+      "eigenkapital": 11220909000,
+      "aktien": 347568252
     },
     "VIE.PA": {
       "waehrung": "EUR",
-      "umsatz": 42885300000,
-      "gewinn": 715800000,
-      "cashflow": 4148200000,
-      "eigenkapital": 14866900000,
-      "aktien": 714574367
+      "umsatz": 45351000000,
+      "gewinn": 937000000,
+      "cashflow": 5005000000,
+      "eigenkapital": 14702000000,
+      "aktien": 725411667
     },
     "VK.PA": {
       "waehrung": "EUR",
-      "umsatz": 3441743000,
-      "gewinn": 39545000,
-      "cashflow": -145814000,
-      "eigenkapital": 1807707000,
-      "aktien": 131816667
+      "umsatz": 5113719000,
+      "gewinn": 495910000,
+      "cashflow": 710849000,
+      "eigenkapital": 2223681000,
+      "aktien": 225413636
     },
     "VLO": {
       "gewinn": 2348000000,
@@ -3675,6 +3800,14 @@
       "cashflow": 15373000000,
       "eigenkapital": 53916000000,
       "waehrung": "EUR"
+    },
+    "VOE.VI": {
+      "waehrung": "EUR",
+      "umsatz": 16684300000,
+      "gewinn": 100800000,
+      "cashflow": 1447900000,
+      "eigenkapital": 7499600000,
+      "aktien": 170847458
     },
     "VRT": {
       "umsatz": 10229900000,
@@ -3699,11 +3832,11 @@
     },
     "VWS.CO": {
       "waehrung": "EUR",
-      "umsatz": 15587000000,
-      "gewinn": 167000000,
-      "cashflow": 996000000,
-      "eigenkapital": 4761000000,
-      "aktien": 982352941
+      "umsatz": 15382000000,
+      "gewinn": 77000000,
+      "cashflow": 1027000000,
+      "eigenkapital": 3042000000,
+      "aktien": 962500000
     },
     "VZ": {
       "umsatz": 138191000000,
@@ -3743,33 +3876,25 @@
     },
     "WDS.AX": {
       "waehrung": "USD",
-      "umsatz": 16817000000,
-      "gewinn": 6498000000,
-      "cashflow": 8811000000,
-      "eigenkapital": 37127000000,
-      "aktien": 1511162791
+      "umsatz": 13994000000,
+      "gewinn": 1660000000,
+      "cashflow": 6145000000,
+      "eigenkapital": 35170000000,
+      "aktien": 1897142857
     },
     "WEIR.L": {
       "waehrung": "GBP",
-      "umsatz": 2472100000,
-      "gewinn": 213400000,
-      "cashflow": 320800000,
-      "eigenkapital": 1737900000,
-      "aktien": 258666667
+      "umsatz": 2636000000,
+      "gewinn": 227900000,
+      "cashflow": 394300000,
+      "eigenkapital": 1699700000,
+      "aktien": 258390023
     },
     "WFC": {
       "gewinn": 21338000000,
       "cashflow": -19001000000,
       "eigenkapital": 175760000000,
       "aktien": 3001850317
-    },
-    "WIE.VI": {
-      "waehrung": "EUR",
-      "umsatz": 4976732000,
-      "gewinn": 567911000,
-      "cashflow": 723804000,
-      "eigenkapital": 2450422000,
-      "aktien": 109210526
     },
     "WIPRO.NS": {
       "umsatz": 890884000000,
@@ -3788,19 +3913,19 @@
     },
     "WKL.AS": {
       "waehrung": "EUR",
-      "umsatz": 5453000000,
-      "gewinn": 1027000000,
-      "cashflow": 1582000000,
-      "eigenkapital": 2310000000,
-      "aktien": 254838710
+      "umsatz": 5584000000,
+      "gewinn": 1007000000,
+      "cashflow": 1545000000,
+      "eigenkapital": 1749000000,
+      "aktien": 245012165
     },
     "WLN.PA": {
       "waehrung": "EUR",
-      "umsatz": 3689400000,
-      "gewinn": -751400000,
-      "cashflow": 982200000,
-      "eigenkapital": 9915000000,
-      "aktien": 280484800
+      "umsatz": 4610400000,
+      "gewinn": -817300000,
+      "cashflow": 791800000,
+      "eigenkapital": 9564200000,
+      "aktien": 282975000
     },
     "WM": {
       "umsatz": 25204000000,
@@ -3820,24 +3945,32 @@
       "umsatz": 706413000000,
       "gewinn": 21893000000,
       "cashflow": 41565000000,
-      "eigenkapital": 98238000000,
+      "eigenkapital": 100223000000,
       "aktien": 7933746241
     },
     "WPP.L": {
       "waehrung": "GBP",
-      "umsatz": 14428700000,
-      "gewinn": 682700000,
-      "cashflow": 700900000,
-      "eigenkapital": 4160400000,
-      "aktien": 1097588424
+      "umsatz": 14844800000,
+      "gewinn": 110400000,
+      "cashflow": 1238200000,
+      "eigenkapital": 3832700000,
+      "aktien": 1071844660
+    },
+    "WRT1V.HE": {
+      "waehrung": "EUR",
+      "umsatz": 6449000000,
+      "gewinn": 503000000,
+      "cashflow": 1208000000,
+      "eigenkapital": 2531000000,
+      "aktien": 591764706
     },
     "WTB.L": {
       "waehrung": "GBP",
-      "umsatz": 1703400000,
-      "gewinn": 42500000,
-      "cashflow": 508700000,
-      "eigenkapital": 4119000000,
-      "aktien": 201421801
+      "umsatz": 2625200000,
+      "gewinn": 278800000,
+      "cashflow": 799900000,
+      "eigenkapital": 4111400000,
+      "aktien": 201445087
     },
     "WTI": {
       "umsatz": 501462000,
@@ -3869,10 +4002,10 @@
     },
     "YAR.OL": {
       "waehrung": "USD",
-      "umsatz": 16617000000,
-      "gewinn": 449000000,
-      "cashflow": 1406000000,
-      "eigenkapital": 7116000000,
+      "umsatz": 15431000000,
+      "gewinn": 48000000,
+      "cashflow": 2288000000,
+      "eigenkapital": 7570000000,
       "aktien": 254725627
     },
     "YPF": {
@@ -3901,7 +4034,7 @@
       "umsatz": 2673115000,
       "gewinn": -41478000,
       "cashflow": 972453000,
-      "eigenkapital": 2598261000,
+      "eigenkapital": 2793406000,
       "aktien": 163054698
     },
     "ZTS": {
@@ -3926,11 +4059,14 @@
     "AIR.PA",
     "AKE.PA",
     "ALFA.ST",
+    "ALO.PA",
     "AMS.MC",
     "ANDR.VI",
     "ARCAD.AS",
     "ARGX.BR",
     "ASM.AS",
+    "ASSA-B.ST",
+    "AT1.DE",
     "ATCO-A.ST",
     "AV.L",
     "BA.L",
@@ -3950,10 +4086,12 @@
     "CS.PA",
     "DEMANT.CO",
     "DG.PA",
+    "DNB.OL",
     "DSY.PA",
     "EBS.VI",
     "EDEN.PA",
     "EL.PA",
+    "ENEL.MI",
     "ENGI.PA",
     "ENX.PA",
     "EPI-A.ST",
@@ -3962,10 +4100,13 @@
     "EXPN.L",
     "EZJ.L",
     "FGR.PA",
+    "GALP.LS",
+    "GAW.L",
     "GLE.PA",
     "GLEN.L",
     "HEIO.AS",
     "HO.PA",
+    "IMB.L",
     "INF.L",
     "INVE-B.ST",
     "IPN.PA",
@@ -3975,6 +4116,7 @@
     "KOG.OL",
     "KRX.IR",
     "KYGA.IR",
+    "LDO.MI",
     "LGEN.L",
     "LIGHT.AS",
     "LOTB.BR",
@@ -3982,16 +4124,22 @@
     "LR.PA",
     "LSEG.L",
     "MKS.L",
+    "MONC.MI",
+    "MOWI.OL",
     "MT.AS",
+    "NAB.AX",
     "NDA-FI.HE",
     "NESTE.HE",
     "NEX.PA",
+    "NTGY.MC",
     "NXT.L",
     "OMV.VI",
     "OR.PA",
     "ORA.PA",
     "ORSTED.CO",
+    "PKN.WA",
     "PRX.AS",
+    "PRY.MI",
     "PUB.PA",
     "QQ.L",
     "RAND.AS",
@@ -4010,6 +4158,7 @@
     "SGE.L",
     "SGRO.L",
     "SKF-B.ST",
+    "SMIN.L",
     "SN.L",
     "SOLB.BR",
     "SOP.PA",
@@ -4017,6 +4166,7 @@
     "SSE.L",
     "STERV.HE",
     "SU.PA",
+    "SVT.L",
     "SW.PA",
     "SWED-A.ST",
     "TEL.OL",
@@ -4030,13 +4180,14 @@
     "VER.VI",
     "VIE.PA",
     "VK.PA",
+    "VOE.VI",
     "VWS.CO",
     "WDS.AX",
     "WEIR.L",
-    "WIE.VI",
     "WKL.AS",
     "WLN.PA",
     "WPP.L",
+    "WRT1V.HE",
     "WTB.L",
     "YAR.OL"
   ],
