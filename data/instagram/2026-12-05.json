@@ -1,0 +1,26 @@
+{
+  "zusammenfassung": "TSMC investiert weitere 100 Milliarden Dollar in US-Chipfabriken, Bayer rechnet mit einer Zollbefreiung, die Nasdaq startet Nachthandel, die OECD warnt vor KI-Risiken, und der US-Jobbericht überrascht mit einem Stellenabbau.",
+  "kacheln": [
+    {
+      "titel": "TSMC baut fünfte US-Fabrik",
+      "text": "Der Chip-Hersteller TSMC erhöhte seine US-Investition auf 265 Milliarden Dollar. Beim Spatenstich in Arizona sprach auch US-Präsident Trump."
+    },
+    {
+      "titel": "Bayer: Zollfreiheit in Sicht",
+      "text": "Bayer hofft nach eigenen Worten auf eine Befreiung von US-Zöllen. Der Pharma- und Agrarkonzern führt dazu Gespräche mit der US-Regierung."
+    },
+    {
+      "titel": "Nachthandel an der Nasdaq",
+      "text": "Ab dem 6. Dezember können Anleger an der Nasdaq auch nachts US-Aktien handeln. Die neue Sitzung läuft von 21 bis 4 Uhr Ortszeit."
+    },
+    {
+      "titel": "OECD warnt vor KI-Risiken",
+      "text": "Die OECD warnt, Künstliche Intelligenz könne der Weltwirtschaft realen Schaden zufügen. Gleichzeitig könne sie laut der Organisation auch Wachstum bringen."
+    },
+    {
+      "titel": "Schock am US-Jobmarkt",
+      "text": "Die US-Wirtschaft baute im November überraschend 6.000 Stellen ab, erwartet war ein Plus von 86.000. Die Notenbank tagt trotzdem zur Zinsentscheidung."
+    }
+  ],
+  "schlagworte": ["zinsen", "ki", "chips", "börse", "aktien"]
+}

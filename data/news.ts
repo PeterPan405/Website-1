@@ -101,6 +101,346 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    slug: 'us-jobbericht-november-ueberraschender-stellenabbau',
+    title: 'US-Wirtschaft baut im November überraschend Stellen ab',
+    teaser:
+      'Die US-Wirtschaft verlor im November 6.000 Stellen statt der erwarteten 86.000 neuen Jobs. Die Arbeitslosenquote sank trotzdem auf 4,0 Prozent.',
+    category: 'Geldpolitik',
+    publishedAt: '2026-12-05T07:50:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Arbeitsmarkt', 'USA', 'Notenbank', 'Konjunktur'],
+    relatedTopics: ['notenbanken-geldpolitik'],
+    relatedSymbols: ['sp500', 'dax'],
+    sources: [
+      {
+        label:
+          "CNBC, 4.12.2026, 16:52 Uhr MEZ (15:52 Uhr GMT): „Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed\"",
+        url: 'https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html',
+      },
+      {
+        label:
+          'CNBC, 4.12.2026, 22:11 Uhr MEZ (21:11 Uhr GMT): „10-year Treasury yield slides after unexpected November decline in jobs"',
+        url: 'https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html',
+      },
+      {
+        label:
+          'handelsblatt.com, Marktberichte vom 4.12.2026, 18:08 Uhr: „Dax aktuell: Dax schließt im Plus – Rüstungsaktie größter Gewinner"',
+        url: 'https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-plus-ruestungsaktie-groesster-gewinner/100275023.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die US-Wirtschaft hat im November Stellen abgebaut statt aufgebaut. Außerhalb der Landwirtschaft sank die Beschäftigung saisonbereinigt um 6.000 – Ökonomen hatten laut CNBC im Schnitt ein Plus von 86.000 Stellen erwartet. Die Arbeitslosenquote sank dennoch auf 4,0 Prozent.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Zwei Korrekturen verstärken das Bild',
+      },
+      {
+        type: 'paragraph',
+        text: 'Zusätzlich wurden die Werte der beiden Vormonate nach unten korrigiert. Der Oktoberwert sank auf nur noch 144.000 neue Stellen, der Septemberwert auf gerade 3.000. Der Drei-Monats-Durchschnitt liegt damit bei 47.000 – deutlich unter dem Jahresschnitt 2026 von 71.000 Stellen pro Monat.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Warum die Arbeitslosenquote trotzdem sinkt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Erwerbsbevölkerung schrumpfte laut CNBC um 178.000 Menschen, und die Erwerbsquote fiel um 0,1 Punkte auf 61,8 Prozent. Weniger Menschen suchten also aktiv Arbeit, was die offizielle Quote drückt. Die breiter gefasste Quote, die auch Teilzeitkräfte ohne Vollzeitstelle zählt, sank auf 7,5 Prozent – den tiefsten Stand seit Januar 2025. Die durchschnittliche Dauer der Arbeitslosigkeit stieg zugleich auf 27,4 Wochen, den höchsten Wert seit Dezember 2021.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Die Notenbank entscheidet trotzdem über eine Erhöhung',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die US-Notenbank tagt am Mittwoch, dem 9. Dezember. Trotz der schwachen Beschäftigungszahlen rechnet der Markt laut CNBC weiter überwiegend mit einer Zinserhöhung um einen Viertelprozentpunkt, weil die Inflation seit rund fünfeinhalb Jahren über dem Zwei-Prozent-Ziel liegt. Lindsay Rosner von Goldman Sachs Asset Management erwartet danach im Januar oder März einen weiteren Schritt. Torsten Slok, Chefökonom von Apollo, hält es dagegen für nicht mehr selbstverständlich, dass die Notenbank überhaupt erhöht.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Zwei Indizes, zwei Reaktionen',
+      },
+      {
+        type: 'paragraph',
+        text: 'An der Wall Street fielen S&P 500 und Nasdaq nach der Veröffentlichung, und die Renditen von US-Staatsanleihen gaben nach. Der Dax dagegen schloss am Freitag im Plus – Rüstungsaktien führten den Index laut Handelsblatt an, und die Konjunkturdaten verliehen dem deutschen Markt nach eigener Darstellung neuen Schwung.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Ob die Notenbank der schwächeren Beschäftigung oder der hartnäckigen Inflation mehr Gewicht gibt, entscheidet sich erst am Mittwoch. Die vorliegenden Zahlen lassen beide Lesarten zu, und keine der Quellen nennt, welche Seite am Ende überwiegt.',
+      },
+    ],
+  },
+  {
+    slug: 'tsmc-arizona-investition-265-milliarden-dollar',
+    title: 'TSMC steckt 100 Milliarden Dollar mehr in seine US-Chipfabriken',
+    metaTitle: 'TSMC erhöht US-Investition auf 265 Milliarden Dollar',
+    teaser:
+      'TSMC feierte in Phoenix den Spatenstich für eine fünfte Chipfabrik und erhöhte seine US-Investition auf einen Rekordwert von 265 Milliarden Dollar.',
+    category: 'Märkte',
+    publishedAt: '2026-12-05T07:45:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['TSMC', 'Halbleiter', 'USA', 'Investition'],
+    relatedTopics: ['aktie'],
+    relatedSymbols: ['tsmc', 'apple'],
+    sources: [
+      {
+        label:
+          'CNBC, 4.12.2026, 23:03 Uhr MEZ (22:03 Uhr GMT): „TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech"',
+        url: 'https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html',
+      },
+      {
+        label:
+          'nist.gov, Pressemitteilung vom 16.7.2026: „Trump Administration Secures Additional $100 Billion US Semiconductor Manufacturing Investment"',
+        url: 'https://www.nist.gov/news-events/news/2026/07/trump-administration-secures-additional-100-billion-us-semiconductor',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'TSMC hat am Freitag in Phoenix den Spatenstich für eine fünfte Chipfabrik gefeiert. Der taiwanische Auftragsfertiger erhöhte dabei seine gesamte US-Investition auf einen Rekordwert von 265 Milliarden Dollar – 100 Milliarden Dollar mehr als zuvor.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Vom ersten Spatenstich zur fünften Fabrik',
+      },
+      {
+        type: 'paragraph',
+        text: 'TSMC hatte das Arizona-Projekt 2020 mit rund 12 Milliarden Dollar angekündigt. 2021 folgte der erste Spatenstich, 2024 der Start der Produktion der fortschrittlichsten Chips. Im März 2026 begann der Bau der vierten Fabrik, jetzt kam die fünfte hinzu. Laut dem US-Handelsministerium sollen am Standort insgesamt bis zu zwölf Anlagen entstehen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Zwei Prozent heute, bis zu fünfzig Prozent als Ziel',
+      },
+      {
+        type: 'paragraph',
+        text: 'US-Handelsminister Howard Lutnick sagte laut CNBC, derzeit würden weniger als zwei Prozent der weltweit genutzten Spitzenchips in den USA gefertigt. Das Ziel seien zunächst 40, später 50 Prozent. TSMC-Chef C. C. Wei kündigte rund 18.000 direkte und 20.000 indirekte Arbeitsplätze in der Region an.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Große Namen der Chip-Branche vor Ort',
+      },
+      {
+        type: 'paragraph',
+        text: 'Präsident Trump bezeichnete das Vorhaben als größte industrielle Einzelinvestition der US-Geschichte. Neben ihm sprachen Apple-Chef Tim Cook, AMD-Chefin Lisa Su, Broadcom-Chef Hock Tan und Qualcomm-Chef Cristiano Amon. Cook sagte, Apple werde 2026 mehr als 100 Millionen Chips aus der Anlage bezogen haben. Nvidia-Chef Jensen Huang war laut CNBC nicht vor Ort.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Eine Zusage ist noch keine Lieferung',
+      },
+      {
+        type: 'paragraph',
+        text: 'Zwischen dem ersten Spatenstich 2021 und dem Start der Chipproduktion 2024 vergingen drei Jahre. Eine Investitionszusage sagt deshalb wenig darüber, wann eine neue Fabrik tatsächlich Chips ausliefert – keine der Quellen nennt für die fünfte Anlage einen Zeitpunkt.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Ob die USA ihr Ziel von 40 bis 50 Prozent der weltweiten Fertigungskapazität erreichen, hängt auch von Fabriken ab, deren Bau laut den Quellen noch nicht begonnen hat.',
+      },
+    ],
+  },
+  {
+    slug: 'bayer-zollbefreiung-aussicht-usa',
+    title: 'Bayer rechnet mit einer Befreiung von US-Zöllen',
+    teaser:
+      'Bayers Chef-Lobbyist zeigt sich nach eigenen Worten zuversichtlich, dass der Pharma- und Agrarkonzern künftig ohne Zölle in die USA exportieren kann.',
+    category: 'Märkte',
+    publishedAt: '2026-12-05T07:40:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['Bayer', 'USA', 'Zölle'],
+    relatedTopics: ['aktie'],
+    relatedSymbols: ['bayer'],
+    sources: [
+      {
+        label:
+          'onvista.de, Meldung vom 5.12.2026, 00:05 Uhr, dpa-AFX: „Bayer rechnet mit einer Befreiung von US-Zöllen"',
+        url: 'https://www.onvista.de/news/2026/12-05-bayer-rechnet-mit-einer-befreiung-von-us-zoellen-0-10-26587180',
+      },
+      {
+        label:
+          'wallstreet-online.de, Meldung vom 5.12.2026, 01:05 Uhr, dpa-AFX: „Bayer rechnet mit einer Befreiung von US-Zöllen"',
+        url: 'https://www.wallstreet-online.de/nachricht/21794933-bayer-rechnet-befreiung-us-zoellen',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Bayers oberster Lobbyist rechnet damit, dass der Konzern bald ohne Zölle in die USA exportieren kann. Matthias Berninger sagte der „Welt am Sonntag", Bayer habe „gute und konstruktive Gespräche mit der US-Regierung geführt" und sei zuversichtlich, dass für Exporte in die USA künftig keine Zölle anfallen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Zölle als Druckmittel gegen Arzneipreise',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Meldung ordnet das in einen größeren Zusammenhang ein: Präsident Trump hat in der Vergangenheit mit Zöllen und Zolldrohungen Druck auf Arzneimittelhersteller außerhalb der USA gemacht, um die Medikamentenpreise im Land zu senken. Bayer hatte Anfang Oktober Investitionen von 2,2 Milliarden Dollar für einen neuen Pharma-Produktionsstandort in New Albany, Ohio, angekündigt, mit rund 600 neuen Arbeitsplätzen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was die Meldung offenlässt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Weder onvista noch wallstreet-online nennen einen Zollsatz, ein Datum oder die konkret betroffenen Produkte. Auch eine Verbindung zwischen der Ohio-Investition und der erwarteten Zollbefreiung stellt die Meldung nicht ausdrücklich her – das bleibt aus den Quellen offen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Eine Ankündigung ist kein Beschluss',
+      },
+      {
+        type: 'paragraph',
+        text: 'Berningers Aussage ist die Einschätzung eines Konzernvertreters, keine Mitteilung der US-Regierung. Zwischen der Zuversicht eines Unternehmens und einer tatsächlichen Entscheidung der Zollbehörden liegt in solchen Fällen oft noch ein eigener Verwaltungsweg, über dessen Stand hier nichts bekannt ist.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Ob und wann eine Zollbefreiung tatsächlich kommt, ließ der Lobbyist offen. Seine Zuversicht ist eine Ankündigung aus dem Unternehmen, kein Beschluss der US-Regierung.',
+      },
+    ],
+  },
+  {
+    slug: 'nasdaq-nyse-arca-nachthandel-start',
+    title: 'Nasdaq und NYSE Arca starten den fast durchgehenden Aktienhandel',
+    metaTitle: 'Nasdaq und NYSE Arca starten Nachthandel',
+    teaser:
+      'Ab dem 6. Dezember können Anleger an der Nasdaq und bei NYSE Arca auch nachts US-Aktien handeln – in einer neuen Sitzung von 21 bis 4 Uhr Ortszeit.',
+    category: 'Märkte',
+    publishedAt: '2026-12-05T07:35:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['Nasdaq', 'Börsenhandel', 'USA'],
+    relatedTopics: ['wie-funktioniert-der-markt'],
+    relatedSymbols: ['nasdaq-100', 'dax'],
+    sources: [
+      {
+        label:
+          'faz.net, Finanzmarkt vom 4.12.2026, 10:16 Uhr: „Handel ohne Atempause: In New York gibt es künftig Aktienhandel auch nachts"',
+        url: 'https://www.faz.net/aktuell/finanzen/finanzmarkt/nyse-und-nasdaq-starten-nachthandel-was-das-fuer-anleger-bedeutet-accg-201741783.html',
+      },
+      {
+        label:
+          'euronews.com, Meldung vom 18.8.2026: „Nasdaq confirms 23-hour trading from December with new overnight session"',
+        url: 'https://www.euronews.com/2026/08/18/nasdaq-confirms-23-hour-trading-from-december-with-new-overnight-session',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'In New York wird von der kommenden Woche an auch nachts mit Aktien gehandelt. Ab Sonntag, dem 6. Dezember, starten die Nasdaq und der Handelsplatz NYSE Arca eine neue Nachtsitzung für US-Aktien.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Wie der neue Handelstag aussieht',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Nachtsitzung der Nasdaq läuft von 21 bis 4 Uhr Ostküstenzeit, also von 3 bis 10 Uhr deutscher Zeit. Der Handelstag reicht damit von Sonntagabend bis Freitagabend durch. Der reguläre Handel bleibt unverändert von 9:30 bis 16 Uhr Ortszeit.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Vor- und nachbörslichen Handel gab es schon',
+      },
+      {
+        type: 'paragraph',
+        text: 'Vor- und nachbörsliche Sitzungen zwischen 4 und 9:30 Uhr sowie zwischen 16 und 20 Uhr Ortszeit bestehen laut euronews bereits. Sie standen bislang aber weitgehend institutionellen Anlegern mit direktem Marktzugang offen. Die neue Sitzung soll auch Privatanlegern besseren Zugang verschaffen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Andere Betreiber, andere Zeiten',
+      },
+      {
+        type: 'paragraph',
+        text: 'Laut euronews hat die NYSE bereits eine eigene Genehmigung für einen 22-Stunden-Handelstag von 1:30 bis 23:30 Uhr Ortszeit erhalten, und auch die Börse Cboe kündigte ähnliche Pläne an. Die FAZ beschreibt die amerikanische Herangehensweise allgemein als anders organisiert als bei der Deutschen Börse, ohne das im Detail auszuführen.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Ob die Nachtsitzung zum geplanten Termin tatsächlich reibungslos startet, hängt nach den Quellen auch von der technischen Bereitschaft der gemeinsamen Kursdatensysteme ab.',
+      },
+    ],
+  },
+  {
+    slug: 'weidmann-lehnt-commerzbank-aufsichtsrat-ruecktritt-ab',
+    title: 'Commerzbank-Aufsichtsratschef Weidmann lehnt Rücktritt des Gremiums ab',
+    metaTitle: 'Weidmann lehnt Rücktritt des Aufsichtsrats ab',
+    teaser:
+      'Im Machtkampf um die Commerzbank weist Aufsichtsratschef Jens Weidmann die Forderung von Großaktionär Unicredit zurück, das Gremium trete vorzeitig zurück.',
+    category: 'Märkte',
+    publishedAt: '2026-12-05T07:30:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Commerzbank', 'Unicredit', 'Aufsichtsrat'],
+    relatedTopics: ['aktie'],
+    relatedSymbols: ['dax'],
+    sources: [
+      {
+        label:
+          'handelsblatt.com, Banken vom 4.12.2026, 13:26 Uhr: „Unicredit: Commerzbank-Chefaufseher Weidmann lehnt vorzeitigen Rückzug des Aufsichtsrats ab"',
+        url: 'https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/commerzbank-chefaufseher-weidmann-lehnt-rueckzug-des-aufsichtsrats-ab/100275027.html',
+      },
+      {
+        label:
+          'faz.net, Finanzmarkt vom 4.12.2026, 7:34 Uhr: „Konflikt um Vorstände: Bundesbank kritisiert UniCredit nach Commerzbank-Eskalation"',
+        url: 'https://www.faz.net/aktuell/finanzen/finanzmarkt/bundesbank-in-sorge-um-commerzbank-wegen-unicredit-accg-201742722.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Unicredit forderte am Donnerstag öffentlich, dass die Aktionärsvertreter im Aufsichtsrat der Commerzbank vorzeitig zurücktreten. Die Mailänder Bank argumentiert, Nachfolger sollten nach dem Kontrollwechsel gerichtlich bestellt werden, und kritisierte: „Leider waren die Organe der Commerzbank hierzu nicht bereit."',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Weidmanns Gegenargument',
+      },
+      {
+        type: 'paragraph',
+        text: 'Aufsichtsratschef Jens Weidmann, früher Präsident der Bundesbank, lehnt das ab. Es „wäre ungewöhnlich, wenn ein ganzer Aufsichtsrat niederlegen würde", sagte er laut Handelsblatt. Würden Nachfolger vom Gericht statt von der Hauptversammlung bestellt, verlören die Aktionäre für diese Zeit ihr Mitbestimmungsrecht.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Ein ranghoher Bundesbanker wird deutlich',
+      },
+      {
+        type: 'paragraph',
+        text: 'Laut FAZ kritisierte ein nicht namentlich genannter, ranghoher Vertreter der Bundesbank Unicredit-Chef Andrea Orcel: Er verhalte sich „wie ein Elefant im Porzellanladen". Die FAZ berichtet zudem, der Aufsichtsrat führe bereits Gespräche über Aufhebungsverträge mit dem Vorstand.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Gerichtliche Bestellung statt Aktionärswahl',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der Streit zeigt einen Unterschied im Aktienrecht: Tritt der gesamte Aufsichtsrat zurück, bestellt in der Übergangszeit ein Gericht Ersatzmitglieder. Eine reguläre Hauptversammlung, auf der alle Aktionäre mitstimmen können, findet dafür nicht statt – das Mitbestimmungsrecht der übrigen Anteilseigner ruht währenddessen.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Zugleich sendet Weidmann versöhnliche Signale nach Mailand: „Alle Beteiligten sollten auf einen einvernehmlichen und geordneten Übergang hinarbeiten", sagte er laut Handelsblatt.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Ob sich beide Seiten noch vor der Hauptversammlung im Februar auf einen gemeinsamen Übergang verständigen oder ob es zur Kampfabstimmung kommt, lässt sich aus den vorliegenden Berichten nicht vorhersagen.',
+      },
+    ],
+  },
+  {
     slug: 'bitcoin-crash-quantencomputer-warnung-nsa',
     title: 'Bitcoin fällt um zwölf Prozent nach Warnung vor Quantencomputern',
     teaser:
