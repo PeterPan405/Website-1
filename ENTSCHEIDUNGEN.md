@@ -6036,3 +6036,16 @@ Kacheln gibt es keinen Kursverlauf: weder automatisch (`bebildere()`,
 Kacheln). Die Sichtprüfung beanstandet alles außer einem Foto der Person.
 Für die Wahl von Hand lässt `taugt()` bei Personen Dateien mit „portrait“
 im Namen zu, die es sonst aussortiert.
+
+## Wer in der Überschrift steht, kommt ins Bild
+
+Gegenprobe am 05.12.2026 mit den 20 Kacheln vom 02. bis 05.12. und leerem
+Register: Zu „Warren Buffett gestorben“ fand die Logosuche das Zeichen eines
+fremden „Warren“, das Deckblatt zu Trump trug ein Foto „Kamala Harris meeting
+with Syrian constituents“, „China stützt seine Börse“ und „China-Autos vor
+US-Verbot“ fielen auf ein Containerschiff.
+
+Seitdem: Ein Mensch aus `PERSONEN` hat kein Logo, wird zuerst gesucht, und
+sein Nachname muss im Dateititel stehen (`personenSuchen()`). „China“ allein
+ist kein Hafen-Thema, „Werk“ ist Industrie. Findet sich nichts Passendes,
+bleibt das feste Motiv – lieber das als ein fremdes Bild.

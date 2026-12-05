@@ -336,8 +336,6 @@ export const MOTIVE: Motiv[] = [
     id: 'hafen',
     quelle: '2026-09-24.jpg',
     muster: woerter(
-      'China',
-      'Chinas',
       'Export*',
       'Import*',
       'Zoll',
@@ -356,6 +354,9 @@ export const MOTIVE: Motiv[] = [
       'Auftr*',
       'Produktion',
       'Fabrik*',
+      'Werk',
+      'Werke',
+      'Werks*',
       'Autobauer*',
       'Autoindustrie',
       'Autoaktie*',

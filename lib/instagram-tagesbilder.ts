@@ -485,7 +485,24 @@ export const PERSONEN: [RegExp, string][] = [
   [/\bMusk\b/u, 'Elon Musk'],
   [/\bLagarde/u, 'Christine Lagarde'],
   [/\bWarsh/u, 'Kevin Warsh'],
+  [/\bBuffett/u, 'Warren Buffett'],
+  [/\bHuang\b/u, 'Jensen Huang'],
 ]
+
+/**
+ * Die Suchen nach einem Menschen. Der Nachname muss im Dateititel stehen:
+ * „deepcat" greift in alle Unterkategorien, und am 05.12.2026 trug das
+ * Deckblatt so zu Trump ein Foto „Kamala Harris meeting with Syrian
+ * constituents".
+ */
+export function personenSuchen(kategorie: string): Suche[] {
+  const nachname = kategorie.split(' ').at(-1)!.toLowerCase().replace(/yy$/, '')
+  return ['speech', 'press conference', ''].map((b) => ({
+    begriff: `${b} deepcat:"${kategorie}"`.trim(),
+    person: true,
+    mussEnthalten: nachname,
+  }))
+}
 
 /**
  * Die Suchen für das Deckblatt: zuerst ein Mensch aus den Meldungen des
@@ -500,8 +517,7 @@ export function deckblattSuchen(kacheln: { titel: string; text: string }[]): Suc
       for (const [muster, kategorie] of PERSONEN)
         if (muster.test(k[feld]) && !gesehen.has(kategorie)) {
           gesehen.add(kategorie)
-          for (const b of ['speech', 'press conference', ''])
-            liste.push({ begriff: `${b} deepcat:"${kategorie}"`.trim(), person: true })
+          liste.push(...personenSuchen(kategorie))
         }
   const erste = kacheln[0]
   if (erste)
@@ -536,6 +552,13 @@ export function suchenFuer(titel: string, motiv: string, text = ''): Suche[] {
     es auch dem Notenbankchef vor, aus dem Text nur dem Motiv: „Zinsentscheid
     heute" mit „Dax" im Text bleibt beim Fed-Chef (28.10.2026).
   */
+  /*
+    Steht ein Mensch in der Überschrift, zeigt die Kachel zuerst ihn
+    („Huang jetzt vor dem Senat" hatte kein Foto, „Warren Buffett gestorben"
+    das Logo eines fremden „Warren").
+  */
+  for (const [muster, kategorie] of PERSONEN)
+    if (muster.test(titel)) liste.push(...personenSuchen(kategorie))
   const themaTitel = THEMENSUCHE.find((t) => t.muster.test(titel))
   const themaText = themaTitel ? undefined : THEMENSUCHE.find((t) => t.muster.test(text))
   const themaSuchen = (t: (typeof THEMENSUCHE)[number] | undefined) =>
@@ -831,6 +854,8 @@ const KEIN_UNTERNEHMEN = new Set([
  * Name aussieht (groß geschrieben) und kein Thema ist (`KEIN_UNTERNEHMEN`).
  */
 export function logoName(titel: string): string | null {
+  /* Ein Mensch hat kein Logo: „Warren Buffett" fand „Warren-logo--white". */
+  if (PERSONEN.some(([muster]) => muster.test(titel))) return null
   const wort =
     titel
       .trim()

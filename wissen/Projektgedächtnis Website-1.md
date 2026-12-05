@@ -27,6 +27,7 @@ Repository – dieser Ordner ist ein Abbild und wird erzeugt, nicht gepflegt.
     - [[Die Zahlenkarte geht vollautomatisch hinaus#Schlagzeile, keine Zahlenkolonne|Schlagzeile, keine Zahlenkolonne]]
     - [[Die Zahlenkarte geht vollautomatisch hinaus#Der Podcast ist eingestellt|Der Podcast ist eingestellt]]
     - [[Die Zahlenkarte geht vollautomatisch hinaus#Bei einem Todesfall das Gesicht, nicht der Kurs|Bei einem Todesfall das Gesicht, nicht der Kurs]]
+    - [[Die Zahlenkarte geht vollautomatisch hinaus#Wer in der Überschrift steht, kommt ins Bild|Wer in der Überschrift steht, kommt ins Bild]]
 - **2026-11-10** – [[Dauerthemen]]
 - **2026-10-27** – [[Die Designsprache von IM Capital]]
 - **2026-10-21** – [[Jeden Tag neue Bilder]]
