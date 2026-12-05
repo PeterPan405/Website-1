@@ -57,8 +57,69 @@ import {
   SP500_RUECKSCHLAEGE,
   SP500_SCHWARZE_TAGE,
 } from './instagram-reihen-gold-aktien.ts'
+import { BIP_JE_KOPF_KKP_2025 } from './instagram-reihen-bip-kopf.ts'
 
 export const zahlenkarten: Zahlenkarte[] = [
+  {
+    /*
+      Zahlenkarte 05.12.2026, „Wirtschaftskraft je Kopf: Deutschland Platz 9“ –
+      vollautomatisch, Aufhänger-Typ „Weltkarte/Länder“ – zuletzt am 28.11.,
+      also außerhalb der sieben Tage (29.11. Barometer, 30.11. Rangliste,
+      01.12. Geschichte, 02.12. Kalender, 03.12. Damals/heute, 04.12.
+      Mythos/Fakt). Einseiter nach zwei Karussells (03./04.12.). Art
+      laenderkarte – zuletzt 28.11., außerhalb der sieben Tage; Form anders
+      als am Vortag (Dossier).
+
+      Verworfen heute: Durchschnittslöhne Europa (OECD AV_AN_WAGE im Bestand)
+      – die viel geteilte OECD-Rangliste „Taxing Wages 2026“ (euronews,
+      15.05.2026) zeigt Deutschland kaufkraftbereinigt auf Platz 2, unser
+      Bestand auf Platz 8; zwei OECD-Zahlen, die sich widersprechen, gehen
+      nicht unter unserem Namen hinaus.
+
+      Daily News des Tages: TSMC, Bayer, Nasdaq-Nachthandel, OECD zu KI,
+      US-Jobs – keine Länderzahlen.
+
+      Zahlen: data/snapshots/laender.json, bipProKopfKKP (Weltbank,
+      NY.GDP.PCAP.PP.CD), Jahr 2025 für alle 31 Kartenländer, eingefroren in
+      data/instagram-reihen-bip-kopf.ts. Kein Warum für Luxemburg und Irland
+      über die Abgrenzung der Quelle hinaus.
+    */
+    art: 'laenderkarte',
+    datum: '2026-12-05',
+    freigabe: '2026-12-05',
+    titel: [{ text: 'BIP je Einwohner:' }, { text: 'Deutschland Platz 9.', gruen: true }],
+    unterzeile: 'Wirtschaftsleistung 2025, kaufkraftbereinigt, in Tsd. US-Dollar.',
+    einheit: '',
+    stellen: 0,
+    von: 45,
+    bis: 105,
+    hervor: 'DEU',
+    werte: Object.fromEntries(
+      Object.entries(BIP_JE_KOPF_KKP_2025).map(([land, wert]) => [
+        land,
+        Math.round(wert / 1000),
+      ])
+    ),
+    fusszeile:
+      'Stand: 2025 | Quelle: Weltbank (World Development Indicators, NY.GDP.PCAP.PP.CD)',
+    text:
+      'Wie viel Wirtschaftsleistung kommt in Europa auf jeden Einwohner? Deutschland liegt auf Platz 9 von 31. 🌍\n\n' +
+      'BIP je Einwohner 2025, kaufkraftbereinigt (US-Dollar):\n' +
+      'Luxemburg: 156.542 $\n' +
+      'Irland: 155.089 $\n' +
+      'Norwegen: 104.044 $\n' +
+      'Schweiz: 102.513 $\n' +
+      'Niederlande: 87.320 $\n' +
+      'Deutschland: 75.407 $ – Platz 9\n' +
+      'Frankreich: 63.975 $\n' +
+      'Italien: 62.803 $\n' +
+      'Polen: 54.262 $\n' +
+      'Bulgarien: 44.451 $ – der niedrigste Wert auf der Karte\n\n' +
+      'Luxemburg kommt damit auf gut das Dreieinhalbfache von Bulgarien.\n\n' +
+      'Das ist kein Lohn: Gezählt wird die gesamte Wertschöpfung eines Landes – samt Unternehmensgewinnen und Staatseinnahmen –, geteilt durch die Einwohnerzahl. Kaufkraftbereinigt heißt: umgerechnet so, dass ein Dollar überall gleich viel kauft.\n\n' +
+      'Quelle: Weltbank, World Development Indicators (NY.GDP.PCAP.PP.CD), Jahr 2025',
+    schlagworte: ['europa', 'wirtschaft', 'bip', 'deutschland', 'finanzen'],
+  },
   {
     /*
       Zahlenkarte 04.12.2026, „Fallen Aktien, steigt Gold? Mythos oder Fakt.“ –
