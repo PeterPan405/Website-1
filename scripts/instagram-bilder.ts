@@ -213,7 +213,7 @@ for (const [i, kachel] of plan.kacheln.entries()) {
     Sichtprüfung wie jedes andere Bild.
   */
   if (!gefunden) {
-    const name = logoName(kachel.titel)
+    const name = todesnachricht(kachel) ? null : logoName(kachel.titel)
     if (name) {
       try {
         for (const seite of await sucheLogo(name)) {

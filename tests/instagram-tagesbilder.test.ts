@@ -632,6 +632,64 @@ pruefe(
   )
 }
 
+/*
+  Gegenprobe über 20 Artikel (02.–05.12.2026): fünf Bilder passten nicht zum
+  Thema. Jeder Fall steht hier.
+*/
+{
+  const trump = deckblattSuchen([{ titel: 'Trump hält Rede', text: '' }])[0]
+  pruefe(
+    'Deckblatt Trump: „Kamala Harris meeting …" taugt nicht, ein Trump-Foto schon',
+    !taugt(
+      { ...gut, titel: 'File:Kamala Harris meeting with Syrian constituents. 01.jpg' },
+      leer,
+      trump.mussEnthalten,
+      undefined,
+      true
+    ) &&
+      taugt(
+        { ...gut, titel: 'File:President Donald Trump delivers a speech.jpg' },
+        leer,
+        trump.mussEnthalten,
+        undefined,
+        true
+      )
+  )
+  pruefe(
+    'Ein Mensch hat kein Logo: Buffett, Huang',
+    logoName('Warren Buffett gestorben') === null &&
+      logoName('Huang jetzt vor dem Senat') === null
+  )
+  const huang = suchenFuer('Huang jetzt vor dem Senat', 'kapitol')[0]
+  pruefe(
+    'Mensch in der Überschrift: zuerst er selbst, mit Namen im Dateititel',
+    huang.person === true &&
+      huang.begriff.includes('Jensen Huang') &&
+      huang.mussEnthalten === 'huang',
+    JSON.stringify(huang)
+  )
+  const m = (titel: string) => bebildere([{ titel, text: '' }])[0].motiv
+  pruefe(
+    'China stützt seine Börse: Börse, kein Containerschiff',
+    m('China stützt seine Börse') === 'boerse',
+    m('China stützt seine Börse') ?? ''
+  )
+  pruefe(
+    'China-Autos: Industrie, kein Containerschiff',
+    m('China-Autos vor US-Verbot') === 'industrie',
+    m('China-Autos vor US-Verbot') ?? ''
+  )
+  pruefe(
+    'Werksschließung: Industrie, kein Sparschwein',
+    m('Ford schließt Kölner Werk') === 'industrie',
+    m('Ford schließt Kölner Werk') ?? ''
+  )
+  pruefe(
+    'Gegenprobe: Chinas Exporte bleiben beim Hafen',
+    m('Chinas Exporte brechen ein') === 'hafen'
+  )
+}
+
 console.log(
   failed === 0 ? '\nAlle Prüfungen bestanden.' : `\n${failed} Prüfung(en) fehlgeschlagen.`
 )
