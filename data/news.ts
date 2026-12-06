@@ -101,6 +101,282 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    slug: 'mercedes-benz-werke-erhalten',
+    title: 'Mercedes-Benz einigt sich: Alle deutschen Werke bleiben erhalten',
+    metaTitle: 'Mercedes-Benz: Alle deutschen Werke bleiben erhalten',
+    teaser:
+      'Wochenlang stritten Mercedes-Benz und die Beschäftigten über Sparpläne. Nun gibt es einen Kompromiss: Werksschließungen sind vom Tisch.',
+    category: 'Märkte',
+    publishedAt: '2026-12-06T07:50:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['mercedes-benz', 'autoindustrie', 'standortsicherung', 'tarifstreit'],
+    relatedTopics: ['aktie'],
+    relatedSymbols: ['mercedes-benz'],
+    sources: [
+      {
+        label:
+          'tagesschau.de, 05.12.2026, 18:24 Uhr: „Mercedes-Benz will alle deutschen Werke erhalten"',
+        url: 'https://www.tagesschau.de/wirtschaft/unternehmen/mercedes-benz-werke-100.html',
+      },
+      {
+        label:
+          'onvista, dpa-AFX-Meldung vom 05.12.2026, 18:20 Uhr: „ROUNDUP/Einigung zu Arbeitskosten: Mercedes-Benz will Werke erhalten"',
+        url: 'https://www.onvista.de/news/2026/12-05-roundup-einigung-zu-arbeitskosten-mercedes-benz-will-werke-erhalten-0-10-26587510',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Mercedes-Benz und die Beschäftigten haben sich im Streit um Sparpläne auf einen Kompromiss geeinigt. Wochenlang hatte das Unternehmen Kosten senken wollen, zuletzt standen auch Schließungen einzelner deutscher Werke im Raum. Diese sind nach der Einigung vom Tisch.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was die Einigung konkret enthält, bleibt offen',
+      },
+      {
+        type: 'paragraph',
+        text: 'Tagesschau.de und die Nachrichtenagentur dpa-AFX melden die Einigung übereinstimmend als „Einigung zu Arbeitskosten". Welche einzelnen Zugeständnisse beide Seiten dabei gemacht haben – etwa bei Löhnen, Schichtmodellen oder Investitionszusagen –, geht aus den vorliegenden Meldungen nicht hervor. Das wird an dieser Stelle deshalb auch nicht behauptet.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Zwei Wege aus demselben Kostendruck',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der Kostendruck in der deutschen Autoindustrie ist bei Mercedes-Benz derselbe wie anderswo – die Antwort darauf nicht. Ford hatte erst Anfang Dezember angekündigt, die Autoproduktion in seinem Kölner Werk nach 100 Jahren einzustellen. Mercedes-Benz wählt den anderen Weg: Kosten sinken nicht durch Schließung, sondern durch eine Einigung, die den Standort erhält.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Eine Standortsicherung ist fast immer ein Tausch – Beschäftigte oder Gewerkschaft geben bei Kosten nach, das Unternehmen gibt im Gegenzug eine Garantie für Arbeitsplätze oder Werke. Ob sich dieser Tausch für beide Seiten lohnt, hängt an Details, die diese Einigung bislang nicht öffentlich macht.',
+      },
+    ],
+  },
+  {
+    slug: 'baaja-genehmigungsreform-usa',
+    title: 'USA beschleunigen Genehmigungen für Energieprojekte',
+    teaser:
+      'Ein neues US-Gesetz soll jahrelange Genehmigungsverfahren für Energieprojekte verkürzen. Wie stark Verbraucher das bei der Stromrechnung spüren, ist umstritten.',
+    category: 'Märkte',
+    publishedAt: '2026-12-06T07:45:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 5,
+    tags: ['usa', 'energiepolitik', 'strompreise', 'gesetzgebung'],
+    relatedTopics: ['rohstoffe'],
+    relatedSymbols: ['nextera'],
+    sources: [
+      {
+        label:
+          'CNBC, 05.12.2026, 08:54 Uhr (Ortszeit): „Trump just signed a law to speed up energy projects. What it means for consumers and businesses"',
+        url: 'https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'US-Präsident Donald Trump hat den „Bipartisan American Affordability and Jobs Act" (BAAJA) unterzeichnet. Das Gesetz gilt laut CNBC als die weitreichendste Reform der föderalen Genehmigungsverfahren seit Jahrzehnten und soll Energieprojekte schneller von der Planung zum Bau bringen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Jahrzehnte für eine Leitung, Milliarden an Mehrkosten',
+      },
+      {
+        type: 'paragraph',
+        text: 'CNBC nennt Beispiele für die bisherige Praxis: Die Stromleitung SunZia brauchte fast zwei Jahrzehnte für ihre Genehmigung, der Bau selbst nur drei Jahre. Die Erdgaspipeline Mountain Valley sollte Ende 2018 fertig sein, ging aber erst im Juni 2024 in Betrieb – die Kosten stiegen dabei von 3,5 auf 9,6 Milliarden Dollar. Das Gesetz soll solche Verzögerungen verkürzen, gerade weil der Strombedarf durch Künstliche Intelligenz, Elektrifizierung und zurückverlagerte Produktion steigt.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: '251 Dollar oder 78 Dollar – zwei Schätzungen, ein Gesetz',
+      },
+      {
+        type: 'paragraph',
+        text: 'Wie stark das die Stromrechnung der Verbraucher senkt, schätzen die Quellen sehr unterschiedlich ein. Das Weiße Haus rechnet mit bis zu 251 Dollar weniger pro Jahr für einen durchschnittlichen Haushalt. Die unabhängige Rhodium Group kommt auf 50 bis 78 Dollar jährlich – und das erst bis zum Jahr 2040. Diese Angaben stammen aus dem CNBC-Bericht; eine zweite, unabhängige Quelle lag für diese Meldung nicht vor.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Eine Regierung, die ein eigenes Gesetz bewirbt, und eine unabhängige Forschungsgruppe kommen auf Zahlen, die um mehr als das Dreifache auseinanderliegen. Wer eine Spareffekt-Prognose liest, sollte deshalb immer fragen, wer sie veröffentlicht hat und über welchen Zeitraum sie gerechnet ist.',
+      },
+    ],
+  },
+  {
+    slug: 'anthropic-nasdaq-100-aufnahme',
+    title: 'Anthropic steigt in US-Auswahlindex auf, OpenAI wächst langsamer als geplant',
+    metaTitle: 'Anthropic steigt in den Nasdaq 100 auf',
+    teaser:
+      'Nur einen Monat nach dem Börsengang nimmt der Nasdaq Anthropic in seinen Auswahlindex auf. Bei OpenAI stockt laut einem Bericht das Umsatzwachstum.',
+    category: 'Märkte',
+    publishedAt: '2026-12-06T07:40:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 5,
+    tags: ['anthropic', 'openai', 'nasdaq-100', 'ki-aktien'],
+    relatedTopics: ['aktie', 'etf'],
+    relatedSymbols: ['nasdaq-100'],
+    sources: [
+      {
+        label:
+          'tagesschau.de, 04.12.2026, 14:26 Uhr: „Marktbericht: Aufnahme in den Nasdaq 100 – Ritterschlag für Anthropic"',
+        url: 'https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-anthropic-100.html',
+      },
+      {
+        label:
+          'onvista, 04.12.2026, 13:57 Uhr: „KI-Pionier unter den wertvollsten US-Firmen: Anthropics Aktie liegt weit über dem Ausgabepreis – ist aber teuer"',
+        url: 'https://www.onvista.de/news/2026/12-04-anthropics-aktie-liegt-weit-ueber-dem-ausgabepreis-ist-aber-teuer-40338625-19-26586974',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Der Börsenbetreiber Nasdaq hat mitgeteilt, dass die KI-Firma Anthropic zum 21. Dezember in den Auswahlindex Nasdaq 100 aufgenommen wird. Es ist erst gut ein Monat her, dass Anthropic an die Börse gegangen ist – nach SpaceX im Sommer ist es bereits der zweite Tech-Riese, der auf diesem schnellen Weg in den Index einsteigt.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Die „Fast-Entry"-Regel und was sie auslöst',
+      },
+      {
+        type: 'paragraph',
+        text: 'Normalerweise prüft der Nasdaq seine 100 größten Technologiewerte nur einmal im Jahr neu. Die „Fast-Entry"-Regel erlaubt eine schnellere Aufnahme, wenn ein neu notiertes Unternehmen eine Bewertung von in der Regel mindestens 100 Milliarden Dollar erreicht. Anthropic kam bei seinem Börsengang auf rund zwei Billionen Dollar Gesamtbewertung und sammelte etwa 107 Milliarden Dollar ein – nach Angaben von tagesschau.de der größte Börsengang aller Zeiten. Die Aktie, ausgegeben zu 83 Dollar, notiert inzwischen bei knapp 120 Dollar.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Aufnahme ist für Anthropic mehr als ein Etikett: Fondsmanager und Indexanbieter, die den Nasdaq 100 nachbilden, müssen die Aktie nun in ihre Produkte aufnehmen. Das kann laut tagesschau.de zusätzliche Milliarden Dollar an Nachfrage auslösen, unabhängig davon, wie Anleger das Unternehmen selbst einschätzen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'OpenAI: Umsatzziel um ein Fünftel verfehlt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Für den Konkurrenten OpenAI lief es zuletzt schlechter. Das Wall Street Journal berichtete laut tagesschau.de unter Berufung auf mit der Sache vertraute Personen, der auf das Jahr hochgerechnete Umsatz habe Ende November bei 50 Milliarden Dollar gelegen – ebenso hoch wie zwei Monate zuvor und rund 20 Prozent unter dem, was das Management angepeilt hatte. Als Grund nannte der Bericht einen schleppenden Start des jüngsten Modells GPT-6.2. OpenAI selbst hat sich dazu nach den vorliegenden Quellen nicht geäußert, die Zahl gilt deshalb als unbestätigt.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Eine Umsatzprognose ist ein Versprechen, keine Garantie. Stagniert der tatsächliche Umsatz zwei Monate in Folge, während das Ziel weiter steigen sollte, öffnet sich eine Lücke zwischen Guidance und Ist-Zahlen – genau die Lücke, die Investoren bei einem noch nicht börsennotierten Unternehmen wie OpenAI besonders schwer selbst überprüfen können.',
+      },
+    ],
+  },
+  {
+    slug: 'pflegereform-koalition-einigung',
+    title: 'Koalition einigt sich auf Nachbesserungen an der Pflegereform',
+    teaser:
+      'Nach Protesten gegen erste Sparpläne haben die Regierungsfraktionen die Pflegereform nachgebessert. Die Verhinderungspflege bleibt, wird aber begrenzt.',
+    category: 'Vorsorge',
+    publishedAt: '2026-12-06T07:35:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['pflegeversicherung', 'pflegereform', 'sozialversicherung'],
+    relatedTopics: ['rente'],
+    relatedSymbols: [],
+    sources: [
+      {
+        label:
+          'tagesschau.de, 04.12.2026, 13:45 Uhr: „Koalition einigt sich auf Änderungen an Pflegereform"',
+        url: 'https://www.tagesschau.de/inland/innenpolitik/koalition-aenderungen-pflegereform-100.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die Regierungsfraktionen haben sich auf Nachbesserungen an der geplanten Pflegereform verständigt. Die Pflegeversicherung steckt nach Angaben von tagesschau.de in der Krise, erste Sparpläne der Koalition waren zuvor auf Protest gestoßen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Verhinderungspflege bleibt, Pflegegrad 1 bekommt Aufschub',
+      },
+      {
+        type: 'paragraph',
+        text: 'Konkret bleibt die sogenannte Verhinderungspflege erhalten – sie zahlt pflegenden Angehörigen eine Ersatzkraft, wenn sie selbst verhindert sind, etwa durch Krankheit oder Urlaub. Sie wird nach der Einigung aber begrenzt. Für den Pflegegrad 1, die niedrigste Pflegestufe, gibt es einen Aufschub bei den ursprünglich geplanten Einschnitten. Weitere Details zur Gegenfinanzierung nennt die Quelle nicht. Diese Meldung liegt bislang nur bei tagesschau.de vor, eine zweite unabhängige Quelle dazu wurde nicht gefunden.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Warum die Pflegeversicherung überhaupt unter Druck steht',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die soziale Pflegeversicherung finanziert sich über Beiträge von Beschäftigten und Arbeitgebern, nicht über Rücklagen am Kapitalmarkt. Steigt die Zahl der Pflegebedürftigen schneller als die Zahl der Beitragszahler, wächst die Lücke zwischen Einnahmen und Ausgaben – genau das beschreibt tagesschau.de als Ausgangspunkt der aktuellen Sparpläne.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Jede Nachbesserung an einer Sozialversicherung ist eine Umverteilung zwischen Gruppen – wer von der erhaltenen Verhinderungspflege profitiert, zahlt an anderer Stelle der Reform womöglich mit. Ohne die noch ausstehenden Details zur Gegenfinanzierung lässt sich nicht sagen, wessen Rechnung am Ende steigt.',
+      },
+    ],
+  },
+  {
+    slug: 'nvidia-huang-bilanzbericht-verzoegert',
+    title: 'Nvidia verzögert Quartalsbericht, Trump geht auf Distanz zu Huang',
+    metaTitle: 'Nvidia verzögert Quartalsbericht, Trump auf Distanz zu Huang',
+    teaser:
+      'Nvidia meldet seinen Quartalsbericht nicht fristgerecht bei der US-Börsenaufsicht. US-Präsident Trump rückt im Fall seines Chefs Jensen Huang ab.',
+    category: 'Märkte',
+    publishedAt: '2026-12-06T07:30:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 6,
+    tags: ['nvidia', 'jensen-huang', 'sec', 'unternehmensfuehrung'],
+    relatedTopics: ['aktie', 'anlegerpsychologie'],
+    relatedSymbols: ['nvidia'],
+    sources: [
+      {
+        label:
+          'CNBC, 04.12.2026, 16:50 Uhr (Ortszeit): „Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer"',
+        url: 'https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html',
+      },
+      {
+        label:
+          'tagesschau.de, 04.12.2026, 15:27 Uhr: „Spionage-Affäre um Nvidia-Chef: Trump geht auf Distanz zu Huang"',
+        url: 'https://www.tagesschau.de/ausland/amerika/trump-nvidia-huang-100.html',
+      },
+      {
+        label:
+          'CNBC, 04.12.2026, 13:14 Uhr (Ortszeit): „Odds that Jensen Huang departs Nvidia again rise after congressional testimony"',
+        url: 'https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Nvidia hat der US-Börsenaufsicht SEC mitgeteilt, dass es seinen Quartalsbericht (10-Q) nicht fristgerecht einreichen kann. Nach Angaben von CNBC ist es das erste Mal seit September 2006, dass Nvidia diese Frist verpasst – damals ging es um eine Prüfung der eigenen Aktienoptionen, an deren Ende der Konzern seine Finanzergebnisse neu aufstellen musste.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Der Vorstand prüft seit dem 8. November',
+      },
+      {
+        type: 'paragraph',
+        text: 'Laut der SEC-Mitteilung, über die CNBC berichtet, hat der Nvidia-Vorstand bereits am 8. November eine Untersuchung eingeleitet: Sie soll klären, ob die Beziehung von Konzernchef Jensen Huang zu einer früheren Megaspeed-Managerin gegen US-Recht oder gegen konzerneigene Verhaltensregeln verstoßen hat. Geprüft werden außerdem Beziehungen Huangs zu weiteren Mitarbeitern sowie – unabhängig davon – eine private Verbindung des früheren Nvidia-Managers Ajay Puri zu einer Vertriebsmanagerin des Kunden Super Micro. Die Untersuchung schließt laut CNBC auch mögliche Verstöße gegen US-Exportkontrollen ein.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Huang räumt vor dem Senat Chip-Schmuggel ein, Trump wird vorsichtiger',
+      },
+      {
+        type: 'paragraph',
+        text: 'Huang hatte zuvor in einer mehrstündigen Senatsanhörung erstmals öffentlich eingeräumt, dass Nvidia-Chips illegal nach China gelangt seien. Nach Angaben von tagesschau.de sagte US-Präsident Trump der „New York Times", Republikaner im Kongress sollten bei der Aufklärung „alles unternehmen, um sich wohlzufühlen" – er bekräftigte zwar, Huang solle an der Spitze bleiben, könne seine Meinung dazu aber „sehr leicht" ändern.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Wetten auf Huangs Abgang',
+      },
+      {
+        type: 'paragraph',
+        text: 'Auf der Prognosebörse Kalshi ist die gehandelte Wahrscheinlichkeit, dass Huang bis März als Vorstandschef ausscheidet, nach der Anhörung von etwa 20 auf rund 33 Prozent gestiegen, wie CNBC berichtet. Bis Juli liegt sie demnach bei 41 Prozent, bis 2028 bei 48 Prozent. Die Kontrakte werden nach Angaben von CNBC anhand von Berichten der Nachrichtenagentur Bloomberg abgerechnet.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Ein verpasster 10-Q-Termin ist ein anderes Signal als eine einzelne schlechte Nachricht: Die SEC verlangt diesen Bericht routinemäßig jedes Quartal, und ihn auszulassen bedeutet, dass das Unternehmen selbst Zweifel an seinen eigenen internen Kontrollen hat. Die Kalshi-Quoten zeigen zugleich, wie Marktteilnehmer eine politische Unsicherheit – hier Huangs Verbleib im Amt – in eine handelbare, eingepreiste Wahrscheinlichkeit übersetzen.',
+      },
+    ],
+  },
+  {
     slug: 'us-jobbericht-november-ueberraschender-stellenabbau',
     title: 'US-Wirtschaft baut im November überraschend Stellen ab',
     teaser:

@@ -1,0 +1,26 @@
+{
+  "zusammenfassung": "Mercedes-Benz sichert seine deutschen Werke, die USA beschleunigen Energie-Genehmigungen, Anthropic steigt in den Nasdaq 100 auf, die Pflegereform wird nachgebessert, und Nvidia verzögert seinen Quartalsbericht.",
+  "kacheln": [
+    {
+      "titel": "Mercedes behält alle Werke",
+      "text": "Mercedes-Benz und die Beschäftigten einigten sich im Streit um Sparpläne. Zuletzt erwogene Werksschließungen in Deutschland sind damit vom Tisch."
+    },
+    {
+      "titel": "Neues US-Gesetz für Energie",
+      "text": "Die USA beschleunigen per Gesetz Genehmigungen für Energieprojekte. Das Weiße Haus erwartet dadurch niedrigere Stromkosten, unabhängige Schätzungen fallen deutlich kleiner aus."
+    },
+    {
+      "titel": "Anthropic im US-Auswahlindex",
+      "text": "Anthropic steigt nur einen Monat nach seinem Börsengang in den Nasdaq 100 auf. Konkurrent OpenAI wuchs laut einem Bericht zuletzt deutlich langsamer als geplant."
+    },
+    {
+      "titel": "Pflegereform: Einigung",
+      "text": "Die Koalition besserte die Pflegereform nach Protesten nach. Die Verhinderungspflege bleibt erhalten, wird künftig aber begrenzt."
+    },
+    {
+      "titel": "Trump rückt von Huang ab",
+      "text": "Nvidia kann seinen Quartalsbericht nicht fristgerecht einreichen. US-Präsident Trump zeigte sich im Fall von Konzernchef Jensen Huang zurückhaltender als zuvor."
+    }
+  ],
+  "schlagworte": ["nvidia", "ki", "börse", "aktien", "wirtschaft"]
+}
