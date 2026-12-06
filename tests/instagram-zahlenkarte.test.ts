@@ -35,6 +35,8 @@ import { BITCOIN_WENDEPUNKTE } from '@/data/instagram-reihen-bitcoin'
 import { dauer, rueckgang } from '@/lib/instagram/arten/abstuerze'
 import { plaetze } from '@/lib/instagram/arten/rangwechsel'
 import { BIP_JE_KOPF_KKP_2025 } from '@/data/instagram-reihen-bip-kopf'
+import { BITCOIN_TAGE_HERBST } from '@/data/instagram-reihen-bitcoin-tage'
+import { wochenkerzen } from '@/lib/instagram/arten/kerzen'
 import { ZEHN_JAHRE, ZEHN_JAHRE_STURZ } from '@/data/instagram-reihen-zehn-jahre'
 import {
   SP500_RUECKSCHLAEGE,
@@ -3661,6 +3663,53 @@ for (let i = 1; i < nachDatum.length; i++)
       const z = BIP_JE_KOPF_KKP_2025[land].toLocaleString('de-DE')
       pruefe(`BIP je Kopf: ${name} ${z} $ im Text`, k.text.includes(`${name}: ${z} $`))
     }
+  }
+}
+
+/* 06.12.2026: Bitcoin Woche für Woche – neunmal rot in Folge. Einseiter, kerzen. */
+{
+  const k = karteVom('2026-12-06')
+  pruefe('Bitcoin-Wochen: Karte für den 06.12. sind Kerzen', k?.art === 'kerzen')
+  if (k?.art === 'kerzen') {
+    pruefe(
+      'Bitcoin-Wochen: keine Beanstandung',
+      pruefeZahlenkarte(k).length === 0,
+      pruefeZahlenkarte(k).join(' | ')
+    )
+    pruefe(
+      'Bitcoin-Wochen: Form anders als am Vortag',
+      form(k) !== form(karteVom('2026-12-05')!)
+    )
+    /* Gleiche Wochen wie die Hilfsfunktion der Art – die Karte rechnet sie nach, weil der Import einen Zyklus bildet. */
+    const ref = wochenkerzen(BITCOIN_TAGE_HERBST.map((p) => ({ d: p.d, c: p.c / 1000 })))
+    pruefe(
+      'Bitcoin-Wochen: 13 Wochen, Schlüsse wie wochenkerzen()',
+      k.kerzen.length === 13 &&
+        ref.length === 13 &&
+        k.kerzen.every((c, i) => c.zu === ref[i].zu)
+    )
+    const rot = k.kerzen.map((c) => c.zu < c.auf)
+    let folge = 0
+    for (let i = rot.length - 1; i >= 0 && rot[i]; i--) folge++
+    pruefe('Bitcoin-Wochen: genau neun rote Wochen am Stück', folge === 9, String(folge))
+    /* Gegenprobe: Mit der Kerze ab dem ersten Wochenschluss (statt Vorwochenschluss) wäre die Woche ab 12.10. grün – die Folge risse. */
+    pruefe(
+      'Bitcoin-Wochen: Woche ab 12.10. nach eigener Öffnung grün, nach Vorwoche rot',
+      ref[5].zu > ref[5].auf && k.kerzen[5].zu < k.kerzen[5].auf
+    )
+    const woche = (43018 / 59959 - 1) * 100
+    pruefe(
+      'Bitcoin-Wochen: diese Woche −28,3 % im Text',
+      woche.toFixed(1) === '-28.3' && k.text.includes('28,3 %')
+    )
+    pruefe(
+      'Bitcoin-Wochen: seit 4.10. −50,3 %',
+      ((43018 / 86480 - 1) * 100).toFixed(1) === '-50.3' && k.text.includes('50,3 %')
+    )
+    pruefe(
+      'Bitcoin-Wochen: der 06.12. (laufender Tag) fehlt',
+      BITCOIN_TAGE_HERBST.at(-1)!.d === '2026-12-05'
+    )
   }
 }
 
