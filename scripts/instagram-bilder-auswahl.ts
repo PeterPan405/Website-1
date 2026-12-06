@@ -180,6 +180,15 @@ if (process.env.MODUS === 'kandidaten') {
     if (!/^(Public domain|CC0|PD\b|PDM|CC BY(-SA)? \d)/i.test(k.lizenz))
       throw new Error(`${titel}: Lizenz „${k.lizenz}" ist nicht frei`)
     if (!/^#[0-9a-f]{6}$/i.test(farbe)) throw new Error(`${farbe}: keine Farbe`)
+    /*
+      Dieselbe Sperre wie bei der Wahl (06.12.2026): Das Anthropic-Logo vom
+      07.11. ging ein zweites Mal ins Register, der Test „keine Commons-Datei
+      zweimal“ machte den Bau rot, und der Beitrag hing. Erlaubt bleibt nur,
+      dieselbe Stelle desselben Tages neu zu setzen.
+    */
+    const schonHeute = heute.some((b) => b.stelle === stelle && b.titel === seite.title)
+    if (verwendet.has(seite.title) && !schonHeute)
+      throw new Error(`${titel}: schon verwendet – ein Logo läuft nur einmal`)
     const jpeg = await logobild(seite, farbe)
     if (!jpeg) throw new Error(`${titel}: nicht zu laden`)
     const name = dateiname(DATUM, stelle, seite.title)
@@ -196,6 +205,7 @@ if (process.env.MODUS === 'kandidaten') {
     const alt = heute.findIndex((b) => b.stelle === stelle)
     if (alt >= 0) heute[alt] = eintrag
     else heute.push(eintrag)
+    verwendet.add(seite.title)
     console.log(`Stelle ${stelle}: ${seite.title} (${k.lizenz}) auf ${farbe}`)
   }
   register[DATUM] = einmalig(heute)
