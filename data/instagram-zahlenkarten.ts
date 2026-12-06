@@ -58,8 +58,86 @@ import {
   SP500_SCHWARZE_TAGE,
 } from './instagram-reihen-gold-aktien.ts'
 import { BIP_JE_KOPF_KKP_2025 } from './instagram-reihen-bip-kopf.ts'
+import { BITCOIN_TAGE_HERBST } from './instagram-reihen-bitcoin-tage.ts'
+
+/** Wochen (Montag bis Sonntag) aus BITCOIN_TAGE_HERBST, in Tsd. $ – wie `wochenkerzen()` in arten/kerzen.ts, das hier nicht importiert werden kann (Zyklus über arten/index.ts). */
+function bitcoinWochen() {
+  const wochen = new Map<string, number[]>()
+  for (const p of BITCOIN_TAGE_HERBST) {
+    const t = new Date(`${p.d}T12:00:00Z`)
+    t.setUTCDate(t.getUTCDate() - ((t.getUTCDay() + 6) % 7))
+    const montag = t.toISOString().slice(0, 10)
+    wochen.set(montag, [...(wochen.get(montag) ?? []), p.c / 1000])
+  }
+  return [...wochen.entries()].map(([montag, c]) => ({
+    montag,
+    auf: c[0],
+    zu: c.at(-1)!,
+    hoch: Math.max(...c),
+    tief: Math.min(...c),
+  }))
+}
 
 export const zahlenkarten: Zahlenkarte[] = [
+  {
+    /*
+      Zahlenkarte 06.12.2026, „Bitcoin Woche für Woche: neunmal rot in Folge“ –
+      vollautomatisch, Sonntags-Wochenrückblick, Aufhänger-Typ „Barometer“ –
+      zuletzt 29.11., außerhalb der sieben Tage (30.11. Rangliste, 01.12.
+      Geschichte, 02.12. Kalender, 03.12. Damals/heute, 04.12. Mythos/Fakt,
+      05.12. Weltkarte). Pool Nr. 16 („Wochenkerzen“). Art kerzen – im Feed
+      noch nie gelaufen (nur Musterkarte 15.11.); Form anders als am Vortag.
+      Einseiter (05.12. Einseiter, 03./04.12. Karussells).
+
+      Daily News des Tages: Mercedes, US-Energiegesetz, Anthropic, Pflege,
+      Trump/Huang – kein Bitcoin.
+
+      Zahlen: Yahoo-Chart-Schnittstelle BTC-USD, Tagesschlüsse (UTC), gelesen
+      am 06.12.2026 über quellen-holen.yml, eingefroren in
+      data/instagram-reihen-bitcoin-tage.ts. Woche = Montag bis Sonntag
+      (Bitcoin wird rund um die Uhr gehandelt); die Kerze beginnt beim
+      Schluss der Vorwoche, damit Rot/Grün dasselbe sagt wie die Veränderung
+      zur Vorwoche. Die laufende Woche endet am Samstag, 05.12. Kein Warum:
+      Keine gelesene Quelle nennt den Grund für die Woche – das NSA-Thema vom
+      03.12. stand in den Daily News des 04.12., die Karte schreibt es nicht
+      hinein.
+    */
+    art: 'kerzen',
+    datum: '2026-12-06',
+    freigabe: '2026-12-06',
+    titel: [
+      { text: 'Bitcoin Woche für Woche:' },
+      { text: 'Neunmal rot in Folge.', gruen: true },
+    ],
+    unterzeile:
+      'Je Woche eine Kerze ab dem Schluss der Vorwoche. Rot = tiefer geschlossen.',
+    einheit: 'Tsd. $',
+    kerzen: bitcoinWochen().map((w, i, alle) => {
+      const auf = i === 0 ? w.auf : alle[i - 1].zu
+      return {
+        name: `${Number(w.montag.slice(8, 10))}.${Number(w.montag.slice(5, 7))}.`,
+        auf,
+        zu: w.zu,
+        hoch: Math.max(auf, w.hoch),
+        tief: Math.min(auf, w.tief),
+      }
+    }),
+    marke: { bei: 12, text: 'diese Woche' },
+    fusszeile:
+      'Stand: 05.12.2026 | Quelle: Yahoo Finance (BTC-USD, Tagesschlüsse UTC); eigene Rechnung',
+    text:
+      'Bitcoin Woche für Woche – seit Anfang Oktober nur noch rote Kerzen. 📉\n\n' +
+      'Neun Wochen in Folge schloss Bitcoin tiefer als in der Vorwoche. Diese Woche (bis Samstag, 5.12.) ging es von 59.959 $ auf 43.018 $ – ein Minus von 28,3 %.\n\n' +
+      'Die Wochen davor:\n' +
+      '• Woche ab 9.11.: −12,4 %\n' +
+      '• Woche ab 16.11.: −6,3 %\n' +
+      '• Woche ab 23.11.: −2,0 %\n\n' +
+      'Seit dem Wochenschluss vom 4.10. (86.480 $) liegt Bitcoin damit 50,3 % tiefer.\n\n' +
+      'So ist gerechnet: Woche = Montag bis Sonntag, Tagesschlüsse in US-Dollar (UTC). Jede Kerze beginnt beim Schluss der Vorwoche; der Docht zeigt den höchsten und tiefsten Tagesschluss der Woche. Die laufende Woche endet hier am Samstag.\n\n' +
+      'Vergangene Kurse sind keine Prognose.\n\n' +
+      'Quelle: Yahoo Finance (BTC-USD), Tagesschlüsse; eigene Rechnung',
+    schlagworte: ['bitcoin', 'krypto', 'wochenrueckblick', 'boerse', 'finanzen'],
+  },
   {
     /*
       Zahlenkarte 05.12.2026, „Wirtschaftskraft je Kopf: Deutschland Platz 9“ –
