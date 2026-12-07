@@ -101,6 +101,267 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    slug: 'us-notenbank-zinsentscheidung-dezember',
+    title: 'US-Notenbank entscheidet am Mittwoch über weitere Zinserhöhung',
+    teaser:
+      'Die US-Notenbank tagt am Mittwoch und dürfte die Zinsen erneut anheben. Die Inflation ist hoch – trotzdem birgt der Schritt laut einem Kommentar Risiken.',
+    category: 'Geldpolitik',
+    publishedAt: '2026-12-07T07:50:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['fed', 'notenbank', 'zinsen', 'inflation', 'geldpolitik'],
+    relatedTopics: ['notenbanken-geldpolitik', 'inflation'],
+    relatedSymbols: ['sp500', 'dax'],
+    sources: [
+      {
+        label:
+          'Handelsblatt, Kolumne von Andreas Neuhaus vom 06.12.2026, 13:43 Uhr: „Die Fed steht vor einer Entscheidung, die sie bereuen könnte"',
+        url: 'https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/geldpolitik-die-fed-steht-vor-einer-entscheidung-die-sie-bereuen-koennte/100273078.html',
+      },
+      {
+        label:
+          'federalreserve.gov, Terminkalender der Notenbank (Stand 07.12.2026): Offenmarktausschuss tagt am 8. und 9. Dezember 2026',
+        url: 'https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die US-Notenbank kommt am 8. und 9. Dezember zu ihrer letzten Sitzung des Jahres zusammen. Die Entscheidung über die Zinsen fällt am Mittwoch. Nach Einschätzung des Handelsblatt-Kolumnisten Andreas Neuhaus dürfte die Notenbank den Leitzins zum zweiten Mal in diesem Jahr anheben.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Hohe Inflation, aber auch Gegenargumente',
+      },
+      {
+        type: 'paragraph',
+        text: 'Neuhaus begründet die erwartete Erhöhung mit einer Inflation in den USA, die ihm zufolge weiterhin zu hoch ist. Gleichzeitig warnt er davor, dass die Notenbank damit einen Fehler machen könnte. Er verweist auf ernst zu nehmende Gegenargumente, nennt diese im Text aber nicht konkret. Eine genaue Inflationsrate oder der aktuelle Leitzins werden in der Kolumne nicht genannt.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Kritik aus dem Weißen Haus ist programmiert',
+      },
+      {
+        type: 'paragraph',
+        text: 'US-Präsident Donald Trump fordert seit Monaten niedrigere Zinsen und dürfte eine Erhöhung voraussichtlich kritisieren. Neuhaus warnt ausdrücklich davor, allein aus Abneigung gegen Trump automatisch die Gegenposition zu beziehen. Welche Entscheidung die Notenbank am Mittwoch tatsächlich trifft, ist vorab nicht bekannt.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Eine Notenbank, die zwischen hoher Inflation und politischem Druck aus dem Weißen Haus entscheidet, hat keine bequeme Wahl. Wer die Entscheidung bewertet, sollte das unabhängig davon tun, von wem der Druck kommt – in die eine wie die andere Richtung.',
+      },
+    ],
+  },
+  {
+    slug: 'us-militaer-tanker-hormus-gestoppt',
+    title: 'US-Militär legt Tanker vor der Straße von Hormus lahm',
+    teaser:
+      'Das US-Zentralkommando hat einen Tanker im Golf von Oman gestoppt, der ein Hafenverbot gegen Iran umgehen wollte. Gespräche über eine Lockerung stocken weiter.',
+    category: 'Märkte',
+    publishedAt: '2026-12-07T07:45:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 5,
+    tags: ['iran', 'hormus', 'oelpreis', 'tanker', 'golf-von-oman'],
+    relatedTopics: ['rohstoffe'],
+    relatedSymbols: ['brent', 'wti'],
+    sources: [
+      {
+        label:
+          'CNBC, 07.12.2026 (Ortszeit): „U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall"',
+        url: 'https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Das US-Zentralkommando (CENTCOM) hat nach eigenen Angaben am Sonntag einen Tanker im Golf von Oman außer Betrieb gesetzt. Das unter der Flagge Angolas fahrende Schiff „Fogas" habe einen iranischen Hafen verlassen und wiederholt Anweisungen der US-Streitkräfte ignoriert. Verletzte habe es nicht gegeben.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Seit Juli mehr als 160 Schiffe umgeleitet',
+      },
+      {
+        type: 'paragraph',
+        text: 'Seit Juli haben die US-Streitkräfte nach CENTCOM-Angaben 166 Handelsschiffe umgeleitet und sieben außer Betrieb gesetzt, die sich nicht an die Vorgaben hielten. Die Blockade gegen iranische Häfen habe laut CENTCOM verhindert, dass der Iran in diesem Jahr Rohöl im Wert von mehr als 35 Milliarden Dollar exportiert.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Irans Außenminister: Straße könnte in zwei Tagen offen sein',
+      },
+      {
+        type: 'paragraph',
+        text: 'Irans Marine der Revolutionsgarden erklärte am Samstag, fünf Öltanker seien nach Explosionen in der östlichen Straße von Hormus in Brand geraten, und sprach von „illegalen Rohöltransfers". Außenminister Abbas Araghchi sagte dem Sender Al Araby, der Iran warte auf eine US-Antwort und könne die Straße von Hormus innerhalb von zwei Tagen wieder öffnen, sollten seine Forderungen erfüllt werden.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Gespräche zwischen den USA und dem Iran gelten seit einer ergebnislosen, von Katar vermittelten Runde Anfang November als festgefahren. Golf-Vermittler versuchen laut Berichten weiterhin, sie wiederzubeleben. Für den Zwischenfall mit dem Tanker „Fogas" lag zum Zeitpunkt der Recherche nur die Darstellung von CENTCOM vor, eine unabhängige zweite Quelle dazu fehlt bislang.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Eine Blockade, die Milliarden an Öleinnahmen blockiert, und eine Vermittlung, die seit Wochen nicht vorankommt, ergeben zusammen eine Lage, in der ein einzelner Zwischenfall wie der gestoppte Tanker schnell zur nächsten Zuspitzung werden kann.',
+      },
+    ],
+  },
+  {
+    slug: 'lg-energy-solution-cyberangriff-produktionsstopp',
+    title: 'Cyberangriff legt weltweite Produktion von LG Energy Solution lahm',
+    metaTitle: 'LG Energy Solution: Cyberangriff stoppt Produktion',
+    teaser:
+      'Der südkoreanische Batteriehersteller LG Energy Solution hat nach einem Cyberangriff die Produktion an allen Standorten weltweit vorsorglich gestoppt.',
+    category: 'Märkte',
+    publishedAt: '2026-12-07T07:40:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['lg-energy-solution', 'cyberangriff', 'batterien', 'suedkorea'],
+    relatedTopics: ['aktien-laender-branchen'],
+    relatedSymbols: ['kospi'],
+    sources: [
+      {
+        label:
+          'onvista, dpa-AFX-Meldung vom 07.12.2026, 02:16 Uhr: „Cyberangriff: LG stoppt weltweite Batterieproduktion"',
+        url: 'https://www.onvista.de/news/2026/12-07-cyberangriff-lg-stoppt-weltweite-batterieproduktion-0-10-26587738',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Der südkoreanische Batteriehersteller LG Energy Solution hat die Produktion an allen Standorten weltweit gestoppt. Das Unternehmen habe den Angriff nach eigenen Angaben am frühen Sonntagmorgen entdeckt, meldete die Nachrichtenagentur dpa-AFX unter Berufung auf eine Mitteilung an die Börse in Seoul.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Netzwerke vorsorglich abgeschaltet',
+      },
+      {
+        type: 'paragraph',
+        text: 'LG Energy Solution habe seine Netzwerksysteme vorsorglich heruntergefahren, um eine Ausbreitung des Schadens zu verhindern. Betroffen sind Werke unter anderem in Südkorea, China, Polen und den USA. Zu Hintergrund und Urheber des Angriffs äußerte sich das Unternehmen laut dpa-AFX nicht.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Kein Starttermin für die Produktion',
+      },
+      {
+        type: 'paragraph',
+        text: 'Einen Termin für den Wiederanlauf der Produktion gibt es bisher nicht. Das Unternehmen will einzelne Tochtergesellschaften nach Sicherheitsprüfungen schrittweise wieder hochfahren. Die wirtschaftlichen Folgen würden noch geprüft, teilte LG Energy Solution mit. Zu möglichen Umsatzeinbußen nannte das Unternehmen keine Zahlen. Die Meldung stützt sich bislang allein auf die Börsenmitteilung des Unternehmens, verbreitet über die Nachrichtenagentur dpa-AFX – eine zweite, unabhängige Bestätigung lag zum Zeitpunkt der Recherche nicht vor.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** LG Energy Solution zählt zu den größten Batterieherstellern für Elektroautos und Energiespeicher weltweit. Ein länger andauernder Produktionsstopp träfe deshalb nicht nur das Unternehmen selbst, sondern potenziell auch Autohersteller, die auf seine Lieferungen angewiesen sind.',
+      },
+    ],
+  },
+  {
+    slug: 'dws-beschraenkt-ruecknahmen-zweiter-immobilienfonds',
+    title: 'DWS beschränkt Anteilsrücknahmen bei zweitem Immobilienfonds',
+    teaser:
+      'DWS begrenzt beim Fonds Grundbesitz Fokus Deutschland die Rückgabe von Anteilen. Es ist bereits der zweite betroffene Immobilienfonds von DWS.',
+    category: 'Geldanlage',
+    publishedAt: '2026-12-07T07:35:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['dws', 'immobilienfonds', 'zinsen', 'deutsche-bank'],
+    relatedTopics: ['immobilien', 'fonds'],
+    relatedSymbols: ['deutsche-bank'],
+    sources: [
+      {
+        label:
+          'WirtschaftsWoche, 07.12.2026: „Immobilienmarkt: Anleger können bei zweitem DWS-Immobilienfonds nur begrenzt Anteile zurückgeben"',
+        url: 'https://www.wiwo.de/finanzen/immobilien/immobilienmarkt-anleger-koennen-bei-zweitem-dws-immobilienfonds-nur-begrenzt-anteile-zurueckgeben/100275041.html',
+      },
+      {
+        label:
+          'FAZ, 07.12.2026: „Neues vom Finanzplatz: DWS zieht bei noch einem Immobilienfonds die Notbremse"',
+        url: 'https://www.faz.net/aktuell/finanzen/dws-stoppt-anteilsruecknahmen-bei-weiterem-immobilienfonds-accg-201744023.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die Fondsgesellschaft DWS beschränkt bei ihrem offenen Immobilienfonds „Grundbesitz Fokus Deutschland" die Rückgabe von Anteilen. Ab dem 7. Dezember werden fällige Rückgabeaufträge zunächst nur noch zu 25 Prozent ausgezahlt, erste Änderungen griffen bereits zum 4. Dezember.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Der zweite Fonds nach dem großen Europa-Fonds',
+      },
+      {
+        type: 'paragraph',
+        text: 'Es ist bereits der zweite offene Immobilienfonds von DWS mit solchen Beschränkungen. Im Oktober hatte die Fondsgesellschaft bereits Rücknahmen bei ihrem größeren europäischen Immobilienfonds mit einem Volumen von rund 3,8 Milliarden Euro begrenzt. Der nun betroffene Deutschland-Fonds ist mit 456 Millionen Euro der kleinste der drei offenen Immobilienfonds von DWS, einem Tochterunternehmen der Deutschen Bank. Ein dritter, weltweit anlegender Fonds bleibt bisher offen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Zinsen setzen Immobilienwerte unter Druck',
+      },
+      {
+        type: 'paragraph',
+        text: 'Als Grund nennt DWS steigende Zinsen in Europa, die den Wert von Immobilien belasten. Die Maßnahme solle über geordnete Immobilienverkäufe Liquidität schaffen und gleichzeitig „angemessene Renditen" für Anleger sichern, erklärte DWS-Grundbesitz-Geschäftsführer Christian Bäcker. Die Beschränkung ist zunächst auf zwölf Monate angelegt, kann aber jederzeit angepasst werden.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Wer in einen offenen Immobilienfonds investiert, kauft Anteile, die sich wie Tagesgeld anfühlen, aber durch echte Gebäude gedeckt sind. Steigen die Zinsen und sinken die Immobilienwerte gleichzeitig, zeigt sich dieser Unterschied genau dann, wenn viele Anleger ihr Geld zurückhaben wollen.',
+      },
+    ],
+  },
+  {
+    slug: 'bitcoin-erholung-46000-dollar-dezember',
+    title:
+      'Bitcoin erholt sich über 46.000 Dollar nach Beruhigung der KI-Verschlüsselungssorgen',
+    metaTitle: 'Bitcoin erholt sich nach KI-Verschlüsselungssorgen',
+    teaser:
+      'Nach einem Kursrutsch auf ein Dreijahrestief erholt sich der Bitcoin wieder über 46.000 Dollar. Anthropic und OpenAI dämpften die Sorgen.',
+    category: 'Märkte',
+    publishedAt: '2026-12-07T07:30:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 5,
+    tags: ['bitcoin', 'krypto', 'anthropic', 'openai', 'verschluesselung'],
+    relatedTopics: ['bitcoin-krypto'],
+    relatedSymbols: ['bitcoin'],
+    sources: [
+      {
+        label:
+          'CNBC, 07.12.2026 (Ortszeit): „Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead"',
+        url: 'https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Der Bitcoin ist am Montag in Asien wieder über 46.000 Dollar gestiegen, zuletzt auf rund 46.251 Dollar. Am Samstag war die Kryptowährung zeitweise bis auf etwa 40.900 Dollar gefallen, ihr schwächster Stand seit fast drei Jahren, und schloss den Tag mehr als 9 Prozent im Minus.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'NSA-Warnung löste Ausverkauf aus',
+      },
+      {
+        type: 'paragraph',
+        text: 'Ausgelöst hatte den Ausverkauf eine Warnung der US-Geheimdienstbehörde NSA, die schnellere Fortschritte bei quantensicherer Verschlüsselung forderte. Das löste nach Angaben von CNBC Zwangsliquidationen von mehr als 4,5 Milliarden Dollar aus, verstärkt durch unbestätigte Gerüchte in sozialen Medien über angebliche KI-Durchbrüche.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Anthropic und OpenAI dämpfen die Sorgen',
+      },
+      {
+        type: 'paragraph',
+        text: 'Anthropic und OpenAI erklärten am Samstag gemeinsam, ihre noch unveröffentlichten Modelle hätten mathematische Schwächen in älteren Internet-Verschlüsselungsverfahren gefunden. Für die Öffentlichkeit bestehe dadurch keine unmittelbare Gefahr, die aktuellen Post-Quanten-Standards des US-Standardisierungsinstituts NIST seien nicht betroffen. Beide Unternehmen wollen die eigene Umstellung auf quantensichere Verschlüsselung auf die erste Hälfte 2027 vorziehen.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Mehrere Analysten sehen den Ausverkauf als übertrieben an. Laut CNBC fiel der Relative-Stärke-Index des Bitcoin unter 14 – der überverkaufteste Wert, der je gemessen wurde. Die Bank Standard Chartered senkte ihr Jahresend-Kursziel für 2026 dennoch um 40 Prozent auf 60.000 Dollar. Kurs, NSA-Warnung und die Einordnung der Analysten stammen bislang allein aus der Berichterstattung von CNBC, eine zweite unabhängige Quelle lag dafür nicht vor.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Eine Warnung vor einer technischen Schwachstelle und ein beruhigendes Statement zweier KI-Firmen lagen nur wenige Tage auseinander – und haben den Bitcoin-Kurs zweistellig in beide Richtungen bewegt. Das zeigt, wie empfindlich der Kurs auf Nachrichten reagiert, deren tatsächliche technische Tragweite die wenigsten Anleger selbst einschätzen können.',
+      },
+    ],
+  },
+  {
     slug: 'mercedes-benz-werke-erhalten',
     title: 'Mercedes-Benz einigt sich: Alle deutschen Werke bleiben erhalten',
     metaTitle: 'Mercedes-Benz: Alle deutschen Werke bleiben erhalten',

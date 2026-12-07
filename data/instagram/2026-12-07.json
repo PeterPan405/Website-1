@@ -1,0 +1,26 @@
+{
+  "zusammenfassung": "Die US-Notenbank entscheidet am Mittwoch über die Zinsen, ein Cyberangriff stoppt die Batterieproduktion von LG Energy Solution, und der Bitcoin erholt sich nach Verschlüsselungssorgen wieder über 46.000 Dollar.",
+  "kacheln": [
+    {
+      "titel": "Zinsentscheid am Mittwoch",
+      "text": "Die US-Notenbank entscheidet am Mittwoch über die Zinsen. Die Inflation ist hoch, ein Kommentator warnt trotzdem vor einem Fehler bei einer Erhöhung."
+    },
+    {
+      "titel": "Tanker vor Hormus gestoppt",
+      "text": "Das US-Militär hat einen Tanker im Golf von Oman außer Betrieb gesetzt, der ein Hafenverbot gegen Iran umgehen wollte. Die Gespräche beider Seiten stocken weiter."
+    },
+    {
+      "titel": "LG Energy: Cyberangriff",
+      "text": "Ein Cyberangriff hat den Batteriehersteller LG Energy Solution getroffen. Das Unternehmen stoppte weltweit die Produktion und schaltete seine Netzwerke vorsorglich ab."
+    },
+    {
+      "titel": "DWS bremst Immobilienfonds",
+      "text": "DWS begrenzt bei einem zweiten Immobilienfonds die Rückgabe von Anteilen. Steigende Zinsen setzen die Immobilienwerte weiter unter Druck."
+    },
+    {
+      "titel": "Bitcoin erholt sich",
+      "text": "Der Bitcoin steigt nach seinem Absturz wieder über 46.000 Dollar. Anthropic und OpenAI entwarnten bei den Sorgen um die Verschlüsselung."
+    }
+  ],
+  "schlagworte": ["fed", "bitcoin", "oelpreis", "boerse", "wirtschaft"]
+}
