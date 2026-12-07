@@ -15,7 +15,7 @@ import {
   motiveVomVortag,
   todesnachricht,
 } from '@/lib/instagram-motive'
-import { tagesbild, tageskurs } from '@/lib/instagram-tagesbilder'
+import { logoVonHand, tagesbild, tageskurs } from '@/lib/instagram-tagesbilder'
 import { instagramHeute } from '@/lib/instagram-heute'
 
 /**
@@ -126,6 +126,7 @@ export async function GET(_anfrage: Request, ctx: { params: Promise<{ nr: string
       verlauf: !!verlauf,
       markt: istMarkt(bild.kurs),
       tagesbild: !!tages,
+      logo: logoVonHand(stand.datum, stelle),
       kurs: !!kurs && kurs.punkte.length >= 2,
       motiv: !!bild.motiv,
     })

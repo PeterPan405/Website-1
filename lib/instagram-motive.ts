@@ -555,7 +555,10 @@ export function istMarkt(symbol: string | null | undefined): boolean {
  * Kurskästchen.
  *
  * 1. `verlauf` – der Kurs, den der Morgenlauf oder die Wahl von Hand eintrug;
- * 2. ein Markt (`istMarkt`) zeigt nur seinen Kurs – gibt es keinen, nichts;
+ * 2. ein Markt (`istMarkt`) zeigt nur seinen Kurs – gibt es keinen, ein von
+ *    Hand gesetztes Logo, sonst nichts. Am 07.12.2026 hieß es „Bitcoin erholt
+ *    sich", der Kurs stand unter dem Freitag: Grafik abgelehnt, Kachel leer,
+ *    Beitrag hing. Ein Logo ist kein Stockfoto;
  * 3. das Tagesbild (gesucht oder von Hand);
  * 4. sonst der Kurs der Kachel – ein Unternehmen ohne Foto bekommt seinen
  *    Verlauf (24.10.2026: „dann einfach ein Chart");
@@ -567,9 +570,10 @@ export function bildart(a: {
   tagesbild: boolean
   kurs: boolean
   motiv: boolean
+  logo?: boolean
 }): 'verlauf' | 'kurs' | 'tagesbild' | 'motiv' | null {
   if (a.verlauf) return 'verlauf'
-  if (a.markt) return a.kurs ? 'kurs' : null
+  if (a.markt) return a.kurs ? 'kurs' : a.logo && a.tagesbild ? 'tagesbild' : null
   if (a.tagesbild) return 'tagesbild'
   if (a.kurs) return 'kurs'
   return a.motiv ? 'motiv' : null
