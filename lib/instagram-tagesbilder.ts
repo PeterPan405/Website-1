@@ -109,6 +109,20 @@ export function tageskurs(
   return register[datum]?.find((x) => x.stelle === stelle)?.kurs ?? null
 }
 
+/**
+ * Ein Logo, von Hand eingetragen (`instagram-bilder-auswahl.yml`, Modus
+ * `logo`) – kein Stockfoto. Darf einen Markt zeigen, dessen Kurs nicht zur
+ * Kachel passt (07.12.2026, siehe `bildart()`).
+ */
+export function logoVonHand(
+  datum: string,
+  stelle: number,
+  register = leseRegister()
+): boolean {
+  const b = register[datum]?.find((x) => x.stelle === stelle)
+  return !!b && !b.kurs && /^Logo auf /.test(b.suche)
+}
+
 /** „https://commons.wikimedia.org/wiki/File:A_b.jpg" → „File:A b.jpg". */
 export function titelAusSeite(seite: string): string {
   const name = decodeURIComponent(seite.split('/wiki/')[1] ?? '')

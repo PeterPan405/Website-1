@@ -621,6 +621,18 @@ pruefe(
     'Markt ohne Kurs: kein Stockfoto',
     bildart({ ...alle, markt: true, kurs: false }) === null
   )
+  pruefe(
+    'Markt ohne Kurs, Logo von Hand: das Logo',
+    bildart({ ...alle, markt: true, kurs: false, logo: true }) === 'tagesbild'
+  )
+  pruefe(
+    'Markt mit Kurs: der Kurs schlägt das Logo',
+    bildart({ ...alle, markt: true, logo: true }) === 'kurs'
+  )
+  pruefe(
+    'Gegenprobe: Logo ohne Datei ist nichts',
+    bildart({ ...alle, markt: true, kurs: false, tagesbild: false, logo: true }) === null
+  )
   pruefe('Foto und Kurs: nur das Foto', bildart(alle) === 'tagesbild')
   pruefe(
     'Unternehmen ohne Foto: der Kurs, nicht das feste Motiv',
