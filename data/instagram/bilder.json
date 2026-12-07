@@ -2374,20 +2374,29 @@
   "2026-12-07": [
     {
       "stelle": 1,
-      "datei": "2026-12-07-1-e61da67f.jpg",
-      "titel": "File:Wall Street sign banner.jpg",
-      "seite": "https://commons.wikimedia.org/wiki/File:Wall_Street_sign_banner.jpg",
-      "lizenz": "CC BY-SA 3.0",
-      "urheber": "Fletcher6",
+      "datei": "2026-12-07-1-55b5ec18.jpg",
+      "titel": "File:Monochrome wall street sign (Unsplash).jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Monochrome_wall_street_sign_(Unsplash).jpg",
+      "lizenz": "CC0",
+      "urheber": "Chris Li chrisli",
       "suche": "Wall Street sign"
     },
     {
+      "stelle": 2,
+      "datei": "2026-12-07-2-9b09b5fd.jpg",
+      "titel": "File:Federal Reserve Police car.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Federal_Reserve_Police_car.jpg",
+      "lizenz": "CC BY-SA 4.0",
+      "urheber": "Daniel Schwen",
+      "suche": "Federal Reserve"
+    },
+    {
       "stelle": 5,
-      "datei": "2026-12-07-5-24e2720c.jpg",
-      "titel": "File:Apartment buildings on the bank of East River, Manhattan, New York City, 20231001 1104 1010.jpg",
-      "seite": "https://commons.wikimedia.org/wiki/File:Apartment_buildings_on_the_bank_of_East_River,_Manhattan,_New_York_City,_20231001_1104_1010.jpg",
-      "lizenz": "CC BY 4.0",
-      "urheber": "Jakub Hałun",
+      "datei": "2026-12-07-5-2093ef81.jpg",
+      "titel": "File:Apartment buildings, Kowloon (20130807-DSC04173).jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Apartment_buildings,_Kowloon_(20130807-DSC04173).jpg",
+      "lizenz": "CC BY-SA 4.0",
+      "urheber": "Matti Blume",
       "suche": "apartment buildings"
     }
   ]
