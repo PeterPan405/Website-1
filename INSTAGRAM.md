@@ -230,6 +230,11 @@ Routine „Zahlenkarte des Tages“ (vormittags):
 - **Art selbst wählen** – nie die Form des Vortags, in sieben Tagen möglichst
   keine zweimal; der Feed bleibt **weiß und ruhig** (kein Vollbild, keine
   bunte Seite, Deckblatt im Hausstil, 18.11.2026).
+- **Kurz und mit Haken** (seit 08.12.2026, „Bei den anderen – eine
+  Grammatik, kurz“): ein Thema, das man weitererzählt – Geld, das jeder
+  kennt (Marken, Preise, Sparen, DAX), ein Gegensatz oder eine Schätzfrage –
+  statt einer Tabelle mit elf Werten. Erste Zeile ≤ 90 Zeichen, ≤ 450 vor
+  den Quellen, ≤ 3 Bilder; die Prüfung weist alles andere zurück.
 - **Selbst prüfen** – jede Zahl gegen die Quelle, Tests, jede Seite rendern
   und ansehen; erst dann `freigabe: '<heute>'`, PR, mergen – vor 14:30 Uhr.
 - **Danach melden** – Bild und Beschriftung in den Chat, Push und
@@ -449,29 +454,30 @@ wiederholt haben: **das Bild passt nicht, ein Bild kommt doppelt, ein Thema
 kommt doppelt.** Wer an der Bebilderung oder der Auswahl etwas ändert,
 liest diese Liste vorher.
 
-| Tag    | Beanstandet                                                                                         | Was es seitdem abfängt                                                                                                                                                        |
-| ------ | --------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 18.10. | Skylines, Bilder ohne Bezug zum Thema                                                               | keine Skylines; Deckblatt zum Thema                                                                                                                                           |
-| 20.10. | Kacheln ohne Bild                                                                                   | jede Kachel ein Bild (`RUECKFALL`)                                                                                                                                            |
-| 21.10. | dieselben Bilder wie Tage zuvor                                                                     | täglich neue Bilder, Register `bilder.json`                                                                                                                                   |
-| 22.10. | Wasserbüffel für UK-Inflation, Laborgerät für Qiagen; EQT/Qiagen „kennt kein Schwein"               | Notenbankchef am Pult (`NOTENBANKCHEFS`); nur, was die Masse packt                                                                                                            |
-| 24.10. | „räudige" Amex-Karte statt Tower; kein Bild für Munich Re                                           | Bild vom Betreiber; sonst Kursverlauf (`kurs` im Register)                                                                                                                    |
-| 26.10. | dreimal dasselbe Börsenfoto, Gebärdensprache für Alphabet, olympische Ringe zum zweiten Mal         | kein Motiv doppelt im Beitrag; Kurs vor Markensuche; `ABGELEHNT`                                                                                                              |
-| 26.10. | Frankreich an vielen Tagen; nicht nach Relevanz sortiert                                            | `themaWiederholt()` über drei Tage; Rangfolge nach Relevanz                                                                                                                   |
-| 26.10. | gelöschter Beitrag kam von selbst zurück                                                            | Gedächtnis `instagram-gepostet`; neu nur mit `nochmal`                                                                                                                        |
-| 26.10. | Ifo-Kachel zeigte das Audi-Werk                                                                     | `dateiname()`, `doppelteBilder()` – und **die Prüfung vor dem Hochladen**                                                                                                     |
-| 30.10. | harter Übergang Weiß/Foto auf dem Deckblatt                                                         | `VERLAUF_WEISS`, 100 px als S-Kurve                                                                                                                                           |
-| 01.11. | Nationalversammlung hinter Glas, gespiegelt                                                         | Sichtprüfung: unscharf, Glas, Spiegelung = passt nicht                                                                                                                        |
-| 01.11. | Quellenangabe fehlte (drei Logos ohne Nennung, keine Quellen der Meldungen)                         | `bildnachweis()` nennt jedes Bild, `quellenzeile()` die Quellen                                                                                                               |
-| 03.11. | Deckblatt: leerer, dunkler Handelssaal – „nicht ästhetisch und nicht schön"                         | Sichtprüfung: Deckblatt muss hell und ein Blickfang sein; keine Säle                                                                                                          |
-| 17.11. | Deckblatt: Bulle und Bär in Frankfurt, Kinder auf der Skulptur – „sehr unästhetisch"                | Suche ohne Bulle und Bär; Sichtprüfung: keine Schnappschüsse, Touristen, Skulpturen                                                                                           |
-| 07.11. | Zahlenkarte: Gold als Balken und Kurve „langweilig … das weiß schon jeder"                          | Überraschendes vorschlagen, nicht Bekanntes                                                                                                                                   |
-| 07.11. | Zahlenkarte: Emoji unter den Säulen „sehen aus wie Kindersymbole"                                   | echte Produktfotos (`symbol` der Säulenkarte), mit Nachweis                                                                                                                   |
-| 07.11. | Titel „Essen an der Börse" „klingt nicht gut"                                                       | Sprache wie im Wirtschaftsteil: „Lebensmittel", nicht „Essen"                                                                                                                 |
-| 07.11. | Unterzeile „Oben: … Unten: …" – „macht keinen Sinn", zu lang                                        | Unterzeile in Stichpunkten, keine Sätze, eine Zeile; keine Umgangssprache                                                                                                     |
-| 07.11. | „nicht maßstäblich" auf der Titelkachel des Zahlenstrahls – weglassen                               | Unterzeile nur Stichpunkte zum Inhalt, wie am 07.11.; Methodik in die Beschreibung                                                                                            |
-| 11.11. | drei Ratekarusselle in Folge (Rätsel, Mythos, Entweder-oder) – „mal so mal so"                      | Formate wechseln: Einzelbild und Karussell, zum Raten und zum Lesen im Wechsel                                                                                                |
-| 14.11. | „immer diese großen Zahlen in fett gedruckt – genau das macht es sehr nach KI aussehend" (mehrfach) | keine Heldenzahl: Kennzahlen 56/48 px statt 96, halbfett; Rätsel-Zahl in einer Zeile neben dem Zeitraum; keine Pillenflächen; besser Zahlen an die Punkte der Linie (`chart`) |
+| Tag    | Beanstandet                                                                                                | Was es seitdem abfängt                                                                                                                                                        |
+| ------ | ---------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 18.10. | Skylines, Bilder ohne Bezug zum Thema                                                                      | keine Skylines; Deckblatt zum Thema                                                                                                                                           |
+| 20.10. | Kacheln ohne Bild                                                                                          | jede Kachel ein Bild (`RUECKFALL`)                                                                                                                                            |
+| 21.10. | dieselben Bilder wie Tage zuvor                                                                            | täglich neue Bilder, Register `bilder.json`                                                                                                                                   |
+| 22.10. | Wasserbüffel für UK-Inflation, Laborgerät für Qiagen; EQT/Qiagen „kennt kein Schwein"                      | Notenbankchef am Pult (`NOTENBANKCHEFS`); nur, was die Masse packt                                                                                                            |
+| 24.10. | „räudige" Amex-Karte statt Tower; kein Bild für Munich Re                                                  | Bild vom Betreiber; sonst Kursverlauf (`kurs` im Register)                                                                                                                    |
+| 26.10. | dreimal dasselbe Börsenfoto, Gebärdensprache für Alphabet, olympische Ringe zum zweiten Mal                | kein Motiv doppelt im Beitrag; Kurs vor Markensuche; `ABGELEHNT`                                                                                                              |
+| 26.10. | Frankreich an vielen Tagen; nicht nach Relevanz sortiert                                                   | `themaWiederholt()` über drei Tage; Rangfolge nach Relevanz                                                                                                                   |
+| 26.10. | gelöschter Beitrag kam von selbst zurück                                                                   | Gedächtnis `instagram-gepostet`; neu nur mit `nochmal`                                                                                                                        |
+| 26.10. | Ifo-Kachel zeigte das Audi-Werk                                                                            | `dateiname()`, `doppelteBilder()` – und **die Prüfung vor dem Hochladen**                                                                                                     |
+| 30.10. | harter Übergang Weiß/Foto auf dem Deckblatt                                                                | `VERLAUF_WEISS`, 100 px als S-Kurve                                                                                                                                           |
+| 01.11. | Nationalversammlung hinter Glas, gespiegelt                                                                | Sichtprüfung: unscharf, Glas, Spiegelung = passt nicht                                                                                                                        |
+| 01.11. | Quellenangabe fehlte (drei Logos ohne Nennung, keine Quellen der Meldungen)                                | `bildnachweis()` nennt jedes Bild, `quellenzeile()` die Quellen                                                                                                               |
+| 03.11. | Deckblatt: leerer, dunkler Handelssaal – „nicht ästhetisch und nicht schön"                                | Sichtprüfung: Deckblatt muss hell und ein Blickfang sein; keine Säle                                                                                                          |
+| 17.11. | Deckblatt: Bulle und Bär in Frankfurt, Kinder auf der Skulptur – „sehr unästhetisch"                       | Suche ohne Bulle und Bär; Sichtprüfung: keine Schnappschüsse, Touristen, Skulpturen                                                                                           |
+| 07.11. | Zahlenkarte: Gold als Balken und Kurve „langweilig … das weiß schon jeder"                                 | Überraschendes vorschlagen, nicht Bekanntes                                                                                                                                   |
+| 07.11. | Zahlenkarte: Emoji unter den Säulen „sehen aus wie Kindersymbole"                                          | echte Produktfotos (`symbol` der Säulenkarte), mit Nachweis                                                                                                                   |
+| 07.11. | Titel „Essen an der Börse" „klingt nicht gut"                                                              | Sprache wie im Wirtschaftsteil: „Lebensmittel", nicht „Essen"                                                                                                                 |
+| 07.11. | Unterzeile „Oben: … Unten: …" – „macht keinen Sinn", zu lang                                               | Unterzeile in Stichpunkten, keine Sätze, eine Zeile; keine Umgangssprache                                                                                                     |
+| 07.11. | „nicht maßstäblich" auf der Titelkachel des Zahlenstrahls – weglassen                                      | Unterzeile nur Stichpunkte zum Inhalt, wie am 07.11.; Methodik in die Beschreibung                                                                                            |
+| 11.11. | drei Ratekarusselle in Folge (Rätsel, Mythos, Entweder-oder) – „mal so mal so"                             | Formate wechseln: Einzelbild und Karussell, zum Raten und zum Lesen im Wechsel                                                                                                |
+| 14.11. | „immer diese großen Zahlen in fett gedruckt – genau das macht es sehr nach KI aussehend" (mehrfach)        | keine Heldenzahl: Kennzahlen 56/48 px statt 96, halbfett; Rätsel-Zahl in einer Zeile neben dem Zeitraum; keine Pillenflächen; besser Zahlen an die Punkte der Linie (`chart`) |
+| 07.12. | „viel zu lang. Kein Mensch liest sich das durch. Schwierig zu verstehen. Uninteressant. Haben keine Hook." | `pruefeKuerze()` ab 08.12.: Haken ≤ 90 Zeichen allein in Zeile 1, ≤ 450 Zeichen vor den Quellen, ≤ 4 Absätze, Quellen ≤ 220 als letzter Absatz, Unterzeile ≤ 60, ≤ 3 Bilder   |
 
 **Die Prüfung vor dem Hochladen** (seit 26.10.2026, `instagram-beitrag.yml`,
 `lib/instagram-bildpruefung.ts`): Ein Modell sieht jede Kachel an (passt
@@ -507,19 +513,57 @@ dieselbe Nachricht trägt – zugeordnet über gemeinsame Wörter
 (`erlaeuterungen()`), nie erfunden. Ohne sichere Zuordnung kein Block;
 passt nicht alles unter 2.200 Zeichen, ein Satz je Kachel, sonst keiner.
 
-### Bei den anderen – eine Grammatik
+### Bei den anderen – eine Grammatik, kurz
 
-1. **Der Aufhänger** – ein Satz oder eine Frage, die den Beitrag trägt, oft
-   mit einem Zeichen am Ende (📈 📊 📉).
-2. **Die Zahlen** in ein bis zwei kurzen Absätzen.
-3. **Bei der Zahlenkarte immer zwei Abschnitte mehr** (29.10.2026, Gas-Schere:
-   „eine kurze Erklärung, warum das so ist. Und was das für Auswirkungen …
-   hat"): **„Warum …?"** und **„Und jetzt?"** bzw. die passende Frage
-   („Und im Winter?") – beides nur aus gelesenen Quellen, mit „laut …",
-   keine eigene Prognose. Sagt keine Quelle etwas zu den Folgen, steht
-   das so da, statt einer Vermutung.
-4. **`Quellen: …`** – namentlich, mit Komma getrennt. Keine erfundenen.
+**Seit dem 08.12.2026 mechanisch geprüft** (`pruefeKuerze()` in
+`lib/instagram-zahlenkarte.ts`, Grenzen dort als Konstanten). Anlass, der
+Betreiber am 07.12.: „viel zu lang. Kein Mensch liest sich das durch.
+Schwierig zu verstehen. Uninteressant. Haben keine Hook." Gemessen: Der Text
+vor den Quellen war von rund 500 auf 1.230 Zeichen gewachsen, die erste Zeile
+auf 117, das Karussell auf vier Bilder.
+
+1. **Der Haken – allein in der ersten Zeile, höchstens 90 Zeichen.** Mehr
+   zeigt Instagram vor „mehr" nicht. Ein Satz, der überrascht oder eine
+   Frage, die man beantworten will – nie eine Begriffserklärung, nie eine
+   Quellenangabe. Muster, die tragen:
+   - **Der Gegensatz:** „Walmart ist teurer als Nvidia. Kein Witz."
+   - **Die Frage zum Raten:** „Was zahlt man bei Tesla für 1 $ Gewinn?"
+   - **Die Zahl, die man nicht erwartet:** „Bitcoin: ein Drittel weg seit
+     Oktober."
+   - **Du/Sie-Bezug:** „Mit 1.000 € im DAX 2016 hätten Sie heute …"
+     Was die Quelle nicht sagt, sagt auch der Haken nicht („Rekord" nur, wenn
+     es einer ist).
+2. **Eine Botschaft, ein bis drei kurze Absätze.** Die eine Zahl, die das
+   Bild zeigt, und höchstens zwei, die sie einordnen. **Keine Liste aller
+   Werte** – die stehen auf dem Bild. Ein Begriff wird in einem Halbsatz
+   erklärt, nicht in einem Absatz.
+3. **Warum – ein Satz, nur aus der Quelle.** Sagt sie keins, steht dort
+   „Warum, sagen die Zahlen nicht." oder gar nichts. Der Abschnitt
+   „Und jetzt?" vom 29.10. entfällt; eine Frage an die Leser ist willkommen
+   („Hätten Sie es gewusst?"), sie zählt zu den Absätzen.
+4. **`Quellen: …` – ein Absatz, der letzte, höchstens 220 Zeichen.**
+   Namentlich, mit Stand. **Methodik („Gerechnet: …") gehört in den
+   Kommentar der Karte**, nicht in die Beschriftung.
 5. **Der Rechtshinweis**, unverändert, mit dem KI-Hinweis am Ende.
+
+**Zusammen höchstens 450 Zeichen vor den Quellen, höchstens vier Absätze.**
+Dazu: Unterzeile auf dem Bild höchstens 60 Zeichen (Stichworte), höchstens
+**drei Bilder** je Beitrag. Ein Dossier hat damit eine Schätzfrage (zwei
+Bilder) **oder** zwei Teile – nicht beides und mehr.
+
+So sah die Karte vom 07.12. aus und so wäre sie kurz gewesen:
+
+    Was zahlt man bei Tesla für 1 $ Gewinn? 🚗
+
+    380 $. Bei Nvidia nur 28 – obwohl dessen Gewinn um 67 % wuchs, Teslas um 47 % fiel.
+
+    Teuer heißt nicht schnell wachsend. Warum Anleger so zahlen, sagen die Zahlen nicht.
+
+    Quellen: SEC (10-K), Yahoo Finance (Schlusskurse 04.12.2026); eigene Rechnung
+
+**Vor dem 08.12.2026** galt die lange Fassung mit „Warum …?" und „Und
+jetzt?" als eigene Abschnitte (29.10.2026, Gas-Schere); die Karten bis dahin
+sind veröffentlicht und bleiben, wie sie sind.
 
 ### Schlagworte
 

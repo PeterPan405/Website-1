@@ -1042,6 +1042,7 @@ export function pruefeZahlenkarte(k: Zahlenkarte): string[] {
     f.push(
       `Beschriftung hat ${laenge} Zeichen mit Rechtshinweis – höchstens ${BESCHRIFTUNG_GRENZE} (Meta: 2.200).`
     )
+  if (k.datum >= KURZ_AB) f.push(...pruefeKuerze(k))
   const zeichen = k.titel.map((t) => t.text).join(' ').length
   if (zeichen > 48)
     f.push(`Überschrift hat ${zeichen} Zeichen – mehr als drei Zeilen Anton.`)
@@ -1288,6 +1289,83 @@ function pruefeRangliste(k: Rangkarte): string[] {
     if (k.skala !== 'zeitleiste' && i > 0 && z.wert > k.zeilen[i - 1].wert)
       f.push(`${z.name} steht unter ${k.zeilen[i - 1].name}, hat aber mehr – absteigend.`)
   }
+  return f
+}
+
+/*
+  Kurz, oder niemand liest es. Am 07.12.2026 der Betreiber: „viel zu lang.
+  Kein Mensch liest sich das durch. Schwierig zu verstehen. Uninteressant.
+  Haben keine Hook.“ Gemessen: der Text vor den Quellen war von rund 500
+  Zeichen (Ende Oktober: Einseiter) auf 1.230 gewachsen, die erste Zeile auf
+  117, das Karussell auf vier Seiten. Die Grenze BESCHRIFTUNG_GRENZE fragte
+  nur, ob Meta es nimmt – nicht, ob es jemand liest.
+
+  Ab KURZ_AB gilt deshalb, mechanisch:
+  - erste Zeile = der Haken, ein Satz, höchstens HAKEN_MAX Zeichen;
+  - der Text vor den Quellen höchstens KOERPER_MAX Zeichen in höchstens
+    ABSAETZE_MAX Absätzen – kein „Gerechnet: …“, das steht im Kommentar;
+  - die Quellen in **einem** Absatz am Ende, höchstens QUELLEN_MAX Zeichen;
+  - Unterzeile höchstens UNTERZEILE_MAX Zeichen;
+  - höchstens SEITEN_MAX Bilder.
+  Ältere Karten bleiben gültig, sie sind veröffentlicht.
+*/
+export const KURZ_AB = '2026-12-08'
+export const HAKEN_MAX = 90
+export const KOERPER_MAX = 450
+export const ABSAETZE_MAX = 4
+export const QUELLEN_MAX = 220
+export const UNTERZEILE_MAX = 60
+export const SEITEN_MAX = 3
+
+/** Die Teile der Beschriftung: Haken, Absätze davor, Quellenabsatz. */
+export function beschriftungTeile(k: Zahlenkarte) {
+  const absaetze = k.text
+    .trim()
+    .split(/\n\s*\n/)
+    .map((a) => a.trim())
+    .filter(Boolean)
+  const q = absaetze.findIndex((a) => /^Quellen?:/.test(a))
+  const koerper = q < 0 ? absaetze : absaetze.slice(0, q)
+  return {
+    haken: (koerper[0] ?? '').split('\n')[0],
+    koerper,
+    quellen: q < 0 ? undefined : absaetze[q],
+    nachQuellen: q < 0 ? 0 : absaetze.length - q - 1,
+  }
+}
+
+function pruefeKuerze(k: Zahlenkarte): string[] {
+  const f: string[] = []
+  const { haken, koerper, quellen, nachQuellen } = beschriftungTeile(k)
+  const ersterAbsatz = koerper[0] ?? ''
+  if (haken.length > HAKEN_MAX)
+    f.push(
+      `Erste Zeile hat ${haken.length} Zeichen – der Haken höchstens ${HAKEN_MAX}, sonst schneidet Instagram ihn ab.`
+    )
+  if (ersterAbsatz.includes('\n'))
+    f.push('Der Haken steht allein in der ersten Zeile – ein Satz, dann eine Leerzeile.')
+  const laenge = koerper.join('\n\n').length
+  if (laenge > KOERPER_MAX)
+    f.push(
+      `Text vor den Quellen hat ${laenge} Zeichen – höchstens ${KOERPER_MAX}. Eine Botschaft, nicht alle Zahlen.`
+    )
+  if (koerper.length > ABSAETZE_MAX)
+    f.push(`${koerper.length} Absätze vor den Quellen – höchstens ${ABSAETZE_MAX}.`)
+  if (!quellen) f.push('Ein Absatz „Quellen: …“ fehlt – am Ende, in einem.')
+  else {
+    if (quellen.length > QUELLEN_MAX)
+      f.push(`Quellenabsatz hat ${quellen.length} Zeichen – höchstens ${QUELLEN_MAX}.`)
+    if (nachQuellen > 0)
+      f.push('Nach den Quellen steht noch Text – die Quellen sind der letzte Absatz.')
+  }
+  const unter = (k as { unterzeile?: string }).unterzeile
+  if (unter && unter.length > UNTERZEILE_MAX)
+    f.push(
+      `Unterzeile hat ${unter.length} Zeichen – höchstens ${UNTERZEILE_MAX}, Stichworte statt Satz.`
+    )
+  const seiten = zahlenkarteSeiten(k)
+  if (seiten > SEITEN_MAX)
+    f.push(`${seiten} Bilder – höchstens ${SEITEN_MAX}. Wer wischen muss, muss wollen.`)
   return f
 }
 
