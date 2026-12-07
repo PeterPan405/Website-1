@@ -53,6 +53,7 @@ import {
 } from '@/data/instagram-reihen-korrektur'
 import { abstandZumHoch } from '@/lib/instagram/arten/begriff'
 import { MARGEN_SEC } from '@/data/instagram-reihen-margen'
+import { KGV_GROSSE } from '@/data/instagram-reihen-kgv'
 import { GEBURTENZIFFER_2024 } from '@/data/instagram-reihen-geburten'
 import { MARKTBREITE } from '@/data/instagram-reihen-marktbreite'
 import { BANKEN_KURS_2026, BANKEN_NACH_WERT } from '@/data/instagram-reihen-banken'
@@ -3709,6 +3710,105 @@ for (let i = 1; i < nachDatum.length; i++)
     pruefe(
       'Bitcoin-Wochen: der 06.12. (laufender Tag) fehlt',
       BITCOIN_TAGE_HERBST.at(-1)!.d === '2026-12-05'
+    )
+  }
+}
+
+/* 07.12.2026: Was kostet 1 $ Gewinn? KGV der Großen (SEC 10-K, Kurse 04.12.). Karussell: Schätzfrage (2) + Kreise + Streuung. */
+{
+  const k = karteVom('2026-12-07')
+  pruefe('KGV: Karte für den 07.12. ist ein Dossier', k?.art === 'dossier')
+  if (k?.art === 'dossier') {
+    pruefe(
+      'KGV: keine Beanstandung',
+      pruefeZahlenkarte(k).length === 0,
+      pruefeZahlenkarte(k).join(' | ')
+    )
+    pruefe('KGV: Form anders als am Vortag', form(k) !== form(karteVom('2026-12-06')!))
+    pruefe(
+      'KGV: vier Seiten – Frage, Auflösung, Kreise, Streuung',
+      zahlenkarteSeiten(k) === 4 &&
+        k.teile[0].art === 'schaetzfrage' &&
+        k.teile[1].art === 'kreise' &&
+        k.teile[2].art === 'streuung'
+    )
+    /* Unabhängig von kgv() nachgerechnet: Kurs ÷ Gewinn je Aktie, gerundet über toFixed. */
+    const nach = (n: string) => {
+      const g = KGV_GROSSE.find((x) => x.name === n)!
+      return Number((g.kurs / g.eps).toFixed(1))
+    }
+    const erwartet: Record<string, number> = {
+      Tesla: 380.2,
+      Palantir: 282.4,
+      'Eli Lilly': 62.1,
+      Costco: 53.2,
+      Walmart: 46.4,
+      Apple: 38.5,
+      'Coca-Cola': 31.5,
+      Nvidia: 28.3,
+      Meta: 26.6,
+      Microsoft: 25.1,
+      JPMorgan: 15.9,
+    }
+    for (const [n, w] of Object.entries(erwartet)) {
+      pruefe(
+        `KGV: ${n} ${w} nachgerechnet und im Text`,
+        nach(n) === w && k.text.includes(`${n}: ${String(w).replace('.', ',')}\n`)
+      )
+    }
+    const kr = k.teile[1]
+    pruefe(
+      'KGV: Kreise absteigend, Wert = nachgerechnetes KGV, Anzeige passt',
+      kr.art === 'kreise' &&
+        kr.kreise.every(
+          (c, i) =>
+            c.wert === nach(c.name) &&
+            c.anzeige === `${String(c.wert).replace('.', ',')} $` &&
+            (i === 0 || kr.kreise[i - 1].wert > c.wert)
+        )
+    )
+    const st = k.teile[2]
+    pruefe(
+      'KGV: Streuung ohne Tesla und Palantir, Punkte nachgerechnet',
+      st.art === 'streuung' &&
+        !st.punkte.some((p) => p.name === 'Tesla' || p.name === 'Palantir') &&
+        st.punkte.every((p) => {
+          const g = KGV_GROSSE.find((x) => x.name === p.name)!
+          return (
+            p.y === nach(p.name) &&
+            p.x === Number(((g.eps / g.epsVorjahr - 1) * 100).toFixed(1))
+          )
+        })
+    )
+    const tsla = KGV_GROSSE.find((x) => x.name === 'Tesla')!
+    const nvda = KGV_GROSSE.find((x) => x.name === 'Nvidia')!
+    const wmt = KGV_GROSSE.find((x) => x.name === 'Walmart')!
+    pruefe(
+      'KGV: Tesla −47,1 %, Nvidia +66,7 %, Walmart +13,3 % stimmen',
+      ((tsla.eps / tsla.epsVorjahr - 1) * 100).toFixed(1) === '-47.1' &&
+        ((nvda.eps / nvda.epsVorjahr - 1) * 100).toFixed(1) === '66.7' &&
+        ((wmt.eps / wmt.epsVorjahr - 1) * 100).toFixed(1) === '13.3' &&
+        k.text.includes('47,1 %') &&
+        k.text.includes('66,7 %') &&
+        k.text.includes('+13,3 %')
+    )
+    const q = k.teile[0]
+    pruefe(
+      'KGV: Antwort der Schätzfrage = Tesla 380,2',
+      q.art === 'schaetzfrage' && q.fragen[0].antwort === nach('Tesla')
+    )
+    pruefe(
+      'KGV: „Walmart höher bewertet als Nvidia“ stimmt',
+      nach('Walmart') > nach('Nvidia')
+    )
+    pruefe(
+      'KGV: Kein Warum – ausdrücklich gesagt',
+      k.text.includes('sagen diese Zahlen nicht')
+    )
+    /* Gegenprobe: Mit dem Vorjahresgewinn von Apple (7,46 $) wäre das KGV 46,4 statt 38,5 – der Test muss den Unterschied sehen. */
+    pruefe(
+      'KGV: Gegenprobe – veralteter Apple-Gewinn ergäbe ein anderes KGV',
+      Number((345.87 / 7.46).toFixed(1)) !== nach('Apple')
     )
   }
 }

@@ -59,6 +59,7 @@ import {
 } from './instagram-reihen-gold-aktien.ts'
 import { BIP_JE_KOPF_KKP_2025 } from './instagram-reihen-bip-kopf.ts'
 import { BITCOIN_TAGE_HERBST } from './instagram-reihen-bitcoin-tage.ts'
+import { epsWachstum, kgv } from './instagram-reihen-kgv.ts'
 
 /** Wochen (Montag bis Sonntag) aus BITCOIN_TAGE_HERBST, in Tsd. $ – wie `wochenkerzen()` in arten/kerzen.ts, das hier nicht importiert werden kann (Zyklus über arten/index.ts). */
 function bitcoinWochen() {
@@ -79,6 +80,136 @@ function bitcoinWochen() {
 }
 
 export const zahlenkarten: Zahlenkarte[] = [
+  {
+    /*
+      Zahlenkarte 07.12.2026, „Was kostet 1 $ Gewinn? Bei Tesla 380,2 $.“ –
+      vollautomatisch, Ideenpool Nr. 9 („Teuer oder günstig? Bewertung gegen
+      Wachstum der Großen“), Aufhänger-Typ „Schätzfrage/Quiz“ – in den sieben
+      Tagen davor nicht vergeben (30.11. Rangliste, 01.12. Geschichte, 02.12.
+      Kalender, 03.12. Damals/heute, 04.12. Mythos, 05.12. Weltkarte, 06.12.
+      Barometer). Karussell: 05.12. und 06.12. waren Einseiter, die Woche
+      braucht drei Karussells. Arten schaetzfrage, kreise, streuung – keine
+      davon in den sieben Tagen davor.
+
+      Zahlen: data/instagram-reihen-kgv.ts – Gewinn je Aktie (verwässert)
+      aus den 10-K bei der SEC, abgerufen 07.12.2026; Kurse vom Freitag,
+      04.12.2026. KGV = Kurs ÷ Gewinn je Aktie, im Test nachgerechnet.
+      Bewusst nicht aus fundamentaldaten.json: dort stehen bei Apple,
+      Microsoft und Costco noch die Vorjahresgewinne.
+
+      Kein Warum: Die Zahlen sagen nicht, warum Teslas Gewinn fiel oder warum
+      Anleger dennoch so viel zahlen – das steht ausdrücklich im Text.
+      Tesla und Palantir fehlen in der Streuung, weil ihr KGV über 280 die
+      übrigen Punkte zusammendrückt; das sagt die Unterzeile.
+    */
+    art: 'dossier',
+    datum: '2026-12-07',
+    freigabe: '2026-12-07',
+    titel: [
+      { text: 'Was kostet 1 $ Gewinn?' },
+      { text: 'Bei Tesla 380,2 $.', gruen: true },
+    ],
+    unterzeile: 'Kurs-Gewinn-Verhältnis (KGV): Aktienkurs geteilt durch Gewinn je Aktie.',
+    teile: [
+      {
+        art: 'schaetzfrage',
+        datum: '2026-12-07',
+        titel: [
+          { text: 'Was kostet 1 $ Gewinn?' },
+          { text: 'Schätzen Sie mal.', gruen: true },
+        ],
+        unterzeile:
+          'Kurs-Gewinn-Verhältnis (KGV): Aktienkurs geteilt durch Gewinn je Aktie.',
+        fragen: [
+          {
+            frage:
+              'Tesla verdiente 2025 je Aktie 1,08 $. Die Aktie kostet 410,65 $. Wie hoch ist das KGV?',
+            von: 0,
+            bis: 400,
+            schritt: 50,
+            einheit: '',
+            antwort: kgv('Tesla'),
+            anzeige: '380,2',
+            satz: 'Teslas Gewinn je Aktie fiel um 47,1 %. Nvidia: KGV 28,3 – bei 66,7 % mehr Gewinn je Aktie.',
+          },
+        ],
+        fusszeile: 'Stand: 04.12.2026 | Quellen: SEC, Yahoo Finance; eigene Rechnung',
+        text: '',
+        schlagworte: [],
+      },
+      {
+        art: 'kreise',
+        datum: '2026-12-07',
+        titel: [
+          { text: 'So viele Dollar' },
+          { text: 'für 1 $ Jahresgewinn', gruen: true },
+        ],
+        unterzeile:
+          'KGV: Kurs vom 04.12.2026 ÷ Gewinn je Aktie im letzten Geschäftsjahr. Fläche = Wert.',
+        kreise: [
+          { name: 'Tesla', wert: kgv('Tesla'), anzeige: '380,2 $', logo: 'tesla.png' },
+          { name: 'Palantir', wert: kgv('Palantir'), anzeige: '282,4 $' },
+          { name: 'Walmart', wert: kgv('Walmart'), anzeige: '46,4 $' },
+          { name: 'Apple', wert: kgv('Apple'), anzeige: '38,5 $', logo: 'apple.png' },
+          { name: 'Nvidia', wert: kgv('Nvidia'), anzeige: '28,3 $', logo: 'nvidia.png' },
+          { name: 'JPMorgan', wert: kgv('JPMorgan'), anzeige: '15,9 $' },
+        ],
+        fusszeile:
+          'Stand: 04.12.2026 | Quellen: SEC (10-K), Yahoo Finance; eigene Rechnung',
+        text: '',
+        schlagworte: [],
+      },
+      {
+        art: 'streuung',
+        datum: '2026-12-07',
+        titel: [{ text: 'Teuer, weil wachsend?' }, { text: 'Nicht immer.', gruen: true }],
+        unterzeile:
+          'KGV gegen Veränderung des Gewinns je Aktie zum Vorjahr. Ohne Tesla und Palantir (KGV über 280).',
+        x: { name: 'Gewinn je Aktie zum Vorjahr', einheit: ' %' },
+        y: { name: 'KGV', einheit: '' },
+        punkte: (
+          [
+            'Eli Lilly',
+            'Costco',
+            'Walmart',
+            'Apple',
+            'Coca-Cola',
+            'Nvidia',
+            'Meta',
+            'Microsoft',
+            'JPMorgan',
+          ] as const
+        ).map((name) => ({ name, x: epsWachstum(name), y: kgv(name) })),
+        hervor: 'Nvidia',
+        fusszeile:
+          'Stand: 04.12.2026 | Quellen: SEC (10-K), Yahoo Finance; eigene Rechnung',
+        text: '',
+        schlagworte: [],
+      },
+    ],
+    fusszeile: 'Stand: 04.12.2026 | Quellen: SEC (10-K), Yahoo Finance; eigene Rechnung',
+    text:
+      'Tesla verdiente 2025 je Aktie 1,08 $. Die Aktie kostet 410,65 $. Anleger zahlen also 380,2 $ für 1 $ Jahresgewinn. 🚗\n\n' +
+      'Das ist das Kurs-Gewinn-Verhältnis (KGV): Aktienkurs geteilt durch Gewinn je Aktie. Es sagt, wie viele Jahresgewinne im Preis einer Aktie stecken – wenn der Gewinn gleich bliebe.\n\n' +
+      'KGV mit Schlusskurs vom 04.12.2026:\n' +
+      'Tesla: 380,2\n' +
+      'Palantir: 282,4\n' +
+      'Eli Lilly: 62,1\n' +
+      'Costco: 53,2\n' +
+      'Walmart: 46,4\n' +
+      'Apple: 38,5\n' +
+      'Coca-Cola: 31,5\n' +
+      'Nvidia: 28,3\n' +
+      'Meta: 26,6\n' +
+      'Microsoft: 25,1\n' +
+      'JPMorgan: 15,9\n\n' +
+      'Ein hohes KGV heißt nicht immer schnelles Wachstum: Teslas Gewinn je Aktie fiel zum Vorjahr um 47,1 %. Der von Nvidia stieg um 66,7 % – bei einem KGV von 28,3. Walmart (+13,3 %) ist mit 46,4 höher bewertet als Nvidia.\n\n' +
+      'Warum Anleger die Firmen so unterschiedlich bewerten, sagen diese Zahlen nicht.\n\n' +
+      'In der Grafik auf der letzten Seite fehlen Tesla und Palantir: Ihr KGV über 280 würde alle anderen Punkte an den Boden drücken.\n\n' +
+      'Gerechnet: Schlusskurs vom 04.12.2026 geteilt durch den verwässerten Gewinn je Aktie aus dem jüngsten Jahresbericht (10-K). Die Geschäftsjahre enden nicht am selben Tag – bei Nvidia und Walmart im Januar 2026, bei Microsoft im Juni, bei Costco im August, bei Apple im September 2026, bei den übrigen Ende 2025.\n\n' +
+      'Quellen: US-Börsenaufsicht SEC (10-K, XBRL-Pflichtmeldungen, abgerufen 07.12.2026); Yahoo Finance (Schlusskurse 04.12.2026); eigene Rechnung',
+    schlagworte: ['kgv', 'tesla', 'nvidia', 'aktien', 'boerse'],
+  },
   {
     /*
       Zahlenkarte 06.12.2026, „Bitcoin Woche für Woche: neunmal rot in Folge“ –
