@@ -2492,7 +2492,7 @@ pruefe('Vermögen: das Bild ist ein PNG', vermoegenPng.subarray(1, 4).toString()
     ],
     einheit: '%',
     fusszeile: 'Stand: Probe | Quelle: Probe',
-    text: 'Probe.\nQuelle: Probe',
+    text: 'Probe.\n\nQuellen: Probe',
     schlagworte: ['probe', 'saeulen', 'test', 'boerse', 'aktien'],
   }
   pruefe(
@@ -3811,6 +3811,61 @@ for (let i = 1; i < nachDatum.length; i++)
       Number((345.87 / 7.46).toFixed(1)) !== nach('Apple')
     )
   }
+}
+
+/*
+  Kurz ab 08.12.2026 (Betreiber 07.12.: „viel zu lang … keine Hook“). Eine
+  kurze Karte muss durchgehen, die lange vom 07.12. muss – umdatiert – an
+  jeder Stelle beanstandet werden. Sonst sähe die Regel nur aus wie Ruhe.
+*/
+{
+  const lang = {
+    ...karteVom('2026-12-07'),
+    datum: '2026-12-08',
+    freigabe: '2026-12-08',
+  } as Zahlenkarte
+  const befunde = pruefeZahlenkarte(lang)
+  for (const stelle of [
+    'Erste Zeile',
+    'Text vor den Quellen',
+    'Absätze vor den Quellen',
+    'Unterzeile',
+    'Bilder – höchstens',
+  ])
+    pruefe(
+      `kurz: die Karte vom 07.12. fällt ab 08.12. durch – ${stelle}`,
+      befunde.some((b) => b.includes(stelle)),
+      befunde.join(' | ')
+    )
+  pruefe(
+    'kurz: am 07.12. selbst gilt die Regel noch nicht',
+    pruefeZahlenkarte(karteVom('2026-12-07')!).length === 0
+  )
+  const kurz = {
+    ...karteVom('2026-12-06'),
+    datum: '2026-12-08',
+    freigabe: '2026-12-08',
+    unterzeile: 'Bitcoin, Wochenkerzen, Okt.–Dez. 2026',
+    text: 'Bitcoin hat seit Oktober ein Drittel verloren. 📉\n\nJede Kerze ist eine Woche.\n\nQuellen: Yahoo Finance (Tagesschlusskurse); eigene Rechnung',
+  } as Zahlenkarte
+  const kb = pruefeZahlenkarte(kurz)
+  pruefe('kurz: eine kurze Karte geht durch', kb.length === 0, kb.join(' | '))
+  const ohneQuelle = pruefeZahlenkarte({
+    ...kurz,
+    text: 'Bitcoin hat seit Oktober ein Drittel verloren.',
+  } as Zahlenkarte)
+  pruefe(
+    'kurz: ohne Quellenabsatz beanstandet',
+    ohneQuelle.some((b) => b.includes('Quellen'))
+  )
+  const nachgeschoben = pruefeZahlenkarte({
+    ...kurz,
+    text: kurz.text + '\n\nGerechnet: so und so.',
+  } as Zahlenkarte)
+  pruefe(
+    'kurz: Text nach den Quellen beanstandet',
+    nachgeschoben.some((b) => b.includes('Nach den Quellen'))
+  )
 }
 
 console.log(

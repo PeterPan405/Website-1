@@ -154,6 +154,8 @@ Die Prüfung in `scripts/nachrichten-erzeugen.ts` spiegelt `lib/news-validate.ts
   (Zins, Öl, Gold, DAX, Weltkonzerne; nicht EQT/Qiagen).
   **Zahlenkarte vollautomatisch** (Routine setzt
   `freigabe`); „stopp" gilt.
+- **Zahlenkarte kurz, mit Haken** (ab 08.12.: `pruefeKuerze()`): Zeile 1
+  allein ≤ 90 Zeichen, ≤ 450 vor den Quellen, ≤ 3 Bilder – eine Botschaft.
 - **Jeder Titel so, wie die Quelle es sagt** – „höchster Stand seit Mai
   2025" ist kein „Rekordhoch". Kein Warum, das die Quelle nicht nennt.
 - **Kein Thema zweimal** (Beitrag, 3 Tage: `themaWiederholt()`); So/Mo 3–5
