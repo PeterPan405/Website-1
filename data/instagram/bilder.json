@@ -2438,6 +2438,15 @@
       "suche": "von Hand gewählt"
     },
     {
+      "stelle": 4,
+      "datei": "2026-12-08-4-6ae30dac.jpg",
+      "titel": "File:Münchener Rück Logo.svg",
+      "seite": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchener_R%C3%BCck_Logo.svg",
+      "lizenz": "Public domain",
+      "urheber": "Unknown authorUnknown author (Munich Re)",
+      "suche": "Logo auf #FFFFFF"
+    },
+    {
       "stelle": 5,
       "datei": "",
       "titel": "Kurs: duerr",
@@ -2446,6 +2455,15 @@
       "urheber": "",
       "suche": "kein Markenfoto – Kursverlauf",
       "kurs": "duerr"
+    },
+    {
+      "stelle": 6,
+      "datei": "2026-12-08-6-097f9858.jpg",
+      "titel": "File:Unicredit logo.svg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Unicredit_logo.svg",
+      "lizenz": "Public domain",
+      "urheber": "UniCredit S.p.A.",
+      "suche": "Logo auf #FFFFFF"
     }
   ]
 }
