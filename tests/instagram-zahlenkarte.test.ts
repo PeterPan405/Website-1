@@ -37,6 +37,7 @@ import { plaetze } from '@/lib/instagram/arten/rangwechsel'
 import { BIP_JE_KOPF_KKP_2025 } from '@/data/instagram-reihen-bip-kopf'
 import { BITCOIN_TAGE_HERBST } from '@/data/instagram-reihen-bitcoin-tage'
 import { wochenkerzen } from '@/lib/instagram/arten/kerzen'
+import { muenzen } from '@/lib/instagram/arten/stapel'
 import { ZEHN_JAHRE, ZEHN_JAHRE_STURZ } from '@/data/instagram-reihen-zehn-jahre'
 import {
   SP500_RUECKSCHLAEGE,
@@ -3866,6 +3867,92 @@ for (let i = 1; i < nachDatum.length; i++)
     'kurz: Text nach den Quellen beanstandet',
     nachgeschoben.some((b) => b.includes('Nach den Quellen'))
   )
+}
+
+/* 08.12.2026: VW verkauft mehr, Tesla ist mehr wert. Dossier Stapel (Auslieferungen 2025) + Kuchen (Börsenwert 08.12.). */
+{
+  const k = karteVom('2026-12-08')
+  pruefe('Tesla/VW: Karte für den 08.12. ist ein Dossier', k?.art === 'dossier')
+  if (k?.art === 'dossier') {
+    const bef = pruefeZahlenkarte(k)
+    pruefe('Tesla/VW: keine Beanstandung (auch Kürze)', bef.length === 0, bef.join(' | '))
+    pruefe(
+      'Tesla/VW: Form anders als am Vortag',
+      form(k) !== form(karteVom('2026-12-07')!)
+    )
+    pruefe(
+      'Tesla/VW: zwei Seiten – Stapel, Kuchen',
+      zahlenkarteSeiten(k) === 2 &&
+        k.teile[0].art === 'stapel' &&
+        k.teile[1].art === 'kuchen'
+    )
+    /* Unabhängig nachgerechnet aus den Rohzahlen der Quellen. */
+    const vw = 8983900
+    const tesla = 1636129
+    const wertTesla = 1455089254400
+    const wertVw = 34535613769
+    pruefe(
+      'Tesla/VW: VW 5,5-mal so viele Auslieferungen',
+      (vw / tesla).toFixed(1) === '5.5'
+    )
+    pruefe('Tesla/VW: Tesla 42-mal so viel wert', Math.round(wertTesla / wertVw) === 42)
+    pruefe(
+      'Tesla/VW: Anteile 97,7 % / 2,3 %',
+      ((wertTesla / (wertTesla + wertVw)) * 100).toFixed(1) === '97.7' &&
+        ((wertVw / (wertTesla + wertVw)) * 100).toFixed(1) === '2.3'
+    )
+    pruefe(
+      'Tesla/VW: zusammen rund 1.490 Mrd. $',
+      Math.round((wertTesla + wertVw) / 1e10) * 10 === 1490
+    )
+    const st = k.teile[0]
+    pruefe(
+      'Tesla/VW: Stapel 9 gegen 2 Münzen, Werte aus den Rohzahlen',
+      st.art === 'stapel' &&
+        st.stapel[0].wert === vw / 1e6 &&
+        st.stapel[1].wert === tesla / 1e6 &&
+        muenzen(st, st.stapel[0].wert) === 9 &&
+        muenzen(st, st.stapel[1].wert) === 2
+    )
+    const ku = k.teile[1]
+    pruefe(
+      'Tesla/VW: Kuchen-Werte = Börsenwert in Mrd. $',
+      ku.art === 'kuchen' &&
+        ku.stuecke[0].wert === Number((wertTesla / 1e9).toFixed(2)) &&
+        ku.stuecke[1].wert === Number((wertVw / 1e9).toFixed(2))
+    )
+    pruefe(
+      'Tesla/VW: Zahlen im Text',
+      [
+        '5,5-mal',
+        '42-mal',
+        '8,98 Mio.',
+        '1,64 Mio.',
+        '1.455 Mrd. $',
+        '34,5 Mrd. $',
+      ].every((t) => k.text.includes(t))
+    )
+    pruefe(
+      'Tesla/VW: Kein Warum – ausdrücklich gesagt',
+      k.text.includes('sagen diese Zahlen nicht')
+    )
+    /* Gegenprobe: Mit Teslas Produktion (1,66 Mio.) statt Auslieferungen wäre es nicht mehr 5,5-mal – der Test sieht den Unterschied. */
+    pruefe(
+      'Tesla/VW: Gegenprobe – Produktion statt Auslieferung ergäbe 5,4',
+      (vw / 1.66e6).toFixed(1) !== '5.5'
+    )
+    /* Gegenprobe: Ein Haken über 90 Zeichen muss beanstandet werden. */
+    const lang = pruefeZahlenkarte({
+      ...k,
+      text:
+        'Volkswagen verkauft fünfeinhalbmal so viele Autos wie Tesla, doch Tesla ist an der Börse 42-mal so viel wert. 🚗' +
+        k.text.slice(k.text.indexOf('\n\n')),
+    })
+    pruefe(
+      'Tesla/VW: Gegenprobe – langer Haken beanstandet',
+      lang.some((b) => b.includes('Erste Zeile'))
+    )
+  }
 }
 
 console.log(

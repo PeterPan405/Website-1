@@ -82,6 +82,89 @@ function bitcoinWochen() {
 export const zahlenkarten: Zahlenkarte[] = [
   {
     /*
+      Zahlenkarte 08.12.2026, „VW verkauft 5,5-mal so viele Autos wie Tesla.
+      Tesla ist 42-mal so viel wert.“ – vollautomatisch, Ideenpool-Notiz vom
+      30.11. („Autobauer: Tesla vs. alle deutschen“), Aufhänger-Typ
+      „Zusammenhänge“ – in den sieben Tagen davor nicht vergeben (01.12.
+      Geschichte, 02.12. Kalender, 03.12. Damals/heute, 04.12. Mythos, 05.12.
+      Weltkarte, 06.12. Barometer, 07.12. Schätzfrage). Arten stapel und
+      kuchen – beide zuletzt 30.11., außerhalb der sieben Tage; Form anders
+      als am Vortag (schaetzfrage). Zwei Seiten.
+
+      Tesla stand gestern im KGV-Dossier – dort als Bewertung je Gewinn,
+      hier als Bewertung gegen verkaufte Autos. Ein anderes Thema, aber
+      derselbe Name zwei Tage hintereinander; bewusst in Kauf genommen,
+      weil die OECD-Zahlen zum Abgabenkeil (Ersatzthema) von hier nicht
+      lesbar waren.
+
+      Zahlen:
+      - Volkswagen Konzern, Auslieferungen 2025: 8.983.900 Fahrzeuge –
+        Pressemitteilung „Auslieferungen der Volkswagen Group bleiben 2025
+        stabil“, volkswagen-group.com, gelesen 08.12.2026.
+      - Tesla, Auslieferungen 2025: 1.636.129 – Wikipedia „Tesla, Inc.“
+        (nach Teslas Quartalsmeldung), gelesen 08.12.2026; Teslas eigene
+        IR-Seite antwortete mit 403.
+      - Börsenwert: CompaniesMarketCap, Liste der Autobauer, abgerufen
+        08.12.2026 09:18 GMT – Tesla 1.455.089.254.400 $, Volkswagen
+        34.535.613.769 $.
+      Verhältnisse im Test nachgerechnet.
+
+      Kein Warum: Keine gelesene Quelle sagt, warum Anleger Tesla so viel
+      höher bewerten – das steht ausdrücklich im Text.
+    */
+    art: 'dossier',
+    datum: '2026-12-08',
+    freigabe: '2026-12-08',
+    titel: [{ text: 'VW verkauft mehr.' }, { text: 'Tesla ist mehr wert.', gruen: true }],
+    unterzeile: 'Auslieferungen 2025 und Börsenwert am 08.12.2026.',
+    teile: [
+      {
+        art: 'stapel',
+        datum: '2026-12-08',
+        titel: [
+          { text: 'Verkaufte Autos 2025:' },
+          { text: 'VW 5,5-mal so viele.', gruen: true },
+        ],
+        unterzeile: 'Auslieferungen 2025, Volkswagen Konzern und Tesla.',
+        einheit: 1,
+        legende: '1 Münze = 1 Mio. Fahrzeuge',
+        stapel: [
+          { name: 'Volkswagen', wert: 8.9839, anzeige: '8,98 Mio.' },
+          { name: 'Tesla', wert: 1.636129, anzeige: '1,64 Mio.' },
+        ],
+        fusszeile: 'Stand: 2025 | Quellen: Volkswagen Group, Wikipedia (nach Tesla)',
+        text: '',
+        schlagworte: [],
+      },
+      {
+        art: 'kuchen',
+        datum: '2026-12-08',
+        titel: [
+          { text: 'Börsenwert beider:' },
+          { text: 'Tesla hat 97,7 %.', gruen: true },
+        ],
+        unterzeile: 'Zusammen 1.490 Mrd. $ – so verteilt er sich.',
+        stuecke: [
+          { name: 'Tesla', wert: 1455.09, anzeige: '97,7 %', zusatz: '1.455 Mrd. $' },
+          { name: 'Volkswagen', wert: 34.54, anzeige: '2,3 %', zusatz: '34,5 Mrd. $' },
+        ],
+        fusszeile: 'Stand: 08.12.2026 | Quelle: CompaniesMarketCap; eigene Rechnung',
+        text: '',
+        schlagworte: [],
+      },
+    ],
+    fusszeile:
+      'Stand: 08.12.2026 | Quellen: Volkswagen Group, Wikipedia, CompaniesMarketCap; eigene Rechnung',
+    text:
+      'VW verkauft 5,5-mal so viele Autos wie Tesla. Tesla ist 42-mal so viel wert. 🚗\n\n' +
+      'Auslieferungen 2025: Volkswagen Konzern 8,98 Mio., Tesla 1,64 Mio.\n' +
+      'Börsenwert am 08.12.2026: Tesla 1.455 Mrd. $, Volkswagen 34,5 Mrd. $.\n\n' +
+      'Warum Anleger Tesla so viel höher bewerten, sagen diese Zahlen nicht.\n\n' +
+      'Quellen: Volkswagen Group (Auslieferungen 2025); Wikipedia (Tesla, nach Unternehmensangaben); CompaniesMarketCap (Börsenwert, abgerufen 08.12.2026); eigene Rechnung',
+    schlagworte: ['tesla', 'volkswagen', 'autobauer', 'aktien', 'boerse'],
+  },
+  {
+    /*
       Zahlenkarte 07.12.2026, „Was kostet 1 $ Gewinn? Bei Tesla 380,2 $.“ –
       vollautomatisch, Ideenpool Nr. 9 („Teuer oder günstig? Bewertung gegen
       Wachstum der Großen“), Aufhänger-Typ „Schätzfrage/Quiz“ – in den sieben
