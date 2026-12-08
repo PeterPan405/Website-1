@@ -101,6 +101,291 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    slug: 'ezb-nagel-zinsschritt-energiepreise',
+    title: 'Nagel hält weiteren EZB-Zinsschritt für wahrscheinlich',
+    teaser:
+      'Bundesbankchef Joachim Nagel erwartet, dass die EZB angesichts hoher Energiepreise im Dezember erneut an der Zinsschraube dreht.',
+    category: 'Geldpolitik',
+    publishedAt: '2026-12-08T07:50:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['ezb', 'nagel', 'zinsen', 'inflation'],
+    relatedTopics: ['notenbanken-geldpolitik', 'inflation'],
+    relatedSymbols: ['eur-usd'],
+    sources: [
+      {
+        label:
+          'Handelsblatt, Geldpolitik vom 07.12.2026, 11:24 Uhr: „Nagel: Weitere Zinserhöhung der EZB dürfte niemanden überraschen“',
+        url: 'https://www.handelsblatt.com/finanzen/geldpolitik/geldpolitik-weitere-zinserhoehung-der-ezb-duerftelaut-nagel-niemanden-ueberraschen/100275667.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Bundesbankchef Joachim Nagel hält eine weitere Zinserhöhung der Europäischen Zentralbank für wahrscheinlich. Eine solche Entscheidung bei der nächsten EZB-Sitzung würde niemanden überraschen, sagte er. Als Grund nannte er den Energiepreisschock, der die Inflation nach seiner Einschätzung weiter antreiben könnte.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Die EZB hat 2026 schon zweimal die Zinsen angehoben',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der EZB-Rat hat die Leitzinsen in diesem Jahr bereits im Juni und im September erhöht. Nagel verwies nun erneut auf die Energiepreise: Sie liegen seit der September-Projektion über den damaligen Annahmen der EZB-Stabsökonomen. Die waren für 2027 im Schnitt von 2,5 Prozent Inflation ausgegangen.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Zur Dezember-Sitzung legt der Stab eine neue Projektion vor. Eine Lohn-Preis-Spirale, bei der steigende Preise über höhere Löhne weitere Preissteigerungen auslösen, sieht Nagel nach eigenen Worten dagegen nicht.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Projektion gegen Wirklichkeit',
+      },
+      {
+        type: 'paragraph',
+        text: 'Eine Zinsentscheidung der EZB stützt sich auf Prognosen, nicht auf die aktuelle Inflationsrate allein. Weicht die Wirklichkeit von der letzten Projektion ab, muss die Notenbank nachjustieren, noch bevor sich das in den Verbraucherpreisen zeigt. Genau das beschreibt Nagel mit dem Verweis auf die höheren Energiepreise.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Steigt die EZB im Dezember erneut, wäre das der dritte Zinsschritt des Jahres. Für die Zeit günstiger Finanzierung in der Eurozone hieße das: Sie kehrt vorerst nicht zurück. Wie genau sich das auf Anleihen und Kreditzinsen auswirkt, zeigt sich erst mit dem tatsächlichen Beschluss.',
+      },
+    ],
+  },
+  {
+    slug: 'china-aussenhandel-november-importe',
+    title: 'Chinas Importe wachsen so schnell wie seit fünf Jahren nicht mehr',
+    teaser:
+      'Chinas Importe legten im November so stark zu wie seit über fünf Jahren nicht mehr, die Exporte wuchsen dagegen den zweiten Monat in Folge langsamer.',
+    category: 'Märkte',
+    publishedAt: '2026-12-08T07:45:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['china', 'aussenhandel', 'konjunktur'],
+    relatedTopics: ['aktien-laender-branchen'],
+    relatedSymbols: [],
+    sources: [
+      {
+        label:
+          "CNBC, U.S. Top News vom 08.12.2026, 03:33 Uhr GMT: „China's November imports grow at fastest pace in over five years, outpacing exports for second month“",
+        url: 'https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Chinas Außenhandel beschleunigt sich an einer Seite und bremst an der anderen. Die Importe wuchsen im November um 41,8 Prozent gegenüber dem Vorjahr, das stärkste Tempo seit Mai 2021. Volkswirte hatten im Schnitt nur rund 40 Prozent erwartet.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Die Exporte verlieren zum zweiten Mal in Folge an Tempo',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Exporte legten um 30,2 Prozent zu, nach 35,2 Prozent im Oktober. Es ist der zweite Monat mit nachlassendem Wachstum, knapp unter der Prognose von 30,5 Prozent. In den ersten elf Monaten des Jahres erreichte der Handelsüberschuss 1,16 Billionen Dollar.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Als Treiber auf beiden Seiten nennt der Bericht die weltweite Nachfrage nach Hardware für Künstliche Intelligenz. Der Handelswaffenstillstand zwischen den USA und China läuft am 10. Januar aus.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Importe gegen Exporte: zwei Seiten einer Bilanz',
+      },
+      {
+        type: 'paragraph',
+        text: 'Eine Handelsbilanz misst den Unterschied zwischen Ein- und Ausfuhr, nicht die Produktion allein. Wachsen die Importe schneller als die Exporte, schrumpft normalerweise der Überschuss. In China bislang nicht: Er wächst weiter, weil die Exporte trotz langsamerem Tempo in absoluten Zahlen immer noch stärker zulegen als die Importe.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Die chinesische Regierung steht vor der doppelten Aufgabe, den hohen Überschuss abzubauen und zugleich den Binnenkonsum zu stärken. Ob die Zahlen vom November diesen Kurs beschleunigen, hängt auch davon ab, was aus dem auslaufenden Handelswaffenstillstand mit den USA wird.',
+      },
+    ],
+  },
+  {
+    slug: 'munich-re-nestle-hackerangriffe',
+    title: 'Hacker greifen Munich Re an, auch Nestlé im Visier',
+    teaser:
+      'Der Rückversicherer Munich Re ist Ziel eines Hackerangriffs geworden, auch der Lebensmittelkonzern Nestlé prüft Hinweise auf eine mögliche Cyberattacke.',
+    category: 'Märkte',
+    publishedAt: '2026-12-08T07:40:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['munich-re', 'nestle', 'cybersicherheit'],
+    relatedTopics: ['risiko-und-rendite'],
+    relatedSymbols: ['munich-re', 'nestle'],
+    sources: [
+      {
+        label:
+          'tagesschau.de, Wirtschaft vom 08.12.2026, 01:48 Uhr: „Erneut Hackerangriffe auf große Unternehmen“',
+        url: 'https://www.tagesschau.de/wirtschaft/unternehmen/hackerangriff-munich-re-100.html',
+      },
+      {
+        label:
+          'tagesschau.de, Wirtschaft vom 07.12.2026: „Cyberangriff: LG stoppt weltweite Batterieproduktion“',
+        url: 'https://www.tagesschau.de/wirtschaft/lg-batterieproduktion-stopp-cyberangriff-100.html',
+      },
+      {
+        label:
+          'CNBC, U.S. Top News vom 08.12.2026, 02:33 Uhr GMT: „U.S. State Department payment system hacked, shut down: NBC“',
+        url: 'https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html',
+      },
+      {
+        label:
+          'CNBC, U.S. Top News vom 07.12.2026: „Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats“',
+        url: 'https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Mehrere große Unternehmen sind in den vergangenen Tagen ins Visier von Hackern geraten. Der Rückversicherer Munich Re ist nach einem Bericht der Tagesschau vom frühen Dienstagmorgen Ziel eines Hackerangriffs geworden.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Auch der Schweizer Nahrungsmittelkonzern Nestlé könnte betroffen sein: Er prüft nach eigenen Angaben Hinweise auf eine mögliche Cyberattacke. Eine Bestätigung oder nähere Angaben zu Ausmaß und Art der Vorfälle lagen zum Zeitpunkt der Berichterstattung nicht vor. Beide Fälle stützen sich bislang auf eine einzige Quelle und sind daher unbestätigt.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Der Vorfall reiht sich in eine Serie ein',
+      },
+      {
+        type: 'paragraph',
+        text: 'Erst am Montag hatte ein Cyberangriff die weltweite Batterieproduktion von LG Energy Solution zum Stillstand gebracht, mit noch unklaren wirtschaftlichen Folgen für den Konzern. International hatten zuletzt auch ein Zahlungssystem des US-Außenministeriums und der Altersvorsorge-Anbieter Principal Financial Group mit Cybervorfällen zu kämpfen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Warum ein Rückversicherer selbst zum Risiko wird',
+      },
+      {
+        type: 'paragraph',
+        text: 'Munich Re verkauft unter anderem Versicherungen gegen genau solche Cyberschäden an andere Unternehmen. Wird der Versicherer selbst zum Opfer, zeigt das, wie schwer sich Cyberrisiken eingrenzen lassen. Sie reichen inzwischen quer durch alle Branchen, von der Lebensmittelproduktion bis zur Finanzbranche.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Belastbare Angaben zu Schäden oder gestohlenen Daten liegen für Munich Re bislang nicht vor, und der Verdacht bei Nestlé ist noch unbestätigt. Ob und wie stark sich die Vorfälle auf Geschäft oder Aktienkurse auswirken, lässt sich erst sagen, wenn die Unternehmen selbst dazu Stellung nehmen.',
+      },
+    ],
+  },
+  {
+    slug: 'duerr-prognose-ebit-marge-gesenkt',
+    title: 'Dürr senkt Prognose für Marge und Auftragseingang',
+    teaser:
+      'Der Anlagenbauer Dürr kappt seine Jahresprognose für Marge und Auftragseingang, die Umsatzprognose bleibt dagegen unverändert bestehen.',
+    category: 'Märkte',
+    publishedAt: '2026-12-08T07:35:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['duerr', 'gewinnwarnung', 'maschinenbau'],
+    relatedTopics: ['aktie'],
+    relatedSymbols: ['dax'],
+    sources: [
+      {
+        label:
+          'wallstreet-online.de, EQS-Adhoc vom 08.12.2026, 01:31 Uhr: „Dürr Aktiengesellschaft: Prognose für Auftragseingang und EBIT-Marge 2026 sowie Mittelfristziele für 2030 angepasst“',
+        url: 'https://www.wallstreet-online.de/nachricht/21805592-eqs-adhoc-duerr-aktiengesellschaft-prognose-auftragseingang-ebit-marge-2026-mittelfristziele-2030-angepasst',
+      },
+      {
+        label:
+          'wallstreet-online.de, EQS-Adhoc vom 08.12.2026, 01:31 Uhr: „Dürr Aktiengesellschaft: 2026 EBIT margin and order intake forecast lowered, mid-term targets for 2030 adjusted“',
+        url: 'https://www.wallstreet-online.de/nachricht/21805589-eqs-adhoc-duerr-aktiengesellschaft-2026-ebit-and-order-intake-forecast-lowered-mid-term-targets-for-2030-adjusted',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Der Anlagenbauer Dürr hat am frühen Dienstagmorgen seine Jahresprognose gesenkt. Die EBIT-Marge vor Sondereffekten soll 2026 nun bei 4,0 bis 5,0 Prozent liegen, zuvor hatte der Konzern 5,0 bis 6,5 Prozent in Aussicht gestellt.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Auftragseingang sinkt, Umsatz bleibt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Auch beim Auftragseingang rechnet Dürr nun mit weniger: 3,4 bis 3,9 Milliarden Euro statt zuvor 3,8 bis 4,2 Milliarden Euro. Die Umsatzprognose von 3,9 bis 4,3 Milliarden Euro für 2026 bleibt dagegen unverändert.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Als Grund für die niedrigere Marge nennt Dürr zusätzliche operative Aufwendungen bei der Tochter BBS Automation, die bei der laufenden Überprüfung von Kundenprojekten im Rahmen des Effizienzprogramms Vector aufgefallen sind. Beim Auftragseingang verweist der Konzern auf mögliche Verschiebungen einzelner Vergabeentscheidungen im Automobilgeschäft ins erste Quartal 2027.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Auch die Mittelfristziele für 2030 sinken',
+      },
+      {
+        type: 'paragraph',
+        text: 'Dürr passt zugleich seine Ziele für 2030 an: Der Umsatz soll dann 4,5 bis 5,0 Milliarden Euro erreichen statt der zuvor angepeilten rund 6 Milliarden Euro. Als Grund nennt der Konzern den Wegfall von Umsatz durch den Verkauf der Umwelttechnik-Sparte und des Befülltechnikgeschäfts von Agramkow sowie niedrigere Erwartungen für BBS Automation, Woodworking und die Batterieproduktionstechnik.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Eine unveränderte Umsatzprognose neben einer gesenkten Margenprognose zeigt, dass Dürr nicht weniger verkaufen, sondern an einzelnen Projekten weniger verdienen will. Ob sich das wieder bessert, zeigen erst die nächsten Quartalszahlen.',
+      },
+    ],
+  },
+  {
+    slug: 'unicredit-commerzbank-anteil-fast-50-prozent',
+    title: 'Unicredit rückt bei der Commerzbank nahe an 50 Prozent heran',
+    teaser:
+      'Unicredit hat seinen direkten Anteil an der Commerzbank auf fast 50 Prozent erhöht, während erste Kanzleien mögliche Klagen gegen die Bank prüfen.',
+    category: 'Märkte',
+    publishedAt: '2026-12-08T07:30:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 5,
+    tags: ['commerzbank', 'unicredit', 'bankenuebernahme'],
+    relatedTopics: ['aktie'],
+    relatedSymbols: ['dax'],
+    sources: [
+      {
+        label:
+          'Handelsblatt, Banken vom 07.12.2026, 15:20 Uhr: „Bankenübernahme: Unicredit steigert Commerzbank-Anteil auf fast 50 Prozent“',
+        url: 'https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/bankenuebernahme-unicredit-steigert-commerzbank-anteil-auf-fast-50-prozent/100275757.html',
+      },
+      {
+        label:
+          'Handelsblatt, Banken vom 07.12.2026, 18:58 Uhr: „Deep Read: „Gute Erfolgsaussichten“ – Investoren und Kanzleien prüfen Klagen gegen Unicredit“',
+        url: 'https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/commerzbank-deal-hedgefonds-und-anwaelte-bereiten-klagen-gegen-unicredit-vor/100273266.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die Übernahme der Commerzbank durch Unicredit rückt einem entscheidenden Punkt näher. Zum Stichtag 3. Dezember stieg der direkte Anteil der italienischen Bank von knapp 27,9 auf knapp 46,3 Prozent.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Fast 50 Prozent, über Finanzinstrumente sogar mehr',
+      },
+      {
+        type: 'paragraph',
+        text: 'Rechnet man zusätzliche Finanzinstrumente ein, kommt Unicredit laut Stimmrechtsmitteilung auf 49,65 Prozent, knapp unter der Marke von 50 Prozent. Hintergrund ist das Übernahmeangebot in eigenen Aktien, das Unicredit im Mai vorgelegt hatte: Aktien, die Commerzbank-Aktionäre den Italienern angedient hatten, werden nun in direkte Anteile umgewandelt.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Am 4. Februar steht eine außerordentliche Hauptversammlung an. Unicredit-Chef Andrea Orcel will dort den Aufsichtsrat umbauen und sich selbst zum Aufsichtsratschef wählen lassen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Erste Kanzleien prüfen Klagen',
+      },
+      {
+        type: 'paragraph',
+        text: 'Parallel dazu bereiten sich laut einem Bericht des Handelsblatts mehrere Kanzleien auf mögliche Klagen gegen Unicredit vor. Die Kanzlei Bayer Krauss Hueber lud dafür institutionelle Investoren zu einem Treffen in London ein. Eine konkrete rechtliche Grundlage für mögliche Klagen nennt der Bericht nicht.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Mit fast 50 Prozent direkter Beteiligung und zusätzlichen Finanzinstrumenten knapp darüber kontrolliert Unicredit die Commerzbank schon jetzt faktisch, auch ohne die formale Mehrheit der Stimmrechte. Ob Klagen von Investoren daran etwas ändern, hängt davon ab, auf welche rechtliche Grundlage sie sich am Ende stützen – dazu liegt bislang nichts Konkretes vor.',
+      },
+    ],
+  },
+  {
     slug: 'us-notenbank-zinsentscheidung-dezember',
     title: 'US-Notenbank entscheidet am Mittwoch über weitere Zinserhöhung',
     teaser:

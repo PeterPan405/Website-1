@@ -1,0 +1,26 @@
+{
+  "zusammenfassung": "Bundesbankchef Nagel erwartet eine weitere EZB-Zinserhöhung, Chinas Außenhandel wächst kräftig, Munich Re und Nestlé sind von Hackerangriffen betroffen, Dürr senkt seine Prognose, und Unicredit kommt der Commerzbank immer näher.",
+  "kacheln": [
+    {
+      "titel": "Nagel erwartet Zinsschritt",
+      "text": "Bundesbankchef Nagel erwartet eine weitere EZB-Zinserhöhung im Dezember. Er verweist auf anhaltend hohe Energiepreise, die über den September-Annahmen der EZB liegen."
+    },
+    {
+      "titel": "Chinas Importe boomen",
+      "text": "Chinas Importe wuchsen im November um 41,8 Prozent, das stärkste Tempo seit Mai 2021. Die Exporte legten nur noch um 30,2 Prozent zu, schwächer als im Oktober."
+    },
+    {
+      "titel": "Hacker greifen Munich Re an",
+      "text": "Der Rückversicherer Munich Re ist Ziel eines Hackerangriffs geworden. Auch Nestlé prüft Hinweise auf eine mögliche Cyberattacke, eine Bestätigung steht noch aus."
+    },
+    {
+      "titel": "Dürr kappt seine Prognose",
+      "text": "Der Anlagenbauer Dürr senkt seine Margenprognose für 2026 auf 4,0 bis 5,0 Prozent und erwartet auch weniger Auftragseingang. Die Umsatzprognose bleibt unverändert."
+    },
+    {
+      "titel": "Orcel greift nach der Bank",
+      "text": "Unicredit hält nun fast 50 Prozent an der Commerzbank. Chef Andrea Orcel will im Februar den Aufsichtsrat umbauen, mehrere Kanzleien prüfen Klagen gegen die Italiener."
+    }
+  ],
+  "schlagworte": ["ezb", "commerzbank", "china", "börse", "wirtschaft"]
+}
