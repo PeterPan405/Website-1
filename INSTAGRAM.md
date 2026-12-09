@@ -235,6 +235,21 @@ Routine „Zahlenkarte des Tages“ (vormittags):
   kennt (Marken, Preise, Sparen, DAX), ein Gegensatz oder eine Schätzfrage –
   statt einer Tabelle mit elf Werten. Erste Zeile ≤ 90 Zeichen, ≤ 450 vor
   den Quellen, ≤ 3 Bilder; die Prüfung weist alles andere zurück.
+- **Interessant-Test** (seit 09.12.2026; Betreiber zur Abgabenkeil-Karte:
+  „Voll langweilig … Recherchiere einfach mal gescheit, dass interessante
+  Posts kommen, die aber trotzdem einfach zu verstehen sind.“). Richtig und
+  kurz reicht nicht – „der Staat nimmt die Hälfte“ weiß jeder. Gebaut wird
+  nur, was **alle fünf** erfüllt:
+  1. **Überraschung** – die meisten würden falsch raten;
+  2. **Alltag, du-Bezug** – eigenes Geld, eigener Geldbeutel, eigenes Alter;
+  3. **ein Bild im Kopf** – alles Gold der Welt in einem Würfel, eine Münze,
+     die mehr kostet, als sie wert ist;
+  4. **eine Zahl**, in zwei Sekunden verstanden;
+  5. **keine bloße Börsenstatistik** (Index-Prozent, KGV, Marktbreite) ohne
+     Geschichte – seit dem 31.10. war das fast jede Karte.
+
+  Probe: Würde man es beim Abendessen erzählen? Die Ideen dafür stehen mit
+  gelesenen Quellen im Gedächtnis, Ideenpool „Pool 2“ – von dort zuerst.
 - **Selbst prüfen** – jede Zahl gegen die Quelle, Tests, jede Seite rendern
   und ansehen; erst dann `freigabe: '<heute>'`, PR, mergen – vor 14:30 Uhr.
 - **Danach melden** – Bild und Beschriftung in den Chat, Push und
