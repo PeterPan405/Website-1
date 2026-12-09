@@ -101,6 +101,303 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    slug: 'bundesverfassungsgericht-kippt-verlustverrechnung-aktien',
+    title: 'Bundesverfassungsgericht kippt Verlustverrechnung bei Aktien',
+    teaser:
+      'Karlsruhe erklärt die eingeschränkte Verrechnung von Aktienverlusten für verfassungswidrig. Der Gesetzgeber muss bis Ende 2027 eine neue Regel schaffen.',
+    category: 'Steuern & Recht',
+    publishedAt: '2026-12-09T07:50:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Steuern', 'Verlustverrechnung', 'Bundesverfassungsgericht', 'Kapitalerträge'],
+    relatedTopics: ['sparerpauschbetrag', 'aktie', 'depot-und-broker'],
+    relatedSymbols: ['dax'],
+    sources: [
+      {
+        label:
+          'tagesschau.de: Aktiengewinne versteuern: Bundesverfassungsgericht kippt Verlustverrechnung',
+        url: 'https://www.tagesschau.de/wirtschaft/verbraucher/aktiengewinne-versteuern-bundesverfassungsgericht-100.html',
+      },
+      {
+        label:
+          'Handelsblatt: Verfassungsgericht kippt beschränkte Verrechnung von Aktienverlusten',
+        url: 'https://www.handelsblatt.com/finanzen/steuern-recht/steuern/steuern-verfassungsgericht-kippt-beschraenkte-verrechnung-von-aktienverlusten/100275574.html',
+      },
+      {
+        label:
+          'WirtschaftsWoche: Bundesverfassungsgericht kippt enge Steuerregel für Anleger',
+        url: 'https://www.wiwo.de/finanzen/steuern-recht/verlust-aus-aktienverkauf-bundesverfassungsgericht-kippt-enge-steuerregel/100276023.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Wer Aktien mit Verlust verkauft, darf diesen Verlust bisher nur eingeschränkt gegenrechnen. Das Bundesverfassungsgericht hält diese Regel für verfassungswidrig.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was Karlsruhe entschieden hat',
+      },
+      {
+        type: 'paragraph',
+        text: 'Nach geltendem Recht dürfen Verluste aus Aktienverkäufen nur mit Gewinnen aus Aktienverkäufen verrechnet werden – nicht mit Zinsen, Dividenden oder Gewinnen aus anderen Wertpapieren. Das Bundesverfassungsgericht erklärte diese Einschränkung laut WirtschaftsWoche und tagesschau.de für verfassungswidrig. Auslöser war eine Vorlage des Bundesfinanzhofs aus dem Jahr 2020, der die Norm selbst für verfassungswidrig hielt.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der Gesetzgeber muss nun handeln. Laut WirtschaftsWoche muss er spätestens bis zum 31. Dezember 2027 eine verfassungskonforme Neuregelung schaffen. Bis dahin bleibt die bisherige Vorschrift in Kraft, längstens aber für Kapitalerträge, die bis zu diesem Datum zufließen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was das für Anleger bedeutet',
+      },
+      {
+        type: 'paragraph',
+        text: 'Für heutige Verkäufe ändert sich zunächst nichts. Erst die neue Regel, die der Gesetzgeber bis Ende 2027 vorlegen muss, entscheidet, ob Verluste aus Aktienverkäufen künftig breiter verrechnet werden dürfen.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Eine Verlustverrechnungsbeschränkung wirkt wie eine zusätzliche Steuer auf schlecht laufende Positionen – sie verringert den Vorteil, Verluste gezielt zu realisieren, um die Steuerlast zu senken. Ob sich daran grundsätzlich etwas ändert, hängt von der Neuregelung ab, die frühestens in den kommenden Jahren feststeht.',
+      },
+    ],
+  },
+  {
+    slug: 'tesla-verliert-wall-street-magnificent-seven-spacex',
+    title:
+      'Tesla einziger Verlierer der Magnificent Seven nach gescheiterter SpaceX-Fusion',
+    metaTitle: 'Tesla einziger Verlierer der Magnificent Seven nach SpaceX-Fusion',
+    teaser:
+      'Dow, S&P 500 und Nasdaq schließen im Plus, nur Tesla fällt weiter – nach dem Scheitern der Fusion mit SpaceX. Heute entscheidet die Fed über die Zinsen.',
+    category: 'Märkte',
+    publishedAt: '2026-12-09T07:45:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 5,
+    tags: ['Wall Street', 'Tesla', 'SpaceX', 'Fed', 'Magnificent Seven'],
+    relatedTopics: [
+      'notenbanken-geldpolitik',
+      'wie-funktioniert-der-markt',
+      'risiko-und-rendite',
+    ],
+    relatedSymbols: ['tesla', 'sp500', 'nasdaq-100', 'dow-jones'],
+    sources: [
+      {
+        label:
+          'Handelsblatt: US-Börsen schließen im Plus – Tesla-Aktie verliert aber weiter',
+        url: 'https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-im-plus-tesla-aktie-verliert-aber-weiter/100276054.html',
+      },
+      {
+        label: 'FAZ: Analysten erwarten Zinserhöhung der US-Notenbank um 25 Basispunkte',
+        url: 'https://www.faz.net/aktuell/finanzen/fed-zinsentscheid-analysten-erwarten-erhoehung-um-25-basispunkte-accg-201751660.html',
+      },
+      {
+        label:
+          'FAZ: Tesla und SpaceX – warum die gescheiterte Fusion eine gute Nachricht ist',
+        url: 'https://www.faz.net/aktuell/finanzen/tesla-und-spacex-warum-die-gescheiterte-fusion-eine-gute-nachricht-ist-201752592.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Der Dow Jones stieg am Dienstag um 0,6 Prozent auf 50.738,80 Punkte. Der S&P 500 legte um 0,5 Prozent auf 7.257 Punkte zu, der Nasdaq Composite um 0,8 Prozent auf 24.026,11 Punkte.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Tesla fällt, der Rest der Gruppe steigt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Von den Magnificent Seven legten fast alle zu, Microsoft führte mit einem Plus von vier Prozent. Tesla war laut Handelsblatt der einzige Verlierer der Gruppe. Die Aktie fiel am Dienstag um 0,9 Prozent, nachdem sie am Montag bereits um 10,4 Prozent eingebrochen war.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Grund ist das Scheitern der geplanten Fusion zwischen Tesla und Elon Musks Raumfahrtunternehmen SpaceX. Die Sonderausschüsse beider Unternehmen konnten sich laut Handelsblatt nicht auf die Fusionsbedingungen einigen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was heute und morgen ansteht',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die US-Notenbank entscheidet heute über die Leitzinsen. Analysten erwarten laut FAZ und Handelsblatt überwiegend eine Anhebung um 25 Basispunkte. Die Zehnjahresrendite lag laut Handelsblatt zuletzt bei rund fünf Prozent, die Zweijahresrendite bei 4,8 Prozent. Am Donnerstag folgt die erste Schätzung zur US-Inflation im November.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Ein einzelner Ausreißer in einer sonst breit steigenden Gruppe wie den Magnificent Seven zeigt, wie stark ein unternehmensspezifisches Ereignis einen Einzelwert von seinem Sektor abkoppeln kann. Für den breiten Markt zählt in den kommenden Tagen vor allem der Zinsentscheid – er bestimmt, wie teuer Kredite und wie attraktiv Anleihen gegenüber Aktien bleiben.',
+      },
+    ],
+  },
+  {
+    slug: 'china-inflation-schwaecht-sich-ab-erzeugerpreise',
+    title: 'China: Inflation schwächt sich ab, Erzeugerpreise fallen im Monatsvergleich',
+    metaTitle: 'China: Inflation schwächt sich ab, Erzeugerpreise fallen',
+    teaser:
+      'Chinas Verbraucherpreise stiegen im November nur noch um 0,6 Prozent. Die Erzeugerpreise gaben im Monatsvergleich nach, Ökonomen warnen vor neuer Deflation.',
+    category: 'Geldpolitik',
+    publishedAt: '2026-12-09T07:40:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['China', 'Inflation', 'Erzeugerpreise', 'Konjunktur'],
+    relatedTopics: ['inflation', 'wie-funktioniert-der-markt'],
+    relatedSymbols: [],
+    sources: [
+      {
+        label:
+          "CNBC: China's inflation boost is losing steam as economists warn of return to producer deflation",
+        url: 'https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Chinas Verbraucherpreise stiegen im November um 0,6 Prozent gegenüber dem Vorjahr. Im Oktober waren es noch 0,7 Prozent.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Erzeugerpreise geben nach',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Erzeugerpreise lagen im November laut CNBC um 5,3 Prozent über dem Vorjahresniveau, nach einem Mehrjahreshoch von 5,7 Prozent im Oktober. Im Vergleich zum Vormonat fielen sie um 0,3 Prozent. Die Kerninflation, ohne Lebensmittel und Energie, lag bei 0,8 Prozent.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Zhiwei Zhang von Pinpoint Asset Management sagte laut CNBC, die Erzeugerpreise könnten im kommenden Jahr wieder in die Deflation zurückfallen, weil zuletzt auch die Rohstoffpreise nachgegeben hätten.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Einordnung der Daten',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Zahlen von Chinas Statistikbehörde, über die CNBC berichtete, reihen sich laut dem Sender in eine Reihe schwächerer Konjunkturdaten ein: Die Industrieproduktion verliere an Fahrt, auch das Exportwachstum habe zuletzt die Erwartungen verfehlt. Eine zweite unabhängige Quelle für diese konkreten November-Werte lag bis Redaktionsschluss nicht vor; sie gelten deshalb als von CNBC berichtet, nicht als anderweitig bestätigt.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Niedrige oder fallende Erzeugerpreise senken die Gewinnmargen vieler chinesischer Industriebetriebe, weil sie ihre Produkte nicht teurer verkaufen können. Für Anleger in China-nahen Werten ist das ein Frühindikator dafür, wie viel Preismacht Unternehmen dort noch haben.',
+      },
+    ],
+  },
+  {
+    slug: 'audi-neckarsulm-betriebsrat-stellenabbau',
+    title: 'Audi: Neckarsulm bleibt vorerst, Betriebsrat warnt vor bis zu 12.500 Jobs',
+    metaTitle: 'Audi: Neckarsulm bleibt vorerst, Betriebsrat warnt vor Jobverlust',
+    teaser:
+      'Audis Aufsichtsrat billigt ein Werk in den USA und sichert Neckarsulm eine Perspektive. Der VW-Aufsichtsrat soll laut Börsen-Zeitung am Donnerstag entscheiden.',
+    category: 'Märkte',
+    publishedAt: '2026-12-09T07:35:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 5,
+    tags: ['Audi', 'Volkswagen', 'Neckarsulm', 'Stellenabbau'],
+    relatedTopics: ['aktie', 'risiko-und-rendite'],
+    relatedSymbols: ['volkswagen'],
+    sources: [
+      {
+        label:
+          'tagesschau.de: Entscheidung bei Audi – Neckarsulm bleibt, es könnten aber viele Jobs wegfallen',
+        url: 'https://www.tagesschau.de/wirtschaft/unternehmen/audi-286.html',
+      },
+      {
+        label:
+          'Audi: Aufsichtsrat der AUDI AG stimmt einstimmig für eigenes Werk in den USA',
+        url: 'https://www.audi.com/de/medieninformationen/aufsichtsrat-der-audi-ag-stimmt-einstimmig-fuer-eigenes-werk-in-den-usa-18588',
+      },
+      {
+        label: 'Börsen-Zeitung: Audi signalisiert Perspektive für Neckarsulm',
+        url: 'https://www.boersen-zeitung.de/unternehmen-branchen/audi-signalisiert-perspektive-fuer-neckarsulm',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Audis Aufsichtsrat hat einstimmig den Bau eines eigenen Produktionswerks in den USA gebilligt. Das geht aus einer Mitteilung des Unternehmens hervor.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was für das US-Werk noch fehlt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Das Vorhaben steht laut Audi unter dem Vorbehalt der Zustimmung des Aufsichtsrats der Volkswagen AG, des Mutterkonzerns. Laut Börsen-Zeitung soll dieses Gremium an diesem Donnerstag über das Projekt beraten. Zu Standort, Investitionssumme und Zeitplan machte Audi noch keine Angaben – diese Details sollen erst nach einer endgültigen Genehmigung folgen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Neckarsulm bekommt eine Perspektive',
+      },
+      {
+        type: 'paragraph',
+        text: 'Unabhängig von der US-Entscheidung haben sich Unternehmensleitung und Arbeitnehmervertretung laut Audi auf eine gemeinsame Perspektive für das Werk Neckarsulm verständigt. Es soll künftig ein elektrisches Volumenmodell bauen – welches, ist noch offen. Voraussetzung ist laut Audi eine erhebliche und dauerhafte Senkung der Fertigungs- und Arbeitskosten am Standort.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Was das für die Beschäftigten bedeutet, ist strittig. Laut Börsen-Zeitung geht aus einem Informationsblatt der Arbeitnehmerseite hervor, in Deutschland drohe der Abbau von bis zu 12.500 weiteren Stellen. Audi selbst spricht in seiner Mitteilung nur allgemein von tiefgreifenden strukturellen Veränderungen und einer erheblichen Reduktion der Arbeitskosten – eine konkrete Stellenzahl nennt das Unternehmen nicht.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Wenn ein Autobauer ein neues Werk im Ausland plant und gleichzeitig Kosten an bestehenden Standorten senken muss, verschieben sich Produktion und Beschäftigung oft über Jahre, nicht über Monate. Anleger erfahren das Ausmaß meist erst, wenn Konzern und Arbeitnehmerseite sich auf konkrete Zahlen festlegen – das ist hier noch nicht geschehen.',
+      },
+    ],
+  },
+  {
+    slug: 'samsung-kauft-modexus-ki-kuehlung',
+    title: 'Samsung kauft US-Kühlspezialisten Modexus für 14,5 Milliarden Dollar',
+    metaTitle: 'Samsung kauft US-Kühlspezialisten Modexus',
+    teaser:
+      'Samsung übernimmt den Kühlsystem-Hersteller Modexus Solutions und baut sein Geschäft mit Kühllösungen für KI-Rechenzentren aus. Die Samsung-Aktie fiel danach.',
+    category: 'Märkte',
+    publishedAt: '2026-12-09T07:30:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Samsung', 'Modexus', 'Übernahme', 'KI-Rechenzentren'],
+    relatedTopics: ['aktie', 'risiko-und-rendite'],
+    relatedSymbols: ['samsung'],
+    sources: [
+      {
+        label:
+          'CNBC: Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business',
+        url: 'https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Samsung Electronics übernimmt den US-Kühlsystem-Hersteller Modexus Solutions vollständig. Der Kaufpreis liegt laut CNBC bei rund 14,5 Milliarden Dollar.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was Modexus macht',
+      },
+      {
+        type: 'paragraph',
+        text: 'Modexus stellt Luft- und Flüssigkühlungstechnologien her und betreibt laut CNBC 29 Fertigungsstandorte in zehn Ländern in Nordamerika, Europa und Asien. Die Marktkapitalisierung des Unternehmens lag am Dienstag laut CNBC bei 10,88 Milliarden Dollar.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Samsung-Chef TM Roh sagte laut CNBC, die Stärkung der Präsenz im Geschäft mit KI-Rechenzentrumskühlung sei essenziell. Über Modexus erhält Samsung zudem Zugang zu Großkunden in Nordamerika. Die Übernahme folgt auf den Kauf des deutschen Kühlspezialisten FläktGroup im vergangenen Jahr.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Reaktion am Markt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Samsung-Aktie fiel nach der Ankündigung um 2,5 Prozent. Die Modexus-Aktie stieg im nachbörslichen US-Handel laut CNBC um mehr als 23 Prozent. Der Abschluss der Transaktion wird für Mitte 2027 erwartet.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Dass der Käufer an der Börse nachgibt und der Übernahmekandidat deutlich zulegt, ist ein typisches Muster bei großen Zukäufen: Anleger bewerten zunächst die Kosten und Risiken der Integration höher als den erwarteten strategischen Nutzen. Ob sich der Einstieg in die KI-Kühlung für Samsung auszahlt, zeigt sich erst über mehrere Jahre.',
+      },
+    ],
+  },
+  {
     slug: 'ezb-nagel-zinsschritt-energiepreise',
     title: 'Nagel hält weiteren EZB-Zinsschritt für wahrscheinlich',
     teaser:

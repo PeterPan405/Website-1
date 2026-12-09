@@ -1,0 +1,26 @@
+{
+  "zusammenfassung": "Karlsruhe kippt die Verlustverrechnung bei Aktien, die Fed entscheidet über die Zinsen, Chinas Inflation schwächelt, Audi sichert Neckarsulm eine Perspektive, und Samsung kauft Modexus.",
+  "kacheln": [
+    {
+      "titel": "Karlsruhe kippt Steuerregel",
+      "text": "Das Bundesverfassungsgericht erklärte die eingeschränkte Verrechnung von Aktienverlusten für verfassungswidrig. Der Gesetzgeber muss bis Ende 2027 eine neue Regel schaffen."
+    },
+    {
+      "titel": "Fed entscheidet über Zinsen",
+      "text": "Die US-Notenbank entscheidet heute über die Leitzinsen. Analysten erwarten überwiegend eine Anhebung um 25 Basispunkte."
+    },
+    {
+      "titel": "Tesla fällt trotz Rally",
+      "text": "Wall Street schloss im Plus, doch Tesla fiel als einziger Wert der Magnificent Seven weiter. Grund ist die gescheiterte Fusion mit SpaceX."
+    },
+    {
+      "titel": "Audi sichert Neckarsulm ab",
+      "text": "Audis Aufsichtsrat billigte ein Werk in den USA und eine Perspektive für Neckarsulm. Der Betriebsrat warnt trotzdem vor bis zu 12.500 gefährdeten Stellen."
+    },
+    {
+      "titel": "Samsung kauft Modexus",
+      "text": "Samsung übernimmt den US-Kühlhersteller Modexus für 14,5 Milliarden Dollar und baut sein Geschäft mit KI-Rechenzentren aus."
+    }
+  ],
+  "schlagworte": ["fed", "zinsen", "aktien", "boerse", "wirtschaft"]
+}
