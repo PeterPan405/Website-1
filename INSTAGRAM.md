@@ -250,6 +250,7 @@ Routine „Zahlenkarte des Tages“ (vormittags):
 
   Probe: Würde man es beim Abendessen erzählen? Die Ideen dafür stehen mit
   gelesenen Quellen im Gedächtnis, Ideenpool „Pool 2“ – von dort zuerst.
+
 - **Selbst prüfen** – jede Zahl gegen die Quelle, Tests, jede Seite rendern
   und ansehen; erst dann `freigabe: '<heute>'`, PR, mergen – vor 14:30 Uhr.
 - **Danach melden** – Bild und Beschriftung in den Chat, Push und
