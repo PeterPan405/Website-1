@@ -2474,5 +2474,52 @@
       "urheber": "UniCredit S.p.A.",
       "suche": "Logo auf #FFFFFF"
     }
+  ],
+  "2026-12-09": [
+    {
+      "stelle": 1,
+      "datei": "2026-12-09-1-e61da67f.jpg",
+      "titel": "File:Wall Street sign banner.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Wall_Street_sign_banner.jpg",
+      "lizenz": "CC BY-SA 3.0",
+      "urheber": "Fletcher6",
+      "suche": "Wall Street sign"
+    },
+    {
+      "stelle": 3,
+      "datei": "2026-12-09-3-9b09b5fd.jpg",
+      "titel": "File:Federal Reserve Police car.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Federal_Reserve_Police_car.jpg",
+      "lizenz": "CC BY-SA 4.0",
+      "urheber": "Daniel Schwen",
+      "suche": "Federal Reserve"
+    },
+    {
+      "stelle": 4,
+      "datei": "2026-12-09-4-f0858f9e.jpg",
+      "titel": "File:Tesla Model 3 at SA-WA sign, October 2023 2.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Tesla_Model_3_at_SA-WA_sign,_October_2023_2.jpg",
+      "lizenz": "CC BY-SA 4.0",
+      "urheber": "Chuq",
+      "suche": "Tesla sign"
+    },
+    {
+      "stelle": 5,
+      "datei": "2026-12-09-5-c8e0387a.jpg",
+      "titel": "File:Audi-Logo 2016.svg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Audi-Logo_2016.svg",
+      "lizenz": "Public domain",
+      "urheber": "Strichpunkt / KMS Team",
+      "suche": "Logo „Audi\""
+    },
+    {
+      "stelle": 6,
+      "datei": "2026-12-09-6-7f640bd6.jpg",
+      "titel": "File:Samsung logo wordmark.svg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Samsung_logo_wordmark.svg",
+      "lizenz": "Public domain",
+      "urheber": "Samsung Group",
+      "suche": "Logo „Samsung\""
+    }
   ]
 }
