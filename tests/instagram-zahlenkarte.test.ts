@@ -30,6 +30,7 @@ import {
   verlaufSeitJahresbeginn,
   type Zahlenkarte,
 } from '@/lib/instagram-zahlenkarte'
+import { wasserfallEnde } from '@/lib/instagram/arten/wasserfall'
 import { prozentGenau, tage, wert as wertZyklus } from '@/lib/instagram/arten/zyklus'
 import { BITCOIN_WENDEPUNKTE } from '@/data/instagram-reihen-bitcoin'
 import { dauer, rueckgang } from '@/lib/instagram/arten/abstuerze'
@@ -3952,6 +3953,60 @@ for (let i = 1; i < nachDatum.length; i++)
       'Tesla/VW: Gegenprobe – langer Haken beanstandet',
       lang.some((b) => b.includes('Erste Zeile'))
     )
+  }
+}
+
+/* 09.12.2026: Abgabenkeil – Dein Chef zahlt 1.000 €, bei dir kommen 507 € an. Wasserfall aus OECD Taxing Wages. */
+{
+  const k = karteVom('2026-12-09')
+  pruefe('Abgabenkeil: Karte für den 09.12. ist ein Wasserfall', k?.art === 'wasserfall')
+  if (k?.art === 'wasserfall') {
+    const bef = pruefeZahlenkarte(k)
+    pruefe(
+      'Abgabenkeil: keine Beanstandung (auch Kürze)',
+      bef.length === 0,
+      bef.join(' | ')
+    )
+    pruefe(
+      'Abgabenkeil: Form anders als am Vortag',
+      form(k) !== form(karteVom('2026-12-08')!)
+    )
+    pruefe('Abgabenkeil: ein Einseiter', zahlenkarteSeiten(k) === 1)
+    /* Unabhängig nachgerechnet aus den OECD-Prozenten (DEU, 2025, % des Bruttolohns). */
+    const an = 21.459701
+    const ag = 20.864648
+    const st = 17.21738
+    const kosten = 100 + ag
+    const je = (x: number) => (1000 * x) / kosten
+    const netto = je(100 - an - st)
+    pruefe(
+      'Abgabenkeil: Arbeitgeber 173',
+      Math.round(je(ag)) === 173 && k.schritte[0].wert === -173
+    )
+    pruefe(
+      'Abgabenkeil: Arbeitnehmer 178',
+      Math.round(je(an)) === 178 && k.schritte[1].wert === -178
+    )
+    pruefe(
+      'Abgabenkeil: Steuer 142',
+      Math.round(je(st)) === 142 && k.schritte[2].wert === -142
+    )
+    pruefe('Abgabenkeil: netto 507', Math.round(netto) === 507)
+    pruefe(
+      'Abgabenkeil: Keil 49,26 % wie bei der OECD',
+      Math.abs(100 - netto / 10 - 49.263147) < 0.001
+    )
+    pruefe('Abgabenkeil: der Wasserfall endet bei 507', wasserfallEnde(k) === 507)
+    /* Netto aus den Euro-Beträgen: 40.902,41 von 66.700,04 brutto. */
+    pruefe(
+      'Abgabenkeil: Netto-Euro passt zu den Prozenten',
+      Math.abs(40902.41 / 66700.04 - (100 - an - st) / 100) < 0.0001
+    )
+    pruefe(
+      'Abgabenkeil: Schweiz 770, USA 700',
+      Math.round(1000 - 10 * 22.979) === 770 && Math.round(1000 - 10 * 29.977) === 700
+    )
+    pruefe('Abgabenkeil: kein Rang behauptet', !/Platz|Rang|zweithöchst/.test(k.text))
   }
 }
 

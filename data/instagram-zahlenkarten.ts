@@ -82,6 +82,58 @@ function bitcoinWochen() {
 export const zahlenkarten: Zahlenkarte[] = [
   {
     /*
+      Zahlenkarte 09.12.2026, „Dein Chef zahlt 1.000 €. Bei dir kommen
+      507 € an.“ – vollautomatisch, Ideenpool „OECD-Abgabenkeil“ (am 08.12.
+      von hier nicht lesbar, heute über die SDMX-Schnittstelle gelesen),
+      Aufhänger-Typ „Wohin fließt das Geld“ – in den sieben Tagen davor nicht
+      vergeben (02.12. Kalender, 03.12. Damals/heute, 04.12. Mythos, 05.12.
+      Weltkarte, 06.12. Barometer, 07.12. Schätzfrage, 08.12.
+      Zusammenhänge). Einseiter, weil 07.12. und 08.12. Karussells waren;
+      Art wasserfall – in den sieben Tagen davor nicht verwendet, Form
+      anders als am Vortag (Dossier).
+
+      Zahlen: OECD, Taxing Wages 2026, Datenbank DF_TW_COMP
+      (sdmx.oecd.org, OECD.CTP.TPS), Deutschland 2025, alleinstehend, ohne
+      Kinder, 100 % des Durchschnittslohns, abgerufen 09.12.2026 über
+      quellen-holen.yml:
+      - Bruttolohn 66.700,04 €, Netto 40.902,41 €
+      - in % des Bruttolohns: Sozialbeiträge Arbeitnehmer 21,459701,
+        Arbeitgeber 20,864648, Einkommensteuer 17,21738
+      - Abgabenkeil 49,263147 % der Arbeitskosten
+      Je 1.000 € Arbeitskosten (Brutto + Arbeitgeberbeiträge), im Test
+      nachgerechnet: Arbeitgeber 172,63, Arbeitnehmer 177,55, Steuer 142,45,
+      Netto 507,37. Gerundet 173 + 178 + 142 + 507 = 1.000.
+      Vergleich (gleicher Haushaltstyp, AV_TW, 2025): Schweiz 22,979 % →
+      770 €, USA 29,977 % → 700 €.
+
+      „Steuer“ statt „Lohnsteuer“: Die OECD nennt es income tax; ob
+      Kirchensteuer und Soli darin stecken, steht in den gelesenen Zahlen
+      nicht. Kein Rang („Platz 2“): nur aus einer Suchzusammenfassung, nicht
+      gelesen. Kein Warum.
+    */
+    art: 'wasserfall',
+    datum: '2026-12-09',
+    freigabe: '2026-12-09',
+    titel: [{ text: 'Chef zahlt 1.000 €.' }, { text: 'Bei dir: 507 €.', gruen: true }],
+    unterzeile: 'Alleinstehend, ohne Kinder, Durchschnittslohn, 2025.',
+    start: { name: 'Chef zahlt', wert: 1000 },
+    schritte: [
+      { name: 'Abgaben Chef', wert: -173 },
+      { name: 'Abgaben du', wert: -178 },
+      { name: 'Steuer', wert: -142 },
+    ],
+    ende: 'Netto',
+    stellen: 0,
+    fusszeile: 'Stand: 2025 | Quelle: OECD, Taxing Wages 2026; eigene Rechnung',
+    text:
+      'Dein Chef zahlt 1.000 €. Bei dir kommen 507 € an. 💶\n\n' +
+      'Der Rest: Sozialbeiträge, die dein Chef (173 €) und du (178 €) zahlen, und Steuer (142 €). Gerechnet für Alleinstehende ohne Kinder mit Durchschnittslohn, 2025.\n\n' +
+      'In der Schweiz blieben 770 €, in den USA 700 €.\n\n' +
+      'Quellen: OECD, Taxing Wages 2026 (Datenbank, abgerufen 09.12.2026); eigene Rechnung',
+    schlagworte: ['steuern', 'gehalt', 'netto', 'sozialabgaben', 'geld'],
+  },
+  {
+    /*
       Zahlenkarte 08.12.2026, „VW verkauft 5,5-mal so viele Autos wie Tesla.
       Tesla ist 42-mal so viel wert.“ – vollautomatisch, Ideenpool-Notiz vom
       30.11. („Autobauer: Tesla vs. alle deutschen“), Aufhänger-Typ
