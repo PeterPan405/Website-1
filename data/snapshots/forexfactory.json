@@ -1,5 +1,5 @@
 {
-  "abgerufen": "2026-12-08T14:52:03.594Z",
+  "abgerufen": "2026-12-09T00:02:14.413Z",
   "ereignisse": [
     {"title":"Bank Holiday","country":"JPY","date":"2026-10-11T19:00:00-04:00","impact":"Holiday","forecast":"","previous":""},
     {"title":"MPC Member Breeden Speaks","country":"GBP","date":"2026-10-12T05:30:00-04:00","impact":"Low","forecast":"","previous":""},
@@ -888,7 +888,7 @@
     {"title":"Existing Home Sales","country":"USD","date":"2026-12-09T10:00:00-05:00","impact":"Low","forecast":"3.65B","previous":"3.75M"},
     {"title":"Final Wholesale Inventories m/m","country":"USD","date":"2026-12-09T10:00:00-05:00","impact":"Low","forecast":"0.8%","previous":"0.9%"},
     {"title":"BOC Press Conference","country":"CAD","date":"2026-12-09T10:30:00-05:00","impact":"High","forecast":"","previous":""},
-    {"title":"Crude Oil Inventories","country":"USD","date":"2026-12-09T10:30:00-05:00","impact":"Low","forecast":"","previous":"3.3M"},
+    {"title":"Crude Oil Inventories","country":"USD","date":"2026-12-09T10:30:00-05:00","impact":"Low","forecast":"1.5M","previous":"3.3M"},
     {"title":"German Buba President Nagel Speaks","country":"EUR","date":"2026-12-09T13:00:00-05:00","impact":"Low","forecast":"","previous":""},
     {"title":"Federal Funds Rate","country":"USD","date":"2026-12-09T14:00:00-05:00","impact":"High","forecast":"4.25%","previous":"4.00%"},
     {"title":"FOMC Economic Projections","country":"USD","date":"2026-12-09T14:00:00-05:00","impact":"High","forecast":"","previous":""},
@@ -910,7 +910,7 @@
     {"title":"CPI m/m","country":"USD","date":"2026-12-10T08:30:00-05:00","impact":"High","forecast":"-0.1%","previous":"0.4%"},
     {"title":"CPI y/y","country":"USD","date":"2026-12-10T08:30:00-05:00","impact":"High","forecast":"3.7%","previous":"3.7%"},
     {"title":"Unemployment Claims","country":"USD","date":"2026-12-10T08:30:00-05:00","impact":"Low","forecast":"192K","previous":"181K"},
-    {"title":"Natural Gas Storage","country":"USD","date":"2026-12-10T10:30:00-05:00","impact":"Low","forecast":"","previous":"-24B"},
+    {"title":"Natural Gas Storage","country":"USD","date":"2026-12-10T10:30:00-05:00","impact":"Low","forecast":"-27B","previous":"-24B"},
     {"title":"30-y Bond Auction","country":"USD","date":"2026-12-10T13:01:00-05:00","impact":"Low","forecast":"","previous":"5.44|2.4"},
     {"title":"Federal Budget Balance","country":"USD","date":"2026-12-10T14:00:00-05:00","impact":"Low","forecast":"-264.7B","previous":"-404.1B"},
     {"title":"BusinessNZ Manufacturing Index","country":"NZD","date":"2026-12-10T16:30:00-05:00","impact":"Low","forecast":"","previous":"54.9"},
