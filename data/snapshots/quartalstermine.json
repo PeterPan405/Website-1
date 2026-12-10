@@ -1,5 +1,5 @@
 {
-  "abgerufenAm": "2026-12-09T19:12:54.573Z",
+  "abgerufenAm": "2026-12-10T21:07:22.210Z",
   "quelle": {
     "label": "US-Börsenaufsicht SEC – Formular 8-K, Punkt 2.02",
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany",
@@ -11,7 +11,7 @@
       "von": "2026-11-25",
       "bis": "2027-01-28",
       "zeilen": 645,
-      "kommendGesamt": 611,
+      "kommendGesamt": 603,
       "spalten": [
         "１０月に四半期末又は期末を迎えた決算発表予定会社の一覧 List of companies scheduled to announce earnings whose end of quarters or fiscal years in October 2026年12月3日 現在 As of 2026/12/3 決算発表予定日\r\nScheduled Dates for Earnings Announcements | コード\r\nCode | 会社名 | Issue Name | 決算期末\r\nFiscal Year-end | 業種名 | Industry | 種別 | Fiscal Year/Quarter | 市場区分 | Market Segment",
         "１１月に四半期末又は期末を迎えた決算発表予定会社の一覧 List of companies scheduled to announce earnings whose end of quarters or fiscal years in November 2026年12月3日 現在 As of 2026/12/3 決算発表予定日\r\nScheduled Dates for Earnings Announcements | コード\r\nCode | 会社名 | Issue Name | 決算期末\r\nFiscal Year-end | 業種名 | Industry | 種別 | Fiscal Year/Quarter | 市場区分 | Market Segment"
@@ -39,11 +39,11 @@
     "nasdaq": {
       "tageAbgefragt": 50,
       "tageMitZeilen": 34,
-      "letzterTag": "2027-02-02",
-      "zeilen": 885,
-      "imKatalog": 138,
-      "mitLage": 20,
-      "beigetragen": 138
+      "letzterTag": "2027-02-03",
+      "zeilen": 1024,
+      "imKatalog": 159,
+      "mitLage": 21,
+      "beigetragen": 159
     }
   },
   "unternehmen": {
@@ -219,9 +219,9 @@
       "vorhersagen": [
         {
           "erwartet": "2027-02-03",
-          "basis": "2026-02-04",
-          "streuungTage": 1,
-          "newYorkerZeit": "16:01"
+          "basis": "Dec/2026",
+          "streuungTage": 0,
+          "herkunft": "nasdaq"
         },
         {
           "erwartet": "2027-04-28",
@@ -387,34 +387,26 @@
     "AVGO": {
       "name": "Broadcom Inc.",
       "bisher": [
+        "2026-12-09",
         "2026-09-02",
         "2026-06-03",
         "2026-03-04",
         "2025-12-11",
         "2025-09-04",
         "2025-06-05",
-        "2025-03-06",
-        "2024-12-12"
+        "2025-03-06"
       ],
       "bisherZeiten": {
+        "2026-12-09": "16:17",
         "2026-09-02": "16:26",
         "2026-06-03": "16:21",
         "2026-03-04": "16:16",
         "2025-12-11": "16:17",
         "2025-09-04": "16:19",
         "2025-06-05": "16:27",
-        "2025-03-06": "16:19",
-        "2024-12-12": "16:23"
+        "2025-03-06": "16:19"
       },
       "vorhersagen": [
-        {
-          "erwartet": "2026-12-09",
-          "basis": "Oct/2026",
-          "streuungTage": 0,
-          "herkunft": "nasdaq",
-          "angekuendigt": true,
-          "lage": "nachboerse"
-        },
         {
           "erwartet": "2027-03-03",
           "basis": "2026-03-04",
@@ -432,6 +424,12 @@
           "basis": "2026-09-02",
           "streuungTage": 1,
           "newYorkerZeit": "16:26"
+        },
+        {
+          "erwartet": "2027-12-08",
+          "basis": "2026-12-09",
+          "streuungTage": 1,
+          "newYorkerZeit": "16:17"
         }
       ]
     },
@@ -558,9 +556,9 @@
       "vorhersagen": [
         {
           "erwartet": "2027-02-03",
-          "basis": "2026-02-04",
+          "basis": "Dec/2026",
           "streuungTage": 0,
-          "newYorkerZeit": "16:00"
+          "herkunft": "nasdaq"
         },
         {
           "erwartet": "2027-04-28",
@@ -734,34 +732,26 @@
     "ADBE": {
       "name": "ADOBE INC.",
       "bisher": [
+        "2026-12-09",
         "2026-09-10",
         "2026-06-11",
         "2026-03-12",
         "2025-12-10",
         "2025-09-11",
         "2025-06-12",
-        "2025-03-12",
-        "2024-12-11"
+        "2025-03-12"
       ],
       "bisherZeiten": {
+        "2026-12-09": "16:05",
         "2026-09-10": "16:06",
         "2026-06-11": "16:08",
         "2026-03-12": "16:09",
         "2025-12-10": "16:05",
         "2025-09-11": "16:06",
         "2025-06-12": "16:19",
-        "2025-03-12": "16:06",
-        "2024-12-11": "16:06"
+        "2025-03-12": "16:06"
       },
       "vorhersagen": [
-        {
-          "erwartet": "2026-12-09",
-          "basis": "Nov/2026",
-          "streuungTage": 0,
-          "herkunft": "nasdaq",
-          "angekuendigt": true,
-          "lage": "nachboerse"
-        },
         {
           "erwartet": "2027-03-11",
           "basis": "2026-03-12",
@@ -779,6 +769,12 @@
           "basis": "2026-09-10",
           "streuungTage": 0,
           "newYorkerZeit": "16:06"
+        },
+        {
+          "erwartet": "2027-12-08",
+          "basis": "2026-12-09",
+          "streuungTage": 0,
+          "newYorkerZeit": "16:05"
         }
       ]
     },
@@ -1003,9 +999,9 @@
       "vorhersagen": [
         {
           "erwartet": "2027-02-03",
-          "basis": "2026-02-04",
+          "basis": "Dec/2026",
           "streuungTage": 0,
-          "newYorkerZeit": "06:56"
+          "herkunft": "nasdaq"
         },
         {
           "erwartet": "2027-05-05",
@@ -1248,9 +1244,9 @@
       "vorhersagen": [
         {
           "erwartet": "2027-02-03",
-          "basis": "2026-02-04",
-          "streuungTage": 1,
-          "newYorkerZeit": "07:05"
+          "basis": "Dec/2026",
+          "streuungTage": 0,
+          "herkunft": "nasdaq"
         },
         {
           "erwartet": "2027-04-29",
@@ -1393,6 +1389,12 @@
         "2026-01-07": "16:08"
       },
       "vorhersagen": [
+        {
+          "erwartet": "2027-02-03",
+          "basis": "Dec/2026",
+          "streuungTage": 0,
+          "herkunft": "nasdaq"
+        },
         {
           "erwartet": "2027-07-30",
           "basis": "2026-07-31",
@@ -2761,9 +2763,9 @@
       "vorhersagen": [
         {
           "erwartet": "2027-02-03",
-          "basis": "2026-02-04",
-          "streuungTage": 1,
-          "newYorkerZeit": "16:01"
+          "basis": "Dec/2026",
+          "streuungTage": 0,
+          "herkunft": "nasdaq"
         },
         {
           "erwartet": "2027-04-28",
@@ -2810,9 +2812,9 @@
       "vorhersagen": [
         {
           "erwartet": "2027-02-03",
-          "basis": "2026-02-04",
+          "basis": "Dec/2026",
           "streuungTage": 0,
-          "newYorkerZeit": "16:40"
+          "herkunft": "nasdaq"
         }
       ]
     },
@@ -4400,9 +4402,9 @@
       "vorhersagen": [
         {
           "erwartet": "2027-02-03",
-          "basis": "2026-02-04",
+          "basis": "Dec/2026",
           "streuungTage": 0,
-          "newYorkerZeit": "17:07"
+          "herkunft": "nasdaq"
         },
         {
           "erwartet": "2027-05-05",
@@ -4639,9 +4641,9 @@
       "vorhersagen": [
         {
           "erwartet": "2027-02-03",
-          "basis": "2026-02-04",
+          "basis": "Dec/2026",
           "streuungTage": 0,
-          "newYorkerZeit": "16:05"
+          "herkunft": "nasdaq"
         },
         {
           "erwartet": "2027-05-06",
@@ -4686,6 +4688,12 @@
         "2025-05-07": "06:36"
       },
       "vorhersagen": [
+        {
+          "erwartet": "2027-02-03",
+          "basis": "Dec/2026",
+          "streuungTage": 0,
+          "herkunft": "nasdaq"
+        },
         {
           "erwartet": "2027-05-05",
           "basis": "2026-05-06",
@@ -6501,9 +6509,9 @@
       "vorhersagen": [
         {
           "erwartet": "2027-02-03",
-          "basis": "2026-02-04",
+          "basis": "Dec/2026",
           "streuungTage": 0,
-          "newYorkerZeit": "08:35"
+          "herkunft": "nasdaq"
         },
         {
           "erwartet": "2027-04-28",
@@ -7659,7 +7667,9 @@
           "erwartet": "2027-01-27",
           "basis": "Dec/2026",
           "streuungTage": 0,
-          "herkunft": "nasdaq"
+          "herkunft": "nasdaq",
+          "angekuendigt": true,
+          "lage": "vorboerse"
         },
         {
           "erwartet": "2027-04-28",
@@ -8927,9 +8937,9 @@
       "vorhersagen": [
         {
           "erwartet": "2027-02-03",
-          "basis": "2026-02-04",
+          "basis": "Dec/2026",
           "streuungTage": 0,
-          "newYorkerZeit": "16:34"
+          "herkunft": "nasdaq"
         },
         {
           "erwartet": "2027-04-28",
@@ -9074,9 +9084,9 @@
       "vorhersagen": [
         {
           "erwartet": "2027-02-03",
-          "basis": "2026-02-04",
-          "streuungTage": 1,
-          "newYorkerZeit": "07:01"
+          "basis": "Dec/2026",
+          "streuungTage": 0,
+          "herkunft": "nasdaq"
         },
         {
           "erwartet": "2027-04-28",
@@ -9321,7 +9331,9 @@
           "erwartet": "2026-12-18",
           "basis": "Nov/2026",
           "streuungTage": 0,
-          "herkunft": "nasdaq"
+          "herkunft": "nasdaq",
+          "angekuendigt": true,
+          "lage": "vorboerse"
         },
         {
           "erwartet": "2027-03-26",
@@ -10009,9 +10021,11 @@
       "vorhersagen": [
         {
           "erwartet": "2027-02-03",
-          "basis": "2026-02-04",
-          "streuungTage": 7,
-          "newYorkerZeit": "07:06"
+          "basis": "Dec/2026",
+          "streuungTage": 0,
+          "herkunft": "nasdaq",
+          "angekuendigt": true,
+          "lage": "vorboerse"
         },
         {
           "erwartet": "2027-04-21",
@@ -10107,9 +10121,9 @@
       "vorhersagen": [
         {
           "erwartet": "2027-02-03",
-          "basis": "2026-02-04",
+          "basis": "Dec/2026",
           "streuungTage": 0,
-          "newYorkerZeit": "07:06"
+          "herkunft": "nasdaq"
         },
         {
           "erwartet": "2027-04-29",
@@ -10254,9 +10268,9 @@
       "vorhersagen": [
         {
           "erwartet": "2027-02-03",
-          "basis": "2026-02-04",
+          "basis": "Dec/2026",
           "streuungTage": 0,
-          "newYorkerZeit": "16:17"
+          "herkunft": "nasdaq"
         },
         {
           "erwartet": "2027-04-28",
@@ -11160,9 +11174,9 @@
       "vorhersagen": [
         {
           "erwartet": "2027-02-03",
-          "basis": "2026-02-04",
+          "basis": "Dec/2026",
           "streuungTage": 0,
-          "newYorkerZeit": "16:13"
+          "herkunft": "nasdaq"
         },
         {
           "erwartet": "2027-04-26",
@@ -11793,10 +11807,12 @@
       },
       "vorhersagen": [
         {
-          "erwartet": "2027-01-20",
+          "erwartet": "2027-01-21",
           "basis": "Dec/2026",
           "streuungTage": 0,
-          "herkunft": "nasdaq"
+          "herkunft": "nasdaq",
+          "angekuendigt": true,
+          "lage": "vorboerse"
         },
         {
           "erwartet": "2027-04-15",
@@ -12274,6 +12290,12 @@
         "2025-04-25": "09:32"
       },
       "vorhersagen": [
+        {
+          "erwartet": "2027-02-03",
+          "basis": "Dec/2026",
+          "streuungTage": 0,
+          "herkunft": "nasdaq"
+        },
         {
           "erwartet": "2027-04-28",
           "basis": "2026-04-29",
@@ -13647,8 +13669,9 @@
       "vorhersagen": [
         {
           "erwartet": "2027-02-03",
-          "basis": "2026-02-04",
-          "streuungTage": 0
+          "basis": "Dec/2026",
+          "streuungTage": 0,
+          "herkunft": "nasdaq"
         },
         {
           "erwartet": "2027-04-28",
@@ -13909,14 +13932,6 @@
       },
       "vorhersagen": [
         {
-          "erwartet": "2026-12-09",
-          "basis": "Oct/2026",
-          "streuungTage": 0,
-          "herkunft": "nasdaq",
-          "angekuendigt": true,
-          "lage": "vorboerse"
-        },
-        {
           "erwartet": "2027-03-24",
           "basis": "2026-03-25",
           "streuungTage": 0,
@@ -14161,6 +14176,12 @@
         "2025-04-29": "16:11"
       },
       "vorhersagen": [
+        {
+          "erwartet": "2027-02-03",
+          "basis": "Dec/2026",
+          "streuungTage": 0,
+          "herkunft": "nasdaq"
+        },
         {
           "erwartet": "2027-05-05",
           "basis": "2026-05-06",
@@ -15027,9 +15048,9 @@
       "vorhersagen": [
         {
           "erwartet": "2027-02-03",
-          "basis": "2026-02-04",
+          "basis": "Dec/2026",
           "streuungTage": 0,
-          "newYorkerZeit": "06:21"
+          "herkunft": "nasdaq"
         },
         {
           "erwartet": "2027-04-28",
@@ -15175,9 +15196,9 @@
       "vorhersagen": [
         {
           "erwartet": "2027-02-03",
-          "basis": "2026-02-04",
+          "basis": "Dec/2026",
           "streuungTage": 0,
-          "newYorkerZeit": "07:02"
+          "herkunft": "nasdaq"
         },
         {
           "erwartet": "2027-05-05",
@@ -17618,6 +17639,12 @@
           "herkunft": "nasdaq",
           "angekuendigt": true,
           "lage": "nachboerse"
+        },
+        {
+          "erwartet": "2027-02-03",
+          "basis": "Dec/2026",
+          "streuungTage": 0,
+          "herkunft": "nasdaq"
         }
       ]
     },
@@ -17632,6 +17659,12 @@
           "herkunft": "nasdaq",
           "angekuendigt": true,
           "lage": "vorboerse"
+        },
+        {
+          "erwartet": "2027-02-03",
+          "basis": "Dec/2026",
+          "streuungTage": 0,
+          "herkunft": "nasdaq"
         }
       ]
     },
@@ -18473,7 +18506,7 @@
     "WCH.DE": "2026-12-07",
     "WCN.TO": "2026-12-08",
     "WDS.AX": "2026-12-09",
-    "WEGE3.SA": "2026-08-18",
+    "WEGE3.SA": "2026-12-10",
     "WEIR.L": "2026-08-18",
     "WES.AX": "2026-08-18",
     "WIE.VI": "2026-08-18",
