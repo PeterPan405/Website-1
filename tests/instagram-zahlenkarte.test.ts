@@ -5,7 +5,12 @@
  */
 import { existsSync, readFileSync } from 'node:fs'
 
-import { zahlenkarten, aktuelleZahlenkarte } from '@/data/instagram-zahlenkarten'
+import {
+  zahlenkarten,
+  aktuelleZahlenkarte,
+  LOTTO_CHANCE,
+  LOTTO_ZIEHUNGEN_JAHR,
+} from '@/data/instagram-zahlenkarten'
 import { RECHTSHINWEIS } from '@/lib/instagram-plan'
 import {
   ABSENDER,
@@ -38,6 +43,7 @@ import { plaetze } from '@/lib/instagram/arten/rangwechsel'
 import { BIP_JE_KOPF_KKP_2025 } from '@/data/instagram-reihen-bip-kopf'
 import { BITCOIN_TAGE_HERBST } from '@/data/instagram-reihen-bitcoin-tage'
 import { wochenkerzen } from '@/lib/instagram/arten/kerzen'
+import { balkenliste, wertText } from '@/lib/instagram/arten/balkenliste'
 import { muenzen } from '@/lib/instagram/arten/stapel'
 import { ZEHN_JAHRE, ZEHN_JAHRE_STURZ } from '@/data/instagram-reihen-zehn-jahre'
 import {
@@ -4007,6 +4013,64 @@ for (let i = 1; i < nachDatum.length; i++)
       Math.round(1000 - 10 * 22.979) === 770 && Math.round(1000 - 10 * 29.977) === 700
     )
     pruefe('Abgabenkeil: kein Rang behauptet', !/Platz|Rang|zweithöchst/.test(k.text))
+  }
+}
+
+/* 10.12.2026: Lotto – Jackpot im Schnitt alle 1,34 Mio. Jahre. Balkenliste mit Einheit. */
+{
+  const k = karteVom('2026-12-10')
+  pruefe('Lotto: Karte für den 10.12. ist eine Balkenliste', k?.art === 'balkenliste')
+  if (k?.art === 'balkenliste') {
+    pruefe(
+      'Lotto: keine Beanstandung',
+      pruefeZahlenkarte(k).length === 0,
+      pruefeZahlenkarte(k).join(' | ')
+    )
+    pruefe('Lotto: Form anders als am Vortag', form(k) !== form(karteVom('2026-12-09')!))
+    const jahre = (n: number) => n / LOTTO_ZIEHUNGEN_JAHR
+    pruefe(
+      'Lotto: Chancen wie auf lotto.de',
+      LOTTO_CHANCE.sechsSuperzahl === 139838160 &&
+        LOTTO_CHANCE.sechs === 15537573 &&
+        LOTTO_CHANCE.fuenfSuperzahl === 542008 &&
+        LOTTO_CHANCE.drei === 63
+    )
+    pruefe(
+      'Lotto: Jackpot 1,34 Mio. Jahre',
+      (jahre(LOTTO_CHANCE.sechsSuperzahl) / 1e6).toFixed(2) === '1.34' &&
+        k.zeilen[0].anzeige === '1,34 Mio. Jahre' &&
+        k.text.startsWith(
+          'Im Schnitt wartest du 1,34 Millionen Jahre auf den Lotto-Jackpot.'
+        )
+    )
+    pruefe(
+      'Lotto: 6 Richtige 149.400, 5 + Superzahl 5.212 Jahre',
+      wertText(k, k.zeilen[1].wert) === '149.400 Jahre' &&
+        wertText(k, k.zeilen[2].wert) === '5.212 Jahre'
+    )
+    pruefe(
+      'Lotto: 3 Richtige alle 7 Monate',
+      Math.round(jahre(LOTTO_CHANCE.drei) * 12) === 7 &&
+        k.zeilen[3].anzeige === '7 Monate'
+    )
+    const chance2000 = 1 - Math.pow(1 - 1 / LOTTO_CHANCE.sechsSuperzahl, 2000 * 104)
+    pruefe(
+      'Lotto: vor 2.000 Jahren angefangen – 0,15 %',
+      (chance2000 * 100).toFixed(2) === '0.15' &&
+        k.satz?.includes('0,15 %') === true &&
+        k.text.includes('0,15 %')
+    )
+    /* Gegenprobe: Mit Einheit darf kein Minus stehen, ohne Einheit keine Anzeige. */
+    pruefe(
+      'Balkenliste: Minus mit Einheit wird beanstandet',
+      balkenliste
+        .pruefe({ ...k, zeilen: [...k.zeilen.slice(0, 3), { ...k.zeilen[3], wert: -1 }] })
+        .some((f) => f.includes('ab null'))
+    )
+    pruefe(
+      'Balkenliste: Anzeige ohne Einheit wird beanstandet',
+      balkenliste.pruefe({ ...k, einheit: undefined }).some((f) => f.includes('anzeige'))
+    )
   }
 }
 

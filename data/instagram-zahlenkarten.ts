@@ -79,7 +79,90 @@ function bitcoinWochen() {
   }))
 }
 
+/**
+ * LOTTO 6aus49, Gewinnklassen seit 23.09.2020 – „Chance 1 zu …“, gelesen auf
+ * lotto.de/lotto-6aus49/info/gewinnwahrscheinlichkeit am 10.12.2026 (über
+ * quellen-holen.yml). Ziehungen jeden Mittwoch und Samstag, 1,20 € je
+ * Spielfeld zuzüglich Gebühr: lotto.de/lotto-6aus49, gelesen 10.12.2026.
+ */
+export const LOTTO_CHANCE = {
+  sechsSuperzahl: 139_838_160,
+  sechs: 15_537_573,
+  fuenfSuperzahl: 542_008,
+  drei: 63,
+} as const
+/** Zwei Ziehungen je Woche, 52 Wochen. */
+export const LOTTO_ZIEHUNGEN_JAHR = 104
+
 export const zahlenkarten: Zahlenkarte[] = [
+  {
+    /*
+      Zahlenkarte 10.12.2026, „Lotto-Jackpot? In 1,34 Mio. Jahren.“ –
+      vollautomatisch, Ideenpool „Pool 2“ Nr. 23, erste Karte nach dem
+      Interessant-Test (Betreiber 09.12.: „Voll langweilig“). Aufhänger-Typ
+      „Kalender/Termine“ (wann kommt dein Jackpot?) – zuletzt 02.12., in den
+      sieben Tagen davor nicht vergeben (03.12. Damals/heute, 04.12. Mythos,
+      05.12. Weltkarte, 06.12. Barometer, 07.12. Schätzfrage, 08.12.
+      Zusammenhänge, 09.12. Wohin fließt das Geld). Einseiter, Art
+      balkenliste – zuletzt 01.12.; Form anders als am Vortag (wasserfall).
+      Die Balkenliste kann dafür seit heute eine Einheit statt Prozent.
+
+      Interessant-Test: (1) Überraschung – kaum jemand rät Millionen Jahre;
+      (2) du – dein Tippschein; (3) Bild – vor 2.000 Jahren angefangen, und
+      die Chance stünde bei 0,15 %; (4) eine Zahl: 1,34 Mio. Jahre; (5) keine
+      Börsenstatistik.
+
+      Zahlen (LOTTO_CHANCE, lotto.de, gelesen 10.12.2026), Wartezeit im
+      Schnitt = Chance-Nenner / 104 Ziehungen im Jahr (ein Tipp je Ziehung),
+      im Test nachgerechnet: 6 + Superzahl 1.344.598 Jahre, 6 Richtige
+      149.400, 5 + Superzahl 5.212, 3 Richtige 0,61 Jahre = 7 Monate.
+      2.000 Jahre = 208.000 Ziehungen: 1 − (1 − 1/139.838.160)^208.000 =
+      0,149 %. Einsatz 104 × 1,20 € = 124,80 € im Jahr, ohne Gebühr.
+      „6 Richtige“ ist Gewinnklasse 2 (ohne passende Superzahl), so wie
+      lotto.de sie führt.
+    */
+    art: 'balkenliste',
+    datum: '2026-12-10',
+    freigabe: '2026-12-10',
+    titel: [{ text: 'Lotto-Jackpot?' }, { text: 'In 1,34 Mio. Jahren.', gruen: true }],
+    unterzeile: 'Ein Tipp, jeden Mittwoch und Samstag gespielt.',
+    achse: 'Wartezeit im Schnitt, in Jahren',
+    einheit: 'Jahre',
+    zeilen: [
+      {
+        name: '6 + Superzahl',
+        zusatz: 'Chance 1 : 139.838.160',
+        wert: Math.round(LOTTO_CHANCE.sechsSuperzahl / LOTTO_ZIEHUNGEN_JAHR),
+        anzeige: '1,34 Mio. Jahre',
+        hervor: true,
+      },
+      {
+        name: '6 Richtige',
+        zusatz: 'Chance 1 : 15.537.573',
+        wert: Math.round(LOTTO_CHANCE.sechs / LOTTO_ZIEHUNGEN_JAHR),
+      },
+      {
+        name: '5 + Superzahl',
+        zusatz: 'Chance 1 : 542.008',
+        wert: Math.round(LOTTO_CHANCE.fuenfSuperzahl / LOTTO_ZIEHUNGEN_JAHR),
+      },
+      {
+        name: '3 Richtige',
+        zusatz: 'Chance 1 : 63',
+        wert: LOTTO_CHANCE.drei / LOTTO_ZIEHUNGEN_JAHR,
+        anzeige: '7 Monate',
+      },
+    ],
+    satz: 'Vor 2.000 Jahren angefangen? Jackpot-Chance bis heute: 0,15 %.',
+    fusszeile:
+      'Stand: 10.12.2026 | Quelle: LOTTO 6aus49, Gewinnwahrscheinlichkeiten; eigene Rechnung',
+    text:
+      'Im Schnitt wartest du 1,34 Millionen Jahre auf den Lotto-Jackpot. 🎱\n\n' +
+      'Ein Tipp jeden Mittwoch und Samstag, 104 Ziehungen im Jahr. Die Chance auf 6 Richtige plus Superzahl: 1 zu 139.838.160.\n\n' +
+      'Hättest du vor 2.000 Jahren angefangen, stünde deine Chance heute bei 0,15 %. Drei Richtige kommen im Schnitt alle 7 Monate.\n\n' +
+      'Quellen: LOTTO.de, Gewinnwahrscheinlichkeiten LOTTO 6aus49 (abgerufen 10.12.2026); eigene Rechnung',
+    schlagworte: ['lotto', 'jackpot', 'wahrscheinlichkeit', 'gluecksspiel', 'geld'],
+  },
   {
     /*
       Zahlenkarte 09.12.2026, „Dein Chef zahlt 1.000 €. Bei dir kommen

@@ -34,7 +34,17 @@ import {
 export interface Balkenlistenkarte extends NeuGemeinsam {
   art: 'balkenliste'
   /** Absteigend nach Wert. `zusatz` klein unter dem Namen (Land, Börse). */
-  zeilen: { name: string; zusatz?: string; wert: number; hervor?: boolean }[]
+  zeilen: {
+    name: string
+    zusatz?: string
+    wert: number
+    hervor?: boolean
+    /**
+     * Statt der gerechneten Zahl am Balken (10.12.2026: „7 Monate“ statt
+     * „0,6 Jahre“). Nur zusammen mit `einheit`.
+     */
+    anzeige?: string
+  }[]
   /** Beschriftung der Achse, etwa „Veränderung in Prozent“. */
   achse: string
   /**
@@ -43,12 +53,24 @@ export interface Balkenlistenkarte extends NeuGemeinsam {
    */
   stellen?: number
   satz?: string
+  /**
+   * Keine Prozent, sondern eine Menge (10.12.2026, Lotto: „Jahre“). Dann
+   * stehen die Werte ohne Vorzeichen mit dieser Einheit am Balken, die Achse
+   * ohne „%“. Nur für Werte ab null.
+   */
+  einheit?: string
 }
 
 /** Achsenzahl ohne Gleitkommareste: 0,06 statt 0.060000000000000005. */
 function zahlDe(v: number, stellen?: number): string {
   const n = stellen ?? (Number.isInteger(v) ? 0 : 1)
   return v.toLocaleString('de-DE', { minimumFractionDigits: n, maximumFractionDigits: n })
+}
+
+/** Die Zahl am Balken: Prozent mit Vorzeichen, oder eine Menge mit Einheit. */
+export function wertText(k: Balkenlistenkarte, v: number): string {
+  if (!k.einheit) return prozent(v, k.stellen ?? 1)
+  return `${zahlDe(v, k.stellen ?? 0)} ${k.einheit}`
 }
 
 export const balkenliste: Art<Balkenlistenkarte> = {
@@ -59,7 +81,8 @@ export const balkenliste: Art<Balkenlistenkarte> = {
     const unten = UNTEN - (k.satz ? 120 : 70)
     const namenBreite = 260
     const links = STIL_RAND + namenBreite + 100
-    const rechts = ZK_BREITE - STIL_RAND - 100
+    // Mit Einheit ist die Zahl am Balken länger („1,34 Mio. Jahre“) – mehr Platz rechts.
+    const rechts = ZK_BREITE - STIL_RAND - (k.einheit ? 170 : 100)
     const werte = k.zeilen.map((z) => z.wert)
     const s = achsenschritt(Math.max(...werte.map(Math.abs)), 4)
     const tief = Math.min(0, Math.floor(Math.min(...werte) / s - 1e-9) * s)
@@ -147,7 +170,7 @@ export const balkenliste: Art<Balkenlistenkarte> = {
                 ]
               : [])
           ),
-          text(prozent(z.wert, k.stellen ?? 1), {
+          text(z.anzeige ?? wertText(k, z.wert), {
             top: mitte(i) - 15,
             ...(z.wert >= 0
               ? { left: X(z.wert) + 12 }
@@ -159,7 +182,9 @@ export const balkenliste: Art<Balkenlistenkarte> = {
         ]),
         ...ticks.map((v) =>
           text(
-            `${v > 0 ? '+' : v < 0 ? '−' : ''}${zahlDe(Math.abs(v), k.stellen === undefined ? undefined : Math.min(k.stellen, 2))} %`,
+            k.einheit
+              ? zahlDe(v, 0)
+              : `${v > 0 ? '+' : v < 0 ? '−' : ''}${zahlDe(Math.abs(v), k.stellen === undefined ? undefined : Math.min(k.stellen, 2))} %`,
             {
               top: unten + 10,
               left: X(v) - 40,
@@ -188,6 +213,10 @@ export const balkenliste: Art<Balkenlistenkarte> = {
         f.push('Die Zeilen stehen nicht absteigend nach Wert.')
         break
       }
+    if (k.einheit && k.zeilen.some((z) => z.wert < 0))
+      f.push('Mit Einheit nur Werte ab null – ein Minus hätte kein Vorzeichen.')
+    if (!k.einheit && k.zeilen.some((z) => z.anzeige))
+      f.push('„anzeige“ nur mit Einheit – Prozent rechnet die Karte selbst.')
     for (const z of k.zeilen)
       if (z.name.length > 16) f.push(`Name „${z.name}“ zu lang – höchstens 16 Zeichen.`)
     return f
