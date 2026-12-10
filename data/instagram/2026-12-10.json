@@ -1,0 +1,26 @@
+{
+  "zusammenfassung": "Broadcom legt starke Zahlen vor, Adobes Ausblick enttäuscht, TUI erhöht trotz weniger Gewinn die Dividende, Norwegen findet einen Rohstoffschatz, das DIW senkt seine Wachstumsprognose, und die Fed erhöht die Zinsen.",
+  "kacheln": [
+    {
+      "titel": "Broadcom boomt, Adobe fällt",
+      "text": "Broadcom verdoppelte seinen Gewinn und hob die Umsatzprognose für KI-Chips an. Adobe übertraf die Erwartungen, die Aktie fiel aber nach dem schwachen Ausblick zweistellig."
+    },
+    {
+      "titel": "TUI: Dividende steigt",
+      "text": "TUI zahlt trotz gesunkenem Gewinn eine höhere Dividende von 18 statt 10 Cent je Aktie. Die Aktie legte an der Börse zweistellig zu."
+    },
+    {
+      "titel": "Norwegen: Rohstoffschatz",
+      "text": "Vor Norwegens Küste liegen gewaltige Mengen Kupfer, Gold und Seltene Erden. Die EU-Kommission gab zwei norwegischen Rohstoffprojekten strategischen Status."
+    },
+    {
+      "titel": "DIW senkt Wachstumsprognose",
+      "text": "Das DIW erwartet für Deutschland 2027 nur noch 0,9 statt 1,0 Prozent Wachstum. Die Erholung werde fast allein vom Staat getragen."
+    },
+    {
+      "titel": "Fed erhöht die Zinsen",
+      "text": "Die US-Notenbank hob den Leitzins auf 4,00 bis 4,25 Prozent an, trotz Kritik von Präsident Trump. Für 2027 deutete sie weitere Schritte an."
+    }
+  ],
+  "schlagworte": ["zinsen", "ki", "rohstoffe", "börse", "wirtschaft"]
+}

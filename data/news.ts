@@ -101,6 +101,296 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    slug: 'fed-leitzins-erhoehung-dezember-2026',
+    title: 'Fed erhöht Leitzins auf 4,00 bis 4,25 Prozent',
+    teaser:
+      'Die US-Notenbank hat ihren Leitzins zum zweiten Mal in diesem Jahr angehoben – einstimmig, trotz scharfer Kritik von Präsident Trump.',
+    category: 'Geldpolitik',
+    publishedAt: '2026-12-10T07:50:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['fed', 'zinsen', 'inflation', 'geldpolitik', 'usa'],
+    relatedTopics: ['notenbanken-geldpolitik', 'inflation'],
+    relatedSymbols: ['dax', 'sp500'],
+    sources: [
+      {
+        label: 'tagesschau.de, 09.12.2026, 21:41 Uhr',
+        url: 'https://www.tagesschau.de/wirtschaft/weltwirtschaft/fed-zinserhoehung-100.html',
+      },
+      {
+        label: 'Handelsblatt, 09.12.2026, 19:41 Uhr',
+        url: 'https://www.handelsblatt.com/finanzen/maerkte/us-notenbank-fed-hebt-zinsen-um-025-prozentpunkte-an/100275829.html',
+      },
+      {
+        label: 'FAZ.NET, 09.12.2026, 22:07 Uhr',
+        url: 'https://www.faz.net/aktuell/finanzen/fed-erhoeht-leitzins-auf-4-00-bis-4-25-prozent-trotz-druck-von-trump-201761178.html',
+      },
+      {
+        label: 'CNBC, 09.12.2026, 21:38 Uhr',
+        url: 'https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die US-Notenbank hat ihren Leitzins am Mittwochabend erneut angehoben. Das Zielband steigt um 0,25 Prozentpunkte auf 4,00 bis 4,25 Prozent. Es ist die zweite Erhöhung in diesem Jahr.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Einstimmiger Beschluss',
+      },
+      {
+        type: 'paragraph',
+        text: 'Alle zwölf stimmberechtigten Mitglieder des Offenmarktausschusses stimmten für die Anhebung. Fed-Chef Kevin Warsh begründete den Schritt mit der weiterhin hohen Inflation. Der von der Notenbank bevorzugte PCE-Preisindex war im Oktober im Jahresvergleich um 3,8 Prozent gestiegen – seit fast sechs Jahren liegt die Teuerung damit über dem Zielwert von zwei Prozent.',
+      },
+      {
+        type: 'paragraph',
+        text: 'US-Präsident Donald Trump hatte die Notenbank zuvor erneut scharf kritisiert und niedrigere Zinsen gefordert. Nach Berichten von CNBC und dem "Wall Street Journal" soll seine Vertraute Natalie Harp sogar per E-Mail Druck auf einzelne Fed-Mitglieder ausgeübt haben.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was für 2027 droht',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Projektionen der Notenbanker zeigen weitere Schritte für das kommende Jahr. 17 der 18 Mitglieder signalisierten zusätzliche Erhöhungen im Kampf gegen die Inflation und stellten ein Zinsniveau von bis zu 4,75 bis 5,00 Prozent in Aussicht.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Entscheidung hat auch Folgen für Europa. Ein stärkerer Dollar macht Importe für deutsche Unternehmen teurer. Auch für deutsche Reisende in die USA wird es dadurch teurer.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was heute noch kommt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Am Nachmittag veröffentlicht die US-Statistikbehörde BLS die Verbraucherpreise für November, um 14:30 Uhr deutscher Zeit. Ökonomen erwarten beim Gesamtindex einen Rückgang um 0,1 Prozent, bei der um Energie und Lebensmittel bereinigten Kernrate dagegen einen Anstieg um 0,3 Prozent.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Warum Zinsen für Anleger zählen',
+      },
+      {
+        type: 'paragraph',
+        text: 'Für Anleger sind Leitzinsen mehr als eine Randnotiz. Höhere Zinsen verteuern Kredite für Unternehmen und bremsen Investitionen. Außerdem werden künftige Unternehmensgewinne mit einem höheren Zins abgezinst, wodurch ihr heutiger Wert rechnerisch sinkt. Das trifft besonders Wachstumswerte, deren Gewinne erst in einigen Jahren erwartet werden, etwa in der Technologiebranche.',
+      },
+    ],
+  },
+  {
+    slug: 'broadcom-adobe-quartalszahlen-ki-ausblick',
+    title: 'Broadcom boomt mit KI-Chips, Adobes Ausblick enttäuscht',
+    teaser:
+      'Broadcom verdoppelte Gewinn und Dividende, Adobe schlug die Erwartungen – und doch rutschte die Aktie zweistellig ab. Entscheidend war der Ausblick.',
+    category: 'Märkte',
+    publishedAt: '2026-12-10T07:45:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['broadcom', 'adobe', 'ki', 'quartalszahlen', 'boerse'],
+    relatedTopics: ['aktie', 'boerse'],
+    relatedSymbols: ['broadcom', 'adobe'],
+    sources: [
+      {
+        label: 'wallstreet-online, Nachricht vom 09.12.2026',
+        url: 'https://www.wallstreet-online.de/nachricht/21817271-starke-zahlen-wirkung-broadcom-liefert-ab-gewinn-verdoppelt-coup-gelingen',
+      },
+      {
+        label: 'wallstreet-online, Nachricht vom 09.12.2026',
+        url: 'https://www.wallstreet-online.de/nachricht/21817229-aktie-bricht-zweistellig-ein-ki-albtraum-realitaet-adobe-schockt-wall-street-ausblick',
+      },
+      {
+        label: 'CNBC, 09.12.2026, 18:10 Uhr ET',
+        url: 'https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html',
+      },
+    ],
+    body: [
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Broadcom: Gewinn verdoppelt, Dividende steigt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Broadcom hat die Erwartungen der Wall Street übertroffen. Im vierten Geschäftsquartal kletterte der Umsatz um 97 Prozent auf 35,4 Milliarden Dollar, der bereinigte Gewinn je Aktie verdoppelte sich auf 3,91 Dollar. Der Nettogewinn stieg auf 15,7 Milliarden Dollar, nach 8,5 Milliarden Dollar im Vorjahresquartal.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Besonders stark wuchs das Geschäft mit KI-Chips: Die Umsätze in diesem Bereich legten um 245 Prozent auf 22,3 Milliarden Dollar zu.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Für das laufende Quartal stellt Broadcom einen Umsatz von 38,7 Milliarden Dollar in Aussicht, erneut eine Verdopplung gegenüber dem Vorjahr. Die KI-Umsatzprognose für das Gesamtjahr 2027 hob Konzernchef Hock Tan von 115 auf 125 Milliarden Dollar an. Zusätzlich steigt die Quartalsdividende um elf Prozent auf 0,72 Dollar je Aktie, hinzu kommt ein Aktienrückkaufprogramm über 20 Milliarden Dollar.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Trotzdem fiel die Reaktion an der Börse verhalten aus. Die Aktie legte nachbörslich nur rund vier Prozent zu – nach einem Kursverlust von mehr als einem Drittel seit dem Rekordhoch im Juni.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Adobe: Zahlen gut, Ausblick schwach',
+      },
+      {
+        type: 'paragraph',
+        text: 'Bei Adobe liegt der Fall anders. Der Softwarekonzern übertraf im vierten Quartal ebenfalls die Erwartungen: Der Umsatz stieg um elf Prozent auf 6,87 Milliarden Dollar, der bereinigte Gewinn je Aktie lag bei 6,38 Dollar. Im Gesamtjahr erzielte Adobe mit 26,64 Milliarden Dollar einen Rekordumsatz.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Anleger reagierten trotzdem mit Verkäufen. Für das neue Geschäftsjahr erwartet Adobe nur noch einen Umsatz von 27,9 bis 28,1 Milliarden Dollar, ein Wachstum von rund fünf Prozent. Rechnet man eine zusätzliche Geschäftswoche heraus, bleiben davon nur gut drei Prozent – nach 9,5 Prozent wiederkehrendem Umsatzwachstum im abgelaufenen Jahr. Für das Kreativgeschäft rund um Photoshop erwartet der Konzern zudem stagnierende Abonnementerlöse. Die Aktie brach daraufhin zweistellig ein.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Der Unterschied liegt im Ausblick',
+      },
+      {
+        type: 'paragraph',
+        text: 'Beide Unternehmen schlugen die Erwartungen für das abgelaufene Quartal. Der Unterschied liegt in dem, was als Nächstes kommt: Während Broadcom seine KI-Umsatzprognose anhob, rechnet Adobe mit einer deutlichen Wachstumsverlangsamung. An der Börse zählt für den Kurs oft weniger die vergangene Zahl als die Richtung, die ein Unternehmen für die Zukunft vorgibt.',
+      },
+    ],
+  },
+  {
+    slug: 'diw-wachstumsprognose-deutschland-gesenkt',
+    title: 'DIW senkt Wachstumsprognose für Deutschland',
+    teaser:
+      'Das DIW erwartet 2027 nur noch 0,9 Prozent Wachstum und eine wieder steigende Inflation. Die Erholung stehe auf keinem soliden Fundament.',
+    category: 'Märkte',
+    publishedAt: '2026-12-10T07:40:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['diw', 'konjunktur', 'wachstum', 'inflation', 'deutschland'],
+    relatedTopics: ['inflation'],
+    relatedSymbols: ['dax'],
+    sources: [
+      {
+        label: 'tagesschau.de, 09.12.2026, 13:36 Uhr',
+        url: 'https://www.tagesschau.de/wirtschaft/konjunktur/diw-prognose-steigende-inflation-wachstum-100.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die deutsche Wirtschaft wächst nach Einschätzung des DIW auch 2027 nur schwach. Das Institut senkte seine Prognose für das kommende Jahr von 1,0 auf 0,9 Prozent. Für das laufende Jahr erwartet das DIW weiterhin ein Plus von 1,3 Prozent, für 2028 nur noch 0,4 Prozent, nach zuvor 0,7 Prozent.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Erholung ohne Fundament',
+      },
+      {
+        type: 'paragraph',
+        text: 'DIW-Konjunkturchefin Geraldine Dany-Knedlik sagte, die Erholung werde fast allein vom Staat getragen. Unternehmen investierten weiterhin zu wenig, der private Konsum komme nicht in Gang. Institutspräsident Marcel Fratzscher warnte, ließen sich private Investitionen nicht stärken, drohe nach dem Abflauen der staatlichen Impulse erneut eine längere Stagnationsphase.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Industrie unter Druck, Inflation zieht wieder an',
+      },
+      {
+        type: 'paragraph',
+        text: 'Besonders schwierig bleibt laut DIW die Lage in der Industrie. Hohe Energiekosten und internationale Konkurrenz haben seit Frühjahr 2023 rund 440.000 Arbeitsplätze im Verarbeitenden Gewerbe gekostet. Gleichzeitig dürfte die Inflation wieder zulegen, von 2,7 Prozent in diesem Jahr auf 3,2 Prozent im kommenden Jahr. Erst 2028 rechnet das Institut mit einer Rückkehr in die Nähe des EZB-Ziels von zwei Prozent.',
+      },
+    ],
+  },
+  {
+    slug: 'norwegen-rohstofffund-meeresboden-kupfer-gold',
+    title: 'Norwegen findet Rohstoffschatz vor seiner Küste',
+    teaser:
+      'Neue Messungen zeigen Kupfer, Zink, Silber und Gold auf dem Meeresboden im Wert von über 3,5 Billionen Dollar. Gefördert wird frühestens in den 2030ern.',
+    category: 'Märkte',
+    publishedAt: '2026-12-10T07:35:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['norwegen', 'rohstoffe', 'kupfer', 'gold', 'seltene-erden'],
+    relatedTopics: ['rohstoffe'],
+    relatedSymbols: ['kupfer', 'gold', 'silber'],
+    sources: [
+      {
+        label: 'wallstreet-online, Nachricht vom 09.12.2026',
+        url: 'https://www.wallstreet-online.de/nachricht/21815333-hoffnung-europas-industrie-kupfer-gold-seltene-erden-norwegen-gewaltige-schaetze',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Vor der norwegischen Küste liegen offenbar gewaltige Mengen an Metallen. Das zeigt eine neue Untersuchung der norwegischen Rohstoffbehörde Norwegian Offshore Directorate. Die Rede ist von rund 141,5 Millionen Tonnen Kupfer, 199,6 Millionen Tonnen Zink, 360.775 Tonnen Silber und 4.971 Tonnen Gold, dazu kommen größere Mengen Kobalt.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der Wert allein dieser fünf Metalle liegt nach Berechnung der Behörde bei über 3,5 Billionen Dollar. Die Kupfervorkommen würden rechnerisch reichen, um den weltweiten Bedarf sechs Jahre zu decken, bei Zink und Silber sogar 15 beziehungsweise 14 Jahre.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Vorkommen ist nicht gleich Förderung',
+      },
+      {
+        type: 'paragraph',
+        text: 'Gegenüber einer ersten Untersuchung vor drei Jahren hat sich die geschätzte Kupfermenge nach Angaben der Behörde beinahe vervierfacht, obwohl das neu untersuchte Gebiet weniger als halb so groß ist. Eine Förderung dürfte laut der Auswertung trotzdem frühestens in den 2030er-Jahren beginnen. Geologisch nachgewiesene Vorkommen sind etwas anderes als wirtschaftlich abbaubare Reserven, wie viel sich davon am Ende zu fördern lohnt, ist damit noch nicht gesagt.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Strategischer Status für zwei Projekte',
+      },
+      {
+        type: 'paragraph',
+        text: 'Bereits am Dienstag hatte die Europäische Kommission zwei norwegischen Rohstoffprojekten den Status eines strategischen Vorhabens verliehen. Rare Earths Norway soll das größte dokumentierte Vorkommen Seltener Erden in Europa erschließen, Vianode stellt synthetischen Graphit für die Batterieindustrie her. Beide Projekte sollen Europas Abhängigkeit von chinesischen Lieferungen verringern.',
+      },
+    ],
+  },
+  {
+    slug: 'tui-jahreszahlen-dividende-2026',
+    title: 'TUI erhöht Dividende trotz sinkendem Gewinn',
+    teaser:
+      'TUI meldet weniger Umsatz und Gewinn im abgelaufenen Geschäftsjahr, erhöht die Dividende aber von 10 auf 18 Cent. Die Aktie legte zweistellig zu.',
+    category: 'Märkte',
+    publishedAt: '2026-12-10T07:30:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['tui', 'dividende', 'tourismus', 'aktie', 'quartalszahlen'],
+    relatedTopics: ['aktie'],
+    relatedSymbols: ['mdax'],
+    sources: [
+      {
+        label: 'tagesschau.de, 09.12.2026, 12:37 Uhr',
+        url: 'https://www.tagesschau.de/wirtschaft/unternehmen/reisen-tourismus-tui-konsum-100.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'TUI hat im abgelaufenen Geschäftsjahr weniger umgesetzt und verdient. Der Umsatz des weltgrößten Reisekonzerns sank um drei Prozent auf 23,5 Milliarden Euro, der bereinigte Betriebsgewinn um fast zehn Prozent auf knapp 1,3 Milliarden Euro. Als Gründe nennt TUI hohe Preise für Kerosin, Transport und Hotels sowie geopolitische Spannungen in mehreren Urlaubsregionen.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der Rückgang war erwartet worden: TUI hatte bereits zweimal vor sinkenden Gewinnen gewarnt. Trotzdem soll die Dividende für Anleger von 10 auf 18 Cent je Aktie steigen. Die im MDAX notierte Aktie legte an der Frankfurter Börse zeitweise rund 14 Prozent zu.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Kurzfristiger gebucht, Gästezahl stabil',
+      },
+      {
+        type: 'paragraph',
+        text: 'Vorstandschef Sebastian Ebel sagte, hohe Inflation beeinflusse, wann und wie Menschen ihren Urlaub planen. Kundinnen und Kunden buchten häufiger kurzfristig und näher am Reisetermin. Insgesamt hielt TUI die Zahl der Gäste mit rund 34,8 Millionen weitgehend stabil, das Kreuzfahrtgeschäft lief laut Unternehmen weiterhin gut.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Warum die Aktie trotzdem stieg',
+      },
+      {
+        type: 'paragraph',
+        text: 'Dass eine Aktie nach schwächeren Zahlen zulegt, kommt häufiger vor, als man denkt. Wenn ein Gewinnrückgang bereits mehrfach angekündigt wurde, ist er am Tag der Veröffentlichung keine Überraschung mehr. Entscheidend ist dann oft, was zusätzlich dazukommt, bei TUI war das die überraschend deutliche Dividendenerhöhung.',
+      },
+    ],
+  },
+  {
     slug: 'bundesverfassungsgericht-kippt-verlustverrechnung-aktien',
     title: 'Bundesverfassungsgericht kippt Verlustverrechnung bei Aktien',
     teaser:
