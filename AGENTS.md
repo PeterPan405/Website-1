@@ -140,11 +140,10 @@ schreibt, der Läufer veröffentlicht", „Warum es Auffangnetz und Wächter gib
 ## Instagram
 
 - **Die News gehen ohne Freigabe hinaus** – also nur, was die Masse packt
-  (Zins, Öl, Gold, DAX, Weltkonzerne; nicht EQT/Qiagen).
-  **Zahlenkarte vollautomatisch** (Routine setzt
-  `freigabe`); „stopp" gilt.
-- **Zahlenkarte kurz, mit Haken** (ab 08.12.: `pruefeKuerze()`): Zeile 1
-  allein ≤ 90 Zeichen, ≤ 450 vor den Quellen, ≤ 3 Bilder – eine Botschaft.
+  (Zins, Öl, Gold, DAX, Weltkonzerne; nicht EQT/Qiagen). „stopp" gilt.
+- **Die Zahlenkarte ist eingestellt (11.12.2026)** – nur noch die News des
+  Tages. Keine neue Karte, auch nicht von Hand; Routinen und
+  `instagram-zahlenkarte.yml` sind abgeschaltet.
 - **Jeder Titel so, wie die Quelle es sagt** – „höchster Stand seit Mai
   2025" ist kein „Rekordhoch". Kein Warum, das die Quelle nicht nennt.
 - **Kein Thema zweimal** (Beitrag, 3 Tage: `themaWiederholt()`); So/Mo 3–5
@@ -157,9 +156,6 @@ schreibt, der Läufer veröffentlicht", „Warum es Auffangnetz und Wächter gib
   bei Zins der Notenbankchef (`NOTENBANKCHEFS`, Kategorie statt Name),
   bei Todesfall ein Foto der Person, nie Kurs/Logo (`todesnachricht()`);
   sonst erst zeigen (`halt.txt`).
-- **Zahlenkarte: Form, Farbe nie wie am Vortag** (`form()`,
-  `akzentfarbe()`); keine Rangnummern bei Auswahl; **keine große fette
-  Zahl**, keine Pillen.
 - **Meta merkt sich Bilder an der Adresse** – daher `?v=`.
 - **Agenten-Prompt ≤ 21.000 Bytes** (nicht Zeichen) – sonst „No jobs
   were run".
@@ -167,7 +163,8 @@ schreibt, der Läufer veröffentlicht", „Warum es Auffangnetz und Wächter gib
   von Hand **alle** Kacheln ansehen. Kritikliste: `INSTAGRAM.md`.
 
 → `ENTSCHEIDUNGEN.md`: „Jeden Tag neue Bilder", „Meta merkt
-sich Bilder an der Adresse", „Der Prompt zählt in Bytes"
+sich Bilder an der Adresse", „Der Prompt zählt in Bytes", „Die Zahlenkarte
+ist eingestellt"
 
 ## Der Fahrplan – Zusage ist 6:00 Uhr deutscher Zeit für die Nachrichten
 
