@@ -1,5 +1,5 @@
 {
-  "abgerufenAm": "2026-12-11T11:11:43.353Z",
+  "abgerufenAm": "2026-12-11T15:46:55.416Z",
   "reihe": [
     { "d": "2025-06-25", "steigend": 664, "fallend": 350, "unveraendert": 5, "schnitt": 0.91, "breite": 65.5 },
     { "d": "2025-06-26", "steigend": 673, "fallend": 333, "unveraendert": 13, "schnitt": 0.56, "breite": 66.9 },
@@ -384,7 +384,7 @@
     { "d": "2026-12-07", "steigend": 443, "fallend": 558, "unveraendert": 26, "schnitt": -0.42, "breite": 55.7 },
     { "d": "2026-12-08", "steigend": 515, "fallend": 489, "unveraendert": 23, "schnitt": -0.03, "breite": 48.7 },
     { "d": "2026-12-09", "steigend": 509, "fallend": 497, "unveraendert": 21, "schnitt": 0.09, "breite": 50.6 },
-    { "d": "2026-12-10", "steigend": 453, "fallend": 555, "unveraendert": 19, "schnitt": 0.02, "breite": 44.9 },
+    { "d": "2026-12-10", "steigend": 228, "fallend": 782, "unveraendert": 17, "schnitt": -1.51, "breite": 77.4 },
     { "d": "2026-12-11", "steigend": 201, "fallend": 815, "unveraendert": 11, "schnitt": -1.88, "breite": 80.2 }
   ]
 }
