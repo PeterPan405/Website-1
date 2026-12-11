@@ -101,6 +101,243 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    slug: 'wall-street-dow-minus-inflation-ki-sorgen',
+    title: 'Dow verliert 3,1 Prozent nach Inflationsdaten und KI-Sorgen',
+    teaser:
+      'Die US-Inflation bleibt bei 3,7 Prozent, ein KI-Rechenzentrum stoppt den Bau. Der Dow fällt so stark wie seit Anfang November nicht mehr.',
+    category: 'Märkte',
+    publishedAt: '2026-12-11T07:50:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['wall-street', 'inflation', 'fed', 'ki', 'boerse'],
+    relatedTopics: ['inflation', 'notenbanken-geldpolitik', 'boerse'],
+    relatedSymbols: ['dow-jones', 'sp500', 'nasdaq-100'],
+    sources: [
+      {
+        label: 'Handelsblatt, 10.12.2026, 20:48 Uhr',
+        url: 'https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-dow-schliesst-nach-inflationsdaten-und-ki-sorgen-tief-im-minus/100276733.html',
+      },
+      {
+        label: 'Handelsblatt, 10.12.2026',
+        url: 'https://www.handelsblatt.com/finanzen/geldpolitik/fed-neue-inflationsdaten-staerken-aussicht-auf-hoehere-zinsen/100275730.html',
+      },
+    ],
+    body: [
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Breite Verkaufswelle an der Wall Street',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der Dow Jones hat am Donnerstag 1500 Punkte oder 3,1 Prozent verloren. Laut Handelsblatt ist es der größte Tagesverlust seit Anfang November. Der S&P 500 fiel um 2,9 Prozent auf 7047 Punkte, der Nasdaq um drei Prozent auf 23.334 Zähler. Der Nasdaq 100 gab 3,2 Prozent nach. Das Angstbarometer VIX stieg über 26.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Zwei Auslöser',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der erste Auslöser waren die US-Verbraucherpreise. Sie lagen im November um 3,7 Prozent über dem Vorjahresmonat, so das US-Arbeitsministerium. Das entsprach den Erwartungen der von Reuters befragten Ökonomen. Auch im September hatte die Rate 3,7 Prozent betragen. Für Oktober gibt es wegen des Shutdowns im Vorjahr keine Jahresrate.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der zweite Auslöser war der Baustopp eines KI-Rechenzentrums wegen fehlender Finanzierung, berichtet das Handelsblatt.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was die Fed signalisiert',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Fed hatte den Leitzins am Mittwoch auf 4,00 bis 4,25 Prozent angehoben. Neun der 19 Notenbanker erwarten 2027 zwei weitere Erhöhungen, acht sogar drei. Das Fed-Watch-Tool der CME sieht die Wahrscheinlichkeit für einen Schritt im Januar bei 78 Prozent.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Eine Inflationszahl im Rahmen der Erwartungen kann trotzdem Kurse bewegen: Sie bestätigt, dass die Notenbank keinen Grund hat, ihren Kurs zu ändern.',
+      },
+    ],
+  },
+  {
+    slug: 'digitaler-euro-rechtsrahmen-einigung-2029',
+    title: 'Digitaler Euro: EU einigt sich auf Rechtsrahmen, Start 2029 geplant',
+    metaTitle: 'Digitaler Euro: EU einigt sich, Start 2029 geplant',
+    teaser:
+      'Parlament und Mitgliedstaaten haben sich vorläufig auf die Regeln für den digitalen Euro geeinigt. Die EZB peilt den Start für 2029 an.',
+    category: 'Geldpolitik',
+    publishedAt: '2026-12-11T07:45:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['digitaler-euro', 'ezb', 'eu', 'zahlungsverkehr'],
+    relatedTopics: ['geldsystem', 'notenbanken-geldpolitik'],
+    relatedSymbols: ['eur-usd', 'visa', 'mastercard', 'paypal'],
+    sources: [
+      {
+        label: 'tagesschau.de, 10.12.2026',
+        url: 'https://www.tagesschau.de/wirtschaft/finanzen/eu-digitaler-euro-100.html',
+      },
+    ],
+    body: [
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Vorläufige Einigung in Brüssel',
+      },
+      {
+        type: 'paragraph',
+        text: 'Unterhändler der EU-Staaten und des Europaparlaments haben sich vorläufig auf einen Rechtsrahmen für den digitalen Euro verständigt. Das teilte die irische Ratspräsidentschaft mit. Die EZB peilt den Start für 2029 an.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was geplant ist',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der digitale Euro soll Bargeld ergänzen, nicht ersetzen. Verbraucher sollen ihn grundsätzlich kostenfrei nutzen können, auch ohne Internetverbindung und teils anonym. Händler sollen ihn annehmen müssen, mit Ausnahmen für Kleinstunternehmen. Er soll keine verzinste Geldanlage sein.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Offen ist, wie viele digitale Euro in einer Online-Geldbörse liegen dürfen. Die Obergrenzen soll die EZB bestimmen. Rat und Parlament müssen die Einigung noch formell annehmen, die EZB muss die Ausgabe eigenständig beschließen.',
+      },
+    ],
+  },
+  {
+    slug: 'wirecard-prozess-braun-13-jahre-haft-gefordert',
+    title: 'Wirecard-Prozess: Anklage fordert 13 Jahre Haft für Markus Braun',
+    teaser:
+      'Nach 300 Verhandlungstagen fordert die Staatsanwaltschaft 13 Jahre Haft für den Ex-Wirecard-Chef. Das Urteil wird am 14. Januar erwartet.',
+    category: 'Steuern & Recht',
+    publishedAt: '2026-12-11T07:40:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['wirecard', 'prozess', 'bilanzbetrug', 'braun'],
+    relatedTopics: ['aktie', 'worauf-achten-einsteiger'],
+    relatedSymbols: ['dax'],
+    sources: [
+      {
+        label: 'tagesschau.de, 10.12.2026',
+        url: 'https://www.tagesschau.de/wirtschaft/unternehmen/wirecard-braun-112.html',
+      },
+    ],
+    body: [
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Die Forderung',
+      },
+      {
+        type: 'paragraph',
+        text: 'Im Wirecard-Prozess fordert die Staatsanwaltschaft 13 Jahre Haft für den früheren Vorstandschef Markus Braun. Sie hält ihn unter anderem der Marktmanipulation, der Untreue und des gewerbsmäßigen Bandenbetrugs für schuldig. Das sagte Staatsanwältin Sophie Neumann am 300. Verhandlungstag vor dem Landgericht München I.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Für den früheren Chefbuchhalter forderte die Anklage neuneinhalb Jahre, für den Manager Oliver B. sechs Jahre. Braun und der Chefbuchhalter bestreiten die Taten, B. hat gestanden. Das Urteil wird am 14. Januar erwartet.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Der Fall',
+      },
+      {
+        type: 'paragraph',
+        text: 'Wirecard soll sich unter Brauns Führung mit Scheingeschäften Milliardenkredite gesichert und Umsätze künstlich vergrößert haben. Braun sitzt seit fast sechseinhalb Jahren in Untersuchungshaft. Der frühere Vorstand Jan Marsalek ist geflohen und soll sich in Russland aufhalten.',
+      },
+    ],
+  },
+  {
+    slug: 'mercedes-zukunftspaket-zustimmung-375-stunden',
+    title: 'Mercedes: Beschäftigte stimmen Zukunftspaket mit Lohnverzicht zu',
+    teaser:
+      'Die IG-Metall-Mitglieder bei Mercedes sagen Ja: 37,5 Stunden ohne Lohnausgleich, acht Prozent weniger Tarif, dafür bleiben alle deutschen Werke.',
+    category: 'Märkte',
+    publishedAt: '2026-12-11T07:35:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['mercedes', 'ig-metall', 'tarif', 'autoindustrie'],
+    relatedTopics: ['aktie', 'aktien-laender-branchen'],
+    relatedSymbols: ['mercedes-benz', 'dax'],
+    sources: [
+      {
+        label: 'tagesschau.de, 10.12.2026',
+        url: 'https://www.tagesschau.de/wirtschaft/arbeitsmarkt/mercedes-gewerkschaft-tarifeinigung-100.html',
+      },
+    ],
+    body: [
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Die Zustimmung',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die IG-Metall-Mitglieder bei Mercedes-Benz haben dem Zukunftspaket „mit großer Mehrheit“ zugestimmt, teilte die IG Metall Baden-Württemberg mit. Nach SWR-Informationen stimmte auch der Aufsichtsrat zu.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was vereinbart ist',
+      },
+      {
+        type: 'paragraph',
+        text: 'Für fünf Jahre steigt die Wochenarbeitszeit um zweieinhalb auf 37,5 Stunden, ohne Entgeltausgleich. Die Beschäftigten verzichten zudem auf acht Prozent des Tarifniveaus und auf Zusatzzahlungen. Im Gegenzug sind die angedrohten Werksschließungen vom Tisch.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Mercedes verspricht mehr als sieben Milliarden Euro an Investitionen in die deutschen Werke. Wo das Geld hinfließt und ab wann länger gearbeitet wird, ist noch offen. Mercedes ist das erste Unternehmen, das den neuen Tarifvertrag „Investition und Beschäftigung“ der Metall- und Elektroindustrie nutzt.',
+      },
+    ],
+  },
+  {
+    slug: 'trump-zollpause-china-verlaengern-g20',
+    title: 'Trump will die Zollpause mit China verlängern',
+    teaser:
+      'Die Vereinbarung mit China läuft am 10. Januar aus. Trump kündigt eine Verlängerung an, beim G20-Gipfel will er mit Xi Jinping darüber sprechen.',
+    category: 'Märkte',
+    publishedAt: '2026-12-11T07:30:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['zoelle', 'china', 'usa', 'handel', 'trump'],
+    relatedTopics: ['aktien-laender-branchen', 'boerse'],
+    relatedSymbols: ['sp500', 'hang-seng'],
+    sources: [
+      {
+        label: 'tagesschau.de, 10.12.2026',
+        url: 'https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-china-zollstreit-pause-trump-100.html',
+      },
+    ],
+    body: [
+      {
+        type: 'heading',
+        level: 2,
+        text: '„Wir werden sie verlängern“',
+      },
+      {
+        type: 'paragraph',
+        text: 'US-Präsident Donald Trump will die Pause im Handelsstreit mit China verlängern. Das sagte er auf eine entsprechende Frage. Die Vereinbarung läuft am 10. Januar aus.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Trump und Xi Jinping wollen sich kommende Woche beim zweitägigen G20-Gipfel in Florida treffen, zum vierten Mal in diesem Jahr. Erwartet wird, dass sie dort über die Verlängerung sprechen. Beide Länder arbeiten zudem daran, Zölle auf nicht strategische Einfuhren im Wert von jeweils 30 Milliarden Dollar zu senken.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was auf dem Spiel steht',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die neuen US-Zölle auf chinesische Waren sollen auf 20 Prozent steigen, die im Abkommen vereinbarte Obergrenze. Hinzu kommen 25 Prozent aus Trumps erster Amtszeit. Scheitert die Vereinbarung, könnten die Zölle aus der zweiten Amtszeit laut tagesschau auf 40 Prozent steigen.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Streitpunkte bleiben die US-Exportbeschränkungen für KI-Chips und die Überkapazitäten der chinesischen Industrie, die Washington kritisiert. China erklärt, seine Exporte spiegelten Wettbewerbsvorteile wider.',
+      },
+    ],
+  },
+  {
     slug: 'fed-leitzins-erhoehung-dezember-2026',
     title: 'Fed erhöht Leitzins auf 4,00 bis 4,25 Prozent',
     teaser:

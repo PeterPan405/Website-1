@@ -1,0 +1,26 @@
+{
+  "zusammenfassung": "Die Wall Street rutscht nach US-Inflationsdaten ab, der digitale Euro soll 2029 kommen, im Wirecard-Prozess werden 13 Jahre gefordert, Mercedes-Beschäftigte stimmen dem Lohnverzicht zu, und Trump will die Zollpause mit China verlängern.",
+  "kacheln": [
+    {
+      "titel": "Wall Street rutscht ab",
+      "text": "Der Dow Jones verlor 3,1 Prozent, so viel wie seit Anfang November nicht. Auslöser waren die US-Inflation von 3,7 Prozent und der Baustopp eines KI-Rechenzentrums."
+    },
+    {
+      "titel": "Digitaler Euro kommt",
+      "text": "EU-Parlament und Mitgliedstaaten einigten sich auf die Regeln für den digitalen Euro. Die EZB peilt den Start für 2029 an, Bargeld soll bleiben."
+    },
+    {
+      "titel": "Braun drohen 13 Jahre Haft",
+      "text": "Die Staatsanwaltschaft fordert 13 Jahre Haft für Ex-Wirecard-Chef Markus Braun. Das Urteil wird am 14. Januar erwartet."
+    },
+    {
+      "titel": "Mercedes: Ja zum Verzicht",
+      "text": "Die Beschäftigten stimmen 37,5 Stunden ohne Lohnausgleich und weniger Tarif zu. Dafür bleiben alle deutschen Mercedes-Werke erhalten."
+    },
+    {
+      "titel": "Trump will Zollpause",
+      "text": "Die Zollpause mit China läuft am 10. Januar aus. Trump will sie verlängern und trifft Xi Jinping kommende Woche beim G20-Gipfel in Florida."
+    }
+  ],
+  "schlagworte": ["börse", "inflation", "zölle", "digitalereuro", "wirtschaft"]
+}
