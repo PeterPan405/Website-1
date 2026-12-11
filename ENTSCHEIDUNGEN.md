@@ -5993,6 +5993,30 @@ Schnittstelle fragt nicht nach – dort bleibt es eine Warnung, sonst ginge
 an solchen Tagen gar nichts hinaus (Betreiber 01.11.: „Stoppen ist nicht
 korrekt“).
 
+## Die Zahlenkarte ist eingestellt
+
+Betreiber am 11.12.2026, nach der Lotto-Karte vom 10.12. („Lotto-Jackpot? In
+1,34 Mio. Jahren.“), die nie erschien: „so einen Scheiß posten wir nicht.
+Generell sind die Beiträge viel schlechter geworden. Gestern ist überhaupt
+kein Beitrag des Tages erschienen. Mach ab jetzt nur noch News des Tages. Die
+Daily-Beiträge einfach weglassen, die kriegst du eh nicht richtig hin.“
+
+Vorgeschichte: Seit 21.11. wählte und gab eine Routine die Karte selbst frei.
+Kritik am 23.11. (immer dieselben Ideen), 07.12. (zu lang, kein Haken) und
+09.12. („voll langweilig“); jedes Mal kam eine Regel dazu, die Qualität
+kam nicht. Die Lotto-Karte war Glücksspiel, kein Thema des Kanals.
+
+Umgesetzt:
+
+- Die Routinen „Zahlenkarte des Tages“, „Zahlenkarte – Wächter vor 15 Uhr“
+  und „Zahlenkarte online?“ sind abgeschaltet, nicht gelöscht.
+- `instagram-zahlenkarte.yml` ist in GitHub abgeschaltet (Actions →
+  Disable). Seine Crons laufen damit nicht mehr.
+- Der Anstoß aus `kurse-dauerlauf.yml` bleibt stehen: Er greift nur bei einer
+  Karte mit `freigabe` von heute, und die gibt es nicht mehr.
+- Code, Kartenarten und Tests bleiben – wer die Karte wieder aufnehmen will,
+  schaltet Routinen und Workflow ein.
+
 ## Der Podcast ist eingestellt
 
 Betreiber am 29.11.2026: „wir stellen den Podcast jetzt ein nehme die Folgen
