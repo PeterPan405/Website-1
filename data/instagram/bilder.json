@@ -2633,5 +2633,25 @@
       "urheber": "The White House from Washington, DC",
       "suche": "von Hand gewählt"
     }
+  ],
+  "2026-12-12": [
+    {
+      "stelle": 1,
+      "datei": "2026-12-12-1-59575962.jpg",
+      "titel": "File:Vladimir Putin's 2023 Address to the Federal Assembly.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin%27s_2023_Address_to_the_Federal_Assembly.jpg",
+      "lizenz": "CC BY 4.0",
+      "urheber": "Sergey Savostyanov (TASS)",
+      "suche": "speech deepcat:\"Vladimir Putin\""
+    },
+    {
+      "stelle": 6,
+      "datei": "2026-12-12-6-8ec5c1a2.jpg",
+      "titel": "File:Vladimir Putin Speech at State Duma plenary session 2020-03-10 06.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_Speech_at_State_Duma_plenary_session_2020-03-10_06.jpg",
+      "lizenz": "CC BY 4.0",
+      "urheber": "The Presidential Press and Information Office",
+      "suche": "speech deepcat:\"Vladimir Putin\""
+    }
   ]
 }
