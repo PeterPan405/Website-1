@@ -1,0 +1,26 @@
+{
+  "zusammenfassung": "Eine schwache Dax-Woche, gesperrte US-Vorsorgekonten bei Principal, der neue Spritpreisdeckel, ein Ölpreis-Einbruch nach dem Machtwechsel in Israel und eine Waffenruhen-Ankündigung in der Ukraine.",
+  "kacheln": [
+    {
+      "titel": "Dax verliert 2,3 Prozent",
+      "text": "Sorgen um die Schulden von KI-Konzernen und weitere Zinsschritte drücken den Dax. Am Freitag selbst bremst eine Stabilisierung in den USA die Verluste auf 1,13 Prozent."
+    },
+    {
+      "titel": "Principal: Konten gesperrt",
+      "text": "Nach einem Technikausfall kommen Firmen wie American Express und McCormick seit Tagen nicht an ihre 401(k)-Konten. Eine Sammelklage ist bereits eingereicht."
+    },
+    {
+      "titel": "Tankrabatt-Ende beschlossen",
+      "text": "Der Bundestag beschließt die Grundlage für einen Spritpreisdeckel. Zum Jahreswechsel laufen Tankrabatt und 12-Uhr-Regel für Tankstellen aus."
+    },
+    {
+      "titel": "Ölpreis bricht ein",
+      "text": "Nach der Ablösung Netanjahus und einem Kongress-Votum gegen Kampfeinsätze im Iran fällt Brent-Öl um fast fünf Prozent auf 85,70 Dollar."
+    },
+    {
+      "titel": "Putin sagt Waffenruhe zu",
+      "text": "Trump meldet eine Einigung mit Putin auf Kampfpausen über Silvester und das orthodoxe Weihnachtsfest. Ein Gefangenenaustausch mit 3404 Menschen ist bereits abgeschlossen."
+    }
+  ],
+  "schlagworte": ["ukraine", "dax", "oelpreis", "altersvorsorge", "boerse"]
+}

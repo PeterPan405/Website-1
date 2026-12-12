@@ -101,6 +101,304 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    slug: 'dax-wochenbilanz-ki-finanzierung-fed',
+    title: 'Dax bremst Talfahrt, Wochenbilanz bleibt klar negativ',
+    teaser:
+      'Der Dax schließt eine schwache Woche mit rund 2,3 Prozent Verlust, belastet von Sorgen um KI-Finanzierung und weitere Zinsschritte von Fed und EZB.',
+    category: 'Märkte',
+    publishedAt: '2026-12-12T07:50:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Dax', 'Aktienmarkt', 'Künstliche Intelligenz', 'Notenbanken'],
+    relatedTopics: ['aktien-laender-branchen', 'risiko-und-rendite'],
+    relatedSymbols: ['dax', 'mdax', 'euro-stoxx-50', 'dow-jones', 'nasdaq-100'],
+    sources: [
+      {
+        label: 'onvista.de (dpa-AFX), 11.12.2026',
+        url: 'https://www.onvista.de/news/2026/12-11-leitindex-grenzt-verluste-ein-wochenbilanz-klar-negativ-41121301-19-26590924',
+      },
+      {
+        label: 'onvista.de (dpa-AFX), 11.12.2026',
+        url: 'https://www.onvista.de/news/2026/12-11-aktien-frankfurt-schluss-dax-bremst-die-talfahrt-miese-wochenbilanz-0-10-26590932',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Der Dax ist am Freitag mit 25.315,60 Punkten aus dem Handel gegangen, ein Minus von 1,13 Prozent. Zwischenzeitlich war der Leitindex unter seine 200-Tage-Linie gerutscht, konnte sich bis zum Handelsende aber wieder darüber behaupten.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Woche mit rund 2,3 Prozent Verlust',
+      },
+      {
+        type: 'paragraph',
+        text: 'Über die gesamte Woche steht ein Verlust von etwa 2,3 Prozent. Vom Rekordhoch Mitte November bei rund 27.000 Punkten ist der Dax damit weiter entfernt. Der MDax legte am Freitag leicht zu, auf 30.329,56 Punkte, der Euro Stoxx 50 gab 0,74 Prozent auf 6.075,43 Punkte ab.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Zwei Sorgen belasten',
+      },
+      {
+        type: 'paragraph',
+        text: 'Portfoliomanager Thomas Altmann von QC Partners sprach laut den Quellen von keiner Panik, aber hoher Unsicherheit vor dem Jahreswechsel. Als Belastung gelten die hohe Schuldenfinanzierung vieler KI-Konzerne und die Sorge, dass schwächere Betreiber von Rechenzentren in Schwierigkeiten geraten könnten, mit Folgen für die Gesamtwirtschaft.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Blick auf Fed und EZB',
+      },
+      {
+        type: 'paragraph',
+        text: 'Hinzu kommt die Erwartung weiterer Zinsschritte der US-Notenbank im kommenden Jahr, nach deren jüngster Erhöhung. Auch von der EZB wird laut den Quellen in der kommenden Woche eine weitere Zinsanhebung erwartet. An der Wall Street stabilisierten sich die Kurse am Freitag, der Dow Jones lag zum europäischen Handelsschluss rund 0,7 Prozent im Plus, der Nasdaq 100 fast 2 Prozent.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Die Woche zeigt, wie eng heute Fragen der Geldpolitik und die Finanzierung einzelner Branchen wie der KI-Infrastruktur zusammenhängen – ein Risiko, das sich nicht am Dax selbst ablesen lässt, sondern an der Verschuldung der Unternehmen dahinter.',
+      },
+    ],
+  },
+  {
+    slug: 'principal-financial-ausfall-401k-konten',
+    title: 'Principal Financial: Technikausfall sperrt Millionen US-Altersvorsorgekonten',
+    metaTitle: 'Principal Financial: Technikausfall sperrt Vorsorgekonten',
+    teaser:
+      'Nach verdächtigen Aktivitäten hat Principal seine Kundenportale vom Netz genommen. Mehrere Firmen berichten seit Tagen von gesperrten 401(k)-Konten.',
+    category: 'Vorsorge',
+    publishedAt: '2026-12-12T07:45:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Altersvorsorge', 'Cybersicherheit', 'USA', '401(k)'],
+    relatedTopics: ['rente', 'einlagensicherung'],
+    relatedSymbols: [],
+    sources: [
+      {
+        label: 'CNBC, 11.12.2026',
+        url: 'https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html',
+      },
+      {
+        label: 'CNBC, 09.12.2026',
+        url: 'https://www.cnbc.com/2026/12/09/principal-outage-account-access.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Der US-Vorsorgeverwalter Principal Financial Group hat seine Kundenportale am 3. Dezember vorsorglich abgeschaltet, nachdem am 2. Dezember verdächtige Aktivitäten in der eigenen Technikumgebung entdeckt worden waren. Ob es sich um einen Cyberangriff handelt, ist laut Principal weiter nicht offiziell bestätigt, externe Sicherheitsexperten untersuchen den Vorfall.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Mehrere Firmen ohne Zugriff',
+      },
+      {
+        type: 'paragraph',
+        text: "Mehrere Firmen berichten laut den Quellen seit Tagen von gesperrten Konten: American Express seit dem 4. Dezember, McCormick seit dem 3. Dezember ohne Möglichkeit, Beiträge zu ändern oder Notfallauszahlungen zu beantragen, Casey's General Stores seit dem 2. Dezember, Fidelity National Financial seit dem 3. Dezember und First Community Bankshares seit dem 10. Dezember ganz ohne Kontozugriff.",
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Größenordnung des Konzerns',
+      },
+      {
+        type: 'paragraph',
+        text: 'Principal zählte zum 30. Juni rund 83 Millionen Kundinnen und Kunden weltweit. Zum 31. Dezember 2025 verwaltete der Konzern nach eigenen Angaben 42.000 Vorsorgepläne mit rund 11,3 Millionen anspruchsberechtigten Teilnehmenden und einem Vermögen von 625,3 Milliarden Dollar.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Reaktion und rechtliche Folgen',
+      },
+      {
+        type: 'paragraph',
+        text: 'Konzernchefin Deanna Strable betonte, die Vorsorgegelder blieben investiert und die Servicecenter seien weiter erreichbar. Weil Principal betroffenen Teilnehmenden nicht die gesetzlich vorgesehene 30-tägige Vorankündigung gab, reichten Kläger am Mittwoch beim US-Bezirksgericht für den südlichen Bezirk Iowas eine Sammelklage wegen Verstößen gegen das Vorsorgegesetz Erisa ein.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Der Fall zeigt, wie abhängig die private Altersvorsorge in den USA von der Technik einzelner Verwalter ist – ein Ausfall trifft dort nicht nur Kontoauszüge, sondern auch laufende Auszahlungen und Beitragsänderungen von Millionen Beschäftigten.',
+      },
+    ],
+  },
+  {
+    slug: 'spritpreisdeckel-ende-tankrabatt-12-uhr-regel',
+    title: 'Bundestag beschließt Spritpreisdeckel, Tankrabatt endet zum Jahreswechsel',
+    metaTitle: 'Spritpreisdeckel beschlossen, Tankrabatt endet zum Jahreswechsel',
+    teaser:
+      'Der Bundestag beschließt die Grundlage für einen Spritpreisdeckel. Zum Jahreswechsel laufen der Tankrabatt und die 12-Uhr-Regel für Tankstellen aus.',
+    category: 'Steuern & Recht',
+    publishedAt: '2026-12-12T07:40:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 5,
+    tags: ['Kraftstoffpreise', 'Bundestag', 'Verbraucherschutz', 'Energie'],
+    relatedTopics: ['budget-und-sparquote', 'rohstoffe'],
+    relatedSymbols: ['brent', 'wti'],
+    sources: [
+      {
+        label: 'tagesschau.de, 11.12.2026',
+        url: 'https://www.tagesschau.de/wirtschaft/verbraucher/tankpreisdeckel-faq-100.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Der Bundestag hat am Freitag die gesetzliche Grundlage für einen Spritpreisdeckel beschlossen. Der Bundesrat berät darüber am 18. Dezember, frühestens zum 6. Januar könnte der Deckel in Kraft treten.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Tankrabatt und Mittagsregel laufen aus',
+      },
+      {
+        type: 'paragraph',
+        text: 'Zum Jahreswechsel enden zwei andere Regelungen: der Tankrabatt von 16,7 Cent pro Liter und die sogenannte 12-Uhr-Regel, nach der Tankstellen ihre Preise nur einmal täglich anheben durften. Beide laufen mit Silvester aus, mit Beginn des neuen Jahres können Preise wieder jederzeit steigen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Nur geringer Effekt erwartet',
+      },
+      {
+        type: 'paragraph',
+        text: 'Berechnungen des RWI – Leibniz-Institut für Wirtschaftsforschung zufolge dürfte der Spritpreisdeckel die Preise im Schnitt nur um etwa einen Cent pro Liter senken. Wirtschaftsministerin Katherina Reiche betonte, der Deckel sei ein befristeter Markteingriff, um den Preisanstieg zu dämpfen, keine Entlastung wie der Tankrabatt.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Warum die Mittagsregel fällt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der SPD-Wirtschaftspolitiker Sebastian Roloff begründete die Abschaffung der Mittagsregel damit, sie habe zwar für mehr Planungssicherheit gesorgt, aber auch zu höheren Preisausschlägen am Mittag geführt. Vor der Regel war Tanken laut den Angaben meist abends am günstigsten und morgens am teuersten, nach ihrer Abschaffung ist ein neues Muster offen.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Der Fall zeigt den Unterschied zwischen einer direkten Entlastung wie dem Tankrabatt und einem indirekten Markteingriff wie dem Preisdeckel – Letzterer ist laut den Berechnungen des RWI deutlich wirkungsärmer, als es der politische Streit darum vermuten lässt.',
+      },
+    ],
+  },
+  {
+    slug: 'oelpreis-einbruch-netanjahu-ablosung-kongress',
+    title: 'Ölpreis bricht nach Netanjahu-Ablösung und Kongress-Votum ein',
+    teaser:
+      'Nach dem Regierungswechsel in Israel und einem Kongress-Votum gegen Kampfeinsätze im Iran fällt der Ölpreis um fünf Prozent auf den tiefsten Stand seit August.',
+    category: 'Märkte',
+    publishedAt: '2026-12-12T07:35:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Ölpreis', 'Iran', 'Israel', 'Geopolitik'],
+    relatedTopics: ['rohstoffe', 'geldsystem'],
+    relatedSymbols: ['brent', 'wti'],
+    sources: [
+      {
+        label: 'wallstreet-online.de, 11.12.2026',
+        url: 'https://www.wallstreet-online.de/nachricht/21825050-politische-erdbeben-netanjahu-entmachtet-republikaner-stimmen-gegen-trump-oelpreis-stuerzt-ab',
+      },
+      {
+        label: 'CNBC, 11.12.2026',
+        url: 'https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Der Ölpreis ist am Freitag um rund fünf Prozent gefallen, auf den tiefsten Stand seit August. Brent-Öl verlor 4,9 Prozent auf 85,70 Dollar je Barrel, die US-Sorte WTI gab 5,1 Prozent auf 77,81 Dollar ab. Seit Wochenbeginn summiert sich das Minus bei beiden Sorten auf rund sieben Prozent.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Regierungswechsel in Israel',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der frühere Generalstabschef Gadi Eisenkot hat Benjamin Netanyahu als Ministerpräsident abgelöst, nachdem das Parlament am Donnerstag eine Minderheitsregierung unter seiner Führung bestätigt hatte. Analysten halten laut den Quellen eine weniger konfrontative Iran-Politik für möglich.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Votum im US-Repräsentantenhaus',
+      },
+      {
+        type: 'paragraph',
+        text: 'Das US-Repräsentantenhaus stimmte mit 213 zu 208 Stimmen für eine Resolution des Republikaners Thomas Massie, die einen Abzug von US-Kräften aus nicht vom Kongress genehmigten Kampfeinsätzen gegen Iran anstrebt. Vier Republikaner stimmten dafür, die Resolution hat keine rechtliche Bindungswirkung, das Weiße Haus lehnt sie ab.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Lage am Golf bleibt unsicher',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die USA kontrollieren seit Juli eine Seeblockade gegen iranische Ölexporte, Iran hat seither kein Öl mehr ausgeführt. Nach Angaben der Weltschifffahrtsorganisation IMO gab es seit Kriegsbeginn im Februar mindestens 66 Angriffe auf Handelsschiffe in der Region. Der Analyst Scott Modell von Rapidan Energy hält laut CNBC eine größere Eskalation Anfang 2027 für ebenso möglich wie ein Ende des Kriegs, solange die Blockade bestehen bleibt.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Der Rückgang zeigt, wie stark der Ölpreis seit Februar eine politische Risikoprämie für den Iran-Krieg enthalten hat – fällt diese Prämie, kann der Preis schnell sinken, kann bei neuer Eskalation aber ebenso schnell zurückkommen.',
+      },
+    ],
+  },
+  {
+    slug: 'trump-putin-weihnachtswaffenruhe-ukraine',
+    title: 'Trump: Putin stimmt zweigeteilter Waffenruhe über Weihnachten zu',
+    teaser:
+      'Donald Trump berichtet von einer Einigung mit Putin auf Kampfpausen über Silvester und das orthodoxe Weihnachtsfest. Der Gefangenenaustausch ist abgeschlossen.',
+    category: 'Märkte',
+    publishedAt: '2026-12-12T07:30:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Ukraine-Krieg', 'Russland', 'Diplomatie', 'Waffenruhe'],
+    relatedTopics: ['geldsystem', 'waehrungen-wechselkurse'],
+    relatedSymbols: ['dax', 'euro-stoxx-50'],
+    sources: [
+      {
+        label: 'CNBC, 11.12.2026',
+        url: 'https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html',
+      },
+      {
+        label: 'onvista.de (dpa-AFX), 11.12.2026',
+        url: 'https://www.onvista.de/news/2026/12-11-roundup-ukraine-krieg-auch-selenskyj-unterstuetzt-waffenruhen-0-10-26590995',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'US-Präsident Donald Trump hat am Freitag erklärt, der russische Präsident Wladimir Putin habe zwei Kampfpausen im Ukraine-Krieg zugesagt: eine über den Jahreswechsel vom 31. Dezember bis zum 2. Januar und eine zweite rund um das orthodoxe Weihnachtsfest vom 6. bis 8. Januar. Über eine dritte, kürzere Pause vom 24. bis 26. Dezember werde noch verhandelt.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Wer die Pausen vorgeschlagen hat',
+      },
+      {
+        type: 'paragraph',
+        text: 'Putins Berater Juri Uschakow erklärte, der Kreml-Chef habe die Pausen selbst für den Jahreswechsel und das orthodoxe Fest vorgeschlagen. Der ukrainische Präsident Wolodymyr Selenskyj äußerte sich nach einem Telefonat mit Trump öffentlich unterstützend zu den geplanten Waffenruhen, nannte dafür aber keine eigenen Bedingungen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Gefangenenaustausch bereits abgeschlossen',
+      },
+      {
+        type: 'paragraph',
+        text: 'Parallel wurde ein Gefangenenaustausch mit insgesamt 3404 Menschen abgeschlossen, je 1702 auf jeder Seite. Die Grundlage dafür war im November bei Gesprächen in Abu Dhabi vereinbart worden. US-Vermittler Steve Witkoff bezeichnete den Austausch als den bislang größten des Krieges.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Erfahrungswerte aus dem Mai',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Quellen erinnern daran, dass eine landesweite Waffenruhe im Mai nur wenige Tage hielt, bevor sich beide Seiten gegenseitig Verstöße vorwarfen. Ob die jetzt angekündigten Pausen stabiler ausfallen, lässt sich daraus nicht ableiten – belastbar ist bislang nur die Ankündigung selbst.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Für Anlegerinnen und Anleger zeigt die Episode, wie stark geopolitische Ankündigungen auf Rohstoff- und Aktienmärkte wirken können, noch bevor sich an der militärischen Lage selbst etwas ändert – und wie schnell sich das wieder umkehren kann, wenn eine Ankündigung nicht hält.',
+      },
+    ],
+  },
+  {
     slug: 'wall-street-dow-minus-inflation-ki-sorgen',
     title: 'Dow verliert 3,1 Prozent nach Inflationsdaten und KI-Sorgen',
     teaser:
