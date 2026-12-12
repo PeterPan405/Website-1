@@ -1,0 +1,5 @@
+
+==============================================================================
+QUELLE: https://commons.wikimedia.org/w/api.php?action=query&format=json&list=search&srnamespace=6&srlimit=20&srsearch=Principal%20Financial%20logo%20filetype%3Adrawing
+==============================================================================
+STATUS: 429 – nicht abrufbar
