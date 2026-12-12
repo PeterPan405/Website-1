@@ -1,5 +1,5 @@
 {
-  "abgerufenAm": "2026-12-11T22:19:41.303Z",
+  "abgerufenAm": "2026-12-12T21:04:37.508Z",
   "quelle": {
     "label": "US-Börsenaufsicht SEC – Formular 8-K, Punkt 2.02",
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany",
@@ -11,7 +11,7 @@
       "von": "2026-11-25",
       "bis": "2027-01-28",
       "zeilen": 645,
-      "kommendGesamt": 567,
+      "kommendGesamt": 509,
       "spalten": [
         "１０月に四半期末又は期末を迎えた決算発表予定会社の一覧 List of companies scheduled to announce earnings whose end of quarters or fiscal years in October 2026年12月3日 現在 As of 2026/12/3 決算発表予定日\r\nScheduled Dates for Earnings Announcements | コード\r\nCode | 会社名 | Issue Name | 決算期末\r\nFiscal Year-end | 業種名 | Industry | 種別 | Fiscal Year/Quarter | 市場区分 | Market Segment",
         "１１月に四半期末又は期末を迎えた決算発表予定会社の一覧 List of companies scheduled to announce earnings whose end of quarters or fiscal years in November 2026年12月3日 現在 As of 2026/12/3 決算発表予定日\r\nScheduled Dates for Earnings Announcements | コード\r\nCode | 会社名 | Issue Name | 決算期末\r\nFiscal Year-end | 業種名 | Industry | 種別 | Fiscal Year/Quarter | 市場区分 | Market Segment"
@@ -38,9 +38,9 @@
     },
     "nasdaq": {
       "tageAbgefragt": 50,
-      "tageMitZeilen": 34,
+      "tageMitZeilen": 33,
       "letzterTag": "2027-02-04",
-      "zeilen": 1315,
+      "zeilen": 1302,
       "imKatalog": 204,
       "mitLage": 24,
       "beigetragen": 204
@@ -18538,7 +18538,7 @@
     "WDS.AX": "2026-12-09",
     "WEGE3.SA": "2026-12-10",
     "WEIR.L": "2026-12-11",
-    "WES.AX": "2026-08-18",
+    "WES.AX": "2026-12-12",
     "WIE.VI": "2026-08-18",
     "WIPRO.NS": "2026-08-18",
     "WISE.L": "2026-08-18",
