@@ -104,7 +104,7 @@ const seiten: SearchEntry[] = [
     href: '/kontakt',
     kind: 'Plattform',
     hint: 'Korrekturen, Themenwünsche und Fragen zur Plattform.',
-    keywords: ['email', 'telefon', 'schreiben', 'anrufen'],
+    keywords: ['email', 'e-mail', 'schreiben', 'mail'],
   },
   {
     title: 'Quellen',

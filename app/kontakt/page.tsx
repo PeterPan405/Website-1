@@ -59,35 +59,6 @@ export default function ContactPage() {
               </p>
             </section>
 
-            <section aria-labelledby="per-telefon" className="fk-card mt-8 p-6 sm:p-8">
-              <h2 id="per-telefon" className="text-fg text-xl font-bold">
-                Per Telefon
-              </h2>
-              <p className="text-fg-muted mt-3 leading-relaxed">
-                Für kurze Rückfragen. Fachliche Korrekturen kommen schriftlich besser an –
-                dort lässt sich die betroffene Textstelle mitschicken.
-              </p>
-              {/*
-                Wie bei der E-Mail-Adresse: kurzer Button, Nummer separat. Der
-                tel:-Verweis nutzt die Fassung ohne Leerzeichen, angezeigt wird
-                die lesbare – Telefonprogramme scheitern sonst an der Trennung.
-              */}
-              <p className="mt-5">
-                <a href={`tel:${siteConfig.contactPhoneLink}`} className="fk-btn-primary">
-                  <Icon name="phone" className="size-4" />
-                  Anrufen
-                </a>
-              </p>
-              <p className="text-fg-muted mt-3 text-sm">
-                <a
-                  href={`tel:${siteConfig.contactPhoneLink}`}
-                  className="hover:text-brand font-medium underline transition"
-                >
-                  {siteConfig.contactPhone}
-                </a>
-              </p>
-            </section>
-
             <section aria-labelledby="hilfreich" className="mt-8">
               <h2 id="hilfreich" className="text-fg text-xl font-bold">
                 Was uns hilft

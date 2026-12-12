@@ -237,7 +237,6 @@ export default function ImprintPage() {
               {[
                 // Aus siteConfig – dieselbe Quelle wie die Kontaktseite und die
                 // strukturierten Daten. Eine Änderung dort wirkt hier mit.
-                { label: 'Telefon', value: siteConfig.contactPhone },
                 { label: 'E-Mail', value: siteConfig.contactEmail },
               ].map((row) => (
                 <div

@@ -96,15 +96,6 @@ export const siteConfig = {
     'IM Invests erklärt Geldanlage, Börse und Vorsorge in drei Lernstufen – mit Rechnern, Marktdaten und verständlichen Grundlagen.',
   contactEmail: 'info@iminvests.de',
   /**
-   * Telefonnummer in lesbarer Schreibweise.
-   *
-   * Für `tel:`-Verweise nicht diese Fassung verwenden, sondern
-   * {@link siteConfig.contactPhoneLink} – Leerzeichen gehören dort nicht hinein.
-   */
-  contactPhone: '+49 1523 3570545',
-  /** Dieselbe Nummer nach E.164, für `tel:`-Verweise. */
-  contactPhoneLink: '+4915233570545',
-  /**
    * Profile der Marke auf anderen Plattformen.
    *
    * Werden in der Fußzeile verlinkt und zusätzlich als `sameAs` in die

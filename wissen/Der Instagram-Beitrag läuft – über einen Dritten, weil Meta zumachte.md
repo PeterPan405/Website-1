@@ -22,8 +22,8 @@ account" nicht. Meta schickte den SMS-Code nicht und meldete stattdessen, das
 Gerät werde normalerweise nicht benutzt – auf einem zweiten ebenso. **Gegen
 diese Sperre hilft kein weiterer Versuch.**
 
-Erst die Nummer prüfen: Der Code ging an 01575 2738970, die Geschäftsnummer in
-`lib/site.ts` ist 01523 3570545. Das war es nicht, aber es war die richtige
+Erst die Nummer prüfen: Der Code ging an 01575 2738970, die damalige Geschäftsnummer
+in `lib/site.ts` war eine andere. Das war es nicht, aber es war die richtige
 erste Frage.
 
 ## Was vorher schon stand, ohne dass es jemand wusste

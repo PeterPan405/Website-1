@@ -387,13 +387,6 @@ export default function PrivacyPage() {
               >
                 {siteConfig.contactEmail}
               </a>
-              <br />
-              <a
-                href={`tel:${siteConfig.contactPhoneLink}`}
-                className="hover:text-brand underline"
-              >
-                {siteConfig.contactPhone}
-              </a>
             </address>
             {/*
               Kein Abschnitt zur datenschutzbeauftragten Person: Die Bestellung
