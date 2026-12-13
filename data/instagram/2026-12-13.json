@@ -1,0 +1,26 @@
+{
+  "zusammenfassung": "Kanada und Indien senken ihre Zölle, Vonovia stoppt den Neubau, Amazon zeigt einen Hausroboter, ein Cyberangriff trifft drei Airlines, und Trump wendet einen Shutdown ab.",
+  "kacheln": [
+    {
+      "titel": "Kanada und Indien einig",
+      "text": "Kurz vor dem G20-Gipfel haben Kanada und Indien ein Freihandelsabkommen geschlossen. Mehr als 95 Prozent der Zölle zwischen beiden Ländern sollen entfallen."
+    },
+    {
+      "titel": "Vonovia stoppt Neubau",
+      "text": "Deutschlands größter Vermieter wickelt seine Tochter Buwog komplett ab. Zu hohe Baukosten und Zinsen haben Neubau für den Dax-Konzern unrentabel gemacht."
+    },
+    {
+      "titel": "Amazon zeigt Hausroboter",
+      "text": "Amazons Robotik-Tochter Fauna hat den humanoiden Roboter Sprout vorgestellt. Erhältlich ist er bislang nur für Entwickler und Forschungslabore."
+    },
+    {
+      "titel": "Cyberangriff auf Airlines",
+      "text": "Ryanair, Wizz Air und Jet2 sind offenbar Opfer von Cyberangriffen geworden. Hunderttausende Kunden sind betroffen, Wizz Air rät zum Passwortwechsel."
+    },
+    {
+      "titel": "Shutdown abgewendet",
+      "text": "Trump hat ein Übergangsbudget unterschrieben. Ein dritter Shutdown des Jahres ist damit erst einmal vom Tisch, viele US-Behörden sind bis März finanziert."
+    }
+  ],
+  "schlagworte": ["freihandel", "wohnungsbau", "robotik", "cybersicherheit", "shutdown"]
+}

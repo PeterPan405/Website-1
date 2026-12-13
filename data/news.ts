@@ -101,6 +101,268 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    slug: 'kanada-indien-freihandelsabkommen-vor-g20',
+    title: 'Kanada und Indien schließen Freihandelsabkommen vor G20-Gipfel',
+    teaser:
+      'Kurz vor dem G20-Gipfel haben Kanada und Indien ein Freihandelsabkommen geschlossen. Mehr als 95 Prozent der gegenseitigen Zölle sollen entfallen.',
+    category: 'Märkte',
+    publishedAt: '2026-12-13T07:50:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Freihandel', 'Kanada', 'Indien', 'G20'],
+    relatedTopics: ['aktien-laender-branchen'],
+    relatedSymbols: ['nifty-50', 'tsx-composite'],
+    sources: [
+      {
+        label:
+          'onvista.de (dpa-AFX), "Kanada und Indien schließen Freihandelsabkommen", 12.12.2026, 23:12 Uhr',
+        url: 'https://www.onvista.de/news/2026/12-12-kanada-und-indien-schliessen-freihandelsabkommen-0-10-26591232',
+      },
+      {
+        label:
+          'CNBC, "Trump expected to sign Vietnam trade deal and meet China\'s Xi at G20 summit", 12.12.2026',
+        url: 'https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Kanada und Indien haben ein Freihandelsabkommen geschlossen. Premierminister Mark Carney und sein indischer Amtskollege Narendra Modi gaben es am Samstag gemeinsam bekannt.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Mehr als 95 Prozent der Zölle zwischen beiden Ländern sollen abgebaut oder ganz gestrichen werden. Carney nannte es eines der umfassendsten Abkommen, die Indien je verhandelt habe.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Ein Signal kurz vor dem G20-Gipfel',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der Abschluss fällt kurz vor den G20-Gipfel in Florida, der am Montag beginnt. Dort will US-Präsident Trump ein Handelsabkommen mit Vietnam unterschreiben und sich mit Chinas Präsidenten Xi Jinping treffen.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Carney betonte, Kanada wolle seine Handelsbeziehungen breiter aufstellen und weniger von den USA abhängen – auch als Reaktion auf die Zollpolitik unter Trump. Parallel verhandeln auch die USA und Indien über ein eigenes Abkommen.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Beziehungen zwischen Kanada und Indien waren seit der Tötung eines Sikh-Aktivisten in Kanada im Juni 2023 angespannt gewesen. Kanada hatte Indien dafür verantwortlich gemacht, was Indien bestreitet.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Je mehr Länder ihre Handelsströme auf mehrere Partner verteilen, desto weniger hängt ihre Wirtschaft von der Zollpolitik eines einzelnen Landes ab. Für Unternehmen mit Geschäft in beiden Märkten sinken dadurch Kosten und Planungsunsicherheit zugleich.',
+      },
+    ],
+  },
+  {
+    slug: 'vonovia-wickelt-buwog-neubau-ab',
+    title: 'Vonovia wickelt Neubautochter Buwog komplett ab',
+    teaser:
+      'Vonovia wickelt seine Neubautochter Buwog in Deutschland komplett ab. Hohe Baukosten und Zinsen haben Neubau für den Dax-Konzern unrentabel gemacht.',
+    category: 'Märkte',
+    publishedAt: '2026-12-13T07:45:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 5,
+    tags: ['Vonovia', 'Immobilien', 'Wohnungsbau', 'Dax'],
+    relatedTopics: ['immobilien'],
+    relatedSymbols: ['vonovia', 'dax'],
+    sources: [
+      {
+        label:
+          'Handelsblatt, "Immobilien: Was hinter Vonovias harter Kehrtwende im Wohnungsbau steckt", 11.12.2026, 13:06 Uhr',
+        url: 'https://www.handelsblatt.com/finanzen/immobilien/immobilien-was-hinter-vonovias-harter-kehrtwende-im-wohnungsbau-steckt/100276898.html',
+      },
+      {
+        label:
+          'WirtschaftsWoche, "Wohnungskonzern: Das Problem an Vonovias Neubau-Aus ist nicht Vonovia", 12.12.2026, 12:00 Uhr',
+        url: 'https://www.wiwo.de/finanzen/immobilien/vonovia-warum-das-problem-am-neubau-aus-nicht-der-wohnkonzern-ist/100277009.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Vonovia wickelt seine Neubautochter Buwog in Deutschland komplett ab. Der Dax-Konzern richtet sein gesamtes Projektgeschäft neu aus, rund 350 Stellen sind betroffen.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Vonovia hatte Buwog vor acht Jahren übernommen. Bereits im September hatte der Konzern beschlossen, in Berlin keine neuen Bauprojekte mehr zu starten, sobald laufende Vorhaben fertig sind.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Von 70.000 geplanten Wohnungen bleibt wenig übrig',
+      },
+      {
+        type: 'paragraph',
+        text: 'Noch im Sommer hatte Vonovia von bis zu 70.000 zusätzlichen Wohnungen gesprochen. Dazu wird es nun wohl nicht mehr kommen. Im vergangenen Jahr hatte der Konzern gerade einmal 2.090 Wohnungen fertiggestellt – etwa ein Prozent der bundesweit 206.600 fertiggestellten Einheiten.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Das Bundesinstitut für Bau-, Stadt- und Raumforschung schätzt den jährlichen Bedarf auf 320.000 neue Wohnungen. Für dieses Jahr werden nur 185.000 Fertigstellungen erwartet.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Höhere Baukosten und Zinsen haben Neubau für Vonovia unrentabel gemacht. Um keine Verluste zu machen, hätte der Konzern Mieten weit über dem üblichen Niveau verlangen müssen. Ein Verkauf der übrigen Projekte ist schwierig, weil hohe Finanzierungskosten auch Käufer an ihre Grenzen bringen. Der Wettbewerber LEG hatte den Neubau schon vor Jahren aufgegeben, mehrere Projektentwickler sind inzwischen insolvent.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Ob sich Neubau rechnet, hängt stärker von Zinsen und Baukosten ab als von der Nachfrage allein. Ein neues Baugesetz kann diesen Zusammenhang kaum ausgleichen, solange die Finanzierungskosten hoch bleiben.',
+      },
+    ],
+  },
+  {
+    slug: 'amazon-fauna-hausroboter-sprout',
+    title: 'Amazons Robotik-Tochter Fauna zeigt den Hausroboter Sprout',
+    teaser:
+      'Amazons Robotik-Tochter Fauna hat ihren humanoiden Roboter Sprout vorgestellt. Das Modell ist bislang nur für Entwickler und Forschungslabore erhältlich.',
+    category: 'Geldanlage',
+    publishedAt: '2026-12-13T07:40:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Amazon', 'Robotik', 'Fauna', 'Technologie'],
+    relatedTopics: ['anlegerpsychologie'],
+    relatedSymbols: ['amazon'],
+    sources: [
+      {
+        label:
+          "CNBC, \"Amazon's Fauna wants to build 'robots for everyone.' Its humanoids still have a way to go\", 12.12.2026",
+        url: 'https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Amazon zeigt den Hausroboter Sprout seiner Robotik-Tochter Fauna. Amazon hatte Fauna im März 2026 zu einer nicht genannten Summe übernommen.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Sprout ist gut einen Meter groß, wiegt rund 23 Kilogramm und ist gepolstert gebaut. Vor der Übernahme kostete das Gerät 50.000 Dollar pro Stück.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Bislang nur für Entwickler und Labore',
+      },
+      {
+        type: 'paragraph',
+        text: 'Käuflich ist Sprout derzeit nur für Entwickler und Forschungseinrichtungen, darunter Nvidia, Disney sowie die Universitäten Stanford, MIT und Carnegie Mellon. Käufer erhalten die Hardware und ein Entwicklerwerkzeug, um Sprout eigene Fähigkeiten beizubringen.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Fauna-Chef Rob Cochran nennt als Ziel seines Unternehmens einen Roboter in jedem Haushalt. Sprout habe bereits autonom und per Fernsteuerung 38 Stockwerke eines Amazon-Bürogebäudes in Seattle erklommen. Bei einer Vorführung vor CNBC griff der Roboter jedoch daneben und ließ eine Dose fallen.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Bank Morgan Stanley schätzt, der Markt für humanoide Roboter könne bis 2050 mehr als 5 Billionen Dollar erreichen. Einen Starttermin für Privatkunden nennt Amazon nicht.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Zwischen einer Billionen-Dollar-Prognose für 2050 und einem Roboter, der bei einer Vorführung eine Dose fallen lässt, liegt eine große Spanne. Wer solche Zukunftsmärkte bewertet, bewertet vor allem eine Erwartung, nicht ein fertiges Produkt.',
+      },
+    ],
+  },
+  {
+    slug: 'cyberangriff-ryanair-wizzair-jet2',
+    title: 'Cyberangriff trifft Ryanair, Wizz Air und Jet2',
+    teaser:
+      'Ryanair, Wizz Air und Jet2 sind offenbar Opfer von Cyberangriffen geworden. Hunderttausende Kunden sind betroffen, Wizz Air rät zum Passwortwechsel.',
+    category: 'Märkte',
+    publishedAt: '2026-12-13T07:35:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['Cybersicherheit', 'Fluggesellschaften', 'Ryanair', 'Wizz Air'],
+    relatedTopics: ['risiko-und-rendite'],
+    relatedSymbols: [],
+    sources: [
+      {
+        label:
+          'tagesschau.de, "Cyberangriff auf Fluggesellschaften Ryanair, Wizz Air und Jet2", 12.12.2026, 5:00 Uhr',
+        url: 'https://www.tagesschau.de/wirtschaft/unternehmen/ryanair-wizzair-cyberangriff-100.html',
+      },
+      {
+        label:
+          'CNBC, "Bill Gates says cyberattacks will be \'happening every week\' as AI proliferates", 11.12.2026',
+        url: 'https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Mehrere Fluggesellschaften sind offenbar Opfer von Cyberangriffen geworden. Betroffen sind Ryanair, Wizz Air und Jet2, meldet tagesschau.de unter Berufung auf eigene Recherche.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Hunderttausende Kunden sind demnach betroffen. Wizz Air fordert seine Kunden auf, ihre Passwörter zu ändern. Bei Ryanair und Jet2 ist ein gemeinsamer Zahlungsdienstleister betroffen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Details zum Vorfall fehlen noch',
+      },
+      {
+        type: 'paragraph',
+        text: 'Wer hinter den Angriffen steckt und wie es dazu kam, geht aus der Meldung nicht hervor. Die Angabe stammt bislang nur von dieser einen Quelle und ist deshalb als unbestätigt zu lesen.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der Microsoft-Mitgründer Bill Gates warnte erst am Freitag im US-Sender CNBC, Cyberangriffe würden durch den Einsatz leistungsfähigerer KI deutlich häufiger. Er rechne damit, dass im kommenden Jahr praktisch jede Woche etwas passiere.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Ein Zahlungsdienstleister, der mehreren Fluggesellschaften gleichzeitig dient, macht aus einem einzelnen Vorfall ein Risiko für viele Kunden auf einmal. Wie konzentriert solche Dienstleister im Hintergrund eines Konzerns sind, zeigt sich oft erst, wenn einer von ihnen ausfällt.',
+      },
+    ],
+  },
+  {
+    slug: 'trump-unterschreibt-haushaltsgesetz-shutdown-abgewendet',
+    title: 'Trump unterschreibt Haushaltsgesetz, Shutdown vorerst abgewendet',
+    teaser:
+      'Trump hat ein Übergangsbudget unterschrieben und einen dritten Shutdown des Jahres abgewendet. Viele US-Behörden sind nun bis März finanziert.',
+    category: 'Märkte',
+    publishedAt: '2026-12-13T07:30:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['USA', 'Haushalt', 'Shutdown', 'Kongress'],
+    relatedTopics: ['schulden-und-kredit'],
+    relatedSymbols: ['dow-jones', 'sp500'],
+    sources: [
+      {
+        label:
+          'CNBC, "Trump signs funding bill to avoid government shutdown", 12.12.2026',
+        url: 'https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Donald Trump hat am Samstag ein Übergangsbudget unterschrieben. Ein dritter Shutdown des Jahres 2026 ist damit vorerst abgewendet.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Das Gesetz, im US-Kongress als HR 1520 geführt, finanziert die Legislative, den Militärbau und das Veteranenministerium für das gesamte Jahr. Für die meisten anderen Behörden gilt eine Übergangsfinanzierung bis zum 19. März 2027.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Der Senat stimmte mit großer Mehrheit',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der Senat hatte das Gesetz bereits am Freitag mit 82 zu 14 Stimmen verabschiedet. Ein Zusatzantrag der Demokraten, die Finanzierung offensiver Militäroperationen im Iran zu beenden, scheiterte an den Republikanern.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Auch eine Verlängerung der Verteidigungsautorisierung, das Agrargesetz und eine dauerhafte Sommerzeit-Regelung blieben außen vor. Senatsführer Chuck Schumer kündigte an, die Demokraten würden den Iran-Antrag neu einbringen, sobald sie im Januar die Mehrheit im Kongress übernehmen.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Haushaltsstreit in Washington ist in den vergangenen Jahren zu einem wiederkehrenden Muster geworden. Für Anleger zeigt jeder dieser Termine, wie eng US-Fiskalpolitik, der Dollar und die Zinsen am kurzen Ende der Anleihemärkte miteinander verknüpft sind.',
+      },
+    ],
+  },
+  {
     slug: 'dax-wochenbilanz-ki-finanzierung-fed',
     title: 'Dax bremst Talfahrt, Wochenbilanz bleibt klar negativ',
     teaser:
