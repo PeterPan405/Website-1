@@ -2680,5 +2680,45 @@
       "urheber": "The Presidential Press and Information Office",
       "suche": "speech deepcat:\"Vladimir Putin\""
     }
+  ],
+  "2026-12-13": [
+    {
+      "stelle": 1,
+      "datei": "2026-12-13-1-a2c30ca7.jpg",
+      "titel": "File:President Trump Nominates Judge Amy Coney Barrett for Associate Justice of the U.S. Supreme Court (50397944742).jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:President_Trump_Nominates_Judge_Amy_Coney_Barrett_for_Associate_Justice_of_the_U.S._Supreme_Court_(50397944742).jpg",
+      "lizenz": "Public domain",
+      "urheber": "The White House from Washington, DC",
+      "suche": "speech deepcat:\"Donald Trump\""
+    },
+    {
+      "stelle": 3,
+      "datei": "",
+      "titel": "Kurs: vonovia",
+      "seite": "",
+      "lizenz": "Kursgrafik",
+      "urheber": "",
+      "suche": "kein Markenfoto – Kursverlauf",
+      "kurs": "vonovia"
+    },
+    {
+      "stelle": 4,
+      "datei": "",
+      "titel": "Kurs: amazon",
+      "seite": "",
+      "lizenz": "Kursgrafik",
+      "urheber": "",
+      "suche": "kein Markenfoto – Kursverlauf",
+      "kurs": "amazon"
+    },
+    {
+      "stelle": 5,
+      "datei": "2026-12-13-5-b756db8a.jpg",
+      "titel": "File:2017-09-12 Atlantic Airways (Faroe Islands) Airbus A319 aircraft (OY-RCG) at Narsarsuaq, Greenland.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:2017-09-12_Atlantic_Airways_(Faroe_Islands)_Airbus_A319_aircraft_(OY-RCG)_at_Narsarsuaq,_Greenland.jpg",
+      "lizenz": "CC BY-SA 4.0",
+      "urheber": "Gordon Leggett",
+      "suche": "Airbus aircraft"
+    }
   ]
 }
