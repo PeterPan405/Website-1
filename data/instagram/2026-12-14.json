@@ -1,0 +1,26 @@
+{
+  "zusammenfassung": "Die EZB steht vor einem eigenen Zinsschritt, die USA unterzeichnen ein Handelsabkommen mit Vietnam, der Dollar gewinnt die siebte Woche, eine Bank wird gestützt und Oracle legt Zahlen vor.",
+  "kacheln": [
+    {
+      "titel": "EZB erhöht, Anleihen fallen",
+      "text": "Die EZB steuert diese Woche auf einen weiteren Zinsschritt zu. Die Renditen von Staatsanleihen in den USA und Deutschland sind trotzdem seit Wochen gefallen."
+    },
+    {
+      "titel": "USA und Vietnam einig",
+      "text": "Beim G20-Treffen in Florida unterzeichnen die USA und Vietnam ein Handelsabkommen. Für Dienstag ist zudem ein Treffen mit Chinas Präsident angesetzt."
+    },
+    {
+      "titel": "Dollar-Rally hält an",
+      "text": "Der Dollar legte die siebte Woche in Folge zu, die längste Serie seit Ende 2024. Analysten verweisen auf steigende Zinserwartungen und erhöhte Nachfrage nach sicheren Häfen."
+    },
+    {
+      "titel": "Merkur Bank wird gestützt",
+      "text": "Der Einlagensicherungsfonds der Banken stützt die Münchner Merkur Privatbank mit 175 Millionen Euro. Grund sind Abschreibungen auf Bauträger-Projekte im laufenden Jahr."
+    },
+    {
+      "titel": "Oracle legt Zahlen vor",
+      "text": "Oracle meldet heute nach Börsenschluss die Quartalszahlen. Erwartet wird ein deutliches Umsatzplus, beim Gewinn je Aktie rechnen Analysten dagegen mit einem Rückgang."
+    }
+  ],
+  "schlagworte": ["ezb", "dollar", "zinsen", "boerse", "wirtschaft"]
+}

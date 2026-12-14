@@ -101,6 +101,285 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    slug: 'ezb-zinsschritt-anleihezinsen-sinken-trotzdem',
+    title: 'EZB vor Zinsschritt: Anleihezinsen sinken schon jetzt',
+    teaser:
+      'Die Notenbanken erhöhen die Leitzinsen, die Rendite zehnjähriger Anleihen fällt trotzdem seit Wochen – ein scheinbarer Widerspruch an den Anleihemärkten.',
+    category: 'Geldpolitik',
+    publishedAt: '2026-12-14T07:50:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['EZB', 'Notenbanken', 'Anleihen', 'Zinsen'],
+    relatedTopics: ['notenbanken-geldpolitik', 'staatsanleihe', 'inflation'],
+    relatedSymbols: ['dax', 'euro-stoxx-50'],
+    sources: [
+      {
+        label: 'Handelsblatt: Warum die Anleihemärkte die höheren Leitzinsen honorieren',
+        url: 'https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/geldanlage-warum-die-anleihemaerkte-die-hoeheren-leitzinsen-honorieren/100275104.html',
+      },
+      {
+        label:
+          'Goldreporter: Fed-Zinsentscheid im Dezember 2026 – Zinserhöhungen 2027 in Sicht',
+        url: 'https://www.goldreporter.de/fed-zinsentscheid-dezember-2026-zinserhoehungen-2027/fed/263696/',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die US-Notenbank hat ihren Leitzins am 9. Dezember einstimmig um 0,25 Punkte auf eine Spanne von 4,00 bis 4,25 Prozent angehoben. Die Projektionen der Mitglieder zeigen für 2027 im Schnitt zwei weitere Schritte, acht der achtzehn Teilnehmer rechnen sogar mit drei. Auch die Inflationserwartung für die Kernrate 2027 wurde angehoben, von 2,5 auf 2,7 Prozent.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Die EZB zieht nach',
+      },
+      {
+        type: 'paragraph',
+        text: 'Bundesbankchef Joachim Nagel hatte schon am 8. Dezember einen weiteren EZB-Zinsschritt für diesen Monat als wahrscheinlich bezeichnet. Nach einer Handelsblatt-Kolumne vom 13. Dezember wird an den Märkten für diese Woche eine Anhebung des Einlagesatzes auf 2,75 Prozent erwartet. Die Verbraucherpreise waren im November in den USA wie im Euroraum mit 3,7 Prozent im Jahresvergleich gestiegen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Fallende Renditen trotz steigender Zinsen',
+      },
+      {
+        type: 'paragraph',
+        text: 'Üblicherweise ziehen höhere Leitzinsen auch die Renditen von Staatsanleihen nach oben. Seit Oktober geschieht laut derselben Kolumne das Gegenteil: Die Rendite zehnjähriger US-Staatsanleihen ist von 5,3 Prozent auf unter 5 Prozent gefallen, die zehnjähriger Bundesanleihen von 3,6 auf rund 3,1 Prozent.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Der Markt scheint also nicht den nächsten Zinsschritt zu fürchten, sondern das, was danach kommt.** Fallende Renditen bei gleichzeitig steigenden Leitzinsen gelten an den Anleihemärkten oft als Signal, dass Anleger für die Jahre danach eher mit einer Abkühlung als mit dauerhaft hoher Inflation rechnen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Woran es für Sparer und Anleger hängt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Für Anleihekurse gilt die einfache Regel: Fällt die Rendite, steigt der Kurs bereits laufender Anleihen. Wer also schon länger laufende Staatsanleihen hält, profitiert von der Entwicklung der vergangenen Wochen – unabhängig davon, was die Notenbanken in dieser Woche beschließen.',
+      },
+    ],
+  },
+  {
+    slug: 'g20-usa-vietnam-handelsabkommen-florida',
+    title: 'G20 in Florida: USA und Vietnam unterzeichnen Handelsabkommen',
+    teaser:
+      'Beim G20-Treffen in Doral wird heute ein Handelsabkommen zwischen den USA und Vietnam unterzeichnet, zum Auftakt zweier Verhandlungstage.',
+    category: 'Märkte',
+    publishedAt: '2026-12-14T07:45:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['G20', 'USA', 'Vietnam', 'Handel'],
+    relatedTopics: ['waehrungen-wechselkurse', 'boerse'],
+    relatedSymbols: [],
+    sources: [
+      {
+        label: 'CNBC: Trump expected to sign Vietnam trade deal, meet Xi at G20 summit',
+        url: 'https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Das G20-Treffen im US-amerikanischen Doral in Florida läuft über zwei Tage, Montag und Dienstag. Gleich zum Auftakt soll ein Handelsabkommen zwischen den USA und Vietnam unterzeichnet werden. Konkrete Zahlen zu Zöllen oder Handelsvolumen hat das Weiße Haus bislang nicht genannt.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Ein viertes Treffen mit Xi Jinping',
+      },
+      {
+        type: 'paragraph',
+        text: 'Für Dienstagabend ist ein gemeinsames Abendessen mit Chinas Präsident Xi Jinping angesetzt, nach CNBC-Angaben das vierte persönliche Treffen der beiden in diesem Jahr. Das vorherige fand im November bei einem Mittagessen in Shenzhen statt. Erwartet wird ein Gespräch über das Handelsklima, konkrete Ankündigungen gelten als unwahrscheinlich.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Nach Angaben ungenannter US-Regierungsvertreter steht die Exportkontroll-Affäre um Nvidia-Chips nicht auf der Agenda des Treffens – sie gilt dort als innenpolitische Angelegenheit der USA. Die Sprecherin des Weißen Hauses, Anna Kelly, äußerte sich bislang nicht zu Einzelheiten der Gespräche.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Der Handelswaffenstillstand läuft im Januar aus',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der im Frühjahr vereinbarte Handelswaffenstillstand zwischen den USA und China läuft am 10. Januar 2027 aus. Die US-Regierung geht laut CNBC von einer Verlängerung aus, eine Bestätigung aus Peking liegt bislang nicht vor.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Für die Märkte bleibt das G20-Treffen damit zunächst ein Termin ohne harte Zahlen.** Ob sich die Erwartung einer Verlängerung des Waffenstillstands bestätigt, dürfte sich erst in den kommenden Wochen zeigen – planbar wird das Geschäft zwischen beiden Ländern erst mit einer offiziellen Einigung.',
+      },
+    ],
+  },
+  {
+    slug: 'dollar-rally-laengste-serie-seit-ende-2024',
+    title: 'Dollar-Rally hält an: längste Gewinnserie seit Ende 2024',
+    teaser:
+      'Der Dollar gewinnt die siebte Woche in Folge, so hoch wie seit April 2025 nicht mehr. Analysten verweisen auf Zinserwartungen und einen historischen Vergleich.',
+    category: 'Märkte',
+    publishedAt: '2026-12-14T07:40:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['Dollar', 'Devisen', 'Euro', 'Zinsen'],
+    relatedTopics: ['waehrungen-wechselkurse'],
+    relatedSymbols: [],
+    sources: [
+      {
+        label:
+          'Handelsblatt: Anhaltende Dollar-Rally löst Sorgen unter Marktexperten aus',
+        url: 'https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/devisenmarkt-anhaltende-dollar-rally-loest-sorgen-unter-marktexperten-aus/100277003.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Der US-Dollar hat in der vergangenen Woche zum siebten Mal in Folge zugelegt, der Bloomberg Dollar Spot Index stieg um 0,1 Prozent. Das ist die längste wöchentliche Gewinnserie seit der Rally nach der US-Präsidentschaftswahl 2024, die am 22. November 2024 nach acht Wochen endete. Der Dollar steht damit gegenüber wichtigen Handelswährungen so hoch wie zuletzt im April 2025.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Zinserwartung und sichere Häfen',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der Euro notiert bei rund 1,078 Dollar. Als Gründe nennen Analysten laut Handelsblatt vor allem die US-Inflationsdaten, die Wetten auf weitere Zinserhöhungen der Fed im Jahr 2027 befeuern, sowie eine erhöhte Nachfrage nach sicheren Häfen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Ein Vergleich mit der Dotcom-Zeit',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Deutsche Bank sieht laut dem Bericht ein beunruhigendes Muster, das an die Zeit vor rund 25 Jahren erinnere, als die Dotcom-Blase platzte. Welche konkreten Kennzahlen die Bank für diesen Vergleich heranzieht, nennt der Bericht nicht.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Für Firmen mit Geschäften in Dollar-Räumen verschiebt eine siebenwöchige Gewinnserie bereits spürbar die Kalkulation.** Wer in Dollar einkauft oder dort Kredite bedient, zahlt heute mehr Euro dafür als noch im Oktober.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Wie lange die Serie anhält, hängt nach Einschätzung der zitierten Analysten stark davon ab, ob sich die Zinserwartungen für 2027 in den kommenden Wochen bestätigen oder wieder zurückgenommen werden.',
+      },
+    ],
+  },
+  {
+    slug: 'merkur-bank-muenchen-wird-gestuetzt',
+    title: 'Immobiliengeschäft: Merkur Privatbank in München wird gestützt',
+    teaser:
+      'Der Einlagensicherungsfonds der Banken stützt die Münchner Merkur Privatbank mit 175 Millionen Euro gegen Abschreibungen im Bauträger-Geschäft.',
+    category: 'Märkte',
+    publishedAt: '2026-12-14T07:35:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['Bank', 'Immobilien', 'Einlagensicherung'],
+    relatedTopics: ['einlagensicherung', 'immobilien'],
+    relatedSymbols: [],
+    sources: [
+      {
+        label:
+          'Handelsblatt: Probleme im Immobiliengeschäft – Merkur Bank in München wird gestützt',
+        url: 'https://www.handelsblatt.com/finanzen/banken-versicherungen/banken-probleme-im-immobiliengeschaeft-merkur-bank-in-muenchen-wird-gestuetzt/100277422.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die Merkur Privatbank in München wird vom Einlagensicherungsfonds des Bundesverbands deutscher Banken gestützt, wie die Bank am Sonntagabend mitteilte. Der Fonds übernimmt Ausfallbürgschaften und Garantien über 175 Millionen Euro. Sie decken Abschreibungen auf Bauträger-Projekte von 146 Millionen Euro ab.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Auch die Großaktionäre zahlen ein',
+      },
+      {
+        type: 'paragraph',
+        text: 'Nach Angaben der Bank dürfte der volle Betrag von 175 Millionen Euro nicht nötig sein, um die Eigenkapitalanforderungen zu erfüllen. Zusätzlich schießen die Großaktionäre nach eigenen Worten der Bank Geld „in substanziellem Umfang“ nach. Vorstandschef Marcus Lingel hält über seine Beteiligungsgesellschaft rund ein Viertel der Anteile und haftet als Komplementär der KGaA persönlich.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Die Begründung der Bank',
+      },
+      {
+        type: 'paragraph',
+        text: 'Als Ursache nennt die Bank eine Verschlechterung der Immobilienmärkte im laufenden Jahr, steigende Ausfallraten bei Bauträgern und eine bislang ausbleibende Wende durch die Zinsentwicklung. Für das Gesamtjahr 2026 rechnet die Bank dennoch mit einem positiven Ergebnis.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Eine Stützung durch den Einlagensicherungsfonds ist kein Alltagsvorgang.** Der Fonds greift ein, bevor eine Schieflage die gesetzliche Einlagensicherung überhaupt berührt – für die Kunden der Bank ändert sich dadurch zunächst nichts.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Eine unabhängige Bestätigung der genannten Summen lag am Sonntagabend nur von der Bank selbst vor, eine zweite Quelle für die konkreten Beträge war zum Zeitpunkt der Veröffentlichung nicht auffindbar.',
+      },
+    ],
+  },
+  {
+    slug: 'oracle-quartalszahlen-umsatz-waechst-gewinn-sinkt',
+    title: 'Oracle legt heute Quartalszahlen vor',
+    metaTitle: 'Oracle-Quartalszahlen: Umsatz wächst, Gewinn soll sinken',
+    teaser:
+      'Oracle meldet heute nach Börsenschluss die Zahlen zum zweiten Geschäftsquartal, mit einem erwarteten Umsatzplus bei sinkendem Gewinn je Aktie.',
+    category: 'Märkte',
+    publishedAt: '2026-12-14T07:30:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['Oracle', 'Quartalszahlen', 'Cloud'],
+    relatedTopics: ['aktie'],
+    relatedSymbols: ['oracle', 'caterpillar'],
+    sources: [
+      {
+        label:
+          'Oracle Investor Relations: Oracle Sets the Date for its Second Quarter Fiscal Year 2027 Earnings Announcement',
+        url: 'https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx',
+      },
+      {
+        label:
+          'wallstreet-online: Zahlenkracher vor Weihnachten – Oracle, Micron, Nike: Quartalssaison nochmal richtig heiß',
+        url: 'https://www.wallstreet-online.de/nachricht/21821036-zahlenkracher-weihnachten-oracle-micron-nike-quartalssaison-nochmal-richtig-heiss',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Oracle veröffentlicht die Zahlen zum zweiten Quartal des Geschäftsjahres 2027 nach eigener Ankündigung heute nach Börsenschluss. Die Telefonkonferenz für Investoren beginnt laut Oracle um 16 Uhr US-Zentralzeit, also um 23 Uhr deutscher Zeit.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Starkes Umsatzwachstum, schwächerer Gewinn',
+      },
+      {
+        type: 'paragraph',
+        text: 'Analysten erwarten laut wallstreet-online einen Umsatz von rund 21,3 Milliarden Dollar, nach 16,06 Milliarden Dollar im Vorjahresquartal – ein Plus von gut 32 Prozent. Beim bereinigten Gewinn je Aktie wird dagegen mit 1,89 Dollar gerechnet, nach 2,26 Dollar im Vorjahr.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Ein wachsender Umsatz bei sinkendem Gewinn je Aktie deutet auf steigende Kosten hin**, etwa durch den Ausbau von Cloud- und Rechenzentrumskapazitäten. Ob das so eintrifft, zeigen erst die tatsächlichen Zahlen am Abend.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Der Optionsmarkt rechnet mit großem Ausschlag',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der Optionsmarkt preist für die Oracle-Aktie einen Kursausschlag von bis zu 14,9 Prozent nach den Zahlen ein, gut 60 Prozent der gehandelten Kontrakte entfallen auf Call-Optionen. Das deutet auf eine Mehrheit an Anlegern hin, die auf einen steigenden Kurs setzen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Weitere Berichte in dieser Woche',
+      },
+      {
+        type: 'paragraph',
+        text: 'Im Lauf der Woche legen laut wallstreet-online auch Micron und Nike ihre Quartalszahlen vor, beide am Donnerstag. Beide gelten als weitere Stimmungstests für die laufende Berichtssaison.',
+      },
+    ],
+  },
+  {
     slug: 'kanada-indien-freihandelsabkommen-vor-g20',
     title: 'Kanada und Indien schließen Freihandelsabkommen vor G20-Gipfel',
     teaser:
