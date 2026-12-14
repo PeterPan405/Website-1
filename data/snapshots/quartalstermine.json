@@ -1,5 +1,5 @@
 {
-  "abgerufenAm": "2026-12-13T20:15:39.690Z",
+  "abgerufenAm": "2026-12-14T23:03:56.057Z",
   "quelle": {
     "label": "US-Börsenaufsicht SEC – Formular 8-K, Punkt 2.02",
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany",
@@ -38,12 +38,12 @@
     },
     "nasdaq": {
       "tageAbgefragt": 50,
-      "tageMitZeilen": 33,
-      "letzterTag": "2027-02-04",
-      "zeilen": 1302,
-      "imKatalog": 204,
-      "mitLage": 24,
-      "beigetragen": 204
+      "tageMitZeilen": 34,
+      "letzterTag": "2027-02-05",
+      "zeilen": 1348,
+      "imKatalog": 207,
+      "mitLage": 25,
+      "beigetragen": 207
     }
   },
   "unternehmen": {
@@ -632,24 +632,24 @@
     "ORCL": {
       "name": "ORACLE CORP",
       "bisher": [
+        "2026-12-14",
         "2026-09-10",
         "2026-06-10",
         "2026-03-10",
         "2025-12-10",
         "2025-09-09",
         "2025-06-11",
-        "2025-03-10",
-        "2024-12-09"
+        "2025-03-10"
       ],
       "bisherZeiten": {
+        "2026-12-14": "16:15",
         "2026-09-10": "16:16",
         "2026-06-10": "16:13",
         "2026-03-10": "16:12",
         "2025-12-10": "16:14",
         "2025-09-09": "16:13",
         "2025-06-11": "16:12",
-        "2025-03-10": "16:13",
-        "2024-12-09": "16:13"
+        "2025-03-10": "16:13"
       },
       "vorhersagen": [
         {
@@ -677,6 +677,12 @@
           "basis": "2026-09-10",
           "streuungTage": 2,
           "newYorkerZeit": "16:16"
+        },
+        {
+          "erwartet": "2027-12-13",
+          "basis": "2026-12-14",
+          "streuungTage": 5,
+          "newYorkerZeit": "16:15"
         }
       ]
     },
@@ -5075,6 +5081,12 @@
       },
       "vorhersagen": [
         {
+          "erwartet": "2027-02-05",
+          "basis": "Dec/2026",
+          "streuungTage": 0,
+          "herkunft": "nasdaq"
+        },
+        {
           "erwartet": "2027-04-28",
           "basis": "2026-04-29",
           "streuungTage": 1,
@@ -8116,9 +8128,9 @@
       "vorhersagen": [
         {
           "erwartet": "2027-02-05",
-          "basis": "2026-02-06",
-          "streuungTage": 1,
-          "newYorkerZeit": "07:02"
+          "basis": "Dec/2026",
+          "streuungTage": 0,
+          "herkunft": "nasdaq"
         },
         {
           "erwartet": "2027-04-21",
@@ -10480,9 +10492,9 @@
       "vorhersagen": [
         {
           "erwartet": "2027-02-05",
-          "basis": "2026-02-06",
-          "streuungTage": 3,
-          "newYorkerZeit": "20:52"
+          "basis": "Dec/2026",
+          "streuungTage": 0,
+          "herkunft": "nasdaq"
         },
         {
           "erwartet": "2027-04-27",
@@ -17612,7 +17624,9 @@
           "erwartet": "2027-01-25",
           "basis": "Dec/2026",
           "streuungTage": 0,
-          "herkunft": "nasdaq"
+          "herkunft": "nasdaq",
+          "angekuendigt": true,
+          "lage": "vorboerse"
         }
       ]
     },
@@ -18540,7 +18554,7 @@
     "WEIR.L": "2026-12-11",
     "WES.AX": "2026-12-12",
     "WIE.VI": "2026-12-13",
-    "WIPRO.NS": "2026-08-18",
+    "WIPRO.NS": "2026-12-14",
     "WISE.L": "2026-08-18",
     "WIX": "2026-08-18",
     "WKL.AS": "2026-08-18",
