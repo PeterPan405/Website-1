@@ -1,5 +1,5 @@
 {
-  "abgerufen": "2026-12-13T18:24:08.133Z",
+  "abgerufen": "2026-12-14T19:58:28.031Z",
   "ereignisse": [
     {"title":"Bank Holiday","country":"JPY","date":"2026-10-11T19:00:00-04:00","impact":"Holiday","forecast":"","previous":""},
     {"title":"MPC Member Breeden Speaks","country":"GBP","date":"2026-10-12T05:30:00-04:00","impact":"Low","forecast":"","previous":""},
@@ -936,9 +936,8 @@
     {"title":"Rightmove HPI m/m","country":"GBP","date":"2026-12-13T19:01:00-05:00","impact":"Low","forecast":"","previous":"-1.8%"},
     {"title":"Revised Industrial Production m/m","country":"JPY","date":"2026-12-13T23:30:00-05:00","impact":"Low","forecast":"-1.6%","previous":"-1.6%"},
     {"title":"SECO Consumer Climate","country":"CHF","date":"2026-12-14T03:00:00-05:00","impact":"Low","forecast":"-40","previous":"-45"},
-    {"title":"M2 Money Supply y/y","country":"CNY","date":"2026-12-14T04:03:00-05:00","impact":"Low","forecast":"7.1%","previous":"7.1%"},
-    {"title":"New Loans","country":"CNY","date":"2026-12-14T04:03:00-05:00","impact":"Low","forecast":"220B","previous":"-100B"},
-    {"title":"Common CPI y/y","country":"CAD","date":"2026-12-14T08:30:00-05:00","impact":"Medium","forecast":"2.6%","previous":"2.5%"},
+    {"title":"M2 Money Supply y/y","country":"CNY","date":"2026-12-14T04:02:00-05:00","impact":"Low","forecast":"7.1%","previous":"7.1%"},
+    {"title":"New Loans","country":"CNY","date":"2026-12-14T04:02:00-05:00","impact":"Low","forecast":"220B","previous":"-100B"},
     {"title":"Core CPI m/m","country":"CAD","date":"2026-12-14T08:30:00-05:00","impact":"Low","forecast":"","previous":"0.4%"},
     {"title":"CPI m/m","country":"CAD","date":"2026-12-14T08:30:00-05:00","impact":"High","forecast":"-0.4%","previous":"0.2%"},
     {"title":"Manufacturing Sales m/m","country":"CAD","date":"2026-12-14T08:30:00-05:00","impact":"Low","forecast":"2.0%","previous":"0.0%"},
