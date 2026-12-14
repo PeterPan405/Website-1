@@ -2729,5 +2729,35 @@
       "urheber": "Don Ramey Logan",
       "suche": "von Hand gewählt"
     }
+  ],
+  "2026-12-14": [
+    {
+      "stelle": 1,
+      "datei": "2026-12-14-1-4b750e54.jpg",
+      "titel": "File:AC SO Karlspreisverleihung 2026 14. Mai Dom Christine Lagarde I.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:AC_SO_Karlspreisverleihung_2026_14._Mai_Dom_Christine_Lagarde_I.jpg",
+      "lizenz": "CC BY-SA 4.0",
+      "urheber": "Grunpfnul",
+      "suche": "deepcat:\"Christine Lagarde\""
+    },
+    {
+      "stelle": 2,
+      "datei": "2026-12-14-2-a987f8af.jpg",
+      "titel": "File:AC SO Karlspreisverleihung 2026 14. Mai Dom Christine Lagarde und Michael Ziemons I.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:AC_SO_Karlspreisverleihung_2026_14._Mai_Dom_Christine_Lagarde_und_Michael_Ziemons_I.jpg",
+      "lizenz": "CC BY-SA 4.0",
+      "urheber": "Grunpfnul",
+      "suche": "deepcat:\"Christine Lagarde\""
+    },
+    {
+      "stelle": 6,
+      "datei": "",
+      "titel": "Kurs: oracle",
+      "seite": "",
+      "lizenz": "Kursgrafik",
+      "urheber": "",
+      "suche": "kein Markenfoto – Kursverlauf",
+      "kurs": "oracle"
+    }
   ]
 }
