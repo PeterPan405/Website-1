@@ -101,6 +101,299 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    slug: 'ifo-institut-senkt-wachstumsprognose-inflation-steigt',
+    title: 'Ifo-Institut rechnet mit schwächerem Wachstum und mehr Inflation',
+    teaser:
+      'Die Münchner Forscher kappen ihre Wachstumsprognosen bis 2028 und erwarten zugleich eine höhere Inflation als bisher angenommen.',
+    category: 'Märkte',
+    publishedAt: '2026-12-15T07:50:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Konjunktur', 'Deutschland', 'Inflation', 'ifo-Institut'],
+    relatedTopics: ['inflation'],
+    relatedSymbols: ['dax'],
+    sources: [
+      {
+        label: 'tagesschau.de, 14.12.2026, 12:17 Uhr',
+        url: 'https://www.tagesschau.de/wirtschaft/konjunktur/ifo-konjunkturprognose-winter-100.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die deutsche Wirtschaft kommt nur langsam in Schwung. Das ifo-Institut hat am Montag seine Wachstumsprognose für die kommenden Jahre erneut gesenkt.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Für dieses Jahr erwarten die Münchner Forscher nur noch **1,2 Prozent** Wachstum. Im Herbst hatten sie noch 1,4 Prozent veranschlagt. Für 2027 rechnet das Institut mit 1,1 Prozent Wachstum statt der zuvor erwarteten 1,2 Prozent, für 2028 mit 0,7 Prozent.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Energiepreise, Niedrigwasser und die Autoindustrie',
+      },
+      {
+        type: 'paragraph',
+        text: 'Als Gründe nennt das ifo-Institut einen erneuten Energiepreisschub, das lang anhaltende Niedrigwasser auf den Flüssen sowie Produktionsumstellungen in der Automobilindustrie. Hinzu kämen geringere Impulse aus der staatlichen Finanzpolitik. Handel und verbrauchernahe Dienstleister litten zudem unter der bereits gestiegenen Inflation.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Für das laufende Schlussquartal rechnen die Forscher nur noch mit einem Wachstum von 0,2 Prozent. Im dritten Quartal war das Bruttoinlandsprodukt bereits nur um 0,1 Prozent gestiegen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Inflation zieht an, Arbeitsmarkt erholt sich erst 2028',
+      },
+      {
+        type: 'paragraph',
+        text: 'Für dieses Jahr geht das ifo-Institut von einer Inflationsrate von 2,7 Prozent aus. Im kommenden Jahr soll die Teuerung auf 3,3 Prozent steigen, bevor sie 2028 wieder auf 2,6 Prozent sinkt.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Am Arbeitsmarkt rechnen die Forscher erst ab 2028 mit einer Verbesserung. Die Zahl der Erwerbstätigen soll in diesem Jahr um 210.000 und 2027 um weitere 90.000 sinken. Die Arbeitslosenquote dürfte bis 2027 bei 6,4 Prozent verharren und 2028 auf 6,0 Prozent fallen.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Ifo-Konjunkturchef Timo Wollmershäuser sagte, die Konjunkturerholung sei intakt, stehe aber "noch auf einem schmalen Fundament". Getragen werde sie vor allem von der Finanzpolitik und von der Auslandsnachfrage im Zuge des KI-Booms.',
+      },
+    ],
+  },
+  {
+    slug: '2026-rekordjahr-fusionen-uebernahmen-deutschland',
+    title: '2026 wird zum Rekordjahr für Fusionen und Übernahmen',
+    teaser:
+      'Investmentbanken verdienen so viel wie seit 2021 nicht mehr - und deutsche Unternehmen stehen bei ausländischen Käufern hoch im Kurs.',
+    category: 'Märkte',
+    publishedAt: '2026-12-15T07:45:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['M&A', 'Übernahmen', 'Deutschland', 'Investmentbanken'],
+    relatedTopics: ['aktien-laender-branchen'],
+    relatedSymbols: ['uber', 'dax'],
+    sources: [
+      {
+        label: 'tagesschau.de, 14.12.2026, 06:28 Uhr',
+        url: 'https://www.tagesschau.de/wirtschaft/unternehmen/fusionen-uebernahmen-jpmorgan-rekordjahr-100.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Es ist ein Rekordjahr für Fusionen und Übernahmen - und deutsche Unternehmen stehen besonders im Fokus. Nach Berechnungen von JPMorgan ist der globale Investmentbanking-Umsatz 2026 auf **98 Milliarden Dollar** geklettert, den höchsten Stand seit 2021.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Rund 40 Milliarden Dollar davon stammen aus dem Geschäft mit Fusionen und Übernahmen, kurz M&A. Hintergrund ist laut JPMorgan vor allem die Zunahme sogenannter Megadeals mit einem Volumen von mehr als zehn Milliarden Dollar.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Die größten Deals des Jahres',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der größte Deal entstand Ende April, als der finnische Aufzughersteller Kone ankündigte, TK Elevator für 34,4 Milliarden Dollar zu übernehmen. Die frühere Aufzugsparte von Thyssenkrupp war bereits 2020 für 17,2 Milliarden Euro an ein Konsortium von Finanzinvestoren verkauft worden. Ende Mai folgte der nächste Megadeal: Der US-Fahrdienstleister Uber übernahm den früheren Dax-Konzern und Essenslieferdienst Delivery Hero für 18,9 Milliarden Dollar, wie JPMorgan vorrechnet.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Warum deutsche Firmen gefragt sind',
+      },
+      {
+        type: 'paragraph',
+        text: 'Laut der Beratungsgesellschaft KPMG war Deutschland im ersten Halbjahr 2026 das bevorzugte Ziel ausländischer Käufer innerhalb der EU. Vor allem US-Investoren interessierten sich für deutsche Industrie- und Technologieunternehmen.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Christoph Schalast, Professor für Mergers & Acquisitions an der Frankfurt School of Finance & Management, erklärt das Interesse mit der Rolle Deutschlands als Industriestandort. Hier gebe es viele sogenannte Hidden Champions, in die gerne investiert werde. Schalast betont zugleich: Nicht die Zahl der Transaktionen sei 2026 gestiegen, sondern ihre Größe.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Chance oder Ausverkauf?',
+      },
+      {
+        type: 'paragraph',
+        text: 'Gewerkschaften befürchten, dass mit Übernahmen auch Technologieführerschaft und Arbeitsplätze ins Ausland abwandern könnten. Achim Wambach, Präsident des Wirtschaftsforschungsinstituts ZEW, sieht dagegen überwiegend Vorteile: Fusionen und Übernahmen eröffneten Unternehmen neue Märkte, auch wenn in Einzelfällen Technologie tatsächlich abgewandert sei.',
+      },
+      {
+        type: 'paragraph',
+        text: 'M&A-Experte Schalast hält die Sorge vor einem Ausverkauf für übertrieben. Er verweist auf rund 175 Übernahmen durch US-Investoren in Deutschland, während im deutschen Mittelstand rund 130.000 Unternehmen vor einer Nachfolgeregelung stehen.',
+      },
+    ],
+  },
+  {
+    slug: 'europaeischer-gaspreis-faellt-unter-70-euro',
+    title: 'Europäischer Gaspreis fällt erstmals seit September unter 70 Euro',
+    teaser:
+      'Der Preis für Erdgas ist am Montag auf den tiefsten Stand seit September gerutscht - vor allem, weil Asien weniger Flüssiggas braucht.',
+    category: 'Märkte',
+    publishedAt: '2026-12-15T07:40:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['Erdgas', 'Energiepreise', 'Rohstoffe', 'LNG'],
+    relatedTopics: ['rohstoffe'],
+    relatedSymbols: ['erdgas'],
+    sources: [
+      {
+        label: 'Handelsblatt, 14.12.2026, 17:45 Uhr',
+        url: 'https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/energie-preis-fuer-europaeisches-erdgas-faellt-erstmals-seit-september-unter-70-euro/100277726.html',
+      },
+      {
+        label: 'wallstreet-online, 14.12.2026',
+        url: 'https://www.wallstreet-online.de/nachricht/21836691-gaspreis-faellt-deutlich-china-kauft-gas-nachrichten-deutschland',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Der Preis für europäisches Erdgas ist gefallen. Am Montag rutschte der richtungweisende Terminkontrakt TTF zur Lieferung im Januar an der Börse in Amsterdam auf **69,83 Euro** je Megawattstunde - das erste Mal seit Ende September unter der Marke von 70 Euro. Das waren 6,5 Prozent weniger als am Freitag.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Weniger Nachfrage aus Asien, mehr Flüssiggas aus den USA',
+      },
+      {
+        type: 'paragraph',
+        text: 'Als Gründe für den Rückgang nennt das Handelsblatt Importe aus den USA, mildes Wetter in Europa und eine gedämpfte Nachfrage in Asien. Die Liefermengen aus LNG-Importterminals in Nordwesteuropa sind laut Daten der Netzbetreiber auf einen Rekordwert gestiegen.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Nach Berechnungen des Datendienstleisters Kpler, auf die wallstreetONLINE verweist, sind die weltweiten LNG-Lieferungen nach Asien in den vergangenen 30 Tagen um rund 11 Prozent auf den niedrigsten Stand seit 2017 gesunken. Besonders ausgeprägt ist der Rückgang in China, wo die Lieferungen zuletzt um fast ein Fünftel eingebrochen sind.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Speicher auf saisonalem Tiefstand',
+      },
+      {
+        type: 'paragraph',
+        text: 'Trotz des Preisrückgangs gibt es keine Entwarnung: Die europäischen Gasreserven befinden sich laut Handelsblatt weiterhin auf einem saisonalen Tiefstand und schrumpfen so schnell wie seit einem Jahrzehnt nicht mehr. Die deutschen Speicher waren laut wallstreetONLINE am 12. Dezember nur noch zu rund 45 Prozent gefüllt, europaweit waren es knapp 58 Prozent.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Ende Oktober war der Gaspreis erstmals seit 2022 über 100 Euro gestiegen. Seither hat sich die Lage am Markt laut Handelsblatt tendenziell entspannt.',
+      },
+    ],
+  },
+  {
+    slug: 'google-baut-ki-agenten-gemini-um',
+    title: 'Google baut seinen KI-Agenten Gemini komplett um',
+    teaser:
+      'Der neue Gemini-Agent soll einkaufen, anrufen und Termine verwalten - und Google im Wettlauf mit Metas Muse und OpenAIs Dots helfen.',
+    category: 'Märkte',
+    publishedAt: '2026-12-15T07:35:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Künstliche Intelligenz', 'Google', 'KI-Agenten', 'Technologie'],
+    relatedTopics: ['aktie'],
+    relatedSymbols: ['alphabet'],
+    sources: [
+      {
+        label: 'CNBC, 14.12.2026, 19:41 Uhr',
+        url: 'https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Google hat einen überarbeiteten KI-Agenten vorgestellt. Der neue Gemini-Agent kann nach Angaben des Unternehmens Einkäufe tätigen, bei Unternehmen anrufen und eigenständig Termine sowie Postfächer verwalten - über eine einzige, fortlaufende Unterhaltung.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Es ist bereits die dritte Version von Googles KI-Agenten innerhalb von sieben Monaten, nach den Vorgängern Spark und Tasks. Der Agent steht zunächst kostenlos in den USA, Kanada, Australien und Südkorea bereit, weitere Länder sollen Anfang nächsten Jahres folgen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Konkurrenz durch Meta und OpenAI',
+      },
+      {
+        type: 'paragraph',
+        text: 'Google tritt damit gegen Metas persönlichen Assistenten Muse und OpenAIs Agenten Dots an. Meta-Chef Mark Zuckerberg hatte im Oktober erklärt, mehr als zehn Millionen Menschen hätten Muse eingerichtet, rund ein Viertel nutze ihn an einem gegebenen Tag. OpenAI hatte im November ein Bezahlsystem für seinen Agenten gestartet, mit dem Nutzer Käufe nach Prüfung von Artikeln, Summe und belasteter Karte abschließen können.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Google-Manager Josh Woodward, der die Gemini-App verantwortet, sagte, Fortschritte bei den Modellen der Gemini-4-Familie hätten komplexere und länger andauernde Aufgaben erst möglich gemacht.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Nutzer sollen dem Agenten ein Budget geben',
+      },
+      {
+        type: 'paragraph',
+        text: 'Nutzer können Gemini künftig ein Budget zuweisen, innerhalb dessen der Agent eigenständig einkaufen darf, so Woodward. Gemini soll dabei auf Daten aus Gmail, Kalender, Drive und Fotos zugreifen können und mit im Google-Passwortmanager hinterlegten Zugangsdaten Einkäufe abschließen.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Nach Schätzungen des Marktforschers EMarketer sollen KI-Plattformen in diesem Jahr rund 20 Milliarden Dollar des US-Einzelhandelsumsatzes beeinflussen. Eigenständig von Anfang bis Ende abgeschlossen werden davon laut EMarketer aber nur rund 1,4 Milliarden Dollar.',
+      },
+    ],
+  },
+  {
+    slug: 'oracle-cloud-umsatz-springt-80-prozent',
+    title: 'Oracle übertrifft die Erwartungen, Cloud-Umsatz springt um 80 Prozent',
+    metaTitle: 'Oracle übertrifft Erwartungen, Cloud-Umsatz +80 Prozent',
+    teaser:
+      'Oracle hat Umsatz und Gewinn im zweiten Quartal geschlagen und für das laufende Quartal eine starke Prognose abgegeben.',
+    category: 'Märkte',
+    publishedAt: '2026-12-15T07:30:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Oracle', 'Quartalszahlen', 'Cloud', 'Künstliche Intelligenz'],
+    relatedTopics: ['aktie'],
+    relatedSymbols: ['oracle'],
+    sources: [
+      {
+        label: 'CNBC, 14.12.2026, 23:51 Uhr',
+        url: 'https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html',
+      },
+      {
+        label: 'onvista.de, dpa-AFX, 14.12.2026, 21:51 Uhr',
+        url: 'https://www.onvista.de/news/2026/12-14-oracle-steigert-erloese-mit-ki-rechenzentren-staerker-als-erwartet-aktie-gefragt-0-10-26592118',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Oracle hat am Montag bessere Zahlen vorgelegt als erwartet. Der Softwarekonzern erlöste im zweiten Geschäftsquartal 22,1 Milliarden Dollar, mehr als die von Analysten erwarteten 21,32 Milliarden Dollar, ein Plus von 38 Prozent. Das Cloud-Geschäft wuchs um **80 Prozent** auf 14,3 Milliarden Dollar, angetrieben von einem Plus von fast 150 Prozent allein im Bereich Cloud-Infrastruktur, der auf rund 10 Milliarden Dollar kletterte.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Ein Großkunde trägt fast die Hälfte des Auftragsbestands',
+      },
+      {
+        type: 'paragraph',
+        text: 'Trotz des Umsatzsprungs meldete Oracle beim sogenannten Auftragsbestand (RPO) - also Umsätzen aus bereits unterschriebenen, aber noch nicht abgerechneten Verträgen - einen Rückgang: Er sank im Quartalsvergleich um rund 4 Prozent auf 638 Milliarden Dollar und blieb damit unter den von Analysten erwarteten 691,83 Milliarden Dollar. Oracle begründete das unter anderem mit vorgezogenen Kapitalausgaben für bereits fertiggestellte Rechenzentren.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Besonders im Fokus steht dabei ein einzelner Kunde: Der KI-Konzern OpenAI steht laut dpa-AFX für rund 300 Milliarden Dollar oder 45 Prozent von Oracles gesamtem Auftragsbestand. Investoren sorgen sich deshalb seit Längerem um ein Klumpenrisiko, sollte OpenAI seine Bestellungen nicht wie geplant abrufen.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der Nettogewinn sank dagegen von 6,14 auf 4,96 Milliarden Dollar, weil der Vorjahreswert von einem Einmaleffekt aus dem Verkauf der Oracle-Beteiligung am Chiphersteller Ampere profitiert hatte.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Schulden wachsen mit dem KI-Ausbau',
+      },
+      {
+        type: 'paragraph',
+        text: 'Oracle treibt seinen Ausbau von Rechenzentren für Kundschaft aus der Künstlichen Intelligenz weiter voran und kauft dafür teure Chips und Systeme ein. Das hat die Barreserven des Konzerns belastet und zwingt Oracle, sich bei steigenden Zinsen zu verschulden: Die Schulden nähern sich inzwischen 135 Milliarden Dollar. Finanzchefin Hilary Maxson sagte, Oracle wolle bis zum Geschäftsjahr 2030 kein zusätzliches Kapital aufnehmen, abgesehen von der Refinanzierung bestehender Schulden.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Für das laufende Quartal stellte Oracle ein Umsatzwachstum von 36 bis 40 Prozent in Aussicht, am oberen Ende der Markterwartungen. Die Aktie war im vierten Quartal bis Montagschluss um 28 Prozent gefallen, während der Nasdaq im gleichen Zeitraum rund 13 Prozent verlor. Nachbörslich zog der Kurs laut dpa-AFX um gut drei Prozent auf 103 Dollar an - bleibt damit aber weit unter dem Rekordhoch von gut 345 Dollar vom September 2025.',
+      },
+    ],
+  },
+  {
     slug: 'ezb-zinsschritt-anleihezinsen-sinken-trotzdem',
     title: 'EZB vor Zinsschritt: Anleihezinsen sinken schon jetzt',
     teaser:

@@ -1,0 +1,26 @@
+{
+  "zusammenfassung": "Ifo senkt die Wachstumsprognose, Rekordjahr für Firmenübernahmen, fallender Gaspreis, Googles neuer KI-Agent und starke Oracle-Zahlen - die Themen des Tages.",
+  "kacheln": [
+    {
+      "titel": "Ifo senkt Wachstumsprognose",
+      "text": "Das ifo-Institut erwartet für 2026 nur noch 1,2 Prozent Wachstum, für 2027 nur 1,1 Prozent. Die Inflation soll 2027 auf 3,3 Prozent steigen."
+    },
+    {
+      "titel": "Rekordjahr für Übernahmen",
+      "text": "Investmentbanken verdienten 2026 laut JPMorgan 98 Milliarden Dollar an Fusionen und Übernahmen, so viel wie seit 2021 nicht mehr. Deutsche Firmen waren bei Käufern besonders gefragt."
+    },
+    {
+      "titel": "Gaspreis unter 70 Euro",
+      "text": "Der europäische Gaspreis fiel am Montag auf 69,83 Euro je Megawattstunde, den tiefsten Stand seit September. Grund ist die schwächere Nachfrage aus Asien."
+    },
+    {
+      "titel": "Google baut Gemini um",
+      "text": "Google stellte einen neuen KI-Agenten vor, der einkaufen, anrufen und Termine verwalten kann. Damit tritt der Konzern gegen Metas Muse und OpenAIs Dots an."
+    },
+    {
+      "titel": "Oracle schlägt Erwartungen",
+      "text": "Oracle übertraf im zweiten Quartal die Erwartungen, der Cloud-Umsatz stieg um 80 Prozent. Für das laufende Quartal stellte der Softwarekonzern weiteres starkes Wachstum in Aussicht."
+    }
+  ],
+  "schlagworte": ["inflation", "gaspreis", "börse", "aktien", "wirtschaft"]
+}
