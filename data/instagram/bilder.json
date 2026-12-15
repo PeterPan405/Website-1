@@ -2790,30 +2790,30 @@
   "2026-12-15": [
     {
       "stelle": 1,
-      "datei": "2026-12-15-1-e61da67f.jpg",
-      "titel": "File:Wall Street sign banner.jpg",
-      "seite": "https://commons.wikimedia.org/wiki/File:Wall_Street_sign_banner.jpg",
+      "datei": "2026-12-15-1-44189756.jpg",
+      "titel": "File:New York Stock Exchange Building 2010.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_Building_2010.jpg",
       "lizenz": "CC BY-SA 3.0",
-      "urheber": "Fletcher6",
-      "suche": "Wall Street sign"
+      "urheber": "LeoTar",
+      "suche": "stock exchange building"
     },
     {
       "stelle": 5,
-      "datei": "2026-12-15-5-fd6245e6.jpg",
-      "titel": "File:Google Headquarters in Ireland Building Front Entrance.jpg",
-      "seite": "https://commons.wikimedia.org/wiki/File:Google_Headquarters_in_Ireland_Building_Front_Entrance.jpg",
-      "lizenz": "CC BY 2.0",
-      "urheber": "OutreachPete",
-      "suche": "Google logo"
+      "datei": "2026-12-15-5-b27a60d7.jpg",
+      "titel": "File:Google bus at Sunnyvale campus.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Google_bus_at_Sunnyvale_campus.jpg",
+      "lizenz": "CC BY-SA 4.0",
+      "urheber": "Grendelkhan",
+      "suche": "Google headquarters"
     },
     {
       "stelle": 6,
-      "datei": "2026-12-15-6-6f603804.jpg",
-      "titel": "File:Oracle headquarters.jpg",
-      "seite": "https://commons.wikimedia.org/wiki/File:Oracle_headquarters.jpg",
+      "datei": "2026-12-15-6-b03c9a4d.jpg",
+      "titel": "File:Oracle Headquarters in Redwood City.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Oracle_Headquarters_in_Redwood_City.jpg",
       "lizenz": "CC BY 2.0",
-      "urheber": "Peter Kaminski from San Francisco, California, USA",
-      "suche": "Oracle logo"
+      "urheber": "Davidlohr Bueso",
+      "suche": "Oracle headquarters"
     }
   ]
 }
