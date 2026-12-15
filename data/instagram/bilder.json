@@ -2786,5 +2786,34 @@
       "suche": "kein Markenfoto – Kursverlauf",
       "kurs": "oracle"
     }
+  ],
+  "2026-12-15": [
+    {
+      "stelle": 1,
+      "datei": "2026-12-15-1-e61da67f.jpg",
+      "titel": "File:Wall Street sign banner.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Wall_Street_sign_banner.jpg",
+      "lizenz": "CC BY-SA 3.0",
+      "urheber": "Fletcher6",
+      "suche": "Wall Street sign"
+    },
+    {
+      "stelle": 5,
+      "datei": "2026-12-15-5-fd6245e6.jpg",
+      "titel": "File:Google Headquarters in Ireland Building Front Entrance.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Google_Headquarters_in_Ireland_Building_Front_Entrance.jpg",
+      "lizenz": "CC BY 2.0",
+      "urheber": "OutreachPete",
+      "suche": "Google logo"
+    },
+    {
+      "stelle": 6,
+      "datei": "2026-12-15-6-6f603804.jpg",
+      "titel": "File:Oracle headquarters.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Oracle_headquarters.jpg",
+      "lizenz": "CC BY 2.0",
+      "urheber": "Peter Kaminski from San Francisco, California, USA",
+      "suche": "Oracle logo"
+    }
   ]
 }
