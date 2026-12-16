@@ -101,6 +101,273 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    slug: 'us-erzeugerpreise-williams-zinserhoehungen',
+    title: 'US-Erzeugerpreise sinken leicht, Williams kündigt neue Zinserhöhungen an',
+    metaTitle: 'Erzeugerpreise sinken, Williams kündigt neue Zinserhöhungen an',
+    teaser:
+      'Die US-Erzeugerpreise fielen im November, die Kernrate zog aber an. Fed-Chef Williams hält weitere Zinsschritte für wahrscheinlich.',
+    category: 'Geldpolitik',
+    publishedAt: '2026-12-16T07:50:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['USA', 'Erzeugerpreise', 'Fed', 'Zinsen', 'Inflation'],
+    relatedTopics: ['notenbanken-geldpolitik', 'inflation'],
+    relatedSymbols: ['dow-jones', 'eur-usd'],
+    sources: [
+      {
+        label: 'CNBC, 15.12.2026, 15:45 Uhr',
+        url: 'https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html',
+      },
+      {
+        label: 'Goldreporter, 15.12.2026',
+        url: 'https://www.goldreporter.de/us-erzeugerpreise-inflation-november-2026/hot-links/263852/',
+      },
+      {
+        label: 'CNBC, 15.12.2026, 20:34 Uhr',
+        url: 'https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die US-Erzeugerpreise sind im November zum ersten Mal seit fünf Monaten gesunken: um **0,1 Prozent** zum Vormonat, wie das US-Arbeitsministerium am Dienstag mitteilte. Zum Vorjahr lag die Teuerung bei **5,7 Prozent** – etwas niedriger als die von Ökonomen erwartete Marke von sechs Prozent. Der Oktoberwert wurde zugleich von 0,3 auf **0,1 Prozent** nach unten korrigiert.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Benzin drückt, die Kernrate zieht an',
+      },
+      {
+        type: 'paragraph',
+        text: 'Den Ausschlag für den Rückgang gab vor allem der Energiesektor: Benzin verbilligte sich um **15,6 Prozent** und war damit für mehr als vier Fünftel des gesamten Rückgangs verantwortlich. Ohne Nahrungsmittel und Energie gerechnet, stieg die sogenannte Kernrate dagegen um **0,4 Prozent** – doppelt so stark wie von Ökonomen erwartet. Das deutsche Branchenportal Goldreporter beziffert die Kernrate auf Jahressicht mit **4,9 Prozent**.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Ben Ayers, Chefökonom bei der Versicherung Nationwide, sagte laut CNBC, der Höhepunkt dieses Inflationszyklus liege womöglich schon hinter den USA – die Folgen der höheren Energiekosten dürften aber bis ins Jahr 2027 hineinreichen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Williams stellt sich auf weitere Zinsschritte ein',
+      },
+      {
+        type: 'paragraph',
+        text: 'Kurz nach den Zahlen trat John Williams, Präsident der New Yorker Notenbank-Filiale, bei einem Symposium des Global Interdependence Center vor Zentralbankern auf. Nach eigenen Worten hält er „weitere Straffungen der Geldpolitik im kommenden Jahr“ für wahrscheinlich. Wie viele Schritte er erwartet, sagte er nicht. Erst vor etwas mehr als einer Woche hatte die US-Notenbank ihren Leitzins um einen Viertelprozentpunkt auf 4,00 bis 4,25 Prozent angehoben; mehrere Fed-Vertreter rechnen für 2027 mit mindestens zwei weiteren Schritten.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Williams beschrieb eine „Wirtschaft auf zwei Spuren“: Während Ausgaben rund um Künstliche Intelligenz die Konjunktur stützten, blieben Wohnungsbau und andere Investitionen schwach. Die durch den KI-Boom ausgelösten Preiseffekte seien inzwischen „ein dauerhafter Treiber der Inflation“ geworden, ein Ausgleich von Angebot und Nachfrage in der KI-Lieferkette werde noch einige Zeit dauern. Die Teuerung dürfte erst 2029 wieder beim Zwei-Prozent-Ziel der Fed ankommen, die Arbeitslosigkeit könnte zugleich auf bis zu 3,75 Prozent sinken.',
+      },
+    ],
+  },
+  {
+    slug: 'wall-street-dow-jahresgewinn-dax-zew',
+    title: 'Dow Jones gibt gesamten Jahresgewinn ab, Dax fällt nach ZEW-Daten',
+    metaTitle: 'Wall Street verliert Jahresgewinn, Dax fällt nach ZEW-Daten',
+    teaser:
+      'Der Dow Jones hat sein gesamtes Jahresplus eingebüßt, auch der Dax rutschte ab – wegen KI-Sorgen und schwachen Konjunkturdaten aus Deutschland und den USA.',
+    category: 'Märkte',
+    publishedAt: '2026-12-16T07:45:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Wall Street', 'Dow Jones', 'Dax', 'ZEW', 'KI-Sorgen'],
+    relatedTopics: ['boerse', 'aktien-laender-branchen'],
+    relatedSymbols: ['dow-jones', 'sp500', 'nasdaq-100', 'dax'],
+    sources: [
+      {
+        label: 'Handelsblatt, 15.12.2026, 20:23 Uhr',
+        url: 'https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-schliesst-im-minus-dow-jones-gibt-gesamtem-jahresgewinn-ab/100277990.html',
+      },
+      {
+        label: 'Handelsblatt, 15.12.2026, 17:13 Uhr',
+        url: 'https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-nach-schwachen-konjunkturdaten-im-minus/100277833.html',
+      },
+      {
+        label: 'onvista, dpa-AFX, 15.12.2026, 21:14 Uhr',
+        url: 'https://www.onvista.de/news/2026/12-15-aktien-new-york-schluss-jahresendverkauf-geht-weiter-0-10-26592792',
+      },
+      {
+        label: 'onvista, dpa-AFX, 15.12.2026, 17:31 Uhr',
+        url: 'https://www.onvista.de/news/2026/12-15-roundup-aktien-frankfurt-schluss-dax-faellt-vorsicht-vor-dem-jahreswechsel-0-10-26592738',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'An der Wall Street ist am Dienstag der komplette Jahresgewinn des Dow Jones verpufft: Der Index schloss **1,6 Prozent** schwächer bei 47.714 Punkten – im August hatte er noch ein Rekordhoch markiert. Der S&P 500 verlor **1,3 Prozent** auf 6.894 Punkte, der Nasdaq Composite gab **0,9 Prozent** auf 23.106 Zähler nach, der technologielastigere Nasdaq 100 schloss ebenfalls knapp ein Prozent leichter bei 25.729 Punkten.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Oracle bremst den Ausverkauf nur kurz',
+      },
+      {
+        type: 'paragraph',
+        text: 'Zur Eröffnung hatten Hoffnungen auf eine Erholung der KI-Branche die Kurse noch gestützt, am Ende rutschten jedoch alle wichtigen Indizes ins Minus. Die besser als erwartet ausgefallenen Quartalszahlen von Oracle lieferten den Anlegern nur kurzzeitig Erleichterung – die seit Wochen schwelenden Sorgen um hohe Investitionen und unsichere Erträge der KI-Branche überlagerten das positive Signal schließlich wieder.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Auch der Dax gibt nach',
+      },
+      {
+        type: 'paragraph',
+        text: 'In Frankfurt schloss der Dax **0,9 Prozent** niedriger bei 25.142 Punkten und nähert sich damit erneut der Marke von 25.000 Zählern, die er erst am Freitag zuvor unterschritten hatte. Auslöser waren laut Handelsblatt gleich zwei Konjunktursignale: Die Ökonomen des Mannheimer ZEW-Instituts senkten ihre Wachstumserwartungen für die deutsche Wirtschaft deutlicher als erwartet, konkrete Werte nannte der Bericht nicht. Zusätzlich belasteten die anhaltend hohen amerikanischen Erzeugerpreise, die neue Zinssorgen schürten.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Beide Bewegungen fallen damit in dieselbe Woche: ein schwaches Konjunktursignal aus Deutschland und ein Inflationssignal aus den USA, die sich gegenseitig verstärkten, statt sich auszugleichen.',
+      },
+    ],
+  },
+  {
+    slug: 'vw-ig-metall-zwickau-emden-hannover-tarifstreit',
+    title: 'VW und IG Metall ringen um Zukunft von Zwickau, Emden und Hannover',
+    metaTitle: 'VW und IG Metall ringen um drei VW-Werke',
+    teaser:
+      'Volkswagen und die IG Metall sind ohne Ergebnis auseinandergegangen. Es geht um den Weiterbetrieb der Werke Zwickau, Emden und Hannover.',
+    category: 'Märkte',
+    publishedAt: '2026-12-16T07:40:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Volkswagen', 'IG Metall', 'Tarifrunde', 'Zwickau', 'Emden', 'Hannover'],
+    relatedTopics: ['aktien-laender-branchen', 'schulden-und-kredit'],
+    relatedSymbols: ['volkswagen'],
+    sources: [
+      {
+        label: 'wallstreet-online, dpa-AFX, 15.12.2026',
+        url: 'https://www.wallstreet-online.de/nachricht/21844248-roundup-ig-metall-vw-weiterbetrieb-werken-verhandeln',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'In der laufenden Tarifrunde bei Volkswagen geht es nicht nur um Geld, sondern auch um den Fortbestand einzelner Werke: Der Autobauer verhandelt mit der IG Metall über den Weiterbetrieb der Standorte **Zwickau, Emden und Hannover**. Der VW-Vorstand sieht für die drei Werke in den 2030er-Jahren bislang kein konkurrenzfähiges Nachfolgeprodukt gesichert und prüft nach eigenen Angaben alternative Nutzungen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Zweite Runde endet ohne Ergebnis',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die zweite Verhandlungsrunde ging am Dienstag nach rund drei Stunden ohne Ergebnis zu Ende. Volkswagen signalisiert zwar, sich einen Weiterbetrieb der drei Werke vorstellen zu können – knüpft dies laut IG Metall aber an Bedingungen, die faktisch den eigenen Forderungen entsprächen: Nullrunden bei der Bezahlung für 2027 und 2028, Kürzungen bei Zulagen sowie Eingriffe in die 35-Stunden-Woche.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Gewerkschaft spricht von einseitigen Forderungen',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der niedersächsische IG-Metall-Bezirksleiter Thorsten Gröger kritisierte, Volkswagen habe die meisten seiner Forderungen bislang gar nicht konkretisiert und auch nicht gesagt, wie es mit bereits zugesagten Vereinbarungen umgehen wolle. Betriebsratschefin Daniela Cavallo bezeichnete die bisherigen Aussagen des Unternehmens als Tiefpunkt für die Beschäftigten und äußerte Zweifel, ob zugesagte Inhalte des bestehenden Tarifvertrags eingehalten würden.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Insgesamt sind rund 120.000 VW-Beschäftigte vom Haustarifvertrag betroffen. Die dritte Verhandlungsrunde ist für den 7. Januar in Hannover angesetzt. Die Friedenspflicht endet zum Jahreswechsel – die IG Metall hält Warnstreiks ab Januar für die wahrscheinlichste Folge, sollte es bis dahin keine Annäherung geben.',
+      },
+    ],
+  },
+  {
+    slug: 'unitedhealth-ausblick-2027-investorentag',
+    title: 'UnitedHealth hebt Gewinnziel für 2027 an, Umsatzausblick enttäuscht',
+    metaTitle: 'UnitedHealth hebt Gewinnziel für 2027 an',
+    teaser:
+      'UnitedHealth stellt für 2027 einen höheren Gewinn je Aktie in Aussicht als erwartet. Beim Umsatz bleibt der Versicherer hinter den Schätzungen zurück.',
+    category: 'Märkte',
+    publishedAt: '2026-12-16T07:35:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['UnitedHealth', 'Krankenversicherung', 'Ausblick', 'Investorentag'],
+    relatedTopics: ['aktien-laender-branchen'],
+    relatedSymbols: ['unitedhealth'],
+    sources: [
+      {
+        label: 'CNBC, 15.12.2026, 23:16 Uhr',
+        url: 'https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Der US-Krankenversicherer UnitedHealth hat am Dienstagabend vorab Eckdaten für das Geschäftsjahr 2027 veröffentlicht – einen Tag vor seinem für Mittwoch angesetzten Investorentag, an dem die Sparten UnitedHealthcare und Optum ihre Strategie und konkrete Finanzziele vorstellen wollen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Gewinn über, Umsatz unter den Erwartungen',
+      },
+      {
+        type: 'paragraph',
+        text: 'Für 2027 stellt UnitedHealth einen bereinigten Gewinn je Aktie von **mindestens 23,50 US-Dollar** in Aussicht – etwas mehr, als Analysten laut dem Datendienst LSEG im Schnitt erwartet hatten (23,45 US-Dollar). Beim Umsatz peilt der Konzern **mehr als 457 Milliarden US-Dollar** an, ein Plus von 1,7 Prozent gegenüber dem erwarteten Jahresumsatz 2026 – das liegt jedoch unter der von Analysten erhofften Marke von 463,3 Milliarden US-Dollar.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Für das laufende Jahr 2026 hob UnitedHealth die eigene Gewinnprognose zugleich leicht an: von zuvor 20,50 auf nun **20,75 US-Dollar** je Aktie. Beim Umsatz rechnet der Konzern 2026 mit 449,5 Milliarden US-Dollar, mehr als die zuvor genannte Untergrenze von über 439 Milliarden US-Dollar.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Aktie reagiert verhalten',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Aktie gab im nachbörslichen Handel um mehr als ein Prozent nach. UnitedHealth ist in der Vergangenheit üblicherweise eher vorsichtig in die Jahresplanung gestartet und hat die Ziele im Jahresverlauf dann angehoben – Anleger dürften den heutigen Investorentag daher genau danach abklopfen, ob sich dieses Muster wiederholt.',
+      },
+    ],
+  },
+  {
+    slug: 'ezb-parlament-waehlt-hernandez-de-cos',
+    title: 'EU-Parlament wählt Hernández de Cos zum neuen EZB-Präsidenten',
+    teaser:
+      'Das EU-Parlament hat Pablo Hernández de Cos zum künftigen EZB-Präsidenten gewählt. Er folgt auf Christine Lagarde, die ihr Amt vorzeitig abgibt.',
+    category: 'Geldpolitik',
+    publishedAt: '2026-12-16T07:30:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['EZB', 'Lagarde-Nachfolge', 'Hernández de Cos', 'Geldpolitik'],
+    relatedTopics: ['notenbanken-geldpolitik'],
+    relatedSymbols: ['eur-usd'],
+    sources: [
+      {
+        label: 'WirtschaftsWoche, 15.12.2026, 14:37 Uhr',
+        url: 'https://www.wiwo.de/finanzen/boerse/neuer-ezb-praesident-welchen-kurs-schlaegt-pablo-hernandez-de-cos-ein/100273014.html',
+      },
+      {
+        label: 'web.de, dpa, 26.11.2026',
+        url: 'https://web.de/magazine/wirtschaft/eu-gipfel-spanier-hernandez-de-cos-ezb-chef-42987266',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Das Europäische Parlament hat den Spanier Pablo Hernández de Cos zum nächsten Präsidenten der Europäischen Zentralbank gewählt, wie die WirtschaftsWoche berichtet. Er folgt auf Christine Lagarde, die ihr Amt zum **7. Februar 2027** abgibt – fast neun Monate vor dem regulären Ende ihrer achtjährigen Amtszeit im Oktober 2027.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Vom spanischen Notenbankchef zur EZB-Spitze',
+      },
+      {
+        type: 'paragraph',
+        text: 'Hernández de Cos leitet seit Juli 2025 die Bank für Internationalen Zahlungsausgleich in Basel. Davor war er von 2018 bis 2024 Gouverneur der spanischen Zentralbank und saß in dieser Funktion bereits im EZB-Rat. Die Staats- und Regierungschefs der EU hatten sich bereits Ende November auf ihn als Nachfolger verständigt, nachdem die Niederlande ihren eigenen Kandidaten, den früheren Notenbankchef Klaas Knot, zurückgezogen hatten. Die heutige Wahl im Parlament war ein weiterer, in den EU-Verträgen vorgesehener Schritt vor der offiziellen Ernennung durch die Staats- und Regierungschefs.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Laut dem Nachrichtenportal web.de, das sich auf Angaben der Nachrichtenagentur dpa stützt, gilt Hernández de Cos als Befürworter einer eher lockeren Geldpolitik mit niedrigeren Zinsen – eine Einschätzung, die zu der Frage im Titel des WirtschaftsWoche-Artikels passt, ob mit ihm nun „die Tauben das Ruder“ übernehmen. Eine eigene Einordnung seines künftigen Kurses liefert keine der beiden Quellen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Weitere Posten in der EZB-Spitze offen',
+      },
+      {
+        type: 'paragraph',
+        text: 'Mit dem Wechsel an der Spitze stehen in der EZB-Führung noch weitere Posten zur Neubesetzung an: Für den Chefvolkswirtsposten, den derzeit Philip Lane innehat, ist nach Angaben von web.de der deutsche Princeton-Ökonom Markus Brunnermeier im Gespräch, vorgeschlagen von der Bundesregierung. Auch die deutsche Direktoriumsposition von Isabel Schnabel wird im kommenden Jahr frei.',
+      },
+    ],
+  },
+  {
     slug: 'ifo-institut-senkt-wachstumsprognose-inflation-steigt',
     title: 'Ifo-Institut rechnet mit schwächerem Wachstum und mehr Inflation',
     teaser:

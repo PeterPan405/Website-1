@@ -1,0 +1,26 @@
+{
+  "zusammenfassung": "Fed-Chef Williams warnt vor neuen Zinserhöhungen, Wall Street und Dax rutschen ab, VW und IG Metall ringen um drei Werke, UnitedHealth blickt auf 2027 – und die EZB bekommt einen neuen Chef.",
+  "kacheln": [
+    {
+      "titel": "Fed warnt vor mehr Zinsen",
+      "text": "New Yorks Fed-Chef John Williams rechnet im kommenden Jahr mit weiteren Zinserhöhungen. Zuvor waren die US-Erzeugerpreise im November leicht gesunken, die Kernrate aber deutlich gestiegen."
+    },
+    {
+      "titel": "Dow verliert Jahresgewinn",
+      "text": "An der Wall Street ging es nach schwachen Konjunkturdaten kräftig bergab, der Dow Jones gab sein gesamtes Jahresplus ab. Auch der Dax rutschte nach enttäuschenden ZEW-Zahlen ins Minus."
+    },
+    {
+      "titel": "VW ringt mit IG Metall",
+      "text": "Volkswagen und die IG Metall kamen in der zweiten Runde zu den Werken Zwickau, Emden und Hannover zu keinem Ergebnis. Die Gewerkschaft hält Warnstreiks ab Januar für wahrscheinlich."
+    },
+    {
+      "titel": "UnitedHealth hebt Ziel an",
+      "text": "UnitedHealth stellt für 2027 einen höheren Gewinn je Aktie in Aussicht als erwartet, bleibt beim Umsatz aber hinter den Schätzungen zurück. Die Aktie gab nachbörslich leicht nach."
+    },
+    {
+      "titel": "EU-Parlament wählt EZB-Chef",
+      "text": "Das EU-Parlament wählte den Spanier Pablo Hernández de Cos zum neuen EZB-Präsidenten. Er folgt auf Christine Lagarde, die die Notenbank im Februar vorzeitig verlässt."
+    }
+  ],
+  "schlagworte": ["fed", "ezb", "dax", "börse", "wirtschaft"]
+}
