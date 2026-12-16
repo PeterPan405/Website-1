@@ -1,5 +1,5 @@
 {
-  "abgerufenAm": "2026-12-15T15:46:28.593Z",
+  "abgerufenAm": "2026-12-16T09:39:23.185Z",
   "quelle": {
     "label": "Yahoo Finance: Dividendenereignisse der Kurshistorie",
     "url": "https://finance.yahoo.com/"
@@ -8762,11 +8762,11 @@
       },
       {
         "date": "2026-06-04",
-        "amount": 1.968246
+        "amount": 1.981854
       },
       {
         "date": "2026-11-19",
-        "amount": 1.9211746
+        "amount": 1.9344573
       }
     ],
     "compass-group": [
@@ -31525,6 +31525,10 @@
       {
         "date": "2026-09-16",
         "amount": 2.5
+      },
+      {
+        "date": "2026-12-16",
+        "amount": 2.5
       }
     ],
     "ford-otosan": [
@@ -38844,27 +38848,27 @@
     "copec": [
       {
         "date": "2022-05-09",
-        "amount": 177.21312
+        "amount": 173.56342
       },
       {
         "date": "2022-12-12",
-        "amount": 238.05664
+        "amount": 233.15387
       },
       {
         "date": "2023-05-08",
-        "amount": 293.48047
+        "amount": 287.43625
       },
       {
         "date": "2024-12-09",
-        "amount": 139.07089
+        "amount": 136.20673
       },
       {
         "date": "2025-05-05",
-        "amount": 173.31708
+        "amount": 169.74762
       },
       {
         "date": "2025-12-15",
-        "amount": 74.64834
+        "amount": 73.11096
       },
       {
         "date": "2026-05-08",
@@ -45113,10 +45117,6 @@
     ],
     "etf-stoxx-600": [
       {
-        "date": "2021-12-15",
-        "amount": 0.305314
-      },
-      {
         "date": "2022-03-15",
         "amount": 0.091854
       },
@@ -45191,6 +45191,10 @@
       {
         "date": "2026-09-15",
         "amount": 0.595296
+      },
+      {
+        "date": "2026-12-15",
+        "amount": 0.194137
       }
     ],
     "bny-mellon": [
