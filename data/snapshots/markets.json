@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-15T15:46:28.436Z",
+  "fetchedAt": "2026-12-16T03:41:03.161Z",
   "instruments": {
     "eur-usd": {
       "sourceLabel": "Europäische Zentralbank",
       "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
       "asOf": "2026-12-15",
       "points": [
-        {"d":"2021-12-15","c":1.1262},
+        {"d":"2021-12-16","c":1.1336},
         {"d":"2021-12-20","c":1.1273},
         {"d":"2021-12-27","c":1.1312},
         {"d":"2022-01-03","c":1.1355},
@@ -498,7 +498,7 @@
       "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
       "asOf": "2026-12-15",
       "points": [
-        {"d":"2021-12-15","c":7.1691},
+        {"d":"2021-12-16","c":7.2183},
         {"d":"2021-12-20","c":7.1882},
         {"d":"2021-12-27","c":7.2087},
         {"d":"2022-01-03","c":7.2174},
@@ -990,7 +990,7 @@
       "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
       "asOf": "2026-12-15",
       "points": [
-        {"d":"2021-12-15","c":1.0416},
+        {"d":"2021-12-16","c":1.0457},
         {"d":"2021-12-20","c":1.0408},
         {"d":"2021-12-27","c":1.0396},
         {"d":"2022-01-03","c":1.0372},
@@ -1482,7 +1482,7 @@
       "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
       "asOf": "2026-12-15",
       "points": [
-        {"d":"2021-12-15","c":0.8498},
+        {"d":"2021-12-16","c":0.8484},
         {"d":"2021-12-20","c":0.8521},
         {"d":"2021-12-27","c":0.8433},
         {"d":"2022-01-03","c":0.8414},
@@ -1974,7 +1974,7 @@
       "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
       "asOf": "2026-12-15",
       "points": [
-        {"d":"2021-12-15","c":128.25},
+        {"d":"2021-12-16","c":129.37},
         {"d":"2021-12-20","c":127.98},
         {"d":"2021-12-27","c":129.79},
         {"d":"2022-01-03","c":130.56},
