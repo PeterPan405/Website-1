@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-17T01:57:23.249Z",
+  "fetchedAt": "2026-12-17T15:01:39.268Z",
   "instruments": {
     "eur-usd": {
       "sourceLabel": "Europäische Zentralbank",
       "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "points": [
         {"d":"2021-12-17","c":1.133},
         {"d":"2021-12-20","c":1.1273},
@@ -490,13 +490,14 @@
         {"d":"2026-12-11","c":1.082},
         {"d":"2026-12-14","c":1.0754},
         {"d":"2026-12-15","c":1.0733},
-        {"d":"2026-12-16","c":1.0704}
+        {"d":"2026-12-16","c":1.0704},
+        {"d":"2026-12-17","c":1.0711}
       ]
     },
     "eur-cny": {
       "sourceLabel": "Europäische Zentralbank",
       "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "points": [
         {"d":"2021-12-17","c":7.2234},
         {"d":"2021-12-20","c":7.1882},
@@ -982,13 +983,14 @@
         {"d":"2026-12-11","c":7.2284},
         {"d":"2026-12-14","c":7.1966},
         {"d":"2026-12-15","c":7.1896},
-        {"d":"2026-12-16","c":7.1843}
+        {"d":"2026-12-16","c":7.1843},
+        {"d":"2026-12-17","c":7.1818}
       ]
     },
     "eur-chf": {
       "sourceLabel": "Europäische Zentralbank",
       "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "points": [
         {"d":"2021-12-17","c":1.0409},
         {"d":"2021-12-20","c":1.0408},
@@ -1474,13 +1476,14 @@
         {"d":"2026-12-11","c":0.9297},
         {"d":"2026-12-14","c":0.9306},
         {"d":"2026-12-15","c":0.9321},
-        {"d":"2026-12-16","c":0.9326}
+        {"d":"2026-12-16","c":0.9326},
+        {"d":"2026-12-17","c":0.9302}
       ]
     },
     "eur-gbp": {
       "sourceLabel": "Europäische Zentralbank",
       "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "points": [
         {"d":"2021-12-17","c":0.8521},
         {"d":"2021-12-20","c":0.8521},
@@ -1966,13 +1969,14 @@
         {"d":"2026-12-11","c":0.8351},
         {"d":"2026-12-14","c":0.8354},
         {"d":"2026-12-15","c":0.8369},
-        {"d":"2026-12-16","c":0.8389}
+        {"d":"2026-12-16","c":0.8389},
+        {"d":"2026-12-17","c":0.8385}
       ]
     },
     "eur-jpy": {
       "sourceLabel": "Europäische Zentralbank",
       "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "points": [
         {"d":"2021-12-17","c":128.28},
         {"d":"2021-12-20","c":127.98},
@@ -2458,7 +2462,8 @@
         {"d":"2026-12-11","c":174.42},
         {"d":"2026-12-14","c":174.07},
         {"d":"2026-12-15","c":173.92},
-        {"d":"2026-12-16","c":173.42}
+        {"d":"2026-12-16","c":173.42},
+        {"d":"2026-12-17","c":172.65}
       ]
     },
     "dax": {
