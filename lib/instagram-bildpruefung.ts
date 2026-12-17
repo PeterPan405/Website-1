@@ -45,6 +45,20 @@ export const GLEICH_HOECHSTENS = 8
  */
 export const LEER_UNTER = 10
 
+/**
+ * Darunter ist die Bildzone ein Kursverlauf, kein Foto und kein Logo.
+ *
+ * Ein Verlauf wird jeden Tag aus den Kursen des Tages gezeichnet – er kann
+ * kein „altes Bild" sein. Sein Abdruck misst aber nur die Form: weiße Fläche,
+ * zwei Achsen, eine Linie. Am 17.12.2026 lag der fallende Dax genau 8 Bit
+ * neben der fallenden Vonovia vom 13.12. und hielt den Beitrag auf.
+ *
+ * Gemessen am 17.12.2026 an den Kacheln des Tages: Dax-Verlauf 20,3, die
+ * fünf Fotos 51,7 bis 66,7; am 26.10.2026 der Verlauf 20,5, Fotos und Logo
+ * 40 bis 72. Dreißig liegt in der Lücke.
+ */
+export const KURVE_UNTER = 30
+
 /** Wie viele Tage zurück ein Bild als „schon gezeigt" gilt. */
 export const TAGE_ZURUECK = 14
 
@@ -54,6 +68,8 @@ export interface Abdruck {
   abdruck: string
   /** Ist die Bildzone leer (eine Fläche ohne Bild)? */
   leer: boolean
+  /** Ein Kursverlauf (`KURVE_UNTER`) – zählt nicht beim Vergleich mit früheren Tagen. */
+  kurve?: boolean
 }
 
 /** Fingerabdruck der Bildzone einer Kachel – gleich groß wie gebaut oder nicht. */
@@ -94,7 +110,12 @@ export async function fingerabdruck(stelle: number, jpeg: Buffer): Promise<Abdru
   for (let y = 0; y < 8; y++)
     for (let x = 0; x < 8; x++) bits += px[y * 9 + x] > px[y * 9 + x + 1] ? '1' : '0'
   const abdruck = BigInt(`0b${bits}`).toString(16).padStart(16, '0')
-  return { stelle, abdruck, leer: stdev < LEER_UNTER }
+  return {
+    stelle,
+    abdruck,
+    leer: stdev < LEER_UNTER,
+    kurve: stdev >= LEER_UNTER && stdev < KURVE_UNTER,
+  }
 }
 
 /** Abweichende Bits zwischen zwei Abdrücken. */
@@ -167,7 +188,7 @@ export function gerechneterBefund(
   grenze.setUTCDate(grenze.getUTCDate() - TAGE_ZURUECK)
   const ab = grenze.toISOString().slice(0, 10)
   for (const k of kacheln) {
-    if (k.leer) continue
+    if (k.leer || k.kurve) continue
     const alt = frueher.find(
       (f) =>
         f.datum < datum &&
