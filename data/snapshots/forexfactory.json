@@ -1,5 +1,5 @@
 {
-  "abgerufen": "2026-12-16T14:49:39.667Z",
+  "abgerufen": "2026-12-17T18:22:45.368Z",
   "ereignisse": [
     {"title":"Bank Holiday","country":"JPY","date":"2026-10-11T19:00:00-04:00","impact":"Holiday","forecast":"","previous":""},
     {"title":"MPC Member Breeden Speaks","country":"GBP","date":"2026-10-12T05:30:00-04:00","impact":"Low","forecast":"","previous":""},
@@ -1030,7 +1030,6 @@
     {"title":"Monetary Policy Statement","country":"EUR","date":"2026-12-17T08:15:00-05:00","impact":"High","forecast":"","previous":""},
     {"title":"Foreign Securities Purchases","country":"CAD","date":"2026-12-17T08:30:00-05:00","impact":"Low","forecast":"15.48B","previous":"19.46B"},
     {"title":"IPPI m/m","country":"CAD","date":"2026-12-17T08:30:00-05:00","impact":"Low","forecast":"-0.1%","previous":"0.3%"},
-    {"title":"NHPI m/m","country":"CAD","date":"2026-12-17T08:30:00-05:00","impact":"Low","forecast":"-0.1%","previous":"-0.2%"},
     {"title":"RMPI m/m","country":"CAD","date":"2026-12-17T08:30:00-05:00","impact":"Low","forecast":"-2.3%","previous":"-1.0%"},
     {"title":"Building Permits","country":"USD","date":"2026-12-17T08:30:00-05:00","impact":"Low","forecast":"1.31M","previous":"1.30M"},
     {"title":"Housing Starts","country":"USD","date":"2026-12-17T08:30:00-05:00","impact":"Low","forecast":"1.26M","previous":"1.31M"},
