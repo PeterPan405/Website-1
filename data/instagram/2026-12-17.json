@@ -1,0 +1,26 @@
+{
+  "zusammenfassung": "Leitzins-Entscheid der Notenbank, Dax unter Druck, EU-Indien-Handelsabkommen, grünes Licht für ein Audi-Werk in den USA und gesenkte Börsenprognosen für 2027.",
+  "kacheln": [
+    {
+      "titel": "Notenbank entscheidet heute",
+      "text": "Die Europäische Zentralbank entscheidet heute über den Leitzins. Die US-Notenbank hatte bereits erhöht, auch bei der Bank of England wird ein Schritt erwartet."
+    },
+    {
+      "titel": "Dax fällt, Nasdaq erholt",
+      "text": "Der Dax rutschte erneut unter 25.000 Punkte, Rheinmetall war größter Verlierer. An der Wall Street drehten Chip- und KI-Aktien dagegen ins Plus."
+    },
+    {
+      "titel": "EU und Indien einigen sich",
+      "text": "Die EU und Indien haben ein Freihandelsabkommen unterzeichnet. Zölle auf Autos, Wein und Spirituosen sinken deutlich, Rindfleisch und Reis bleiben ausgenommen."
+    },
+    {
+      "titel": "Audi baut neues Werk",
+      "text": "Der VW-Aufsichtsrat billigte ein neues Audi-Werk in den Vereinigten Staaten. Für den Standort Neckarsulm wird parallel über ein neues E-Modell und Kostensenkungen verhandelt."
+    },
+    {
+      "titel": "Banken senken Prognosen",
+      "text": "Erste Investmentbanken haben ihre Aktienmarktprognosen für 2027 gesenkt. Als Grund gilt eine Notenbank, die länger an hohen Zinsen festhalten könnte."
+    }
+  ],
+  "schlagworte": ["dax", "ezb", "leitzins", "freihandel", "audi"]
+}

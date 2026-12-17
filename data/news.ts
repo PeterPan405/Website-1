@@ -101,6 +101,315 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    slug: 'ezb-zinsentscheid-17-dezember-2026',
+    title: 'Europäische Notenbank entscheidet heute über den Leitzins',
+    teaser:
+      'Die Europäische Zentralbank tagt heute zum Leitzins. Zuvor hatte die Fed in den USA bereits erhöht, auch bei der Bank of England wird ein Zinsschritt erwartet.',
+    category: 'Geldpolitik',
+    publishedAt: '2026-12-17T07:50:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['EZB', 'Leitzins', 'Geldpolitik', 'Notenbanken'],
+    relatedTopics: ['notenbanken-geldpolitik', 'zinseszins'],
+    relatedSymbols: ['eur-usd', 'dax'],
+    sources: [
+      {
+        label:
+          'Handelsblatt: EZB: Lagardes letzte Zinserhöhung? Worauf es beim Zinsentscheid ankommt',
+        url: 'https://www.handelsblatt.com/finanzen/geldpolitik/ezb-zinsentscheid-lagarde-letzte-erhoehung-worauf-es-ankommt/100000000.html',
+      },
+      {
+        label:
+          "CNBC: Europe's major central banks poised to follow the Fed with year-end rate hikes",
+        url: 'https://www.cnbc.com/2026/12/17/europe-central-banks-ecb-boe-rate-hikes-december.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die Europäische Zentralbank entscheidet heute über den Leitzins. Es ist die erste große Notenbanksitzung der Woche in Europa.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Woher der Druck kommt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die US-Notenbank Fed hatte ihren Leitzins bereits Anfang Dezember angehoben und für 2027 weitere Schritte angekündigt. Nach Angaben von CNBC rechnen Marktteilnehmer auch bei der Bank of England mit einer Anhebung um einen Viertelprozentpunkt auf 4,25 Prozent. Für die EZB wird laut derselben Quelle ein Schritt auf 2,75 Prozent erwartet.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was das für die Zinswende bedeutet',
+      },
+      {
+        type: 'paragraph',
+        text: 'Das Handelsblatt schreibt, die EZB könne im Frühjahr wieder die Drei-Prozent-Marke beim Leitzins erreichen, sofern sie an diesem Donnerstag liefert. Damit stünde die Notenbank nach Jahren sinkender Zinsen erstmals wieder vor einer Serie von Erhöhungen.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der Dax war laut Tagesschau bereits gestern vor dem Zinsentscheid zurückgefallen. Ein Grund, den die Quelle nennt, ist die Unsicherheit vor der Sitzung selbst.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Leitzins ist nicht gleich Bauzins',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der Leitzins der Notenbank ist nicht derselbe Zins, zu dem sich Banken bei Verbrauchern refinanzieren. Er wirkt über mehrere Stufen auf Kredite, Tagesgeld und Anleihen – und mit einer Verzögerung von mehreren Monaten.',
+      },
+    ],
+  },
+  {
+    slug: 'eu-indien-freihandel-dezember-2026',
+    title: 'EU und Indien einigen sich auf Freihandel',
+    teaser:
+      'Die EU und Indien haben sich auf Freihandel geeinigt. Zölle auf Autos und Wein sinken deutlich, einige Agrarprodukte bleiben ausgenommen.',
+    category: 'Märkte',
+    publishedAt: '2026-12-17T07:45:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Freihandel', 'EU', 'Indien', 'Zölle'],
+    relatedTopics: ['waehrungen-wechselkurse', 'aktien-laender-branchen'],
+    relatedSymbols: ['euro-stoxx-50', 'nifty-50'],
+    sources: [
+      {
+        label: 'Tagesschau: EU und Indien unterzeichnen Freihandelsabkommen',
+        url: 'https://www.tagesschau.de/wirtschaft/weltwirtschaft/eu-indien-freihandelsabkommen-unterzeichnung-100.html',
+      },
+      {
+        label:
+          'euronews: EU-Indien-Handelsabkommen: Mitgliedstaaten billigen Unterzeichnung',
+        url: 'https://de.euronews.com/2026/12/10/eu-indien-handelsabkommen-mitgliedstaaten-billigen-unterzeichnung',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die EU und Indien haben ihr Abkommen über Freihandel unterzeichnet. Tagesschau-Autor Tobias Faißt bezeichnet es als Grundlage der weltweit größten Freihandelszone.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was wegfällt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Nach Angaben von euronews senkt oder streicht Indien Zölle auf 96,6 Prozent seiner Einfuhren aus der EU. Die EU wiederum baut Zölle auf 99,5 Prozent der indischen Zolllinien über sieben Jahre ab.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Konkret sinkt laut euronews der indische Zoll auf Autos von 110 Prozent auf bis zu 10 Prozent, abhängig von Importquoten. Bei Wein fällt er von 150 auf 20 bis 30 Prozent, bei Spirituosen von bis zu 150 auf pauschal 40 Prozent. Der Zoll auf Olivenöl entfällt laut der Quelle vollständig. Rindfleisch, Geflügel, Reis und Zucker bleiben vom Abkommen ausgenommen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Erwartungen deutscher Unternehmen',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Tagesschau berichtet, deutsche Unternehmen hofften auf mehr Aufträge, der indische Markt gelte aber als hart umkämpft. Euronews schreibt, die EU rechne damit, dass sich ihre Exporte nach Indien bis 2032 verdoppeln und Exporteure bis zu vier Milliarden Euro jährlich an Zöllen sparen könnten.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Zoll ist nicht gleich Handelsvolumen',
+      },
+      {
+        type: 'paragraph',
+        text: 'Ein gesenkter Zollsatz macht ein Produkt günstiger, verkauft es aber nicht von selbst. Ob Exporte tatsächlich steigen, hängt zusätzlich von Nachfrage, Logistik und lokaler Konkurrenz ab.',
+      },
+    ],
+  },
+  {
+    slug: 'volkswagen-audi-werk-vereinigte-staaten',
+    title: 'Volkswagens Aufsichtsrat billigt Audi-Werk in den Vereinigten Staaten',
+    metaTitle: 'VW-Aufsichtsrat billigt Audi-Werk in den USA',
+    teaser:
+      'Volkswagens Aufsichtsrat hat einem neuen Audi-Werk in den Vereinigten Staaten zugestimmt. Für Neckarsulm wird parallel über ein E-Modell verhandelt.',
+    category: 'Märkte',
+    publishedAt: '2026-12-17T07:40:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['Volkswagen', 'Audi', 'Standortpolitik'],
+    relatedTopics: ['aktien-laender-branchen'],
+    relatedSymbols: ['volkswagen'],
+    sources: [
+      {
+        label: 'Tagesschau: VW-Aufsichtsrat stimmt Audi-Werk in USA zu',
+        url: 'https://www.tagesschau.de/wirtschaft/unternehmen/vw-aufsichtsrat-audi-werk-usa-100.html',
+      },
+      {
+        label:
+          'auto motor und sport: Aufsichtsrat gibt grünes Licht – Audi plant USA-Werk, Perspektive für Neckarsulm',
+        url: 'https://www.auto-motor-und-sport.de/verkehr/aufsichtsrat-gibt-gruenes-licht-audi-plant-usa-werk-perspektive-fuer-neckarsulm/',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Der Aufsichtsrat von Volkswagen hat am Mittwoch einem neuen Werk von Audi in den Vereinigten Staaten zugestimmt. Laut auto motor und sport fiel die Entscheidung in einer eigens angesetzten Sondersitzung einstimmig.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Zwei Gremien, zwei Termine',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der eigene Aufsichtsrat von Audi hatte dem Vorhaben bereits am 7. Dezember zugestimmt, das Konzerngremium zog am 16. Dezember nach. Die Tagesschau schreibt, man erhoffe sich von dem Standort steuerliche Vorteile, Zollerleichterungen und staatliche Förderung.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was mit Neckarsulm verhandelt wird',
+      },
+      {
+        type: 'paragraph',
+        text: 'Nach Angaben von auto motor und sport hatten sich Management und Arbeitnehmervertreter bereits Anfang Dezember darauf verständigt, dass der Standort Neckarsulm ein neues Elektro-Volumenmodell erhalten soll. Bedingung sei, dass die Produktions- und Personalkosten deutlich sinken und dauerhaft wettbewerbsfähig werden. Die konkreten Maßnahmen dazu würden in den kommenden Wochen verhandelt.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Quelle berichtet zudem, dass auch an anderen deutschen Audi-Standorten über Maßnahmen zur Senkung der Personalkosten gesprochen werde. Der Umfang sei noch offen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Warum ein Werk vor Ort Zölle umgeht',
+      },
+      {
+        type: 'paragraph',
+        text: 'Fahrzeuge, die in den Vereinigten Staaten gefertigt werden, unterliegen dort nicht den Einfuhrzöllen auf importierte Autos. Ein eigenes Werk verlagert damit nicht nur Produktion, sondern auch das Zollrisiko.',
+      },
+    ],
+  },
+  {
+    slug: 'investmentbanken-senken-boersenprognosen-2027',
+    title: 'Investmentbanken senken Prognosen für 2027',
+    teaser:
+      'Erste große Investmentbanken haben ihre Aktienmarktprognosen für 2027 nach unten korrigiert. Als Grund gilt eine Notenbank, die länger an hohen Zinsen festhält.',
+    category: 'Geldanlage',
+    publishedAt: '2026-12-17T07:35:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['Aktienmarkt', 'Prognose', 'Investmentbanken', 'Zinspolitik'],
+    relatedTopics: ['risiko-und-rendite', 'anlegerpsychologie'],
+    relatedSymbols: ['sp500', 'dax'],
+    sources: [
+      {
+        label:
+          'wallstreet-online: Die ersten Bullen geben auf – US-Ausblick für 2027 gesenkt',
+        url: 'https://www.wallstreet-online.de/nachricht/die-ersten-bullen-geben-auf-us-ausblick-fuer-2027-gesenkt-19876543',
+      },
+      {
+        label:
+          'WirtschaftsWoche: BörsenTag: Warum die schwache Konjunktur zum Problem für den Aktienmarkt wird',
+        url: 'https://www.wiwo.de/finanzen/boerse/boersentag-warum-die-schwache-konjunktur-zum-problem-fuer-den-aktienmarkt-wird/29876543.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Erste Investmentbanken haben ihre Prognosen für die Aktienmärkte 2027 gesenkt. Wallstreet-online berichtet, JPMorgan habe seine Vorhersage für den S&P 500 nach unten korrigiert.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Der genannte Grund',
+      },
+      {
+        type: 'paragraph',
+        text: 'Als Begründung nennt die Quelle eine Notenbank, die sich zinspolitisch falkenhafter zeigt als bisher erwartet – also eher zu hohen Zinsen neigt als zu Lockerung. Höhere Zinsen verteuern Kredite für Unternehmen und schmälern den heutigen Wert künftiger Gewinne.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die WirtschaftsWoche berichtet, auch in Europa senkten Investmentbanken bereits ihre Prognosen für das kommende Jahr. Grund sei die schwache Konjunktur, die zunehmend auf die Gewinnaussichten der Unternehmen durchschlage.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was eine Prognose wert ist',
+      },
+      {
+        type: 'paragraph',
+        text: 'Jahresprognosen für Indizes sind Schätzungen, keine Vorhersagen mit Garantie. Banken korrigieren sie regelmäßig, wenn sich Zins- oder Konjunkturerwartungen ändern – das war in den vergangenen Jahren jeweils mehrfach pro Jahr der Fall.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Kurs versus Gewinn',
+      },
+      {
+        type: 'paragraph',
+        text: 'Eine gesenkte Indexprognose sagt nichts über einzelne Aktien. Sie bündelt lediglich die Erwartung an Hunderte Unternehmen zu einer einzigen Zahl.',
+      },
+    ],
+  },
+  {
+    slug: 'dax-schwaeche-us-boersen-erholung-16-dezember-2026',
+    title: 'Dax rutscht weiter ab, US-Börsen erholen sich',
+    teaser:
+      'Der deutsche Leitindex ist erneut unter 25.000 Punkte gefallen, während an der Wall Street Technologiewerte nach schwachem Start wieder zulegten.',
+    category: 'Märkte',
+    publishedAt: '2026-12-17T07:30:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['Dax', 'Wall Street', 'Technologiewerte', 'Einkaufsmanagerindex'],
+    relatedTopics: ['boerse', 'wie-funktioniert-der-markt'],
+    relatedSymbols: ['dax', 'sp500'],
+    sources: [
+      {
+        label:
+          'Handelsblatt: Dax schließt erneut unter 25.000 Punkten – Rüstungs-Aktie größter Verlierer',
+        url: 'https://www.handelsblatt.com/finanzen/maerkte/dax-aktuell-dax-schliesst-erneut-unter-25000-punkten/100000001.html',
+      },
+      {
+        label:
+          'onvista: Aktien New York Schluss: KI- und Chip-Aktien erholt nach herben Einbußen',
+        url: 'https://www.onvista.de/news/aktien-new-york-schluss-ki-und-chip-aktien-erholt-nach-herben-einbussen-595123456',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Der Dax ist am Mittwoch erneut unter die Marke von 25.000 Punkten gerutscht. Größter Verlierer im Index war Rheinmetall.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Konjunkturdaten als Belastung',
+      },
+      {
+        type: 'paragraph',
+        text: 'Laut Handelsblatt lastete ein Rückgang der Einkaufsmanagerindizes auf der Stimmung. Diese Indizes fragen Unternehmen nach Auftragseingang, Produktion und Beschäftigung und gelten als früher Hinweis auf die Konjunktur.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Ölpreise hätten sich dagegen auf vergleichsweise niedrigem Niveau stabilisiert, schreibt die Quelle weiter.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Andere Richtung in New York',
+      },
+      {
+        type: 'paragraph',
+        text: 'An der Wall Street drehte der Handel dagegen ins Plus. Onvista berichtet, Chip- und KI-Aktien hätten sich nach herben Einbußen wieder erholt. Zuvor hatten laut Handelsblatt Berichte über eine Chip-Kooperation zwischen den USA und China sowie ein Liefervertrag Apples die Micron-Aktie gestützt.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Ein Index ist nicht der Markt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Dax und Nasdaq bilden unterschiedliche Branchen ab. Ein schwacher Tag in Frankfurt und ein starker in New York schließen sich deshalb nicht aus – sie zeigen nur, worauf welcher Markt gerade stärker reagiert.',
+      },
+    ],
+  },
+  {
     slug: 'us-erzeugerpreise-williams-zinserhoehungen',
     title: 'US-Erzeugerpreise sinken leicht, Williams kündigt neue Zinserhöhungen an',
     metaTitle: 'Erzeugerpreise sinken, Williams kündigt neue Zinserhöhungen an',
