@@ -6,6 +6,7 @@ import {
   MOTIVE,
   bebildere,
   deckblattMotiv,
+  istMarkt,
   kachelnVomVortag,
   motiveVomVortag,
 } from '@/lib/instagram-motive'
@@ -69,6 +70,12 @@ function motivNachweis(
   return bilder.flatMap((b, i) => {
     const stelle = i + 2
     if (tagesbild(datum, stelle) || tageskurs(datum, stelle)) return []
+    /*
+      Ein Markt zeigt nie ein festes Motiv, nur seinen Kurs (`bildart()`).
+      Am 17.12.2026 stand unter der Dax-Grafik „Seite 3: gemeinfrei" – der
+      Nachweis eines Motivs, das niemand sah.
+    */
+    if (istMarkt(b.kurs)) return []
     const herkunft = MOTIVE.find((m) => m.id === b.motiv)?.herkunft
     return herkunft
       ? [{ stelle, urheber: herkunft.urheber, lizenz: herkunft.lizenz }]
