@@ -1,5 +1,5 @@
 {
-  "abgerufenAm": "2026-12-16T16:13:02.448Z",
+  "abgerufenAm": "2026-12-17T11:57:43.787Z",
   "quelle": {
     "label": "US-Börsenaufsicht SEC – Formular 8-K, Punkt 2.02",
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany",
@@ -11,7 +11,7 @@
       "von": "2026-11-25",
       "bis": "2027-01-28",
       "zeilen": 645,
-      "kommendGesamt": 425,
+      "kommendGesamt": 423,
       "spalten": [
         "１０月に四半期末又は期末を迎えた決算発表予定会社の一覧 List of companies scheduled to announce earnings whose end of quarters or fiscal years in October 2026年12月3日 現在 As of 2026/12/3 決算発表予定日\r\nScheduled Dates for Earnings Announcements | コード\r\nCode | 会社名 | Issue Name | 決算期末\r\nFiscal Year-end | 業種名 | Industry | 種別 | Fiscal Year/Quarter | 市場区分 | Market Segment",
         "１１月に四半期末又は期末を迎えた決算発表予定会社の一覧 List of companies scheduled to announce earnings whose end of quarters or fiscal years in November 2026年12月3日 現在 As of 2026/12/3 決算発表予定日\r\nScheduled Dates for Earnings Announcements | コード\r\nCode | 会社名 | Issue Name | 決算期末\r\nFiscal Year-end | 業種名 | Industry | 種別 | Fiscal Year/Quarter | 市場区分 | Market Segment"
@@ -39,11 +39,11 @@
     "nasdaq": {
       "tageAbgefragt": 50,
       "tageMitZeilen": 34,
-      "letzterTag": "2027-02-09",
-      "zeilen": 1511,
-      "imKatalog": 228,
-      "mitLage": 29,
-      "beigetragen": 228
+      "letzterTag": "2027-02-10",
+      "zeilen": 1630,
+      "imKatalog": 240,
+      "mitLage": 28,
+      "beigetragen": 240
     }
   },
   "unternehmen": {
@@ -801,9 +801,9 @@
       "vorhersagen": [
         {
           "erwartet": "2027-02-10",
-          "basis": "2026-02-11",
+          "basis": "Jan/2027",
           "streuungTage": 0,
-          "newYorkerZeit": "16:07"
+          "herkunft": "nasdaq"
         },
         {
           "erwartet": "2027-05-12",
@@ -2074,8 +2074,9 @@
       "vorhersagen": [
         {
           "erwartet": "2027-02-10",
-          "basis": "2026-02-11",
-          "streuungTage": 2
+          "basis": "Dec/2026",
+          "streuungTage": 0,
+          "herkunft": "nasdaq"
         },
         {
           "erwartet": "2027-05-06",
@@ -3758,9 +3759,9 @@
       "vorhersagen": [
         {
           "erwartet": "2027-02-10",
-          "basis": "2026-02-11",
-          "streuungTage": 1,
-          "newYorkerZeit": "07:02"
+          "basis": "Dec/2026",
+          "streuungTage": 0,
+          "herkunft": "nasdaq"
         },
         {
           "erwartet": "2027-05-04",
@@ -8277,9 +8278,9 @@
       "vorhersagen": [
         {
           "erwartet": "2027-02-10",
-          "basis": "2026-02-11",
+          "basis": "Dec/2026",
           "streuungTage": 0,
-          "newYorkerZeit": "07:06"
+          "herkunft": "nasdaq"
         },
         {
           "erwartet": "2027-05-05",
@@ -9212,9 +9213,9 @@
       "vorhersagen": [
         {
           "erwartet": "2027-02-10",
-          "basis": "2026-02-11",
-          "streuungTage": 6,
-          "newYorkerZeit": "06:01"
+          "basis": "Dec/2026",
+          "streuungTage": 0,
+          "herkunft": "nasdaq"
         },
         {
           "erwartet": "2027-04-27",
@@ -10447,9 +10448,9 @@
       "vorhersagen": [
         {
           "erwartet": "2027-02-10",
-          "basis": "2026-02-11",
-          "streuungTage": 1,
-          "newYorkerZeit": "06:40"
+          "basis": "Dec/2026",
+          "streuungTage": 0,
+          "herkunft": "nasdaq"
         },
         {
           "erwartet": "2027-04-28",
@@ -11016,9 +11017,9 @@
       "vorhersagen": [
         {
           "erwartet": "2027-02-10",
-          "basis": "2026-02-11",
+          "basis": "Dec/2026",
           "streuungTage": 0,
-          "newYorkerZeit": "16:23"
+          "herkunft": "nasdaq"
         },
         {
           "erwartet": "2027-05-05",
@@ -11948,9 +11949,9 @@
       "vorhersagen": [
         {
           "erwartet": "2027-02-10",
-          "basis": "2026-02-11",
+          "basis": "Dec/2026",
           "streuungTage": 0,
-          "newYorkerZeit": "16:11"
+          "herkunft": "nasdaq"
         },
         {
           "erwartet": "2027-04-28",
@@ -12124,34 +12125,26 @@
     "LEN": {
       "name": "LENNAR CORP /NEW/",
       "bisher": [
+        "2026-12-16",
         "2026-09-16",
         "2026-06-11",
         "2026-03-12",
         "2025-12-16",
         "2025-09-19",
         "2025-06-17",
-        "2025-03-20",
-        "2024-12-18"
+        "2025-03-20"
       ],
       "bisherZeiten": {
+        "2026-12-16": "16:34",
         "2026-09-16": "16:42",
         "2026-06-11": "16:48",
         "2026-03-12": "16:34",
         "2025-12-16": "16:33",
         "2025-09-19": "17:52",
         "2025-06-17": "17:53",
-        "2025-03-20": "17:15",
-        "2024-12-18": "16:33"
+        "2025-03-20": "17:15"
       },
       "vorhersagen": [
-        {
-          "erwartet": "2026-12-16",
-          "basis": "Nov/2026",
-          "streuungTage": 0,
-          "herkunft": "nasdaq",
-          "angekuendigt": true,
-          "lage": "nachboerse"
-        },
         {
           "erwartet": "2027-03-11",
           "basis": "2026-03-12",
@@ -12169,6 +12162,12 @@
           "basis": "2026-09-16",
           "streuungTage": 2,
           "newYorkerZeit": "16:42"
+        },
+        {
+          "erwartet": "2027-12-15",
+          "basis": "2026-12-16",
+          "streuungTage": 1,
+          "newYorkerZeit": "16:34"
         }
       ]
     },
@@ -13236,9 +13235,9 @@
       "vorhersagen": [
         {
           "erwartet": "2027-02-10",
-          "basis": "2026-02-11",
-          "streuungTage": 1,
-          "newYorkerZeit": "16:12"
+          "basis": "Dec/2026",
+          "streuungTage": 0,
+          "herkunft": "nasdaq"
         },
         {
           "erwartet": "2027-05-06",
@@ -14713,9 +14712,9 @@
       "vorhersagen": [
         {
           "erwartet": "2027-02-10",
-          "basis": "2026-02-11",
+          "basis": "Dec/2026",
           "streuungTage": 0,
-          "newYorkerZeit": "07:13"
+          "herkunft": "nasdaq"
         },
         {
           "erwartet": "2027-04-21",
@@ -14813,9 +14812,9 @@
       "vorhersagen": [
         {
           "erwartet": "2027-02-10",
-          "basis": "2026-02-11",
-          "streuungTage": 6,
-          "newYorkerZeit": "08:20"
+          "basis": "Dec/2026",
+          "streuungTage": 0,
+          "herkunft": "nasdaq"
         },
         {
           "erwartet": "2027-05-05",
@@ -15003,9 +15002,9 @@
       "vorhersagen": [
         {
           "erwartet": "2027-02-10",
-          "basis": "2026-02-11",
+          "basis": "Dec/2026",
           "streuungTage": 0,
-          "newYorkerZeit": "06:00"
+          "herkunft": "nasdaq"
         },
         {
           "erwartet": "2027-04-21",
@@ -15170,24 +15169,24 @@
     "ACN": {
       "name": "Accenture plc",
       "bisher": [
+        "2026-12-17",
         "2026-10-01",
         "2026-06-18",
         "2026-03-19",
         "2025-12-18",
         "2025-09-25",
         "2025-06-20",
-        "2025-03-20",
-        "2024-12-19"
+        "2025-03-20"
       ],
       "bisherZeiten": {
+        "2026-12-17": "06:41",
         "2026-10-01": "06:42",
         "2026-06-18": "06:41",
         "2026-03-19": "06:40",
         "2025-12-18": "06:42",
         "2025-09-25": "06:43",
         "2025-06-20": "06:43",
-        "2025-03-20": "06:43",
-        "2024-12-19": "06:46"
+        "2025-03-20": "06:43"
       },
       "vorhersagen": [
         {
@@ -15215,6 +15214,12 @@
           "basis": "2026-10-01",
           "streuungTage": 7,
           "newYorkerZeit": "06:42"
+        },
+        {
+          "erwartet": "2027-12-16",
+          "basis": "2026-12-17",
+          "streuungTage": 0,
+          "newYorkerZeit": "06:41"
         }
       ]
     },
@@ -15341,9 +15346,9 @@
       "vorhersagen": [
         {
           "erwartet": "2027-02-10",
-          "basis": "2026-02-11",
+          "basis": "Dec/2026",
           "streuungTage": 0,
-          "newYorkerZeit": "06:39"
+          "herkunft": "nasdaq"
         },
         {
           "erwartet": "2027-04-29",
@@ -18587,7 +18592,7 @@
     "WISE.L": "2026-12-16",
     "WIX": "2026-08-18",
     "WKL.AS": "2026-12-16",
-    "WLN.PA": "2026-08-18",
+    "WLN.PA": "2026-12-17",
     "WOW.AX": "2026-08-18",
     "WPM.TO": "2026-08-18",
     "WPP.L": "2026-08-18",
