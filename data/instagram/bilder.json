@@ -2871,5 +2871,17 @@
       "urheber": "MEDEF",
       "suche": "deepcat:\"Christine Lagarde\""
     }
+  ],
+  "2026-12-17": [
+    {
+      "stelle": 3,
+      "datei": "",
+      "titel": "Kurs: dax",
+      "seite": "",
+      "lizenz": "Kursgrafik",
+      "urheber": "",
+      "suche": "von Hand: Kursverlauf",
+      "kurs": "dax"
+    }
   ]
 }
