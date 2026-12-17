@@ -10,7 +10,7 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 
-import { meldungskachel } from '@/lib/instagram-bild'
+import { meldungskachel, type KachelKurs } from '@/lib/instagram-bild'
 import {
   abgelehnteStellen,
   abstand,
@@ -91,6 +91,48 @@ pruefe(
   'das Deckblatt zählt nicht mit',
   gerechneterBefund('2026-10-26', [{ ...richtig[0], stelle: 1 }, richtig[0]], [])
     .length === 0
+)
+
+/*
+  Der Fall vom 17.12.2026: Ein Kursverlauf ist jeden Tag neu gezeichnet, sein
+  Abdruck misst nur die Form. Der fallende Dax lag 8 Bit neben der fallenden
+  Vonovia vom 13.12. – ein Verlauf zählt nicht beim Blick zurück.
+*/
+const verlauf = (name: string, punkte: number[]): KachelKurs => ({
+  name,
+  punkte,
+  tage: punkte.map((_, i) => `2026-12-${String(i + 1).padStart(2, '0')}`),
+  wert: `${punkte.at(-1)} Punkte`,
+  aenderung: -1.3,
+  unterzeile: 'am 16.12. · Verlauf 30 Tage',
+})
+const dax = await fingerabdruck(
+  3,
+  await meldungskachel('Dax rutscht unter 25.000', 'Ein Satz.', {
+    kurs: verlauf('Dax', [25400, 25300, 25350, 25200, 25100, 24990, 24823]),
+  })
+)
+pruefe('ein Kursverlauf wird als Verlauf erkannt', dax.kurve === true && !dax.leer)
+pruefe(
+  'kein Foto gilt als Verlauf',
+  richtig.every((k) => !k.kurve),
+  richtig.map((k) => k.kurve).join(', ')
+)
+pruefe(
+  'ein Verlauf mit gleicher Form wie früher hält nicht auf',
+  gerechneterBefund(
+    '2026-12-17',
+    [dax],
+    [{ datum: '2026-12-13', stelle: 3, abdruck: dax.abdruck }]
+  ).length === 0
+)
+pruefe(
+  'ein Foto mit gleichem Abdruck wie früher hält weiter auf',
+  gerechneterBefund(
+    '2026-12-17',
+    [{ ...richtig[0], stelle: 4 }],
+    [{ datum: '2026-12-13', stelle: 2, abdruck: richtig[0].abdruck }]
+  ).length === 1
 )
 
 /* Die Sichtprüfung. */
