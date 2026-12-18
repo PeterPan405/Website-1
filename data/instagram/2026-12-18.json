@@ -1,0 +1,26 @@
+{
+  "zusammenfassung": "Wall Street im Höhenflug, Micron und Nike mit durchwachsenen Zahlen, Japan vor der Zinsentscheidung und die EZB mit der dritten Erhöhung in diesem Jahr.",
+  "kacheln": [
+    {
+      "titel": "Wall Street im Rallymodus",
+      "text": "Die US-Börsen legen den zweiten Tag in Folge kräftig zu, der Nasdaq gewinnt über vier Prozent. Nvidia springt zweistellig, auch der Dax klettert zurück über 25.000 Punkte."
+    },
+    {
+      "titel": "Micron wächst, Aktie fällt",
+      "text": "Micron vervierfacht den Umsatz und übertrifft die Erwartungen deutlich. Trotzdem fällt die Aktie nachbörslich um mehr als sieben Prozent, weil die Messlatte zuvor enorm hoch lag."
+    },
+    {
+      "titel": "Japan vor Zinsentscheid",
+      "text": "Japans Kerninflation steigt im November auf das höchste Niveau seit einem Jahr. Die Notenbank entscheidet heute über eine mögliche Zinserhöhung auf 1,5 Prozent."
+    },
+    {
+      "titel": "Nike kämpft um die Wende",
+      "text": "Nike verfehlt im zweiten Geschäftsquartal die Erwartungen, der Umsatz sinkt in allen wichtigen Märkten. Das Unternehmen hält trotzdem an seiner Jahresprognose fest."
+    },
+    {
+      "titel": "EZB hebt Leitzins erneut",
+      "text": "Die EZB hebt den Einlagenzins zum dritten Mal in diesem Jahr auf 2,75 Prozent an. Lagarde warnt vor Folgeeffekten des Energieschocks, bleibt aber zuversichtlich."
+    }
+  ],
+  "schlagworte": ["ezb", "boj", "micron", "nike", "boersen"]
+}

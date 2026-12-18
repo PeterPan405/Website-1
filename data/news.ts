@@ -101,6 +101,281 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    slug: 'wall-street-rally-nasdaq-nvidia-dezember-2026',
+    title: 'Wall Street legt den zweiten Tag in Folge kräftig zu',
+    teaser:
+      'Dow, S&P 500 und Nasdaq schließen deutlich im Plus, Nvidia springt zweistellig. Auch der Dax klettert zurück über die Marke von 25.000 Punkten.',
+    category: 'Märkte',
+    publishedAt: '2026-12-18T07:50:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Wall Street', 'Nasdaq', 'Nvidia', 'Dax'],
+    relatedTopics: ['boerse', 'risiko-und-rendite', 'wie-funktioniert-der-markt'],
+    relatedSymbols: ['nasdaq-100', 'sp500', 'dow-jones', 'nvidia', 'dax'],
+    sources: [
+      {
+        label:
+          'Handelsblatt: Dow, S&P 500, Nasdaq – Wall Street schließt deutlich im Plus',
+        url: 'https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-schliesst-deutlich-im-plus/100278631.html',
+      },
+      {
+        label: 'Handelsblatt: Dax aktuell – Dax schließt über 25.000 Punkte',
+        url: 'https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-ueber-25.000-punkte-ezb-hebt-leitzins/100278491.html',
+      },
+      {
+        label:
+          'WirtschaftsWoche: Börse USA – US-Aktien erholen sich, Stimmung für Techwerte hellt sich massiv auf',
+        url: 'https://www.wiwo.de/finanzen/boerse/boerse-usa-us-aktien-erholen-sich-stimmung-fuer-techwerte-hellt-sich-massiv-auf/100278748.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die US-Börsen erholen sich weiter. Am Donnerstag schließt der Dow Jones rund 2,2 Prozent höher bei 48.973 Punkten, mehr als 1.000 Zähler über dem Vortagesschluss. Der S&P 500 gewinnt 3,2 Prozent auf 7.196 Punkte, der Nasdaq Composite springt 4,1 Prozent auf 24.420 Punkte. Der Nasdaq 100 legt 4,4 Prozent auf 27.406 Punkte zu.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Halbleiterwerte ziehen den Markt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Nvidia treibt die Rally an. Die Aktie gewinnt rund zwölf Prozent, der Philadelphia Semiconductor Index steigt 7,6 Prozent. Samsung kündigt an, bis zu 133 Milliarden Dollar in den Ausbau seiner Chipfertigung in den USA zu investieren. Gute Quartalszahlen von Oracle und Broadcom hatten die Stimmung schon zuvor gehoben, und auch Anteile von Anthropic ziehen an.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Es ist bereits der zweite Gewinntag in Folge. Die Rendite zehnjähriger US-Staatsanleihen steigt zwar ebenfalls, bleibt aber unter fünf Prozent.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Warum ein breiter Markt mehr zählt als ein starker Index',
+      },
+      {
+        type: 'paragraph',
+        text: 'Ein Indexstand allein sagt wenig darüber, wie stabil eine Erholung ist. Der Ökonom Florian Ielpo nennt laut Handelsblatt zwei Bedingungen für eine tragfähige Rally: Sie müsste sich über den Halbleitersektor hinaus ausbreiten, und die Anleiherenditen dürften nicht weiter steigen. Ein Index, der fast nur von wenigen Chipwerten getragen wird, steht und fällt mit genau diesen Werten – ein Rückschlag bei Nvidia würde dann den ganzen Markt treffen, nicht nur eine Branche.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Auch der Dax profitiert vom Stimmungsumschwung. Er erobert die Marke von 25.000 Punkten zurück und schließt bei 25.175 Zählern. Die erwartungsgemäße Zinserhöhung der EZB bremst die Erholung laut Handelsblatt nicht. Analyst Salah-Eddine Bouhmidi von IG sieht bei einem Halten der 25.000er-Marke Spielraum bis 25.800 Punkte zum Jahresende.',
+      },
+    ],
+  },
+  {
+    slug: 'micron-quartalszahlen-umsatz-aktie-dezember-2026',
+    title: 'Micron vervierfacht seine Erlöse, doch die Aktie sackt ab',
+    teaser:
+      'Micron meldet einen vervierfachten Umsatz und übertrifft die Markterwartungen klar. Die Aktie fällt dennoch nachbörslich um mehr als sieben Prozent.',
+    category: 'Märkte',
+    publishedAt: '2026-12-18T07:45:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['Micron', 'Halbleiter', 'Quartalszahlen', 'KI'],
+    relatedTopics: ['aktie', 'risiko-und-rendite'],
+    relatedSymbols: ['nasdaq-100', 'nvidia'],
+    sources: [
+      {
+        label:
+          'CNBC: Micron beats on earnings as revenue more than quadruples. Stock still drops',
+        url: 'https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Micron legt Zahlen vor, die weit über den Erwartungen liegen. Im ersten Geschäftsquartal 2027 steigt der Umsatz auf 63,61 Milliarden Dollar, mehr als das Vierfache des Vorjahreswerts von 13,64 Milliarden Dollar. Analysten hatten laut CNBC im Schnitt nur 62,12 Milliarden Dollar erwartet.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Der Gewinn explodiert, die Marge auch',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der bereinigte Gewinn je Aktie liegt bei 39,93 Dollar, die Schätzung lag bei 38,34 Dollar. Der Nettogewinn springt auf 47,2 Milliarden Dollar von 5,24 Milliarden Dollar im Vorjahresquartal. Die Bruttomarge klettert von 56 auf 86,7 Prozent – ein Zeichen dafür, wie knapp Speicherchips derzeit sind und wie stark ihre Preise gestiegen sind.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Auch der Ausblick fällt kräftig aus. Für das laufende Quartal rechnet Micron mit rund 68 Milliarden Dollar Umsatz und 43,15 Dollar Gewinn je Aktie, ebenfalls über den Schätzungen von 67,64 Milliarden Dollar und 42,33 Dollar.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Warum ein Kurs nach Rekordzahlen trotzdem fällt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Aktie verliert nachbörslich mehr als sieben Prozent – trotz der Zahlen, nicht wegen ihnen. Der Kurs hatte sich laut CNBC im bisherigen Jahresverlauf bereits etwa verdreifacht, bevor er im vorigen Kalenderquartal um rund ein Fünftel zurückfiel. Wenn die Messlatte schon vor der Veröffentlichung so hoch liegt, reicht ein Übertreffen der Schätzungen oft nicht mehr aus.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Genau daran scheint es zu haken. Micron-Chef Sanjay Mehrotra verweist laut CNBC auf „bestimmte Faktoren“, die den Nachfrageausblick beeinflussten, ohne diese näher zu benennen. Eine konkrete Begründung für den Kursrutsch nennt die Quelle nicht.',
+      },
+    ],
+  },
+  {
+    slug: 'japan-inflation-boj-zinsentscheid-dezember-2026',
+    title: 'Japans Kerninflation steigt auf Jahreshoch vor Zinsentscheid der BoJ',
+    metaTitle: 'Japans Kerninflation steigt vor BoJ-Entscheid auf Jahreshoch',
+    teaser:
+      'Japans Kerninflation klettert im November auf 2,6 Prozent, das höchste Niveau seit einem Jahr. Die Notenbank entscheidet am selben Tag über die Zinsen.',
+    category: 'Geldpolitik',
+    publishedAt: '2026-12-18T07:40:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Japan', 'Bank of Japan', 'Inflation', 'Zinsen'],
+    relatedTopics: ['notenbanken-geldpolitik', 'inflation', 'waehrungen-wechselkurse'],
+    relatedSymbols: ['nikkei-225', 'eur-jpy'],
+    sources: [
+      {
+        label:
+          'CNBC: Japan core inflation surges to highest in a year as markets brace for BOJ decision',
+        url: 'https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'In Japan steigen die Preise so schnell wie seit einem Jahr nicht mehr. Die Kerninflation – ohne frische Lebensmittel – erreicht im November 2,6 Prozent und trifft damit die Markterwartung, wie CNBC berichtet. Die allgemeine Inflationsrate klettert von 2,3 auf 2,5 Prozent.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Drei Zahlen für ein Wort',
+      },
+      {
+        type: 'paragraph',
+        text: 'Inflation ist nicht gleich Inflation. Die sogenannte Kern-Kern-Rate, die zusätzlich Energie herausrechnet, bleibt stabil bei 2,2 Prozent. Energiepreise liegen 7,7 Prozent über dem Vorjahr, Preise für langlebige Güter steigen 4,3 Prozent – der stärkste Anstieg seit Juni 2023. Brenn- und Nebenkosten verteuern sich um 8,9 Prozent, nach zuvor 3,4 Prozent. Bei Lebensmitteln lässt der Preisdruck dagegen nach, von 2,7 auf 1,9 Prozent.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Drei Kennzahlen für dieselbe Inflation ergeben drei unterschiedliche Bilder. Wer nur Energiepreise herausrechnet, sieht eine Kernrate von 2,6 Prozent. Wer auch frische Lebensmittel herausrechnet, sieht 2,2 Prozent. Notenbanken schauen genauer hin, weil einzelne Güterpreise stark schwanken können, ohne dass sich die grundsätzliche Preisdynamik ändert.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Die Bank of Japan entscheidet am selben Tag',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die japanische Notenbank trifft ihre Zinsentscheidung laut CNBC im Laufe des Tages, eine genaue Uhrzeit nennt die Quelle nicht. Der Markt rechnet mit einer Anhebung auf 1,5 Prozent, den höchsten Stand seit 31 Jahren. Notenbankchef Kazuo Ueda hatte zuvor erklärt, die Kerninflation könne bis zum Ende des Fiskaljahres im März 2027 auf über drei Prozent steigen.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Als Gründe für den Preisdruck nennt die Notenbank laut CNBC die Nachfrage durch den KI-Boom, steigende Ölpreise und einen schwächeren Yen. Die Bank of America rechnet zudem mit einer neuen Welle an Lebensmittelpreiserhöhungen im ersten Quartal 2027 – vor einer vom Parlament bereits beschlossenen Senkung der Verbrauchsteuer von acht auf ein Prozent ab April 2027.',
+      },
+    ],
+  },
+  {
+    slug: 'nike-quartalszahlen-umsatz-maerkte-dezember-2026',
+    title: 'Nike: Die Trendwende lässt weiter auf sich warten',
+    teaser:
+      'Nike verfehlt im zweiten Geschäftsquartal Umsatz und Gewinn je Aktie, der Absatz sinkt in allen wichtigen Märkten. Die Jahresprognose bleibt bestehen.',
+    category: 'Märkte',
+    publishedAt: '2026-12-18T07:35:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Nike', 'Quartalszahlen', 'China', 'Sparprogramm'],
+    relatedTopics: ['aktie', 'aktien-laender-branchen'],
+    relatedSymbols: ['nike'],
+    sources: [
+      {
+        label:
+          'CNBC: Nike misses earnings and revenue estimates as sales drop in all key markets',
+        url: 'https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html',
+      },
+      {
+        label: 'onvista: Trendwende braucht Zeit – Nike-Zahlen verfehlen Erwartungen',
+        url: 'https://www.onvista.de/news/2026/12-17-trendwende-braucht-zeit-nike-zahlen-verfehlen-erwartungen-0-10-26594071',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Bei Nike zieht sich der Umbau länger hin als erhofft. Im zweiten Geschäftsquartal 2027 sinkt der Umsatz um 11 Prozent auf 11,02 Milliarden Dollar, Analysten hatten laut CNBC mit 11,10 Milliarden Dollar gerechnet. Der Gewinn je Aktie liegt bei 37 Cent, erwartet waren 38 Cent. Der Nettogewinn fällt von 792 auf 543 Millionen Dollar.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Ein globaler Rückgang mit sehr unterschiedlichen Gesichtern',
+      },
+      {
+        type: 'paragraph',
+        text: 'Eine einzelne Umsatzzahl verdeckt, wie unterschiedlich die Regionen abschneiden. In Nordamerika sinkt der Umsatz um 8 Prozent auf 5,21 Milliarden Dollar. In Greater China bricht er um 29 Prozent auf 1,01 Milliarden Dollar ein. Converse verliert 27 Prozent auf 218 Millionen Dollar, mit Rückgängen in allen Regionen. Laut CNBC sinken die Erlöse in sämtlichen großen geografischen Märkten gleichzeitig.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Ein Konzern, der im Schnitt elf Prozent verliert, kann also in einem Markt fast stabil sein und in einem anderen um fast ein Drittel einbrechen. Wer nur auf die globale Summe schaut, übersieht genau diesen Unterschied.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Ziele bleiben, obwohl die Zahlen darunter liegen',
+      },
+      {
+        type: 'paragraph',
+        text: 'Nike hält trotz des verfehlten Quartals an der Jahresprognose fest: Der Umsatz soll im hohen einstelligen Prozentbereich sinken, der bereinigte Gewinn je Aktie zwischen 1,15 und 1,35 Dollar liegen. Eine Jahresprognose deckt von vornherein eine Spanne über mehrere Quartale ab – ein einzelnes schwaches Quartal muss sie deshalb nicht sprengen, solange die übrigen Quartale den Ausgleich schaffen sollen.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Konzernchef Elliott Hill sagt laut CNBC, es gehe jetzt um Umsetzung und darum, die selbst gesteckten finanziellen Ziele zu liefern. Nike setzt dabei auf Umsatzqualität statt Volumen, baut sich in drei geografische Segmente um und plant im Rahmen des Sparprogramms „Pace“ bis zum Geschäftsjahr 2031 jährliche Einsparungen von rund 2,5 Milliarden Dollar – samt einer dritten Entlassungsrunde in diesem Jahr, deren Zeitpunkt offen ist.',
+      },
+    ],
+  },
+  {
+    slug: 'ezb-leitzins-dritte-erhoehung-2026',
+    title: 'EZB hebt Leitzins zum dritten Mal in diesem Jahr an',
+    teaser:
+      'Die EZB erhöht den Einlagenzins von 2,5 auf 2,75 Prozent, die dritte Anhebung in diesem Jahr. Lagarde warnt vor Folgeeffekten des Energieschocks.',
+    category: 'Geldpolitik',
+    publishedAt: '2026-12-18T07:30:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['EZB', 'Leitzins', 'Lagarde', 'Inflation'],
+    relatedTopics: ['notenbanken-geldpolitik', 'inflation', 'staatsanleihe'],
+    relatedSymbols: ['dax', 'euro-stoxx-50', 'eur-usd'],
+    sources: [
+      {
+        label:
+          'Tagesschau: EZB hebt Leitzins zum dritten Mal an und erwartet mehr Inflation',
+        url: 'https://www.tagesschau.de/wirtschaft/finanzen/ezb-sitzung-leitzins-102.html',
+      },
+      {
+        label:
+          'Handelsblatt: Dritte Zinserhöhung seit Juni – Das sagt EZB-Chefin Lagarde',
+        url: 'https://www.handelsblatt.com/finanzen/geldpolitik/ezb-dritte-zinserhoehung-seit-juni-das-sagt-praesidentin-lagarde/100278642.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die Europäische Zentralbank erhöht ihren Einlagenzins von 2,5 auf 2,75 Prozent. Es ist laut Tagesschau die dritte Zinserhöhung in diesem Jahr, nach den Schritten im Juni und im September. Die Notenbank begründet den Schritt mit dem Versuch, den Preisdruck zu dämpfen, und erwartet zugleich eine höhere Inflation im Euroraum.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Ein erwarteter Schritt bewegt weniger als ein überraschender',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der Dax reagiert kaum auf die Entscheidung. Die Erhöhung kam laut Handelsblatt erwartungsgemäß, der Markt hatte sie längst eingepreist. Bewegt wird ein Kurs meist durch das, was überrascht, nicht durch das, was längst feststand. Stattdessen trieb an diesem Tag die Erholung der US-Technologiewerte den deutschen Leitindex zurück über die Marke von 25.000 Punkten.',
+      },
+      {
+        type: 'paragraph',
+        text: 'EZB-Präsidentin Christine Lagarde begründet die Zinserhöhung laut Handelsblatt mit einem Energieschock, der im März begonnen habe und sich in den vergangenen Monaten als hartnäckiger erwiesen habe als gedacht. Sie warnt vor möglichen Folgeeffekten dieses Schocks, gibt sich nach Angaben der Quelle aber zugleich optimistisch.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Dritte Erhöhung, offene Frage fürs kommende Jahr',
+      },
+      {
+        type: 'paragraph',
+        text: 'Nach Juni, September und nun Dezember ist dies die dritte Anhebung des Jahres. Ob die EZB im neuen Jahr nachlegt, lässt sich aus den vorliegenden Quellen nicht mit einer konkreten Zahl beantworten – eine weitere Sitzung mit möglichen Folgen steht erst 2027 an.',
+      },
+    ],
+  },
+  {
     slug: 'ezb-zinsentscheid-17-dezember-2026',
     title: 'Europäische Notenbank entscheidet heute über den Leitzins',
     teaser:
