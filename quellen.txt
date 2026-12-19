@@ -1,0 +1,4240 @@
+# Quellenlage 2026-12-19 05:29 UTC
+
+Gelesen von einem GitHub-Läufer. Je Abschnitt stehen Adresse,
+Statuscode und der Zeitstempel der Antwort. Was hier steht, ist
+Arbeitsmaterial – zusammenfassen, nie spiegeln.
+
+==============================================================================
+QUELLE: https://www.finanzen.net/nachrichten/
+==============================================================================
+STATUS: 403 – nicht abrufbar
+
+==============================================================================
+QUELLE: https://www.onvista.de/news/
+==============================================================================
+STATUS: 200
+DATUM:  Sat, 19 Dec 2026 05:29:46 GMT
+------------------------------------------------------------------------------
+Aktuelle Börsen- & Finanznachrichten aus aller Welt • onvista Zum Hauptinhalt springen 
+
+Aktuell my onvista Premium 
+
+News & Analysen 
+ News 
+
+Aktuelle Börsen-News & Investment-Analysen
+
+onvista Premium-Artikel
+
+Plus 
+ Amazon, Meta, Microsoft und Co. 
+ So günstig sind die Hyperscaler-Aktien wirklich ⟨https://www.onvista.de/news/2026/12-17-so-guenstig-sind-die-hyperscaler-aktien-wirklich-41122522-19-26592672⟩ 17.12.2026 · 13:00 Uhr · onvista 
+
+Pro 
+ Chartzeit Eilmeldung 
+ Neue Position im Trading-Depot ⟨https://www.onvista.de/news/2026/12-16-neue-position-im-trading-depot-40338625-19-26590119⟩ 16.12.2026 · onvista 
+
+ Neue Transaktion 
+ Mit diesen sechs Anleihen bestücke ich mein Depot ⟨https://www.onvista.de/news/2026/12-14-mit-diesen-sechs-anleihen-bestuecke-ich-mein-depot-41121763-19-26588484⟩ 14.12.2026 · onvista 
+
+ Chartzeit Marktbericht 13.12.2026 
+ Für Geduldige dürften sich Kaufchancen ergeben ⟨https://www.onvista.de/news/2026/12-13-fuer-geduldige-duerften-sich-kaufchancen-ergeben-40338625-19-26591473⟩ 13.12.2026 · 19:00 Uhr · onvista 
+
+weitere Premium-Analysen & Ideen 
+
+Aktuelle News
+
+Dortmund will als Spitzenreiter ins neue Jahr ⟨https://www.onvista.de/news/2026/12-19-dortmund-will-als-spitzenreiter-ins-neue-jahr-0-10-26594735⟩ heute · 04:50 Uhr · dpa-AFX 
+
+IG Metall zu Beiträgen gegen De-Industrialisierung bereit ⟨https://www.onvista.de/news/2026/12-19-ig-metall-zu-beitraegen-gegen-de-industrialisierung-bereit-0-10-26594713⟩ heute · 04:00 Uhr · dpa-AFX 
+
+Trinkgeld-Vorschläge bei Kartenzahlungen unbeliebt ⟨https://www.onvista.de/news/2026/12-19-trinkgeld-vorschlaege-bei-kartenzahlungen-unbeliebt-0-10-26594709⟩ heute · 03:00 Uhr · dpa-AFX 
+
+US-Versicherungschef erschossen: 35 Jahre Haft für Mangione ⟨https://www.onvista.de/news/2026/12-18-us-versicherungschef-erschossen-35-jahre-haft-fuer-mangione-0-10-26594689⟩ gestern · 21:43 Uhr · dpa-AFX 
+
+weitere Agentur-Meldungen ⟨https://www.onvista.de/news/feed/agentur-meldungen⟩ 
+
+Aktien-Analysen
+
+Umsatzausblick und Kursziel 
+ Accenture: Die Aktie ist beim 15-Fachen des Gewinns zu günstig ⟨https://www.onvista.de/news/2026/12-18-accenture-die-aktie-ist-beim-15-fachen-des-gewinns-zu-guenstig-40338625-19-26594542⟩ gestern · 15:42 Uhr · onvista 
+
+Rekordaufträge und Bewertung der Aktie 
+ TKMS: Über der Trendlinie sind 90 Euro möglich ⟨https://www.onvista.de/news/2026/12-18-tkms-ueber-der-trendlinie-sind-90-euro-moeglich-40338625-19-26594535⟩ gestern · 15:38 Uhr · onvista 
+
+Cybersicherheit und höheres Kursziel 
+ Cloudflare: Für einen Einstieg ist die Aktie zu teuer ⟨https://www.onvista.de/news/2026/12-18-cloudflare-fuer-einen-einstieg-ist-die-aktie-zu-teuer-40338625-19-26594545⟩ gestern · 15:35 Uhr · onvista 
+
+Kaufempfehlung für die Brenntag-Aktie 
+ Brenntag: Bei der Aktie ist weiter Vorsicht angebracht ⟨https://www.onvista.de/news/2026/12-18-brenntag-bei-der-aktie-ist-weiter-vorsicht-angebracht-40338625-19-26594534⟩ gestern · 15:33 Uhr · onvista 
+
+Adipositas-Medikamente im Direktvergleich 
+ Novo Nordisk: Die US-Zulassung treibt den Kurs nur kurz ⟨https://www.onvista.de/news/2026/12-18-novo-nordisk-die-us-zulassung-treibt-den-kurs-nur-kurz-40338625-19-26594541⟩ gestern · 15:33 Uhr · onvista 
+
+Höheres Kursziel nach deutlichem Minus 
+ Valero: Hohe Raffineriemargen sprechen für die Aktie ⟨https://www.onvista.de/news/2026/12-18-valero-hohe-raffineriemargen-sprechen-fuer-die-aktie-40338625-19-26594544⟩ gestern · 15:32 Uhr · onvista 
+
+Quartalsbilanz und Ausblick für Micron 
+ Micron: Welche Marken nach den Zahlen nun entscheiden ⟨https://www.onvista.de/news/2026/12-18-micron-welche-marken-nach-den-zahlen-nun-entscheiden-40338625-19-26594549⟩ gestern · 15:31 Uhr · onvista 
+
+Fußball-WM und Werbeumsatz 
+ Netflix: Bei 60 Dollar mehren sich Zeichen einer Bodenbildung ⟨https://www.onvista.de/news/2026/12-18-netflix-bei-60-dollar-mehren-sich-zeichen-einer-bodenbildung-40338625-19-26594543⟩ gestern · 15:12 Uhr · onvista 
+
+Quartalszahlen und Ausblick 
+ Die Nike-Aktie bleibt trotz des Kursrückgangs teuer ⟨https://www.onvista.de/news/2026/12-18-die-nike-aktie-bleibt-trotz-des-kursrueckgangs-teuer-40338625-19-26594546⟩ gestern · 15:11 Uhr · onvista 
+
+Amazon – Rally voraus? gestern · 15:00 Uhr · Société Générale 
+
+Index-Analysen
+
+ROUNDUP/Aktien New York Schluss: Anleger greifen vor dem Wochenende weiter zu ⟨https://www.onvista.de/news/2026/12-18-roundup-aktien-new-york-schluss-anleger-greifen-vor-dem-wochenende-weiter-zu-0-10-26594687⟩ gestern · 21:23 Uhr · dpa-AFX 
+
+Aktien New York Schluss: Anleger greifen vor dem Wochenende weiter zu ⟨https://www.onvista.de/news/2026/12-18-aktien-new-york-schluss-anleger-greifen-vor-dem-wochenende-weiter-zu-0-10-26594685⟩ gestern · 21:16 Uhr · dpa-AFX 
+
+dailyUS: NASDAQ - Konsolidierung zu erwarten ⟨https://app.newstool.de/t/DbJQShexnqFn8XdfM8RYVz/?as=gLAHbY8q95f2tY6hR5J65J⟩ gestern · 14:20 Uhr · BNP Paribas S.A. 
+
+ROUNDUP 2: Patrizia verlässt SDax vor Weihnachten - Offerte von Großaktionär ⟨https://www.onvista.de/news/2026/12-18-roundup-2-patrizia-verlaesst-sdax-vor-weihnachten-offerte-von-grossaktionaer-0-10-26594678⟩ gestern · 20:02 Uhr · dpa-AFX 
+
+Aktien New York: Anleger greifen vor dem Wochenende weiter zu ⟨https://www.onvista.de/news/2026/12-18-aktien-new-york-anleger-greifen-vor-dem-wochenende-weiter-zu-0-10-26594674⟩ gestern · 19:19 Uhr · dpa-AFX 
+
+INDEX-MONITOR: Borussia Dortmund ersetzt Patrizia im SDax ⟨https://www.onvista.de/news/2026/12-18-index-monitor-borussia-dortmund-ersetzt-patrizia-im-sdax-0-10-26594666⟩ gestern · 19:14 Uhr · dpa-AFX 
+
+Aktien Wien Schluss: ATX legt zu ⟨https://www.onvista.de/news/2026/12-18-aktien-wien-schluss-atx-legt-zu-0-10-26594656⟩ gestern · 17:26 Uhr · dpa-AFX 
+
+ROUNDUP/Aktien Frankfurt Schluss: Dax knüpft an Vortagserholung an - Wochenplus ⟨https://www.onvista.de/news/2026/12-18-roundup-aktien-frankfurt-schluss-dax-knuepft-an-vortagserholung-an-wochenplus-0-10-26594649⟩ gestern · 17:17 Uhr · dpa-AFX 
+
+ROUNDUP/Aktien Europa Schluss: Kräftige Gewinne querbeet am großen Verfallstag ⟨https://www.onvista.de/news/2026/12-18-roundup-aktien-europa-schluss-kraeftige-gewinne-querbeet-am-grossen-verfallstag-0-10-26594650⟩ gestern · 17:08 Uhr · dpa-AFX 
+
+Aktien Europa Schluss: Kräftige Gewinne querbeet am großen Verfallstag ⟨https://www.onvista.de/news/2026/12-18-aktien-europa-schluss-kraeftige-gewinne-querbeet-am-grossen-verfallstag-0-10-26594643⟩ gestern · 16:56 Uhr · dpa-AFX 
+
+Dax Tagesrückblick 18.12.2026 
+ Dax behält Schwung bei und verbucht Wochenplus ⟨https://www.onvista.de/news/2026/12-18-dax-behaelt-schwung-bei-und-verbucht-wochenplus-41121301-19-26594603⟩ gestern · 16:55 Uhr · onvista 
+
+Rohstoff- & Rohstoffaktien-Analysen
+
+Ölpreis erholt sich vom 4-Monatstief gestern · 12:30 Uhr · Société Générale 
+
+dailyOEL: Aufwärtsbewegung unterbrochen ⟨https://app.newstool.de/t/79htXqAZZcSueqEjrNyQNi/?as=N9f4FjfxLXBcda9B9Gt79i⟩ gestern · 07:30 Uhr · BNP Paribas S.A. 
+
+dailyOEL: Widerstand überwunden ⟨https://app.newstool.de/t/8Jz9iBqwM3U64wFGxar6xU/?as=cLAnVYGRnwAMWrBSv3uH6q⟩ 17.12.2026 · 07:30 Uhr · BNP Paribas S.A. 
+
+dailyOEL: Abwärtsbewegung hat noch Spielraum ⟨https://app.newstool.de/t/nAsxzDV55UJuUm8kunAVAj/?as=VbEKY4qMQSVoDRQWy33tdp⟩ 16.12.2026 · 07:30 Uhr · BNP Paribas S.A. 
+
+Ölpreise unter Druck 15.12.2026 · 12:25 Uhr · Société Générale 
+
+dailyOEL: Tiefs erneut getestet ⟨https://app.newstool.de/t/jtXYMoPNpYCxxvSLDgj7Lp/?as=eXznHurt4xWEtAGQR5jYz5⟩ 15.12.2026 · 07:30 Uhr · BNP Paribas S.A. 
+
+Ölpreise unter Druck: Wie geht es bei Öl, Erdgas und Ölaktien weiter? Rheinmetall, Deutsche Bank und BAWAG in der Analyse 14.12.2026 · 12:30 Uhr · Société Générale 
+
+dailyOEL: Chartbild insgesamt bärisch ⟨https://app.newstool.de/t/Aj6ZeEwRV7564ZyhTUejpw/?as=A6a9uqsGfvdqLqrLLBnyUM⟩ 14.12.2026 · 07:30 Uhr · BNP Paribas S.A. 
+
+Inline-Optionsschein 
+ Trading-Chance Rohöl: 39%-Chance mit Seitwärts-Bewegung ⟨https://www.onvista.de/news/2026/12-11-trading-chance-rohoel-39-chance-mit-seitwaerts-bewegung-41121103-44-26590934⟩ 11.12.2026 · 17:11 Uhr · Trading-Chance-Redaktion 
+
+Wochenausblick Öl: Widersprüchlich ins Jahresende 11.12.2026 · 12:30 Uhr · Société Générale 
+
+Edelmetall-Analysen
+
+Gold: Australische Zentralbank schwimmt gegen den Strom und verkaufte Gold gestern · 12:25 Uhr · Société Générale 
+
+dailyEDEL: Gold - Konterversuch vorerst gescheitert ⟨https://app.newstool.de/t/LrMHNGiFsDXx34xG5vCSjT/?as=CH56XcrEF5TiFbsquMrt2H⟩ gestern · 07:30 Uhr · BNP Paribas S.A. 
+
+Ausblick auf 2027 – NVIDIA, Apple, Moderna, Micron Technology, AMD, Tesla, Oracle, Netflix, Bayer, SAP, Rheinmetall, BMW und Volkswagen in der Analyse 17.12.2026 · 12:30 Uhr · Société Générale 
+
+dailyEDEL: Palladium - Bullen versuchen Trendwechsel ⟨https://app.newstool.de/t/dhaM7fqMKurzrbNrDvpAgJ/?as=E8RmrWu6QPioYkcSjSn3dr⟩ 17.12.2026 · 07:30 Uhr · BNP Paribas S.A. 
+
+Die Zeit der Edelmetalle bricht an 
+ Trading-Chance Gold: 72,2 Prozent Trefferquote und Profit-Factor 12,81! ⟨https://www.onvista.de/news/2026/12-16-trading-chance-gold-72-2-prozent-trefferquote-und-profit-factor-12-81-41121103-44-26592998⟩ 16.12.2026 · 08:29 Uhr · Trading-Chance-Redaktion 
+
+dailyEDEL: Gold - Am Support seitwärts ⟨https://app.newstool.de/t/2Yeb5xK4i6ao6dMs72hZZQ/?as=7TcsrazsRnQvhFErGEpFcg⟩ 16.12.2026 · 07:30 Uhr · BNP Paribas S.A. 
+
+Goldpreis durch festen US-Dollar belastet 15.12.2026 · 12:15 Uhr · Société Générale 
+
+Geringere Minenproduktion führt zu leicht unterversorgtem Palladiummarkt 15.12.2026 · 12:10 Uhr · Société Générale 
+
+dailyEDEL: Silber - Weiterer Rücklauf zu befürchten ⟨https://app.newstool.de/t/EctLtaXmEyWrjXv6ezmHcn/?as=QA9UewdXTb7NMXQmcxm92f⟩ 15.12.2026 · 07:30 Uhr · BNP Paribas S.A. 
+
+
+Forex-Analysen
+
+EUR/USD: EZB erhöht Zinsen gestern · 11:30 Uhr · Société Générale 
+
+JPY: Zinsschritt mit begrenztem Rückenwind gestern · 11:25 Uhr · Société Générale 
+
+dailyFX: EUR/USD - Weiter unter der gebrochenen Trendlinie ⟨https://app.newstool.de/t/6D3visyFyKThKhp5s7a6nE/?as=cnmoqyqYQHoQCnTEMCs6er⟩ gestern · 07:30 Uhr · BNP Paribas S.A. 
+
+GBP: Die Bank of England ist immer für eine Überraschung gut gestern · 11:20 Uhr · Société Générale 
+
+NOK: Restriktive Pause der Norges Bank gestern · 11:15 Uhr · Société Générale 
+
+EZB dürfte heute Zinsen erhöhen 17.12.2026 · 11:30 Uhr · Société Générale 
+
+GBP: Zinserhöhung trotz widersprechender Daten? 17.12.2026 · 11:25 Uhr · Société Générale 
+
+NOK: Keine Zinserhöhung erwartet 17.12.2026 · 11:20 Uhr · Société Générale 
+
+SEK: Zinsentscheidung dürfte negativ für SEK sein 17.12.2026 · 11:15 Uhr · Société Générale 
+
+dailyFX: EUR/USD - Chartbild auf allen Ebenen bärisch ⟨https://app.newstool.de/t/aQmUofzXBV8RZp9diny9ro/?as=dXuqmfuV6RoxDa7ab8Cotr⟩ 17.12.2026 · 07:30 Uhr · BNP Paribas S.A. 
+
+Krypto-Analysen
+
+Citi senkt das Zwölfmonatsziel deutlich 
+ Bitcoin: Schwache Nachfrage erhöht das Risiko weiterer Verluste ⟨https://www.onvista.de/news/2026/12-18-bitcoin-schwache-nachfrage-erhoeht-das-risiko-weiterer-verluste-40338625-19-26594533⟩ gestern · 15:43 Uhr · onvista 
+
+Von Abnehmpille bis Krebsforschung: Wo die größten Chancen im Pharma-Sektor liegen ⟨https://www.onvista.de/news/2026/12-18-von-abnehmpille-bis-krebsforschung-wo-die-groessten-chancen-im-pharma-sektor-liegen-0-42-26594653⟩ gestern · 13:23 Uhr · Börse Stuttgart 
+
+Märkte heute 18.12.2026 
+ Analysten uneins bei TKSM, Micron mit 87 Prozent Marge ⟨https://www.onvista.de/news/2026/12-18-analysten-uneins-bei-tksm-micron-mit-87-prozent-marge-40338625-19-26594428⟩ gestern · 12:00 Uhr · onvista 
+
+Quantencomputing mit KI-Turbo: Wie IBM, Nvidia und Co. die Zukunft bauen ⟨https://www.onvista.de/news/2026/12-16-quantencomputing-mit-ki-turbo-wie-ibm-nvidia-und-co-die-zukunft-bauen-0-42-26593329⟩ 16.12.2026 · 15:43 Uhr · Börse Stuttgart 
+
+Gas: Niveaus der Gasfüllstände in Europa zu niedrig 15.12.2026 · 12:20 Uhr · Société Générale 
+
+Neue Abwärtswelle voraus? 
+ Trading-Chance Solana: Forecast zeichnet weitere Abwärtswelle vor ⟨https://www.onvista.de/news/2026/12-15-trading-chance-solana-forecast-zeichnet-weitere-abwaertswelle-vor-41121103-44-26592490⟩ 15.12.2026 · 12:05 Uhr · Trading-Chance-Redaktion 
+
+Kursentwicklung vor einem Börsengang 
+ OpenAI: Die Bewertung auf Hyperliquid steigt deutlich ⟨https://www.onvista.de/news/2026/12-14-openai-die-bewertung-auf-hyperliquid-steigt-deutlich-40338625-19-26591946⟩ 14.12.2026 · 16:10 Uhr · onvista 
+
+
+
+Krypto-Kapitulation, Binance-Hack und Ausblick 2027: Jetzt kaufen? | Mit @Markus_Miller_Protect ⟨https://www.onvista.de/news/2026/12-11-krypto-kapitulation-binance-hack-und-ausblick-2027-jetzt-kaufen-mit-markus-miller-protect-0-42-26590935⟩ 11.12.2026 · 14:50 Uhr · Börse Stuttgart 
+
+Kommentare
+
+Die Bilanz des Börsenjahres 
+ So schnitt ich 2026 ab - und so onvista-Leser ⟨https://www.onvista.de/news/2026/12-18-so-schnitt-ich-2026-ab-und-so-onvista-leser-41121763-19-26594346⟩ gestern · 13:07 Uhr · onvista 
+
+Dirk Müller und Frank Thelen 
+ So schneiden die Promifonds aktuell ab ⟨https://www.onvista.de/news/2026/12-16-so-schneiden-die-promifonds-aktuell-ab-41121763-19-26579928⟩ 16.12.2026 · 13:51 Uhr · onvista 
+
+Kolumne von Alexander Mayer 
+ Zwingt der starke Dollar die Fed zur Kehrtwende? ⟨https://www.onvista.de/news/2026/12-14-zwingt-der-starke-dollar-die-fed-zur-kehrtwende-124-19-26591852⟩ 14.12.2026 · 13:30 Uhr · onvista 
+
+Kolumne von Heiko Böhmer 
+ Die Panik an der Börse ging so schnell wie sie kam ⟨https://www.onvista.de/news/2026/12-13-die-panik-an-der-boerse-ging-so-schnell-wie-sie-kam-41121334-47-26591401⟩ 13.12.2026 · 07:36 Uhr · Heiko Böhmer 
+
+ Kolumne von Stefan Riße 
+ Gewinne und Bewertungen sprechen für steigende Kurse ⟨https://www.onvista.de/news/2026/12-12-gewinne-und-bewertungen-sprechen-fuer-steigende-kurse-41095284-24-26591159⟩ 12.12.2026 · 07:34 Uhr · Acatis 
+
+ Das KI-Risiko könnte Bitcoin langfristig sogar stärken ⟨https://www.onvista.de/news/2026/12-07-das-ki-risiko-koennte-bitcoin-langfristig-sogar-staerken-124-49-26588095⟩ 07.12.2026 · 13:30 Uhr · decentralist.de 
+
+ Börsenlage: Warum ich für den Dezember optimistisch bin ⟨https://www.onvista.de/news/2026/12-06-boersenlage-warum-ich-fuer-den-dezember-optimistisch-bin-41095284-24-26587491⟩ 06.12.2026 · 08:30 Uhr · Acatis 
+
+HSBC Trading TV
+ W​e​r​b​u​n​g von 
+
+Warum es nicht immer die Börsenachterbahn sein muss - ntv Zertifikate 18.12.26 ⟨https://www.onvista.de/news/2026/12-18-warum-es-nicht-immer-die-boersenachterbahn-sein-muss-ntv-zertifikate-18-12-26-0-12-26594601⟩ gestern · 15:55 Uhr · HSBC 
+
+Gold im Chart-Check: 2027: Gold nach Rekordrückschlag mit Erholungschancen? - DT TV 15.12.26 ⟨https://www.onvista.de/news/2026/12-15-gold-im-chart-check-2027-gold-nach-rekordrueckschlag-mit-erholungschancen-dt-tv-15-12-26-0-12-26592642⟩ 15.12.2026 · 15:04 Uhr · HSBC 
+
+Wann zündet die Jahresendrally? - ntv Zertifikate 10.12.26 ⟨https://www.onvista.de/news/2026/12-10-wann-zuendet-die-jahresendrally-ntv-zertifikate-10-12-26-0-12-26590294⟩ 10.12.2026 · 16:08 Uhr · HSBC 
+
+Nasdaq Composite® im Chart-Check: Diese Schlüsselcharts muss jeder kennen - DailyTrading TV 08.12.26 ⟨https://www.onvista.de/news/2026/12-08-nasdaq-composite-im-chart-check-diese-schluesselcharts-muss-jeder-kennen-dailytrading-tv-08-12-26-0-12-26588862⟩ 08.12.2026 · 15:04 Uhr · HSBC 
+
+onvista Videos
+
+
+Märkte heute 17.12.2026 
+ SpaceX dementiert Chip-Deal, Meta legt bei KI-Agenten nach ⟨https://www.onvista.de/news/2026/12-17-spacex-dementiert-chip-deal-meta-legt-bei-ki-agenten-nach-40338625-19-26593754⟩ 17.12.2026 · 11:59 Uhr · onvista 
+
+Social Media
+
+Newsletter 
+
+App
+
+Top Märkte
+ DAX 
+ MDAX 
+ TecDAX 
+ Dow Jones 
+ NASDAQ 100 
+ Nikkei 
+ Dollar 
+ Euro 
+ Bitcoin 
+ Schweizer Franken 
+ Goldpreis 
+ Ölpreis WTI 
+ Top-Werte 
+ Top/Flop Aktien 
+ Die besten ETFs 
+ Top-Kryptos 
+ Derivate-Finder 
+ Optionsscheinrechner 
+
+onvista Media GmbH
+ Über uns 
+ Hilfe 
+ Kontakt 
+ Karriere 
+ Sitemap 
+
+Werbehinweise Die Billigung des Basisprospekts durch die Bundesanstalt für Finanzdienstleistungsaufsicht ist nicht als ihre Befürwortung der angebotenen Wertpapiere zu verstehen. Wir empfehlen Interessenten und potenziellen Anlegern den Basisprospekt und die Endgültigen Bedingungen zu lesen, bevor sie eine Anlageentscheidung treffen, um sich möglichst umfassend zu informieren, insbesondere über die potenziellen Risiken und Chancen des Wertpapiers. Sie sind im Begriff, ein Produkt zu erwerben, das nicht einfach ist und schwer zu verstehen sein kann.
+ “*” Was das Sternchen bedeutet Das Sternchen (*) hinter einem Link bedeutet, dass die onvista media GmbH mit dem verlinkten Partner kooperiert. Selten allein durch einen Klick, aber spätestens nach einem Kauf oder Abschluss, erhalten wir vom Partner eine Vergütung. Um unsere Services weiterhin kostenlos für dich anbieten zu können, haben wir uns für diese Art der Vergütung entschieden. Im Allgemeinen wird diese Methode als „Affiliate-Modell“ bezeichnet. Sie ist im Internet in sehr vielen Bereichen verbreitet und erschließt sich dem Nutzer nicht immer. Wir haben uns daher für eine transparente Kennzeichnung entschieden.
+ © 1998 – 2026 onvista ist eine Marke der onvista media GmbH. Redaktionelle Inhalte werden nach journalistischen Standards erstellt. Echtzeitkurse und automatisierte Daten stammen von lizenzierten Drittanbietern; für deren Aktualität und Vollständigkeit übernimmt onvista keine Gewähr. Data powered and supplied by FactSet . Fondsdaten bereitgestellt von Mountain-View Data GmbH 
+
+Impressum 
+ Datenschutz 
+ Erklärung zur Barrierefreiheit 
+ Nutzungsbedingungen/Disclaimer 
+ AGB 
+ *Werbung 
+ Privacy Center 
+ Nutzungsbedingungen Börsenforum 
+ Grounding Page
+
+==============================================================================
+QUELLE: https://www.wallstreet-online.de/nachrichten
+==============================================================================
+STATUS: 200
+DATUM:  Sat, 19 Dec 2026 05:29:47 GMT
+------------------------------------------------------------------------------
+Finanznachrichten - Börse & Wirtschaft aktuell 
+
+🟢 Jedes neu eröffnete Depot bei SMARTBROKER+ → sichert dir einen Amazon Aktienanteil im Wert von 50 € 🟢 Depot eröffnen und 50 € Amazon Aktienanteil sichern → Jetzt Depot bei SMARTBROKER+ eröffnen. ⟨https://dwbdiv.smartbrokerplus.de/ts/94450/tsc?typ=r&amc=con.smartbrokerplus.544533.569017.CRTCqvfUXLN⟩ 
+
+DAX 25.484,19 % " data-push="2;ls;quotes;18279@1170@0;tpr" > +1,01 % ⟨https://www.wallstreet-online.de/indizes/dax⟩ Gold 3.653,98 % " data-push="2;ls;quotes;1699649@19@86;tpr" > 0,00 % ⟨https://www.wallstreet-online.de/rohstoffe/goldpreis⟩ Öl (Brent) 90,47 % " data-push="2;ls;quotes;1699572@22@86;tpr" > +1,18 % ⟨https://www.wallstreet-online.de/rohstoffe/oelpreis-brent⟩ wO USA Ind. 30 49.621,12 % " data-push="2;ls;quotes;121760@1170@0;tpr" > +1,38 % ⟨https://www.wallstreet-online.de/indizes/states-30⟩ US Tech 100 27.819,88 % " data-push="2;ls;quotes;172905@1170@0;tpr" > +1,61 % ⟨https://www.wallstreet-online.de/indizes/nasdaq100⟩ EUR/USD 1,06669 % " data-push="2;ls;quotes;100742@19@86;tpr" > 0,00 % ⟨https://www.wallstreet-online.de/devisen/euro-us-dollar-eur-usd-kurs⟩ 
+
+Jetzt Depot eröffnen 
+
+Meistgesucht
+ NVIDIA Aktie 219.529 
+ Gold Rohstoff 202.162 
+ DAX Index 132.636 
+ Öl (Brent) Rohstoff 130.146 
+ Bitcoin Crypto 103.930 
+ Almonty Industries Aktie 96.997 
+ Silber Rohstoff 92.357 
+ Erdgas Rohstoff 87.127 
+ Dangote Petroleum 8,375 % bis 07/36 Anleihe 83.793 
+ wO USA All Ind. 500 Index 81.746 
+
+Aktuell
+ Tages-Trading-Chancen am Freitag den 18.12.2026 Diskussion 18.12.26 
+ US-Cannabisaktien stürzen ab – doch Trump könnte das Blatt noch wenden! Nachricht 18.12.26 
+ Copper One: Boden erreicht und jetzt der Turnaround? Nachricht 17.12.26 
+ Im S&P 500: Eine unheimliche Ähnlichkeit zu 1929 Nachricht 18.12.26 
+
+Login 
+
+Push-Kurse 
+
+Portfolio Connect
+
+Aktien 
+ Community 
+ Nachrichten 
+ Indizes 
+ Fonds 
+ ETFs 
+ Anleihen 
+ Derivate 
+ Rohstoffe 
+ Krypto 
+ Devisen 
+ Festzins 
+ Broker-Magazin ✨ 
+ Unsere Services 
+
+ Aktien News 
+ Meistgesuchte Aktien 
+ Aktien Top & Flop 
+ Top 50 Aktien Deutschland 
+ Top 50 Aktien China 
+ Top 50 Aktien USA 
+ Chartanalysen 
+ Top Volumen 
+ Top Aktien Performance 
+ Börsengänge & IPOs 
+ Insidertrades 
+ Analysten-Ratings 
+ Aktienfinder 
+ Signalfinder 
+ Chartsignale 
+
+Trends 
+ Superinvestoren 
+ wO Trends 
+ Aktien Branchenübersicht 
+ Öl- und Gas Aktien 
+ Nvidia Aktie 
+ Halbleiter Aktien 
+ Tesla Aktie 
+ Amazon Aktie 
+ DroneShield Aktie 
+ Rheinmetall Aktie 
+ BYD Aktie 
+ Microsoft Aktie 
+ Almonty Industries Aktie 
+ Wikifolio 
+
+Dividenden 
+ Dividendentermine & News 
+ Beste Aktien Dividenden 
+
+Termine
+
+Unternehmenstermine 
+ Wirtschaftskalender 
+ EQS Unternehmensportal 
+ Börsenfeiertage 
+ Börsenticker 
+ Webinarkalender 
+
+ Foren 
+ Community-Statistik 
+ Letzte Antworten 
+ Meistdiskutiert 
+ Meistbesuchte Foren 
+ Neue Diskussionen 
+ Community Umfragen 
+ Postingfilter 
+ DAX-Tippspiel 
+
+Erste Schritte
+
+Boardregeln 
+ Registrierung 
+ FAQ 
+
+ wO TV & Videos 
+ Aktien Nachrichten 
+ Anleihen Nachrichten 
+ CFD Nachrichten 
+ Devisen Nachrichten 
+ ETF Nachrichten 
+ Fonds Nachrichten 
+ Kryptowährungen Nachrichten 
+ Rohstoffe Nachrichten 
+ Optionsscheine Nachrichten 
+ Nachrichten Suche 
+ Autoren 
+ Unternehmensnachrichten 
+
+Indizes Nachrichten
+
+DAX Nachrichten 
+ TecDAX Nachrichten 
+ MDAX Nachrichten 
+ US 30 Nachrichten 
+ US Tech 100 Nachrichten 
+ Eurozone 50 Nachrichten 
+
+Rubriken
+
+Redaktion wO 
+ Ad-hocs 
+ Analysen 
+ Kommentare 
+ Marktberichte 
+ Politik 
+ Pressemitteilungen 
+ Unternehmen 
+ Weitere Nachrichten 
+
+Redaktion
+
+Podcast 
+
+ Heatmaps Indizes 
+ DAX 
+ MDAX 
+ SDAX 
+ TecDAX 
+ US 30 
+ US 500 
+ USTech 100 
+ Eurozone 50 
+ Switzerland 20 
+ AT 20 
+ JP 225 
+ Emerging Markets 
+ Zinssätze 
+ Leitzins 
+
+Top & Flop Listen 
+ US Tech 100 
+ CH 20 
+
+ Meistgesuchte Fonds 
+ Top Performer Fonds 
+ Aktienfonds 
+ Rentenfonds 
+ Immobilienfonds 
+ Geldmarktfonds 
+ Rohstofffonds 
+ Fondsvergleich 
+ Fonds Suche 
+
+Fonds News 
+
+ETF 
+ ETF Suche 
+ ETF News 
+ MSCI World ETF 
+ Aktien ETFs 
+ Anleihen ETFs 
+ Rohstoff ETFs 
+ Geldmarkt ETFs 
+ Top & Flop ETFs 
+
+ETF Specials
+
+ETF Sparplan 
+ Sparplanrechner 
+ ETF-Vergleich 
+
+ Anleihen Suche 
+ Neuemissionen 
+ Anleihen Emittenten 
+ Anleihen Wissen 
+ Top & Flop Anleihen 
+
+Zertifikate 
+ Zertifikat Suche 
+ Top & Flop Zertifikate 
+ Aktienanleihen 
+ Discount-Zertifikate 
+ Express-Zertifikate 
+ Bonus-Zertifikate 
+ Sprint-Zertifikate 
+ Zertifikate News 
+ Outperformance-Zertifikate 
+
+Hebelprodukte
+
+Knockouts Suche 
+ Top & Flop Knockouts 
+ Knock-Out Zertifikate 
+ Optionsschein Suche 
+ Top & Flop Optionsscheine 
+ Optionsscheine 
+ Faktor Zertifikate 
+ Derivate News 
+ CFDs 
+
+ Rohstoffaktien 
+ Goldpreis 
+ Silberpreis 
+ Ölpreis (Brent) 
+ Platin 
+ Palladium 
+ Kupfer 
+ Benzin 
+ Heizöl 
+ Diesel 
+ Erdgas 
+
+Kryptowährungen 
+ Bitcoin Kurs 
+ Ethereum Kurs 
+ Binance Coin Kurs 
+ Cardano Kurs 
+ Dogecoin Kurs 
+ Ripple Kurs 
+ Bitcoin Cash Kurs 
+ Litecoin Kurs 
+ Polkadot Kurs 
+ Solana Kurs 
+ Kryptowährungsrechner 
+
+Wichtige Devisenpaare 
+ Euro-Dollar Kurs 
+ Euro-Franken Kurs 
+ Euro-Pfund Kurs 
+ Türkische Lira Kurs 
+ Euro-Zloty Kurs 
+ Euro-Russische Rubel Kurs 
+ Euro-Baht Kurs 
+ Euro-Tschechische Krone Kurs 
+
+Währungsrechner 
+
+Alternative festverzinsliche Anlageprodukte 
+ Festzinsplattformenvergleich 
+
+Broker-Magazin 
+
+Tools
+
+Derivate Cockpit 
+ Profit Maximizer 
+ Broker-Vergleich 
+ Smartbroker+ Sparpläne 
+ Robo-Advisor Vergleich 
+ Portfolio Connect NEU 
+ Dividendenrechner 
+ Smart Portfolio Guide 
+
+wO SMS Service 
+
+Börsenlexikon 
+
+wO Börsen App 
+
+Börsendienste 
+
+Newsletter 
+
+
+Ratgeber 
+
+Menü 
+
+
+Zurück Aktien
+
+Zurück Community
+
+Zurück Nachrichten
+
+Zurück Indizes
+
+Zurück Fonds
+
+Zurück ETFs
+
+Zurück Anleihen
+
+Zurück Derivate
+
+Zurück Rohstoffe
+
+Zurück Krypto
+
+Zurück Devisen
+
+Zurück Festzins
+
+Zurück Broker-Magazin ✨
+
+Zurück Unsere Services 
+
+
+Hell/Dunkel 
+
+
+Mein wO 
+
+Postfach 
+
+Einstellungen 
+
+Logout 
+
+Startseite Nachrichten 
+
+
+Herabstufung US-Cannabisaktien stürzen ab – doch Trump könnte das Blatt noch wenden! ⟨https://www.wallstreet-online.de/nachricht/21862014-herabstufung-us-cannabisaktien-stuerzen-trump-blatt-wenden⟩ 
+
+Trotz Allzeithochs Im S&P 500: Eine unheimliche Ähnlichkeit zu 1929 ⟨https://www.wallstreet-online.de/nachricht/21861255-trotz-allzeithochs-s-p-500-unheimliche-aehnlichkeit-1929⟩ 
+
+Anzeige Trading & Geldanlage 2027: Sagen Sie uns, was Sie bewegt und sichern Sie sich exklusive Extras ⟨https://www.wallstreet-online.de/nachricht/21834855-trading-geldanlage-2027-uns-bewegt-sichern-exklusive-extras⟩ 
+
+Haftentlassung beantragt Elizabeth Holmes: Theranos-Betrügerin will aus dem Knast! ⟨https://www.wallstreet-online.de/nachricht/21860679-haftentlassung-beantragt-elizabeth-holmes-theranos-betruegerin-knast⟩ 
+
+Top & Flop Die größten Gewinner und Verlierer im wO USA All Ind. 500 am 18.12.2026 ⟨https://www.wallstreet-online.de/nachricht/21861951-top-flop-groessten-gewinner-verlierer-usa-all-ind-500-18-12-2026⟩ 
+
+Cannabis 
+
+S&P 500 
+
+Ihre Meinung zählt! 
+
+Elizabeth Holmes 
+
+Top & Flop 
+
+Aktuelle Nachrichten
+
+GOF DEADLINE ALERT: Faruqi & Faruqi, LLP Reminds Guggenheim Strategic Opportunities Fund (GOF) Investors of Securities Class Action Lawsuit Deadline on January 25, 2027 ⟨https://www.wallstreet-online.de/nachricht/21862734-gof-deadline-alert-faruqi-faruqi-llp-reminds-guggenheim-strategic-opportunities-fund-gof-investors-of-securities-class-action-lawsuit-deadline-on-january-25-2027⟩ 
+ 06:25 Uhr · newsfile · Guggenheim Strategic Opportunities Fund ⟨https://www.wallstreet-online.de/fonds/us40167f1012-gggngm-strtgc⟩ 
+
+PTLO DEADLINE ALERT: Faruqi & Faruqi, LLP Reminds Portillo's (PTLO) Investors of Securities Class Action Lawsuit Deadline on January 11, 2027 ⟨https://www.wallstreet-online.de/nachricht/21862731-ptlo-deadline-alert-faruqi-faruqi-llp-reminds-portillo-s-ptlo-investors-of-securities-class-action-lawsuit-deadline-on-january-11-2027⟩ 
+ 06:25 Uhr · newsfile · Portillo's Registered (A) ⟨https://www.wallstreet-online.de/aktien/portillo-s-registered-a-aktie⟩ 
+
+SRXH DEADLINE ALERT: Faruqi & Faruqi, LLP Reminds SRX Global (SRXH) Investors of Securities Class Action Lawsuit Deadline on February 8, 2027 ⟨https://www.wallstreet-online.de/nachricht/21862737-srxh-deadline-alert-faruqi-faruqi-llp-reminds-srx-global-srxh-investors-of-securities-class-action-lawsuit-deadline-on-february-8-2027⟩ 
+ 06:22 Uhr · newsfile · SRX Global 
+
+Zu gut auf Facebook, TikTok und X: EU-Attacke gegen Ulrich Siegmund ⟨https://www.wallstreet-online.de/nachricht/21862722-gut-facebook-tiktok-x-eu-attacke-ulrich-siegmund⟩ 
+ 06:19 Uhr · Tichys Einblick 
+
+BBW DEADLINE ALERT: Faruqi & Faruqi, LLP Reminds Build-A-Bear Workshop (BBW) Investors of Securities Class Action Lawsuit Deadline on January 19, 2027 ⟨https://www.wallstreet-online.de/nachricht/21862710-bbw-deadline-alert-faruqi-faruqi-llp-reminds-build-a-bear-workshop-bbw-investors-of-securities-class-action-lawsuit-deadline-on-january-19-2027⟩ 
+ 06:09 Uhr · newsfile · Build-A-Bear Workshop 
+
+mehr aktuelle Nachrichten » ⟨https://www.wallstreet-online.de/nachrichten/neueste-nachrichten⟩ 
+
+Meistgelesene Nachrichten, Kommentare und Meinungen
+
+Meinungen & Analysen
+
+Daniel Saurenz 
+
+Nvidia, Siemens Energy, Hochtief – Weichen stellen für 2027 ⟨https://www.wallstreet-online.de/nachricht/21859788-nvidia-siemens-energy-hochtief-weichen-stellen-2027⟩ 
+
+Ingmar Königshofen 
+
+Boden nimmt Form an 
+
+Dr. Hamed Esnaashari 
+
+Nvidia-Aktie: Ist das mein Untergang? ⟨https://www.wallstreet-online.de/nachricht/21856071-nvidia-aktie-untergang⟩ 
+
+
+Bitcoin: Weihnachtsrallye BEGINNT?! ⟨https://www.wallstreet-online.de/nachricht/21853977-bitcoin-weihnachtsrallye-beginnt⟩ 
+
+Gefragte Nachrichten
+ Heute 
+ 48 Stunden 
+ 7 Tage 
+
+Monaghan Announces Shares to Resume Trading ⟨https://www.wallstreet-online.de/nachricht/21862275-monaghan-announces-shares-to-resume-trading⟩ 
+ 00:25 Uhr · newsfile · HYUNDAI MOTOR COMPANY · 156 Leser 
+
+NextSource Materials Announces Results of 2026 Annual General and Special Meeting of Shareholders ⟨https://www.wallstreet-online.de/nachricht/21862317-nextsource-materials-announces-results-of-2026-annual-general-and-special-meeting-of-shareholders⟩ 
+ 00:50 Uhr · Accesswire · NextSource Materials Registered (Old) ⟨https://www.wallstreet-online.de/aktien/nextsource-materials-registered-old-aktie⟩ · 156 Leser 
+
+Hansa Biopharma announce successful EMA validation of application for full marketing authorization of Idefirix in Europe ⟨https://www.wallstreet-online.de/nachricht/21862389-hansa-biopharma-announce-successful-ema-validation-of-application-for-full-marketing-authorization-of-idefirix-europe⟩ 
+ 01:41 Uhr · PR Newswire (engl.) · Nasdaq Inc. Aktie · 148 Leser 
+
+Phenom Extends Marketing Services Agreements with The Market Link and Kalkine Media ⟨https://www.wallstreet-online.de/nachricht/21862326-phenom-extends-marketing-services-agreements-with-the-market-link-and-kalkine-media⟩ 
+ 00:56 Uhr · newsfile · Phenom Resources · 144 Leser 
+
+Enablence Technologies Announces Uplisting to Toronto Stock Exchange ⟨https://www.wallstreet-online.de/nachricht/21862365-enablence-technologies-announces-uplisting-to-toronto-stock-exchange⟩ 
+ 01:28 Uhr · newsfile · Enablence Technologies · 140 Leser 
+
+Trotz Allzeithochs: Im S&P 500: Eine unheimliche Ähnlichkeit zu 1929 ⟨https://www.wallstreet-online.de/nachricht/21861255-trotz-allzeithochs-s-p-500-unheimliche-aehnlichkeit-1929⟩ 
+ 18.12.26 · wallstreetONLINE Redaktion · wO USA All Ind. 500 · 47428 Leser 
+
+Unter Druck: Nächster Rückzug: Volvo gibt weiteres Werk ab ⟨https://www.wallstreet-online.de/nachricht/21860094-druck-naechster-rueckzug-volvo-werk⟩ 
+ 18.12.26 · wallstreetONLINE Redaktion · Volvo Car Registered (B) · 42008 Leser 
+
+Ein Kartenhaus aus Milliarden: Das KI-Geldkarussell erinnert die EZB an die Zeit vor der Finanzkrise 2008 ⟨https://www.wallstreet-online.de/nachricht/21853668-kartenhaus-milliarden-ki-geldkarussell-erinnert-ezb-zeit-finanzkrise-2008⟩ 
+ 17.12.26 · wallstreetONLINE Redaktion · Microsoft · 32456 Leser 
+
+Seltene Erden: Europa lockert : Seltene Erden: Europas Ausweg aus Chinas Abhängigkeit – diese Aktien profitieren ⟨https://www.wallstreet-online.de/nachricht/21852837-seltene-erden-europa-lockert-seltene-erden-europas-ausweg-chinas-abhaengigkeit-aktien-profitieren⟩ 
+ 17.12.26 · wallstreetONLINE Redaktion · Lynas Rare Earths · 27360 Leser 
+
+AMD und Nvidia schieben an: Mega-Rallye in den USA – DAX zieht nach anfänglicher Zurückhaltung nach ⟨https://www.wallstreet-online.de/nachricht/21857706-amd-nvidia-schieben-an-mega-rallye-usa-dax-anfaenglicher-zurueckhaltung⟩ 
+ 18.12.26 · wallstreetONLINE Redaktion · Micron Technology · 25992 Leser 
+
+Gaspreis fällt deutlich: China kauft immer weniger Gas – gute Nachrichten für Deutschland! ⟨https://www.wallstreet-online.de/nachricht/21836691-gaspreis-faellt-deutlich-china-kauft-gas-nachrichten-deutschland⟩ (1)  
+ 14.12.26 · wallstreetONLINE Redaktion · BASF · 269979 Leser 
+
+Fünf Jahre nach Evergrande: China: Die Immobilienkrise droht zur gigantischen Schuldenkrise zu werden ⟨https://www.wallstreet-online.de/nachricht/21836178-jahre-evergrande-china-immobilienkrise-droht-gigantischen-schuldenkrise⟩ 
+ 14.12.26 · wallstreetONLINE Redaktion · BMW · 198032 Leser 
+
+Aktie zum halben Preis: Michael Burry sieht in diesem Börsenverlierer den besten Autobauer der Welt ⟨https://www.wallstreet-online.de/nachricht/21835908-aktie-halben-preis-michael-burry-boersenverlierer-besten-autobauer-welt⟩ 
+ 14.12.26 · wallstreetONLINE Redaktion · BYD · 177804 Leser 
+
+Schwächeres Jahr erwartet: Die ersten Bullen geben auf – US-Ausblick für 2027 gesenkt ⟨https://www.wallstreet-online.de/nachricht/21846756-schwaecheres-jahr-erwartet-bullen-us-ausblick-2027-gesenkt⟩ 
+ 16.12.26 · wallstreetONLINE Redaktion · JPMorgan Chase · 163280 Leser 
+
+Community Rückblick: Nvidia 10-Q Bericht: "Was da veröffentlicht wurde, muss der Markt erst verdauen" ⟨https://www.wallstreet-online.de/nachricht/21826034-community-rueckblick-nvidia-10-q-bericht-was-wurde-markt-verdauen⟩ 
+ 12.12.26 · wallstreetONLINE Redaktion · Advanced Micro Devices · 157820 Leser 
+
+Unsere Redaktion empfiehlt
+
+1 
+
+Die ersten Bullen geben auf – US-Ausblick für 2027 gesenkt ⟨https://www.wallstreet-online.de/nachricht/21846756-bullen-us-ausblick-2027-gesenkt⟩ 
+
+Max Gross
+
+2 
+
+EZB erhöht heute die Zinsen: Das bremst Deutschland gleich doppelt ⟨https://www.wallstreet-online.de/nachricht/21848532-ezb-erhoeht-zinsen-bremst-deutschland⟩ 
+
+Ingo Kolf
+
+3 
+
+Der KI-Wahn könnte 2027 selbst Anleger ohne Tech-Aktien viel Geld kosten ⟨https://www.wallstreet-online.de/nachricht/21843543-ki-wahn-2027-anleger-tech-aktien-geld-kosten⟩ 
+
+Gina Moesing
+
+4 
+
+Kommentar: Oracle und Micron leiten die Tech-Apokalypse ein ⟨https://www.wallstreet-online.de/nachricht/21840792-kommentar-oracle-micron-leiten-tech-apokalypse⟩ 
+
+Krischan Orth
+
+5 
+
+Kommentar: Death Cross im Nasdaq 100 ist erst der Anfang des Sell-offs ⟨https://www.wallstreet-online.de/nachricht/21843447-kommentar-death-cross-nasdaq-100-anfang-sell-offs⟩ 
+
+
+6 
+
+Im S&P 500: Eine unheimliche Ähnlichkeit zu 1929 ⟨https://www.wallstreet-online.de/nachricht/21861255-s-p-500-unheimliche-aehnlichkeit-1929⟩ 
+
+
+mehr von der Redaktion » 
+
+NEU: Podcast
+
+Wichtige Termine
+
+21.12. PBoC Interest Rate Decision 
+
+Akt. - | Progn. 3,000% | Vorherig 3,000% 
+
+21.12. German Buba Monthly Report 
+
+Akt. - | Progn. - | Vorherig - 
+
+21.12. Consumer Confidence 
+
+Akt. - | Progn. -17,000 | Vorherig -16,9 
+
+22.12. Gross Domestic Product (QoQ) 
+
+Akt. - | Progn. 0,7% | Vorherig 0,7% 
+
+22.12. Gross Domestic Product (YoY) 
+
+Akt. - | Progn. 1,9% | Vorherig 1,9% 
+
+22.12. ADP Employment Change 4-week average 
+
+Akt. - | Progn. - | Vorherig 1,25 Tsd. 
+
+zum Wirtschaftskalender » 
+
+Nachrichten: Aktien & Indizes
+
+Herabstufung  
+
+US-Cannabisaktien stürzen ab – doch Trump könnte das Blatt noch wenden! ⟨https://www.wallstreet-online.de/nachricht/21862014-herabstufung-us-cannabisaktien-stuerzen-trump-blatt-wenden⟩ 
+
+US-Cannabisaktien stürzen nach einem herben Rückschlag bei der Drogenreform ab. Doch Trump könnte das Blatt noch wenden und der Branche zu einem milliardenschweren Befreiungsschlag verhelfen. 
+
+Wertpapier: Curaleaf Holdings , Green Thumb Industries , Trulieve Cannabis 
+
+Trotz Allzeithochs  
+
+Im S&P 500: Eine unheimliche Ähnlichkeit zu 1929 ⟨https://www.wallstreet-online.de/nachricht/21861255-trotz-allzeithochs-s-p-500-unheimliche-aehnlichkeit-1929⟩ 
+
+Haftentlassung beantragt  
+
+Elizabeth Holmes: Theranos-Betrügerin will aus dem Knast! ⟨https://www.wallstreet-online.de/nachricht/21860679-haftentlassung-beantragt-elizabeth-holmes-theranos-betruegerin-knast⟩ 
+
+Markt in 3 Jahren verdoppelt?  
+
+Gegenwette zum KI-Hype? Cyber-Aktien trotzen jedem Szenario ⟨https://www.wallstreet-online.de/nachricht/21861741-markt-3-jahren-verdoppelt-gegenwette-ki-hype-cyber-aktien-trotzen-szenario⟩ 
+
+KI-Boom auf dem Prüfstand  
+
+Micron verunsichert die Börsen – Infineon und Siemens Energy im Fokus ⟨https://www.wallstreet-online.de/nachricht/21858447-ki-boom-pruefstand-micron-verunsichert-boersen-infineon-siemens-energy-fokus⟩ 
+
+
+Herabstufung: US-Cannabisaktien stürzen ab – doch Trump könnte das Blatt noch wenden! ⟨https://www.wallstreet-online.de/nachricht/21862014-herabstufung-us-cannabisaktien-stuerzen-trump-blatt-wenden⟩ 
+ 18.12.26 · wallstreetONLINE Redaktion · Green Thumb Industries 
+
+mehr Aktien & Indizes Nachrichten » ⟨https://www.wallstreet-online.de/nachrichten/alle-top-nachrichten⟩ 
+
+Marktüberblick
+
+HDAX % " data-push="2;ls;quotes;18288@1@27;tpr" > +1,14 % 18.12.26 13.437,37 PKT ⟨https://www.wallstreet-online.de/indizes/hdax⟩ BUND Future % " data-push="2;ls;quotes;352163@1067@27;tpr" > -0,66 % 18.12.26 124,09 EUR ⟨https://www.wallstreet-online.de/futures/de0009652644-bund-future⟩ DAX % " data-push="2;ls;quotes;18279@1067@27;tpr" > +1,04 % 18.12.26 25.465,00 PKT ⟨https://www.wallstreet-online.de/indizes/dax⟩ MDAX % " data-push="2;ls;quotes;18449@1@27;tpr" > +0,95 % 18.12.26 30.217,33 PKT ⟨https://www.wallstreet-online.de/indizes/mdax⟩ TecDAX % " data-push="2;ls;quotes;18518@1@27;tpr" > +1,64 % 18.12.26 4.044,38 PKT ⟨https://www.wallstreet-online.de/indizes/tecdax⟩ SDAX % " data-push="2;ls;quotes;18515@1@27;tpr" > +0,92 % 18.12.26 17.728,71 PKT ⟨https://www.wallstreet-online.de/indizes/sdax⟩ 
+
+mehr Indizes » 
+
+Neueste Videos
+
+Gold 2027 bis zu 20 % höher? Australien verkauft, Korea kauft: Wer liegt am Ende richtig? ⟨https://www.wallstreet-online.de/video/21854943-gold-2027-20-hoeher-australien-verkauft-korea-kauft-richtig⟩ 
+ 17.12.26, 16:56
+
+DAX vor der 30.000? Heiko Thieme warnt vor Nvidia und setzt auf diese 5 unterschätzten Aktien ⟨https://www.wallstreet-online.de/video/21842997-dax-30-000-heiko-thieme-warnt-nvidia-5-unterschaetzten-aktien⟩ 
+ 15.12.26, 18:31
+
+Markus Weingran 
+
+Ackman gegen Nvidia Oracle: Starke Zahlen, aber | Anthropic: Lock-Up-Frist | Merck: Long oder Short? ⟨https://www.wallstreet-online.de/video/21842727-ackman-nvidia-oracle-starke-zahlen-anthropic-lock-up-frist-merck-long-short⟩ 
+ 15.12.26, 15:22
+
+wO exklusiv Silber-Crash um 60 Prozent: "Nerven bewahren!" ⟨https://www.wallstreet-online.de/video/21837645-exklusiv-silber-crash-60-prozent-nerven-bewahren⟩ 
+ 14.12.26, 18:40
+
+
+AMD und Nvidia schieben an  
+
+Mega-Rallye in den USA – DAX zieht nach anfänglicher Zurückhaltung nach ⟨https://www.wallstreet-online.de/nachricht/21857706-amd-nvidia-schieben-an-mega-rallye-usa-dax-anfaenglicher-zurueckhaltung⟩ 
+
+US-Aktien waren am Donnerstag stark gefragt, sie erzielten die höchsten Kursgewinne seit vielen Wochen. An anderen Märkten lässt man sich davon nicht anstecken. 
+
+Wertpapier: wO USA All Ind. 500 , US Tech 100 , wO USA Ind. 30 , Micron Technology , Nike (B) , NVIDIA , JP 225 , KR 200 , HK 50 , Advantest , Kioxia Holdings Corporation ⟨https://www.wallstreet-online.de/aktien/kioxia-holdings-corporation-aktie⟩ , Samsung Electronics (Spons. GDR) ⟨https://www.wallstreet-online.de/aktien/samsung-electronics-spons-gdr-aktie⟩ , SK hynix , Alibaba Group , BYD , USD/JPY , EUR/USD , F I N E X Us Dollar Index / Dxy Index ⟨https://www.wallstreet-online.de/indizes/f-i-n-e-x-us-dolla
+
+[… gekürzt: 16958 weitere Zeichen.]
+
+==============================================================================
+QUELLE: https://www.boerse-frankfurt.de/nachrichten
+==============================================================================
+STATUS: 200
+DATUM:  Sat, 19 Dec 2026 05:29:49 GMT
+------------------------------------------------------------------------------
+Live Börsen-News auf einen Blick | Deutsche Börse 
+
+LIVE
+
+Name / WKN / ISIN / Kürzel 
+
+Newsletter Kontakt English 
+
+Xetra Realtime Watchlist Portfolio Login 
+
+Home 
+ Aktien 
+ Anleihen 
+ ETF/ETP 
+ Fonds 
+ Rohstoffe 
+ Zertifikate 
+ Nachhaltig 
+ News 
+ Wissen 
+ Einstieg 
+
+Nachrichten 
+ Bekanntmachungen 
+ Marktstimmung 
+
+Bitte warten...
+
+◄ ► Überblick Marktberichte Marktkompass Unternehmensnachrichten Kolumnen Ad-hoc-News Aktien Anleihen ETPs Fonds Zertifikate Rohstoffe Devisen 
+
+Uhrzeit Titel 
+
+1 
+ Anzahl Suchergebnisse 25 50 100 
+
+Live-Blick auf die DAX-Tafel
+ ► Live-Blick auf die DAX-Tafel 
+
+Newsletter
+
+Zur Newsletter Anmeldung 
+
+Willkommen an der Deutschen Börse! Um dir das bestmögliche Online-Erlebnis zu ermöglichen, setzen wir auf unserer Webseite Cookies ein. Mit dem Klicken auf "Akzeptieren" erklärst du dich damit einverstanden, dass wir Cookies oder verwandte Technologien verwenden dürfen. Über den Button "Einstellungen" kannst du der Verwendung der genannten Dienste im Einzelnen zustimmen oder widersprechen. Detaillierte Informationen und wie du der Verwendung von Cookies und verwandten Technologien auf dieser Website jederzeit widersprechen kannst, findest du in unseren Datenschutzhinweisen . 
+ Einstellungen Ablehnen Akzeptieren 
+
+Deutsche Börse 
+
+Kontakt Impressum 
+
+Disclaimer Datenschutz 
+
+Markenrechte 
+
+Cookie-Einstellungen 
+
+Drucken 
+
+Charts von 
+
+live.deutsche-boerse.com
+
+ RSS-Feed 
+ Podcasts 
+
+ Börse besuchen 
+ Über die Börsen 
+ Wertpapiere 
+ Handeln 
+ Börsenlexikon 
+ Publikationen 
+ Events und Webinare 
+
+Services
+ Watchlist 
+ Portfolio 
+ Xetra Realtime für Aktien 
+ Xetra Realtime für ETFs 
+ Karriere @Börse 
+
+Weitere Websites der Gruppe Deutsche Börse
+ Karriere 
+ Presse 
+ Deutsche Börse (Listing und Trading) 
+ Deutsche Börse Group 
+ Eurex 
+ Xetra-Gold 
+
+Kontaktieren Sie uns:
+ ► Alle Kontaktadressen für Ihr Anliegen
+
+==============================================================================
+QUELLE: https://www.goldreporter.de/
+==============================================================================
+STATUS: 200
+DATUM:  Sat, 19 Dec 2026 05:29:50 GMT
+------------------------------------------------------------------------------
+Goldreporter: Goldpreis aktuell, Gold-News und Analysen 
+
+Goldpreis aktuell 
+
+Shop 
+
+CoT 
+
+Gold kaufen 
+
+Gold verkaufen 
+
+Gold lagern 
+
+Meinungen 
+
+Händlerportraits 
+
+Wissen 
+
+Goldreserven 
+
+Goldmarkt international 
+
+Geldpolitik & Zinsen 
+
+Eurokrise 2010–2012 
+
+Suche 
+
+Anmelden
+
+Herzlich willkommen! Melden Sie sich an
+
+Ihr Benutzername 
+
+Ihr Passwort 
+
+Haben Sie Ihr Passwort vergessen? Hilfe bekommen 
+
+Passwort-Wiederherstellung
+
+Passwort zurücksetzen
+
+Ihre E-Mail-Adresse 
+
+Ein Passwort wird Ihnen per Email zugeschickt.
+
+Samstag,19.Dezember 2026
+
+Anmelden / Beitreten 
+
+Facebook 
+ X 
+
+Anzeige 
+
+Startseite
+
+News
+
+Goldmünzen
+
+Händler
+
+Investment-Tipps
+
+Charttechnik
+
+
+Newsletter
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Top-News
+
+Gold und Silber kaufen: Preise und Aufgelder – Goldreporter-Erhebung vom 18.12.2026 ⟨https://www.goldreporter.de/gold-silber-kaufen-preise-aufgelder-18-12-2026/handel/263963/⟩ 
+
+Commerzbank erwartet 4.100 Dollar für Gold und 50 für Silber ⟨https://www.goldreporter.de/commerzbank-erwartet-4-100-dollar-fuer-gold-und-50-fuer-silber/banken/263957/⟩ 
+
+Goldbarren gegen Goldforderungen: Argentiniens riskante Goldgeschäfte ⟨https://www.goldreporter.de/goldbarren-gegen-goldforderungen-argentiniens-riskante-goldgeschaefte/goldreserven/263948/⟩ 
+
+Goldpreis fällt auf 3.669 USD – die Achterbahnfahrt geht weiter ⟨https://www.goldreporter.de/goldpreis-heute-achterbahnfahrt-verfallstag/marktbericht-gold/263942/⟩ 
+
+Meldungen & Analysen 
+
+Handel 
+
+18. Dezember 2026 0 
+
+Wer Gold kaufen möchte, profitiert von sinkenden Aufgeldern. Auch Silbermünzen haben sich deutlich verbilligt. Dagegen werden Silberbarren teurer. Die Preisanalyse.
+
+
+18. Dezember 2026 4 
+
+Ausblick Gold 
+
+18. Dezember 2026 7 
+
+CoT-Daten Gold 
+ CoT-Daten: Goldpreis fällt – Hedgefonds wetten auf die Erholung ⟨https://www.goldreporter.de/gold-cot-hedgefonds-kaufposition-goldpreis/cot/263930/⟩ 
+
+17. Dezember 2026 0 
+
+EZB 
+ EZB erhöht Leitzins auf 2,75 Prozent – Inflation bleibt hartnäckig ⟨https://www.goldreporter.de/ezb-erhoeht-leitzins-inflation-bleibt-hartnaeckig/ezb/263925/⟩ 
+
+17. Dezember 2026 3 
+
+Ticker Tape von TradingView
+
+Goldreporter empfiehlt 
+
+Wenn der Staat nach Ihrem Gold greift: Neuer Notfallplan für Goldanleger ⟨https://www.goldreporter.de/notfallplan-goldanleger-neuauflage-goldverbot/news/263061/⟩ 
+
+29. November 2026 22 
+
+Wenn Gold knapp wird oder der Staat in den privaten Goldbesitz eingreift, ist guter Rat teuer. Den Goldreporter-Ratgeber „Notfallplan für Goldanleger“ gibt es jetzt in einer umfassend erweiterten Neuauflage. 
+
+Gold-Prognosen 2027: Das sind die Kursziele der Großbanken ⟨https://www.goldreporter.de/gold-prognosen-2027-grossbanken/banken/263148/⟩ 
+
+17. November 2026 9 
+
+Wie hoch steigt der Goldpreis 2027? Die Großbanken liegen mit ihren Prognosen teils weit auseinander. Goldreporter zeigt die aktuellen Kursziele im Vergleich – laufend aktualisiert. 
+
+Wenn die KI-Blase platzt: Was passiert mit Gold? ⟨https://www.goldreporter.de/ki-blase-crash-gold/hintergrund/261439/⟩ 
+
+2. September 2026 22 
+
+Erste Finanzierungsprobleme in der KI-Branche werden sichtbar. Was passiert mit Gold und Silber, wenn aus dem Absturz der Technologieaktien eine Kreditkrise wird? 
+
+
+Kurznachrichten 
+
+
+
+
+
+US-Erzeugerpreise sinken – Kerninflation zieht an ⟨https://www.goldreporter.de/us-erzeugerpreise-inflation-november-2026/hot-links/263852/⟩ 
+
+15. Dezember 2026 0 
+
+Standard Chartered senkt Goldpreisziel auf 4.300 Dollar ⟨https://www.goldreporter.de/standard-chartered-senkt-gold-prognose-2027/banken/263784/⟩ 
+
+11. Dezember 2026 0 
+
+ING senkt Prognosen für Silber- und Goldpreis – Silber trifft es härter ⟨https://www.goldreporter.de/gold-prognose-ing-2027-gesenkt/banken/263737/⟩ 
+
+10. Dezember 2026 0 
+
+Fed erhöht US-Leitzins und signalisiert weitere Zinsschritte 2027 ⟨https://www.goldreporter.de/fed-zinsentscheid-dezember-2026-zinserhoehungen-2027/fed/263696/⟩ 
+
+9. Dezember 2026 4 
+
+Goldpreis bei 3.766 USD: Jetzt richtet sich der Blick auf die Fed ⟨https://www.goldreporter.de/goldpreis-aktuell-fed-zinsentscheidung-dezember-2026/marktbericht-gold/263595/⟩ 
+
+7. Dezember 2026 0 
+
+US-Stellenabbau überrascht – Goldpreis erholt sich ⟨https://www.goldreporter.de/us-arbeitsmarkt-stellenabbau-goldpreis/konjunktur/263562/⟩ 
+
+4. Dezember 2026 7 
+
+
+Hintergrund 
+
+Wenn der Bondmarkt kippt: Die nächste Goldpreis-Rally ist unvermeidlich ⟨https://www.goldreporter.de/renditen-schulden-notenbanken-goldpreis/analyse/262260/⟩ 
+
+7. Oktober 2026 
+
+Steigende Anleiherenditen treffen auf hohe Staatsschulden, schwaches Wachstum und politische Risiken. Müssen die Notenbanken erneut eingreifen – und was bedeutet das für Gold?
+
+Fed gegen Inflation: Was bringen Zinserhöhungen beim Ölpreisschock? ⟨https://www.goldreporter.de/slug-zinserhoehungen-oelpreisschock-inflation-fed-volcker/hintergrund/261906/⟩ 
+
+25. September 2026 
+
+Hohe Energiepreise treiben die Inflation. Doch was können Zinserhöhungen dagegen ausrichten? Ein Blick auf Zweitrundeneffekte und die Volcker-Ära.
+
+Trump attackiert Fed nach Zinserhöhung – Warsh in Gefahr? ⟨https://www.goldreporter.de/trump-fed-warsh-entlassung/fed/261897/⟩ 
+
+17. September 2026 
+
+Nach der jüngsten Zinserhöhung wächst der Konflikt zwischen Donald Trump und der US-Notenbank. Der Präsident fordert deutlich niedrigere Zinsen. Könnte er den Fed-Chef Kevin Warsh wieder aus dem Amt entfernen? 
+
+Was 40 Billionen Dollar Schulden für Gold bedeuten ⟨https://www.goldreporter.de/us-schulden-40-billionen-goldpreis/hintergrund/261840/⟩ 
+
+16. September 2026 
+
+Die US-Staatsverschuldung hat die Marke von 40 Billionen Dollar überschritten. Gleichzeitig explodieren die Zinskosten. Was bedeutet das für den Goldpreis?
+
+Kevin Warsh steckt im Zins-Dilemma – was heißt das für Gold? ⟨https://www.goldreporter.de/kevin-warsh-zins-dilemma-goldpreis-fed-goldreserven/geldpolitik/261614/⟩ 
+
+7. September 2026 
+
+Kevin Warsh setzt auf Inflationsbekämpfung. Doch hohe US-Schulden und die gewaltige Fed-Bilanz begrenzen seinen Spielraum – mit Folgen für den Goldpreis. Eine Analyse von Goldreporter.
+
+Aus dem Handel 
+
+
+18. Dezember 2026 
+
+
+Gold anonym kaufen: Kommt die 3.000-Euro-Grenze doch nicht? ⟨https://www.goldreporter.de/gold-anonym-kaufen-kommt-die-3-000-euro-grenze-doch-nicht/handel/263904/⟩ 
+
+17. Dezember 2026 
+
+Gold und Silber kaufen: Aufgelder im Edelmetall-Handel steigen wieder ⟨https://www.goldreporter.de/gold-silber-kaufen-aufgelder-steigen/handel/263788/⟩ 
+
+11. Dezember 2026 
+
+Gold kaufen: Aufgelder sinken, aber günstige Münzen werden knapp ⟨https://www.goldreporter.de/gold-kaufen-aufgelder-gebrauchtware-knapp/handel/263569/⟩ 
+
+4. Dezember 2026 
+
+Goldmünzen zur Geldanlage: Wann erscheinen die Jahrgänge 2027? ⟨https://www.goldreporter.de/goldmuenzen-2027-erscheinungstermine/goldmunzen/263557/⟩ 
+
+
+Marktberichte 
+
+
+
+Der Goldpreis fällt am Freitag um 0,7 Prozent auf 3.669 USD. Damit setzt sich das ungewöhnliche Wechselspiel am Goldmarkt fort.
+
+Goldpreis erholt sich auf 3.684 USD – heute entscheidet die EZB ⟨https://www.goldreporter.de/goldpreis-heute-erholung-ezb-zinsentscheid/marktbericht-gold/263898/⟩ 
+
+
+Goldpreis erneut unter 3.700 USD – das Wechselspiel geht weiter ⟨https://www.goldreporter.de/goldpreis-heute-wechselspiel-us-konsumdaten/marktbericht-gold/263863/⟩ 
+
+16. Dezember 2026 
+
+Goldmarkt: Gold in China wieder teurer als im Westen ⟨https://www.goldreporter.de/goldmarkt-china-goldpreis-turbulenzen/marktbericht-gold/263858/⟩ 
+
+15. Dezember 2026 
+
+Goldpreis auf Achterbahnfahrt: Heute wieder über 3.700 USD ⟨https://www.goldreporter.de/goldpreis-auf-achterbahnfahrt-heute-wieder-ueber-3-700-usd/marktbericht-gold/263835/⟩ 
+
+
+Marktdaten von TradingView 
+
+XAUUSD Kurse von TradingView
+
+Track all markets on TradingView 
+
+bei Google bevorzugen 
+
+Goldreporter-Newsletter 
+
+Analysen 1–3× pro Woche. 
+ Jederzeit abbestellbar. 
+ Plus: Gratis-Report! 
+
+E-Mail-Adresse 
+
+Kostenlos anmelden 
+
+Letzte Beiträge 
+
+
+Banken 
+
+
+
+
+
+
+
+1,411 Fans Gefällt mir 
+
+135 Follower Folgen 
+
+1,454 Follower Folgen 
+
+
+Letzte Kommentare 
+
+Anton aus T. zu Goldpreis fällt auf 3.669 USD – die Achterbahnfahrt geht weiter 
+
+Wasabi-san zu Goldpreis fällt auf 3.669 USD – die Achterbahnfahrt geht weiter 
+
+maruti zu Goldbarren gegen Goldforderungen: Argentiniens riskante Goldgeschäfte 
+
+Goldmarie zu Goldpreis fällt auf 3.669 USD – die Achterbahnfahrt geht weiter 
+
+Autofan zu Goldpreis fällt auf 3.669 USD – die Achterbahnfahrt geht weiter 
+
+INTERVIEWS 
+
+Zollfreilager-Regeln verschärft: Edelmetall-Anleger weichen ins Ausland aus ⟨https://www.goldreporter.de/zollfreilager-regeln-verschaerft-edelmetall-anleger-weichen-ins-ausland-aus/news/258051/⟩ 
+
+24. April 2026 
+
+Iridium, Gallium & Co: Strategische Metalle als Anlage für Privatanleger ⟨https://www.goldreporter.de/strategische-metalle-anlage-privatanleger/interview/257345/⟩ 
+
+9. April 2026 
+
+Silbermarkt zwischen Boom und Engpass: „Niemand will Risiken eingehen“ ⟨https://www.goldreporter.de/silber-markt-engpass-recycling/interview/256898/⟩ 
+
+16. März 2026 
+
+Reisebank-Interview: Warum Gold zur zweiten Säule wurde – und wie Anleger... ⟨https://www.goldreporter.de/reisebank-gold-anonym-kaufen/interview/251938/⟩ 
+
+26. September 2025 
+
+Digitaler Fingerabdruck für Gold: „Mehr Vertrauen und Transparenz“ ⟨https://www.goldreporter.de/digitaler-fingerabdruck-fuer-gold-mehr-vertrauen-und-transparenz/interview/113864/⟩ 
+
+22. August 2023 
+
+ZIEMANN Valor: Achtung bei ausländischem Bargeld! ⟨https://www.goldreporter.de/interview-ziemann-valor-achtung-bei-auslaendischem-bargeld/news/113169/⟩ 
+
+26. Juni 2023 
+
+
+
+
+
+Wann erscheinen die neuen Goldmünzen zur Geldanlage? Wir geben einen Überblick über die Verfügbarkeit der klassischen Anlagemünzen des Jahrgangs 2027.
+
+
+29. November 2026 
+
+
+Ratgeber „Gold vergraben, aber richtig“: Umfangreich überarbeitete Neuauflage ⟨https://www.goldreporter.de/gold-vergraben-buch-neuauflage/news/259847/⟩ 
+
+7. Juli 2026 
+
+Wie lässt sich ein Goldschatz selbst vor professionellen Sondengängern verbergen? Die vollständig überarbeitete Neuauflage des Goldreporter-Ratgeber liefert Antworten – mit neuen Praxistipps, Sicherheitsupdates und zahlreichen zusätzlichen Inhalten.
+
+Frankreich bringt neue Goldmünze für Anleger ⟨https://www.goldreporter.de/frankreich-bringt-neue-marianne-goldmuenze-fuer-anleger/goldmunzen/258835/⟩ 
+
+26. Mai 2026 
+
+Frankreich bringt mit der Marianne erstmals seit über 100 Jahren wieder reine Anlage-Goldmünzen an den Markt. Auch eine digitale Variante ist geplant.
+
+Euro-Goldmünzen 2026: Bestellfrist gestartet – lohnt sich der Kauf? ⟨https://www.goldreporter.de/euro-goldmuenzen-2026-termine-daten/goldmunzen/257050/⟩ 
+
+24. März 2026 
+
+Die Münze Deutschland hat die Bestellphase für die deutschen Euro-Goldmünzen des Jahrgangs 2026 eröffnet. Erstmals wird eine neue Münzsignatur verwendet. Wie attraktiv sind die Stücke für Anleger und Sammler?
+
+Marktdaten 
+
+Australien verkauft fast die Hälfte seiner Goldreserven ⟨https://www.goldreporter.de/australien-goldreserven-goldverkauf/goldreserven/263845/⟩ 
+
+
+Polen kauft weiter Gold und erreicht wichtiges Etappenziel ⟨https://www.goldreporter.de/polen-goldreserven-700-tonnen-2/goldreserven/263820/⟩ 
+
+14. Dezember 2026 
+
+Goldmarkt im Aufwind: Größter Gold-ETF stockt Bestände auf ⟨https://www.goldreporter.de/goldmarkt-im-aufwind-groesster-gold-etf-stockt-bestaende-auf/etf/263727/⟩ 
+
+10. Dezember 2026 
+
+Goldreserven im Dezember: Weltweite Bestände steigen kräftig ⟨https://www.goldreporter.de/goldreserven-im-dezember-weltweite-bestaende-steigen-kraeftig/goldreserven/263664/⟩ 
+
+9. Dezember 2026 
+
+Goldreserven: China nutzt Goldpreis-Schwäche für weitere Käufe ⟨https://www.goldreporter.de/china-goldreserven-november-2026-pboc/china/263612/⟩ 
+
+7. Dezember 2026 
+
+Größter Gold-ETF: Nach Milliarden-Abflüssen fließt wieder Geld zu ⟨https://www.goldreporter.de/gold-etf-gld-zufluesse-goldpreis-erholung/etf/263529/⟩ 
+
+3. Dezember 2026 
+
+Südafrika: Goldproduktion sinkt weiter – Goldumsatz steigt kräftig ⟨https://www.goldreporter.de/suedafrika-goldproduktion-goldumsatz-september-2026/marktdaten/263441/⟩ 
+
+30. November 2026 
+
+Goldpreis unter Druck: Milliarden-Abflüsse beim größten Gold-ETF ⟨https://www.goldreporter.de/gold-etf-gld-milliardenabfluesse-goldpreis-crash/etf/263369/⟩ 
+
+26. November 2026 
+
+Türkei steigert Goldimporte – keine Silbereinfuhren im Oktober ⟨https://www.goldreporter.de/tuerkei-goldimporte-silberimporte-oktober-2026/marktdaten/263336/⟩ 
+
+
+Goldreporter ist ein unabhängiger Gold-Informationsdienst. Auf Goldreporter.de erhalten Sie Nachrichten und Tipps zum Thema Gold und Silber als Geldanlage sowie Beiträge zu allen Aspekten der persönlichen Vermögenssicherung.
+
+Schreiben Sie uns: redaktion (at) goldreporter.de 
+
+
+© Copyright - eQuity Media. eK.
+
+Datenschutz 
+
+Impressum 
+
+Forenregeln 
+
+
+Archiv 
+
+Sie müssen den Inhalt von reCAPTCHA laden, um das Formular abzuschicken. Bitte beachten Sie, dass dabei Daten mit Drittanbietern ausgetauscht werden.
+ Mehr Informationen 
+ Inhalt entsperren Erforderlichen Service akzeptieren und Inhalte entsperren 
+
+Sie sehen gerade einen Platzhalterinhalt von Turnstile . Um auf den eigentlichen Inhalt zuzugreifen, klicken Sie auf die Schaltfläche unten. Bitte beachten Sie, dass dabei Daten an Drittanbieter weitergegeben werden.
+
+==============================================================================
+QUELLE: https://www.bundesbank.de/de/presse/pressenotizen
+==============================================================================
+STATUS: 200
+DATUM:  Sat, 19 Dec 2026 05:28:49 GMT
+------------------------------------------------------------------------------
+Pressemitteilungen | Deutsche Bundesbank
+
+Hauptnavigation 
+
+Suche 
+
+Inhaltsbereich 
+
+Service Navigation
+
+Kontakt
+
+Glossar
+
+Gebärdensprache
+
+Leichte Sprache
+
+EN
+
+
+
+Bankleitzahlen 
+
+Anmelden
+
+Logo
+
+
+Navigation anzeigen
+
+Suche anzeigen
+
+en 
+
+Suchen 
+
+Bundesbank 
+
+© smallredgirl / Fotolia
+
+Green Finance
+
+Der Klimawandel stellt auch den Finanzsektor vor große Herausforderungen. Die Bundesbank unterstützt den Wandel hin zu einer kohlenstoffarmen Wirtschaft.
+
+
+Finance Flash
+
+Themen rund um die Aufgaben der Bundesbank leicht verständlich erklärt. 
+
+
+zurück
+
+Navigation ausblenden
+
+Übersicht
+
+Organisation 
+
+
+
+Vorstand 
+
+
+
+Prof. Dr. Joachim Nagel 
+
+Dr. Sabine Mauderer 
+
+Lutz Lienenkämper 
+
+Michael Theurer 
+
+Prof. Dr. Fritzi Köhler-Geib 
+
+Dr. Philipp Nimmermann 
+
+COO und Bereiche 
+
+Compliance und rechtliche Regelungen 
+
+AGB und Regelungen 
+
+
+
+Mitteilungen 
+
+Rundschreiben 
+
+Leitbild und Strategie 
+
+Die Bundesbank in Zahlen 
+
+Anfahrt 
+
+Hauptverwaltungen und Filialen 
+
+
+
+Baden-Württemberg 
+
+
+
+Filialen 
+
+Präsidentin 
+
+Beirat 
+
+Außenwirtschaft 
+
+
+Finanzaufsicht 
+
+Bonitätsanalyse 
+
+Bayern 
+
+
+
+
+Präsident 
+
+
+
+
+
+Berlin und Brandenburg 
+
+
+
+Filiale 
+
+
+
+
+
+
+Veröffentlichungen 
+
+Bremen, Niedersachsen und Sachsen-Anhalt 
+
+
+
+
+
+
+
+
+
+Daten, Analysen und Veröffentlichungen 
+
+Hamburg, Mecklenburg-Vorpommern und Schleswig-Holstein 
+
+
+
+
+
+
+
+
+
+Hessen 
+
+
+
+
+
+
+
+
+
+Nordrhein-Westfalen 
+
+
+
+
+
+
+
+
+
+
+Rheinland-Pfalz und Saarland 
+
+
+
+
+
+
+
+
+
+Sachsen und Thüringen 
+
+
+
+
+
+
+
+
+
+
+Forschung und Forschungsdaten 
+
+
+
+Forschungszentrum 
+
+
+
+Forschungsbeirat und Forschungsprofessoren 
+
+Forschungsgebiete und Programm 
+
+Personen 
+
+Research Brief 
+
+Diskussionspapiere 
+
+Referierte Publikationen 
+
+Seminare 
+
+Invited Speakers Series 
+
+Forschungsdaten- und Servicezentrum 
+
+
+
+Ihr Forschungsprojekt im FDSZ 
+
+Forschungsdaten 
+
+Über das FDSZ 
+
+INEXDA 
+
+Publikationen 
+
+Konferenzen 
+
+Studie zur wirtschaftlichen Lage privater Haushalte (PHF) 
+
+
+
+Konzept 
+
+Ergebnisse 
+
+Informationen für Haushalte 
+
+Fragen und Antworten 
+
+Datenschutz 
+
+infas 
+
+Informationen für Forschende 
+
+Studie zu Erwartungen von Privatpersonen (BOP‑HH) 
+
+Unternehmensstudie (BOP-F) 
+
+
+Bibliothek und Archiv 
+
+
+
+Bibliothek 
+
+Historisches Archiv 
+
+Europavillon 
+
+Kunst 
+
+
+
+Ausstellungen 
+
+Malerei und Papierarbeiten 
+
+Skulpturen und Installationen 
+
+Architektur und Kunst 
+
+Numismatik 
+
+
+
+Sammlung 
+
+Glanzstücke 
+
+Bildarchiv 
+
+
+
+Numismatische Fachbibliothek 
+
+
+Geldmuseum 
+
+
+
+Besucherinformationen 
+
+
+Vortragsveranstaltungen 
+
+Führungen 
+
+Workshops für Kinder und Jugendliche 
+
+Museumsrallyes 
+
+Geschichte 
+
+Internationaler Zentralbankdialog 
+
+
+
+Über uns 
+
+Internationale Zentralbankkurse 
+
+
+
+Anmeldeverfahren 
+
+Vergangene Kurse 
+
+Bilaterale Zusammenarbeit 
+
+EU-finanzierte Projekte 
+
+Häufig gestellte Fragen 
+
+Repräsentanzen 
+
+Newsletter 
+
+
+Aufgaben 
+
+© Europäische Zentralbank
+
+Digitaler Euro
+
+Informationen zum Projekt „Digitaler Euro“
+
+
+
+
+
+Geldpolitik 
+
+
+
+Geldpolitische Entscheidungen 
+
+Volkswirtschaftliche Analysen 
+
+Geldpolitischer Handlungsrahmen 
+
+Geldpolitische Tenderoperationen 
+
+
+
+Ausstehende Tenderoperationen 
+
+Tenderkalender und -system 
+
+Test Operational Readiness 
+
+Haupt- und längerfristige Refinanzierungsgeschäfte sowie Feinsteuerungsoperationen 
+
+Fremdwährungsgeschäfte 
+
+Historische Tenderoperationen 
+
+Notenbankfähige Sicherheiten 
+
+
+
+Zulassungskriterien 
+
+Aufgaben der Bundesbank 
+
+Sicherheiteneinreichung 
+
+Geschäftspartnerinformationen 
+
+Downloads 
+
+
+Geldpolitische Wertpapierankäufe 
+
+
+
+Asset Purchase Programme (APP) 
+
+Pandemic Emergency Purchase Programme (PEPP) 
+
+Wertpapierleihe im APP und PEPP (Securities Lending) 
+
+Transmission Protection Instrument (TPI) 
+
+Outright Monetary Transactions (OMT) 
+
+Abgeschlossene Programme 
+
+Mindestreserven 
+
+
+
+Rechtliche Grundlagen 
+
+Zinssätze und Reservesätze 
+
+Überschussreserven 
+
+Ständige Fazilitäten 
+
+
+Finanz- und Währungssystem 
+
+
+
+Finanzstabilität 
+
+
+
+Rolle der Bundesbank 
+
+Begriffe und Definitionen 
+
+Makroprudenzielle Überwachung (AFS) 
+
+Wohnimmobilienfinanzierungen privater Haushalte 
+
+Risiko- und Stabilitätsanalyse 
+
+Makroprudenzielle Instrumente 
+
+Forum für Finanzstabilität 
+
+Internationale Zusammenarbeit 
+
+
+
+ESRB und FSC 
+
+EU-Gremien 
+
+FSB 
+
+BIZ 
+
+CGFS 
+
+IMF 
+
+MDBs 
+
+G20 
+
+G7 
+
+Finanzstabilitätsbericht 
+
+
+
+
+Zielsetzung 
+
+
+
+
+Bundesbank und Bafin 
+
+Einheitlicher Aufsichtsmechanismus 
+
+Operative Aufgaben 
+
+
+
+Kapital- und Liquiditätsausstattung 
+
+Bankgeschäftliche Prüfungen 
+
+EBA 
+
+Baseler Ausschuss für Bankenaufsicht 
+
+Rechtsgrundlagen 
+
+
+
+EU-Gesetzgebung 
+
+Nationale Regelungen 
+
+Baseler Rahmenwerk 
+
+Einzelaspekte 
+
+
+
+Aufsichtsschwerpunkte 
+
+Diversity Benchmarking 
+
+Eignungsprüfung, Erlaubnisverfahren, Inhaberkontrolle 
+
+Eigenmittelanforderungen 
+
+
+
+Eigenmittel 
+
+Kreditrisiko 
+
+Operationelles Risiko 
+
+Marktrisiko 
+
+CVA-Risiko 
+
+Einlagensicherung 
+
+FinTech 
+
+Kredit­dienstleistungs­institute 
+
+Groß- und Millionenkredite 
+
+Liquidität 
+
+
+
+Aufsichtliche Meldungen der Institute zur LCR 
+
+Aufsichtliche Meldungen der Institute in Bezug auf die NSFR 
+
+Zusätzliche Parameter für die Liquiditätsüberwachung 
+
+Behandlung der Zentralbankreserven in der LCR 
+
+Liquiditäts­verordnung 
+
+Leverage Ratio 
+
+Makroprudenzielle Maßnahmen 
+
+MiCAR – Markets in Crypto-Assets Regulation 
+
+Offenlegung 
+
+Risikomanagement 
+
+
+
+BAIT / DORA 
+
+Cloud-Auslagerungen 
+
+Interne Governance 
+
+ICAAP / ILAAP 
+
+MaRisk 
+
+Maschinelle Lernverfahren 
+
+Institutsvergütung 
+
+Zinsänderungsrisiken 
+
+Sanierung und Abwicklung 
+
+SREP – Supervisory Review and Evaluation Process 
+
+Sustainable Finance 
+
+Wertpapier- und Finanzdienstleistungsinstitute 
+
+Zahlungsinstitute und E-Geld-Institute 
+
+Fachgremien 
+
+Analysen und Perspektiven 
+
+Dokumentation 
+
+Bargeld 
+
+
+
+Bargeldstrategie des Eurosystems 
+
+Euro-Banknoten 
+
+
+
+Forschung und Entwicklung 
+
+Hauptmerkmale 
+
+5 Euro 
+
+10 Euro 
+
+20 Euro 
+
+50 Euro 
+
+100 Euro 
+
+200 Euro 
+
+500 Euro 
+
+Euro-Münzen 
+
+
+
+Reguläre Umlaufmünzen 
+
+2-Euro-Gedenkmünzen 
+
+Sammlermünzen 
+
+Ausländische Banknoten und Münzen, Edelmetalle 
+
+DM-Banknoten und -Münzen 
+
+Beschädigtes Geld 
+
+Falschgeld 
+
+
+
+Falschgelderkennung 
+
+Schulungen 
+
+Leitfaden Münzen 
+
+Prüfgeräte 
+
+Abbildungsvorschriften 
+
+Dienstleistungsangebot 
+
+
+
+Für Bargeldgeschäftspartner 
+
+Für Andere (Jedermann) 
+
+Für Zentralbanken 
+
+CashEDI 
+
+
+
+Allgemeine Informationen 
+
+
+
+Datenaustausch 
+
+Leistungsumfang WebEDI/Filetransfer 
+
+ExtraNet 
+
+Downloads und Videoanleitungen 
+
+Zugang CashEDI 
+
+Testzentrum CashEDI 
+
+Bargeldrecycling 
+
+
+
+Rechtliche Rahmenbedingungen 
+
+Vor-Ort-Kontrollen 
+
+Münzrollenfertiger 
+
+Bargeldbearbeitungssysteme 
+
+Meldung statistischer Daten 
+
+
+
+Filetransfer 
+
+WebCRCMV 
+
+Vordrucke Banknotenrecycling 
+
+Vordrucke Münzrecycling 
+
+Ökologische Nachhaltigkeit 
+
+Veranstaltungen 
+
+Unbarer Zahlungsverkehr 
+
+
+
+
+
+
+Auf einen Blick 
+
+Stand der Dinge 
+
+FAQ – Digitaler Euro 
+
+TARGET 
+
+
+
+Die TARGET-Services 
+
+Gemeinsame Komponenten der TARGET-Services 
+
+Rechtlicher Rahmen 
+
+Gremienarbeit 
+
+Zugangsgeschützter Bereich 
+
+T2 
+
+TARGET2-Securities 
+
+TIPS 
+
+ECMS 
+
+Sonstige Sicherheitenstellungen 
+
+PSD2 
+
+EMZ 
+
+
+
+SEPA-Clearer 
+
+
+
+Teilnahme 
+
+Entgelte und Betriebszeiten 
+
+SCL-Directory 
+
+Nationale Scheckabwicklung 
+
+
+
+
+
+Hausbankverfahren 
+
+
+
+HBV-Individual 
+
+HBV-SEPA 
+
+HBV-Echtzeit 
+
+HBV-IMPay 
+
+Betriebszeiten 
+
+Kommunikation 
+
+Korrespondenzbankgeschäft 
+
+Überwachung 
+
+
+
+Business Continuity 
+
+TIBER-DE 
+
+Trigger Solution 
+
+Serviceangebot 
+
+
+
+
+Prüfzifferberechnung 
+
+IBAN-Regeln 
+
+Kundentestzentrum 
+
+SEPA 
+
+
+
+Vordrucke 
+
+
+
+
+Analyse 
+
+
+amplus 
+
+Themen 
+
+Statistiken 
+
+Neues Statistik-Portal für Zeitreihen
+
+Das neue Statistik-Portal präsentiert Zeitreihen, Echtzeitdaten und weitere statistische Daten in einem modernen, übersichtlichen Layout.  
+
+
+
+
+
+
+
+
+Zahlungsbilanz 
+
+Auslandsvermögen und -verschuldung 
+
+Dienstleistungshandel 
+
+Direktinvestitionen 
+
+
+
+Transaktionswerte 
+
+Bestandsangaben 
+
+Auslandsunternehmenseinheiten (FATS) 
+
+Banken und andere finanzielle Unternehmen 
+
+
+
+Banken 
+
+
+
+Bilanzpositionen 
+
+Ertragslagedaten 
+
+Auslandspositionen der Banken 
+
+Geldmengenaggregate 
+
+OTC-Derivatestatistik 
+
+Triennial Central Bank Survey 
+
+Investmentgesellschaften 
+
+Pensionseinrichtungen 
+
+Verbriefungszweckgesellschaften 
+
+Versicherungen 
+
+Zahlungsverkehr 
+
+Geld- und Kapitalmärkte 
+
+
+
+Euro-Geldmarkt 
+
+Wertpapierbestände 
+
+Wertpapieremissionen 
+
+Zinssätze und Renditen 
+
+
+
+Notenbankzinssätze 
+
+Geldmarktsätze 
+
+Umlaufsrenditen 
+
+Kurse, Renditen der Bundeswertpapiere 
+
+Zinsstruktur am Rentenmarkt 
+
+Abzinsungszinssätze 
+
+Einlagen- und Kreditzinssätze 
+
+Euro Short-Term Rate (€STR) 
+
+Realzinssätze auf Bankeinlagen 
+
+Erwartete Realzinssätze 
+
+Gesamtwirtschaftliche Rechenwerke 
+
+
+
+Volkswirtschaftliche Gesamtrechnungen 
+
+Finanzierungsrechnung 
+
+Vermögensbilanzen 
+
+Indikatorensätze 
+
+
+
+Indikatorensystem Wohnimmobilienmarkt 
+
+Indikatorensystem Gewerbeimmobilienmarkt 
+
+Financial Soundness Indicators 
+
+SDDS Plus 
+
+Lange Zeitreihen 
+
+Konjunktur und Preise 
+
+
+
+Produktion 
+
+Auftragseingang und -bestand 
+
+Umsätze 
+
+Beschäftigung und Arbeitsmarkt 
+
+Tarifverdienste und Arbeitskosten 
+
+Harmonisierter Verbraucherpreisindex 
+
+Nationale Erzeuger- und Verbraucherpreise 
+
+Außenhandelspreise 
+
+Gewerbeimmobilienpreisindex 
+
+Wohnimmobilien- und Bauleistungspreise 
+
+Wöchentlicher Aktivitätsindex 
+
+Nachhaltigkeit 
+
+Öffentliche Finanzen 
+
+
+
+Maastricht‑Defizit und ‑Schuldenstand 
+
+Haushaltsentwicklung in Deutschland (VGR) 
+
+Haushaltsentwicklung in Deutschland (Finanzstatistik) 
+
+Unternehmen und private Haushalte 
+
+Wechselkurse 
+
+
+
+Devisenkurse, Euro-Referenzkurse, sonstige Wechselkurse 
+
+Effektive Wechselkurse 
+
+Zeitreihen und Echtzeitdaten 
+
+Service 
+
+© Maria Lungwitz
+
+Bankleitzahlen-Suche
+
+Suchen Sie im aktuell gültigen Verzeichnis der Bankleitzahlen.
+
+
+
+
+
+Bankdienstleistungen für Zentralbanken 
+
+Banken und Unternehmen 
+
+
+
+Bund Bietungs-System (BBS) 
+
+
+
+Aktuelle Auktionen 
+
+Betriebs- und Supportzeiten 
+
+
+Geschäftsbedingungen 
+
+Testumgebung 
+
+Collateralmanagement Access Portal (CAP) 
+
+
+
+
+
+CERT-Bundesbank 
+
+ESM/EFSF Bietungs-System (EBS) 
+
+
+
+
+
+
+
+Gläubiger­versam­mlungen 
+
+Grenzüberschreitende Nutzung von Kreditforderungen (ECMS) 
+
+
+
+
+
+
+Häufig gestellte Fragen (FAQ) 
+
+Mobilisation and Administration of Credit Claims (MACCs) 
+
+
+
+
+
+
+
+OffenMarkt Tender Operations-System (OMTOS) 
+
+
+
+Allgemeine Informationen zu OMTOS 
+
+Ansprechpartner 
+
+
+
+Geschäfts­bedingungen 
+
+Neukundeninformation 
+
+Public Key Infrastructure (PKI) 
+
+
+
+Certificate Policy (CP) und Certification Practice Statement (CPS) 
+
+Erläuterungen zur E-Mail-Sicherheit 
+
+Beschaffungen 
+
+Bundeswertpapiere 
+
+
+
+Einmalemissionen 
+
+Emissionsbedingungen 
+
+Emissionskalender des Bundes 
+
+Tenderverfahren 
+
+Kurse und Renditen 
+
+Stripping 
+
+NExt 
+
+
+Finanzsanktionen 
+
+
+
+Sanktionsregimes 
+
+Formulare 
+
+Immobilienmanagement 
+
+
+
+Objekte 
+
+Mediathek 
+
+Meldewesen 
+
+
+
+
+
+
+Einreichungsfrist 
+
+Elektronische Einreichung 
+
+
+
+Meldenummer 
+
+
+AMS 
+
+XML- und CSV-Dateien 
+
+Erläuterungen zum Meldewesen 
+
+Information Privatpersonen 
+
+
+Schlüsselverzeichnisse 
+
+
+
+
+Europäisches Meldewesen 
+
+Nationales Meldewesen 
+
+PRISMA: Aufsichtliche Meldestrecke 
+
+Formate (XBRL und XML) 
+
+Finanzaufsicht Formular-Center 
+
+Bankenstatistik 
+
+
+
+Kundensystematik 
+
+Formate XML 
+
+ExtraNet / NExt 
+
+
+Neufassung der EZB-Verordnungen 
+
+Bankenstatistik Formular-Center 
+
+Bankenstatistik Rundschreiben 
+
+
+
+
+Formate (XML) 
+
+Sonstige rechtliche Grundlagen 
+
+Mitarbeiter/-innen der Bundesbank 
+
+
+Schlichtungsstelle 
+
+Schule und Bildung 
+
+
+
+Unterrichtsmaterialien 
+
+
+
+Sekundarstufe II 
+
+Sekundarstufe I 
+
+Primarstufe 
+
+Grafiken für den Unterricht 
+
+Erklärfilme 
+
+Interaktive Angebote 
+
+Vorträge und Lehrkräftefortbildung 
+
+Termine 
+
+Presse 
+
+© Frank Rumpenhorst
+
+
+Im Pressebereich finden Sie Pressemitteilungen, Reden, Gastbeiträge und Interviews von Mitgliedern des Vorstands der Deutschen Bundesbank sowie weiteres Pressematerial. Für Journalistinnen und Journalisten steht ein zugangsgeschützter Pressebereich zur Verfügung.
+
+
+
+
+
+Pressemitteilungen 
+
+
+
+
+Europäische Zentralbank 
+
+EFSF/ESM 
+
+Reden 
+
+Interviews 
+
+Gastbeiträge 
+
+Stellungnahmen 
+
+Pressematerial 
+
+
+
+
+Footage 
+
+
+60 Jahre 
+
+Pressetermine 
+
+Pressekontakt 
+
+Vorstandskalender 
+
+
+© Nils Thies
+
+Schülerbuch „Geld und Geldpolitik“
+
+Das Schülerbuch für die Sekundarstufe II informiert über grundlegende Zusammenhänge und aktuelle Entwicklungen rund um Geld, Währung und Zentralbank.
+
+
+
+
+
+Berichte und Studien 
+
+
+Forschung 
+
+
+
+Karriere 
+
+Advent von besonderem Wert
+
+Unser Adventskalender auf Instagram mit Gewinnspiel. Reinschauen und mitmachen! 
+
+
+© Personalwerk
+
+Jobportal
+
+jobportal.bundesbank.de 
+
+
+
+
+
+Arbeitgeber Bundesbank 
+
+
+
+Jobstorys 
+
+Vielfalt, Gleichstellung & Inklusion 
+
+Bundesweite Standorte 
+
+Fachrichtungen 
+
+
+
+Informationstechnologie 
+
+
+
+Payment Systems IT 
+
+Journey to Cloud 
+
+
+
+Wir wollen in die Cloud 
+
+Der Weg dorthin 
+
+Wirtschaft und Bankwesen 
+
+Data Science 
+
+Geldbearbeitung 
+
+Technischer Gebäudebetrieb 
+
+Einstiegsoptionen 
+
+
+
+Direkteinstieg 
+
+Traineeprogramme 
+
+
+
+Traineeprogramm (Bachelor) 
+
+Traineeprogramm IT (Bachelor) 
+
+Traineeprogramm (Master) 
+
+Duale Studiengänge 
+
+
+
+Zentralbankwesen (BWL) / HS Bundesbank 
+
+Betriebswirtschaft / HS Mainz 
+
+Business Management / OTH Regensburg 
+
+BWL (Bank) / DHBW Stuttgart 
+
+BWL (Digital Business Management) / DHBW Karlsruhe 
+
+Angewandte Informatik / HS Mainz 
+
+Angewandte Informatik / DHBW Mosbach 
+
+Wirtschaftsinformatik / DHBW Stuttgart 
+
+Ausbildungsgänge 
+
+
+
+Kaufleute für Büromanagement 
+
+Mittlerer Bankdienst (Zentrale) 
+
+Mittlerer Bankdienst (Geldbearbeitung) 
+
+Köchin/Koch 
+
+Anlagenmechaniker*in für Sanitär-, Heizungs- und Klimatechnik 
+
+Elektroniker*in für Geräte und Systeme 
+
+Praktika und Werkstudierende 
+
+
+
+Schulpraktika 
+
+Hochschulpraktika 
+
+Werkstudentische Tätigkeit 
+
+Fragen zur Bewerbung 
+
+
+
+
+
+
+Startseite 
+
+
+
+
+Seite drucken 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Suche nach Pressemitteilungen der Deutschen Bundesbank
+
+Allgemeine Suche 
+
+
+Filter einblenden Filter ausblenden 
+
+Thema 
+
+alle 
+ Bürgerangebote 
+ Dienstleistungen 
+ Konjunktur und Wirtschaft 
+ Währungsreserven 
+
+Herausgeber 
+
+ Deutsche Bundesbank
+
+Deutsche Bundesbank und andere Institutionen
+
+Deutsche Bundesbank und BaFin
+
+Deutsche Bundesbank und BMF
+
+Zeitraum 
+
+von 
+
+bis 
+
+Zurücksetzen 
+ Filtern 
+
+1698 Beiträge 
+
+Sortieren nach 
+
+Aktualität ⬆ 
+ Aktualität ⬇ 
+ Titel ⬇ 
+ Titel ⬆ 
+ Relevanz 
+
+Deutschland-Prognose der Bundesbank: Deutsche Wirtschaft im Aufschwung
+ Staatsausgaben stützen Konjunktur – Inflation bleibt erhöht 
+
+18.12.2026 
+
+Pressemitteilung
+
+
+Die Deutsche Bundesbank erwartet in ihrer aktuellen Deutschland-Prognose einen anhaltenden Aufschwung.  Die Konjunktur zeigte sich stärker als in der Juni-Prognose erwartet , erklärte Bundesbankpräsident Joachim Nagel.  Der Aufschwung wird in den kommenden Jahren von drei Triebkräften getragen: Höhere Staatsausgaben, steigende Exporte sowie eine sich nach und nach erholende private Binnennachfrage.  Entgegen den Erwartungen aus dem Juni bleibe die Inflation aber vor allem wegen der gestiegenen Energiepreise und deren Wirkungen auf andere Güterpreise noch längere Zeit erhöht, so Nagel.
+
+Deutschland-Prognose der Bundesbank: Deutsche Wirtschaft im Aufschwung ⟨https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294⟩ 
+
+Moderater Nettoabsatz deutscher Rentenpapiere im Oktober 2026
+
+11.12.2026 
+
+
+
+Im Oktober 2026 lag das Emissionsvolumen am deutschen Rentenmarkt mit einem Brutto-Absatz von 152,4 Mrd € deutlich über dem Vormonat (137,4 Mrd €). Nach Abzug der im Vergleich zum Vormonat höheren Tilgungen und unter Berücksichtigung der Eigenbestandsveränderungen der Emittenten wurden inländische Schuldverschreibungen für netto 17,6 Mrd € begeben. Der Umlauf ausländischer Schuldverschreibungen in Deutschland sank im Berichtsmonat um 17,1 Mrd €, sodass der Gesamtumlauf von Schuldtiteln am deutschen Markt um 0,5 Mrd € zunahm. 
+
+Moderater Nettoabsatz deutscher Rentenpapiere im Oktober 2026 ⟨https://www.bundesbank.de/de/presse/pressemitteilungen/moderater-nettoabsatz-deutscher-rentenpapiere-im-oktober-2026-1018476⟩ 
+
+Die deutsche Zahlungsbilanz im Oktober 2026
+
+
+
+
+Die deutsche Leistungsbilanz verzeichnete im Oktober 2026 einen Überschuss von 14,2 Mrd €. Das Ergebnis lag um 7,5 Mrd € unter dem Niveau des Vormonats. Dazu trug vor allem ein geringerer Aktivsaldo im Warenhandel bei. Hinzu kam ein kleineres Plus im Bereich der „unsichtbaren“ Leistungstransaktionen, die neben Dienstleistungen auch Primär- und Sekundäreinkommen umfassen.
+
+Die deutsche Zahlungsbilanz im Oktober 2026 ⟨https://www.bundesbank.de/de/presse/pressemitteilungen/die-deutsche-zahlungsbilanz-im-oktober-2026-1018436⟩ 
+
+Neuer Beauftragter für Corporate Governance der Deutschen Bundesbank
+
+03.12.2026 
+
+
+
+Der Vorstand der Deutschen Bundesbank hat Professor Dr. Norbert Nolte zum 1. Dezember 2026 zum Beauftragten für Corporate Governance der Bundesbank ernannt.
+
+Neuer Beauftragter für Corporate Governance der Deutschen Bundesbank ⟨https://www.bundesbank.de/de/presse/pressemitteilungen/neuer-beauftragter-fuer-corporate-governance-der-deutschen-bundesbank-945108⟩ 
+
+MAS und Deutsche Bundesbank treiben die Konnektivität bei der grenzüberschreitenden Abwicklung von digitalen Vermögenswerten voran
+ Gemeinsame Pressemitteilung der Monetary Authority of Singapore und der Deutschen Bundesbank 
+
+16.11.2026 
+
+
+Singapur
+
+
+Die Monetary Authority of Singapore ( MAS ) und die Deutsche Bundesbank haben die Konnektivität zwischen ihren Abwicklungslösungen für digitale Vermögenswerte in ihren jeweiligen Testumgebungen erfolgreich getestet. Auf diese Weise soll die Abwicklung von Geschäften zwischen Finanzinstitutionen zwischen Singapur und Deutschland über verschiedene Währungen und Betriebszeiten hinweg erleichtert werden. 
+
+MAS und Deutsche Bundesbank treiben die Konnektivität bei der grenzüberschreitenden Abwicklung von digitalen Vermögenswerten voran ⟨https://www.bundesbank.de/de/presse/pressemitteilungen/mas-und-deutsche-bundesbank-treiben-die-konnektivitaet-bei-der-grenzueberschreitenden-abwicklung-von-digitalen-vermoegenswerten-voran-1016346⟩ 
+
+Hoher Nettoabsatz von Schuldverschreibungen am deutschen Rentenmarkt im September 2026
+
+12.11.2026 
+
+
+
+Die Bruttoemissionen am deutschen Rentenmarkt lagen im September 2026 mit 137,4 Mrd € über dem Wert des Vormonats (121,0 Mrd €). Nach Berücksichtigung der Tilgungen und der Eigenbestandsveränderungen der Emittenten stieg der Umlauf heimischer Rentenwerte um 22,0 Mrd € (August: 9,0 Mrd €).
+
+Hoher Nettoabsatz von Schuldverschreibungen am deutschen Rentenmarkt im September 2026 ⟨https://www.bundesbank.de/de/presse/pressemitteilungen/hoher-nettoabsatz-von-schuldverschreibungen-am-deutschen-rentenmarkt-im-september-2026-1015802⟩ 
+
+Die deutsche Zahlungsbilanz im September 2026
+
+
+
+
+Die deutsche Leistungsbilanz verzeichnete im September 2026 einen Überschuss von 18,7 Mrd €. Das Ergebnis lag um 7,6 Mrd € über dem Niveau des Vormonats. Dahinter standen ein höherer Aktivsaldo im Warenhandel und insbesondere der Umschwung ins Plus im Bereich der „unsichtbaren“ Leistungstransaktionen, die neben Dienstleistungen auch Primär- und Sekundäreinkommen umfassen.
+
+Die deutsche Zahlungsbilanz im September 2026 ⟨https://www.bundesbank.de/de/presse/pressemitteilungen/die-deutsche-zahlungsbilanz-im-september-2026-1015818⟩ 
+
+Bundesbank: Risiken für die Finanzstabilität bleiben erhöht
+ Finanzstabilitätsbericht 2026 sieht Herausforderungen durch hohe Marktbewertungen, steigende Kreditrisiken und Staatsschulden sowie künstliche Intelligenz 
+
+
+
+
+Das deutsche Finanzsystem zeigt sich widerstandsfähig – agiert jedoch in einem von geopolitischen Spannungen geprägten Umfeld. Erhöhte Risiken ergeben sich aus den hohen Bewertungen an den Finanzmärkten, steigenden Kreditrisiken, Verwundbarkeiten bei der Immobilienfinanzierung, hohen Staatsschulden und der steigenden Bedeutung von Private Credit . Zudem verschärfen Künstliche Intelligenz und hybride Bedrohungen die Gefahr von Cyber angriffen auf kritische Finanzdienstleistungen.
+
+Bundesbank: Risiken für die Finanzstabilität bleiben erhöht ⟨https://www.bundesbank.de/de/presse/pressemitteilungen/bundesb
+
+[… gekürzt: 1314 weitere Zeichen.]
+
+==============================================================================
+QUELLE: https://www.destatis.de/DE/Presse/Pressemitteilungen/_inhalt.html
+==============================================================================
+STATUS: 403 – nicht abrufbar
+
+==============================================================================
+QUELLE: https://www.ecb.europa.eu/press/html/index.en.html
+==============================================================================
+STATUS: 200
+DATUM:  Sat, 19 Dec 2026 05:29:54 GMT
+------------------------------------------------------------------------------
+Publications by date 
+
+Skip to: 
+ Skip to navigation 
+ Skip to content 
+ Skip to footer 
+
+EN 
+
+Български Čeština Dansk Deutsch Eλληνικά English Español Eesti keel Suomi Français Gaeilge Hrvatski Magyar Italiano Lietuvių Latviešu Malti Nederlands Polski Português Română Slovenčina Slovenščina Svenska 
+
+Menu
+
+Monetary policy & markets 
+
+Our monetary policy strategy, the tools we use and the impact they have
+
+Overview of monetary policy and markets 
+
+Quick links
+
+What is monetary policy? 
+
+Strategy review 
+
+Asset purchase programmes 
+
+Latest monetary policy press conference
+
+17 December 2026
+
+Introduction Benefits of price stability 
+ Scope of monetary policy 
+ Transmission mechanism 
+
+Decisions, statements & accounts 
+ Monetary policy strategy Strategy review 
+ Medium-term orientation 
+ Two per cent inflation target 
+
+Economic, monetary and financial analysis Economic analysis 
+ Monetary and financial analysis 
+
+Monetary policy operations Open market operations TLTROs 
+
+Asset purchase programmes Securities lending 
+
+Pandemic emergency purchase programme 
+ Standing facilities 
+ Minimum reserves Two-tier system 
+
+Euro central bank liquidity lines Swap lines 
+ EUREP 
+ Chronology of Eurosystem liquidity lines 
+
+Emergency liquidity assistance (ELA) 
+ Liquidity analysis 
+ Collateral Eligibility criteria and assessment Marketable assets 
+ Non-marketable assets 
+
+List of eligible marketable assets User guide 
+
+Collateral management Eligible SSSs 
+ Eligible links 
+ Eligible triparty agents 
+
+Risk mitigation ECAF 
+ Risk control 
+ Haircut categories 
+ Valuation 
+
+Loan-level requirements 
+ Contacts 
+
+Structure of the euro area economy Economic policy 
+ Fiscal policies 
+ External trade 
+ Effective exchange rates 
+ Financial structure 
+ Financial markets 
+ Financial intermediaries 
+ Economic diversity 
+ Labour market 
+
+Market contact groups Bond market (BMCG) 
+ Money market (MMCG) 
+ Debt Issuance Market Contact Group (DIMCG) 
+ ECB Operations managers group (ECB OMG) 
+ Foreign exchange (FXCG) 
+ Institutional Investor Dialogue (IID) 
+ Monetary Analysis Contact Group (MACG) 
+
+Payments & financial stability 
+
+Insights into our work on financial stability and payments and market infrastructures
+
+Overview of payments and financial stability 
+
+
+Digital euro 
+
+Payments news & events 
+
+Market contact groups 
+
+TARGET professional use documents and links 
+
+Latest Financial Stability Review
+
+18 November 2026
+
+Payments 
+ TARGET Services Shared features 
+ T2 Facts and figures 
+ Governance 
+
+T2S Governance 
+ Facts and figures 
+ Pricing 
+
+TIPS Cross-border payments 
+ Onboarding 
+
+ECMS Governance 
+
+Pontes Governance 
+
+TARGET professional use documents & links Shared features documents & links 
+ T2 documents & links 
+ T2S documents & links 
+ TIPS documents & links 
+ ECMS documents & links 
+ Pontes documents & links 
+
+Tokenisation and DLT Appia Governance 
+
+Stakeholder engagement Standardisation 
+ Public-private partnerships 
+
+Exploratory work 
+
+Retail payments Retail payments strategy 
+ ECB as a catalyst 
+ SEPA 
+ Instant payments 
+
+Collateral management harmonisation SCoRE 
+ Implementation 
+ FAQ 
+ AMI-SeCo 
+
+Cyber resilience Financial market infrastructures 
+ TIBER-EU 
+ Euro Cyber Resilience Board 
+
+Oversight Payment systems 
+ TARGET2-Securities 
+ Electronic payments 
+ Securities settlement systems and central counterparties 
+ Critical service providers 
+ Correspondent and custodian banks 
+ SecuRe Pay forum 
+
+Reserve management services Key aspects 
+ Range of services 
+
+Cash professionals Cash handling Authentication devices 
+ Recirculation of banknotes 
+
+Common detector interface specifications 
+ Banknote manufacturer accreditation 
+
+Financial stability 
+ Introduction to financial stability 
+ Macroprudential Measures 
+ Financial stability contact groups 
+
+Statistics 
+
+Access to all ECB statistics and background information
+
+Overview of ECB statistics 
+
+
+Key figures 
+
+ECB Data Portal 
+
+Statistical releases 
+
+THE ECB BLOG - Improved data: how climate change impacts banks
+
+18 April 2024
+
+--> 
+
+PRESS RELEASE - ECB launches pilot project for research access to confidential statistical data
+
+13 March 2025
+
+Frequently accessed 
+ Euro exchange rates 
+ Key ECB interest rates 
+ Euro short-term rate (€STR) Interest rate benchmarks Working group on euro risk-free rates 
+
+Inflation 
+ Euro area yield curves 
+ All statistics & background 
+ All key statistics 
+ All data services 
+ Data reporting & standards Governance and quality framework 
+ Co-operation and standards 
+ Banks’ data reporting DPM Alliance 
+ IReF 
+ JBRC 
+ BIRD 
+
+AnaCredit AnaCredit Q&A 
+
+Public consultations 
+ Banking industry dialogue on ESCB statistics and integrated reporting 
+ SDMX – statistical data exchange model 
+ INEXDA - granular data network 
+
+The euro 
+
+All you need to know about our common currency
+
+Overview of the euro 
+
+
+Cash professionals 
+
+Banknote and coins
+ statistics 
+
+Euro exchange
+ rates 
+
+Banknote facts and figures 
+
+Selected design of future banknotes
+
+1 January 2026
+
+Digital euro What it is Digital euro and privacy 
+
+How it works 
+ Why we need it 
+ Innovation platform 
+ Pilot 
+ Timeline and progress 
+ In-depth information Governance and stakeholder engagement 
+ Technical documents and research 
+ Scheme rulebook 
+
+Frequently asked questions 
+
+Cash 
+ The Eurosystem cash strategy The role of cash 
+ Issuance and circulation 
+ Access to and acceptance of cash 
+
+Banknotes Future banknotes Selected design 
+
+Current banknotes Denominations 
+ Design elements 
+ Security features 
+
+ Anti-counterfeiting 
+ Banknote production and stocks 
+ Damaged and inked-stained banknotes 
+ Environment, health and safety Product environmental footprint 
+
+Research and development 
+ Images and reproduction rules 
+ Information and training materials 
+
+Coins €2 
+ €1 
+ 50 cent 
+ 20 cent 
+ 10 cent 
+ 5 cent 
+ 2 cent 
+ 1 cent 
+ Common sides 
+ €2 commemorative coins 
+ Collector coins 
+
+Joining the euro area Bulgaria (2026) 
+ Croatia (2023) 
+ Lithuania (2015) 
+ Latvia (2014) 
+ Estonia (2011) 
+ Slovakia (2009) 
+ Cyprus (2008) 
+ Malta (2008) 
+ Slovenia (2007) 
+ Initial changeover (2002) 
+
+Exchanging national cash Austria 
+ Belgium 
+ Bulgaria 
+ Croatia 
+ Cyprus 
+ Estonia 
+ Finland 
+ France 
+ Germany 
+ Greece 
+ Ireland 
+ Latvia 
+ Italy 
+ Lithuania 
+ Luxembourg 
+ Malta 
+ The Netherlands 
+ Portugal 
+ Slovakia 
+ Slovenia 
+ Spain 
+
+Visually impaired people 
+
+Research 
+
+In-depth studies and expert analyses covering diverse topics and fields
+
+Overview of ECB research 
+
+
+Conferences & seminars 
+
+Opportunities for researchers 
+
+Research Bulletin
+
+Economic research Research agenda Monetary policy, strategy and implementation 
+ Fiscal policy and governance within EMU 
+ International macro and finance 
+ Real sector and microeconomic analysis 
+ Forecasting and business cycle analysis 
+ Macro-finance, systemic risk and macroprudential policy 
+ Financial institutions, microprudential policy, financial markets and payments 
+
+Opportunities for researchers Wim Duisenberg Fellowship 
+ Regular Research Visitors 
+ Lamfalussy Fellowship 
+ Summer Research Graduate Programme 
+ Student Research Traineeship Programme 
+
+Legal Research Legal conferences and seminars 
+ Legal Research Programme 
+
+Research papers Papers by authors 
+
+ECB researchers 
+ Research networks 
+
+News & publications 
+ News & Publications
+
+Browse all news & publications 
+
+News 
+ Press releases 
+ Speeches 
+ Interviews 
+ The ECB Blog 
+ Podcasts & webcasts 
+ Press hub 
+
+Publications 
+ Governing Council decisions Monetary policy decisions 
+ Other decisions 
+
+Monetary policy accounts 
+ Economic Bulletin Articles 
+ Focus 
+ Monthly Bulletin 
+
+Macroeconomic projections 
+ Annual reports & financial statements Annual Report Annual Accounts 
+ Eurosystem balance sheet 
+
+Weekly financial statements Disaggregated data 
+
+Financial stability publications Financial Stability Review Special features & boxes 
+
+Macroprudential Bulletin 
+
+Research publications Research Bulletin 
+ Working papers 
+ Discussion papers 
+ Occasional papers 
+ Legal working papers 
+ Statistics papers 
+
+Other publications Letters to MEPs 
+ Convergence Report 
+ International Role of the Euro 
+
+Events & calendars 
+ Monetary policy press conference Monetary policy statements 
+ Monetary policy statements at a glance 
+
+Conferences & seminars Forum on Central Banking Young Economist Prize 
+ Past editions 
+
+Civil society engagement 
+
+Calendars Weekly schedule 
+ Meetings of the Governing Council and the General Council 
+ Statistical calendars Money, banking and financial markets 
+ Euro area economic and financial developments by institutional sector 
+ External transactions and positions 
+ Prices, output, demand and labour 
+ Government finance 
+ Supervisory and prudential statistics 
+
+Eurosystem's tender operations 
+ Reserve maintenance period 
+
+ECB banking supervision 
+
+About us 
+
+
+All about us 
+ Our leadership Executive Board 
+ Governing Council 
+ General Council 
+ Supervisory Board 
+
+Our organisation ECB, ESCB and the Eurosystem ECB mission 
+ Eurosystem mission 
+ Strategic intents 
+ Organisational principles 
+
+Our tasks and responsibilities Monetary policy 
+ Financial stability and macroprudential policy Our tasks 
+ Strategy 
+ Institutional framework 
+
+Banknotes 
+ Payments & securities 
+ European relations European cooperation 
+ EMU economic governance 
+
+International affairs International relations and analysis 
+ International central bank cooperation 
+
+Foreign reserves and own funds 
+ Foreign exchange operations 
+
+Organisation chart of the ECB 
+ Capital subscription 
+ Corporate governance 
+ Eurosystem financial literacy network 
+
+Our values Independence 
+ Transparency 
+ Integrity Ethics Network of Multilateral Organizations (ENMO) 
+
+Accountability 
+
+Our history, arts and culture Our history 25 years of the ECB 
+ Economic and Monetary Union 
+ EU enlargement 
+ European Union 
+
+Archives Committee of Governors 
+ European Monetary Cooperation Fund 
+ Delors Committee 
+ European Monetary Institute 
+ European Central Bank 
+
+Arts and culture 
+
+Our legal framework EUR-Lex - Frequently asked questions 
+
+Climate change and the ECB Our climate and nature plan 
+ Climate-related financial disclosures 
+ Managing climate-related risks 
+ Supporting the green transition 
+ Fostering wider action 
+ Our approach 
+ Environmental protection 
+ Climate Insurance Protection Gap 
+
+Sanctions imposed by the ECB 
+ Procurement Tenders 
+ Archive 
+ Electronic tendering system 
+
+Access to documents Public Register of Documents 
+
+Contacts Address 
+ ECB public holidays 
+
+ECB & You 
+
+
+All about ECB & You 
+ Explainers Key things to know about the ECB 
+ ECB and beyond 
+ Our currency, the euro 
+ Making payments 
+ Monetary policy 
+ Unconventional monetary policy instruments 
+ Banking supervision 
+ Climate change and the ECB 
+
+Test your knowledge 
+ Youth initiatives Girls' IT Bootcamp 
+
+Financial literacy in Europe The gender gap in financial literacy 
+
+Everyone needs stability 
+ ECB & You broadcasts 
+ ECB in Frankfurt 
+ Ask us 
+ Visit us Main building 
+
+Careers 
+
+
+All about careers 
+ Vacancies 
+ Who we are About the ECB 
+ Meet our people 
+ Life in Frankfurt 
+ Values at work 
+
+Why we value diversity Women@ECB 
+ Diversity networks 
+
+What we offer Benefits & rewards 
+ Contract types Fixed-term 
+ Short-term 
+ ESCB/IO 
+ Other 
+
+Traineeship 
+ Graduate programme 
+ ECB Scholarship for Women 
+ ECB Scholarship for Ukrainian graduates 
+
+How you can join us How to apply 
+ How we hire 
+ You have been selected, what next? Fixed-term employee 
+ Short-term employee 
+ Trainee 
+ Cost-free secondee 
+
+FAQs 
+
+Search 
+
+
+ANYTIME 
+
+PAST MONTH 
+
+PAST YEAR 
+
+Search Options
+
+Image Preview
+
+Sort by 
+
+
+Suggestions 
+
+Search Results
+
+Home 
+ Media 
+ Explainers 
+ Research & Publications 
+ Monetary Policy 
+ The €uro 
+ Payments & Markets 
+
+
+
+Relevance 
+
+Date 
+
+All news & publications
+
+All pages in this section
+
+Are you happy with this page?
+
+Yes 
+ No 
+
+What made you unhappy?
+
+Page not working 
+ Information not useful 
+ Design not attractive 
+ Something else 
+
+Thank you for letting us know!
+
+Useful links
+
+
+Work with us 
+
+
+Press photos 
+
+
+Where to find us 
+
+Using our site
+
+Disclaimer & Copyright 
+
+Privacy statement 
+
+Language policy 
+
+ Technical updates 
+
+Responsible disclosure 
+
+Corporate Policies
+
+Data Protection 
+
+Privacy statement for the website 
+
+Cookies policy 
+
+Accessibility statement 
+
+
+Contact
+
+
+Address 
+
+Public holidays 
+
+
+Site directory 
+
+Copyright 2026, European Central Bank
+
+Follow us
+
+
+Back to top -->
+
+Our website uses cookies
+
+We use functional cookies to store user preferences; analytics cookies to improve website performance; third-party cookies set by third-party services integrated into the website. You have the choice to accept or reject them. For more information or to review your preference on the cookies and server logs we use, we invite you to:
+
+Read our privacy statement ⟨https://www.ecb.europa.eu/services/data-protection/privacy-statements/html/ecb.privacy_statement_website.en.html⟩ Learn more about how we use cookies ⟨https://www.ecb.europa.eu/services/data-protection/privacy-statements/html/ecb.privacy_statement_cookiepolicy.en.html⟩ 
+
+I understand and I accept the use of 
+ cookies 
+ I do not accept the use of 
+
+Thank you!
+
+
+We have updated our privacy policy
+
+We are always working to improve this website for our users. To do this, we use the anonymous data provided 
+ by cookies. 
+ See what has changed in our privacy policy ⟨https://www.ecb.europa.eu/home/data-protection/privacy-statements/website/html/index.en.html⟩ 
+
+
+Your cookie preference has expired
+
+ Learn more about how we use cookies ⟨https://www.ecb.europa.eu/home/data-protection/privacy-statements/website/html/index.en.html⟩ 
+
+
+This feature requires cookies.
+
+Modify
+
+==============================================================================
+QUELLE: https://www.tagesschau.de/wirtschaft/index~rss2.xml
+==============================================================================
+STATUS: 200
+DATUM:  Sat, 19 Dec 2026 05:29:55 GMT
+------------------------------------------------------------------------------
+Wirtschaft und Börsen-Nachrichten 
+ https://www.tagesschau.de/wirtschaft 
+ Die aktuellen Beiträge der Seite https://www.tagesschau.de/wirtschaft 
+ de 
+ ARD-aktuell / tagesschau.de 
+ Fri, 18 Dec 2026 19:52:26 +0100 
+ http://blogs.law.harvard.edu/tech/rss 
+ 90 
+ tagesschau.de 
+ 2026-12-18T15:15:17Z 
+
+Bund steigt mit 50 Prozent bei Panzerbauer KNDS ein 
+ https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html 
+ Der milliardenschwere Einstieg des Bundes beim Panzerbauer KNDS ist unter Dach und Fach. Deutschland und Frankreich halten künftig gleich viele Anteile. KNDS produziert unter anderem den Kampfpanzer "Leopard 2". 
+ Fri, 18 Dec 2026 18:22:37 +0100 
+ 88649d53-942e-4c39-857c-6ec4a45896f3 
+ 2026-12-18T17:22:37Z 
+ Der milliardenschwere Einstieg des Bundes beim Panzerbauer KNDS ist unter Dach und Fach. Deutschland und Frankreich halten künftig gleich viele Anteile. KNDS produziert unter anderem den Kampfpanzer "Leopard 2".[ mehr ]
+
+Chinas Autohersteller profitieren besonders von E-Auto-Prämie 
+ https://www.tagesschau.de/wirtschaft/unternehmen/china-profitiert-stark-von-e-auto-praemie-100.html 
+ Die staatliche Kaufprämie für Elektroautos kommt offenbar zahlreichen Herstellern außerhalb Europas zugute. Gut ein Drittel der geförderten E-Autos wird laut Studie außerhalb der EU produziert - vor allem in China. 
+ Fri, 18 Dec 2026 15:09:48 +0100 
+ 323da3ff-657e-4232-8872-f52fbe57c813 
+ 2026-12-18T14:09:48Z 
+ Die staatliche Kaufprämie für Elektroautos kommt offenbar zahlreichen Herstellern außerhalb Europas zugute. Gut ein Drittel der geförderten E-Autos wird laut Studie außerhalb der EU produziert - vor allem in China. [ mehr ]
+
+Nach Zugeständnissen der Regierung: Bundesrat beschließt Spritpreisdeckel 
+ https://www.tagesschau.de/inland/innenpolitik/bundesrat-spritpreisdeckel-zustimmung-100.html 
+ Der Bundesrat hat dem Spritpreisdeckel zum neuen Jahr zugestimmt. Zuvor hatte die Bundesregierung den Ländern noch Zugeständnisse gemacht und damit einen Vermittlungsausschuss verhindert. Auch das Aus der 12-Uhr-Regel ist beschlossen. 
+ Fri, 18 Dec 2026 11:23:08 +0100 
+ 0b3e2a4f-81e7-4981-b74d-84dad718818e 
+ 2026-12-18T10:23:08Z 
+ Der Bundesrat hat dem Spritpreisdeckel zum neuen Jahr zugestimmt. Zuvor hatte die Bundesregierung den Ländern noch Zugeständnisse gemacht und damit einen Vermittlungsausschuss verhindert. Auch das Aus der 12-Uhr-Regel ist beschlossen.[ mehr ]
+
+Bundesbank erwartet anhaltendes Wirtschaftswachstum bis 2029 
+ https://www.tagesschau.de/wirtschaft/konjunktur/bundesbank-wachstum-bip-deutschland-100.html 
+ Die deutsche Wirtschaft dürfte in den kommenden Jahren moderat wachsen. Die Bundesbank erwartet durch staatliche Investitionen und steigende Exporte einen anhaltenden Aufschwung. Gleichzeitig bleiben strukturelle Probleme. 
+ Fri, 18 Dec 2026 12:30:51 +0100 
+ 2d170be2-abdd-40b3-920b-39256c894de6 
+ 2026-12-18T11:30:51Z 
+ Die deutsche Wirtschaft dürfte in den kommenden Jahren moderat wachsen. Die Bundesbank erwartet durch staatliche Investitionen und steigende Exporte einen anhaltenden Aufschwung. Gleichzeitig bleiben strukturelle Probleme.[ mehr ]
+
+Ifo-Index: Stimmung in der Wirtschaft hellt sich leicht auf 
+ https://www.tagesschau.de/wirtschaft/konjunktur/ifo-geschaeftsklima-dezember-100.html 
+ In der deutschen Wirtschaft nimmt die Zuversicht zum Jahresende weiter zu. Die Stimmung hellte sich im Dezember zum achten Mal in Folge auf. Der ifo-Index erreichte den höchsten Stand seit Frühjahr 2023. 
+ Thu, 17 Dec 2026 11:21:37 +0100 
+ 1e9869f7-bb86-45c2-87fe-e411fc0af02c 
+ 2026-12-17T10:21:37Z 
+ In der deutschen Wirtschaft nimmt die Zuversicht zum Jahresende weiter zu. Die Stimmung hellte sich im Dezember zum achten Mal in Folge auf. Der ifo-Index erreichte den höchsten Stand seit Frühjahr 2023.[ mehr ]
+
+Börsenskandale: Was können die Anleger daraus lernen? 
+ https://www.tagesschau.de/wirtschaft/schwarzbuch-kapitalmarkt-skandale-100.html 
+ Falsche Zahlen, falsche Versprechen: Nicht immer geht in den börsennotierten Unternehmen alles mit rechten Dingen zu. Für die geschädigten Anleger geht es darum, den Verlust möglichst gering zu halten. Von Sebastian Schreiber. 
+ Fri, 18 Dec 2026 06:08:12 +0100 
+ 982e00de-6d86-40bb-8825-d06a79ed1b86 
+ 2026-12-18T05:08:12Z 
+ Falsche Zahlen, falsche Versprechen: Nicht immer geht in den börsennotierten Unternehmen alles mit rechten Dingen zu. Für die geschädigten Anleger geht es darum, den Verlust möglichst gering zu halten. Von Sebastian Schreiber. [ mehr ]
+
+Netflix sichert sich in den USA WM-Übertragungsrechte bis 2034 
+ https://www.tagesschau.de/wirtschaft/digitales/netflix-wm-uebertragung-usa-100.html 
+ Netflix hat sich in den USA die Übertragungsrechte für die nächsten beiden Männer- und Frauen-Weltmeisterschaften bis 2034 gesichert. Dafür soll der Konzern mehrere Milliarden Dollar geboten haben. 
+ Fri, 18 Dec 2026 09:13:42 +0100 
+ 12f8f257-0107-40d6-9431-e64bbd2d145d 
+ 2026-12-18T08:13:42Z 
+ Netflix hat sich in den USA die Übertragungsrechte für die nächsten beiden Männer- und Frauen-Weltmeisterschaften bis 2034 gesichert. Dafür soll der Konzern mehrere Milliarden Dollar geboten haben.[ mehr ]
+
+BGH-Urteil: Auch Cookie-Drittanbieter können haften 
+ https://www.tagesschau.de/wirtschaft/technologie/cookie-drittanbieter-bgh-100.html 
+ Cookies sind nur erlaubt, wenn Nutzer zustimmen. Oft werden sie aber nicht vom Webseitenbetreiber gesetzt, sondern von einem Drittanbieter - und ohne Einwilligung gespeichert. Diese können dafür haftbar gemacht werden, so der BGH. Von N. Vack. 
+ Thu, 17 Dec 2026 18:52:20 +0100 
+ 1e9581ea-f5a0-4d01-8cee-2b949b8823aa 
+ 2026-12-17T17:52:20Z 
+ Cookies sind nur erlaubt, wenn Nutzer zustimmen. Oft werden sie aber nicht vom Webseitenbetreiber gesetzt, sondern von einem Drittanbieter - und ohne Einwilligung gespeichert. Diese können dafür haftbar gemacht werden, so der BGH. Von N. Vack. [ mehr ]
+
+So schlagen Tages- und Festgeld die Inflation 
+ https://www.tagesschau.de/wirtschaft/finanzen/tagesgeld-zinsen-100.html 
+ Banken geben die höheren Leitzinsen zunehmend an Verbraucher weiter. Tages- und Festgeldzinsen sind so hoch wie lange nicht. Es gilt aber einiges zu beachten. Von Christian Sachsinger. 
+ Thu, 17 Dec 2026 14:36:49 +0100 
+ 04e61a55-e64a-4099-a410-206a1086e7bf 
+ 2026-12-17T13:36:49Z 
+ Banken geben die höheren Leitzinsen zunehmend an Verbraucher weiter. Tages- und Festgeldzinsen sind so hoch wie lange nicht. Es gilt aber einiges zu beachten. Von Christian Sachsinger. [ mehr ]
+
+EZB hebt Leitzins zum dritten Mal an und erwartet mehr Inflation 
+ https://www.tagesschau.de/wirtschaft/finanzen/ezb-sitzung-leitzins-102.html 
+ Die Europäische Zentralbank erwartet eine höhere Inflation im Euroraum. Um den Preisdruck zu dämpfen, hat sie zum dritten Mal in diesem Jahr den Leitzins angehoben. 
+ Thu, 17 Dec 2026 15:40:59 +0100 
+ f22a1355-b8fd-420b-9fdc-a1c7fa2d9e20 
+ 2026-12-17T14:40:59Z 
+ Die Europäische Zentralbank erwartet eine höhere Inflation im Euroraum. Um den Preisdruck zu dämpfen, hat sie zum dritten Mal in diesem Jahr den Leitzins angehoben.[ mehr ]
+
+EU-Gipfel ernennt Hernández de Cos zum nächsten EZB-Chef 
+ https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html 
+ Die EU-Staats- und Regierungschefs haben Pablo Hernández de Cos zum nächsten Präsidenten der Europäischen Zentralbank (EZB) ernannt. Der EU-Gipfel gab endgültig grünes Licht für den 55-jährigen Spanier als Nachfolger der Französin Lagarde. 
+ Thu, 17 Dec 2026 00:29:23 +0100 
+ 170b25ad-c2c3-4b85-9c5a-a451f4ef8bb7 
+ 2026-12-16T23:29:23Z 
+ Die EU-Staats- und Regierungschefs haben Pablo Hernández de Cos zum nächsten Präsidenten der Europäischen Zentralbank (EZB) ernannt. Der EU-Gipfel gab endgültig grünes Licht für den 55-jährigen Spanier als Nachfolger der Französin Lagarde.[ mehr ]
+
+Marktbericht: EZB vor weiterer Zinserhöhung 
+ https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html 
+ Die Märkte rechnen am Donnerstag wegen der hohen Inflation fest mit der dritten Zinserhöhung der EZB
+
+[… gekürzt: 4766 weitere Zeichen.]
+
+==============================================================================
+QUELLE: https://www.handelsblatt.com/contentexport/feed/finanzen
+==============================================================================
+STATUS: 200
+DATUM:  Sat, 19 Dec 2026 05:29:55 GMT
+------------------------------------------------------------------------------
+Handelsblatt Schlagzeilen 
+ Finanzen 
+ https://www.handelsblatt.com 
+ Handelsblatt GmbH 
+ Sat, 19 Dec 2026 05:26:50 GMT 
+
+ de 
+ 10 
+
+Dax aktuell: Dax schließt im Plus – MTU-Aktie sackt ab 
+ Der Dax setzt am Freitag seine Erholung fort. Die Anleger zeigen sich von den schwachen Vorgaben von Micron unbeeindruckt, einige Chipwerte legten sogar zu. 
+ https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-plus-mtu-aktie-sackt-ab/100278870.html 
+ Marktberichte 
+ Fri, 18 Dec 2026 19:53:13 GMT 
+
+ Getty Images, Montage 
+ H_PLUS 
+ Julie Leduc 
+
+US-Börsen: US-Börsen schließen im Plus – Micron-Aktie verliert 
+ Nach der stärksten zweitägigen Kurserholung seit April 2025 haben Anleger auch am Freitag wieder zugegriffen. Die US-Börsen knüpfen damit an die jüngste Kursrally an. 
+ https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-im-plus-micron-aktie-verliert/100278991.html 
+ Fri, 18 Dec 2026 17:24:35 GMT 
+
+ dpa 
+ Miryam Schkljar, Angelika Ahrens 
+
+Geldpolitik: Russische Zentralbank lässt Leitzins unverändert – Höhere Zinsen wegen Drohnenangriffen möglich 
+ Zum dritten Mal in Folge lässt die russische Zentralbank den Leitzins unverändert. Derweil setzt Putin auf eine weitere Amtszeit der Notenbankchefin. Dafür müsste sich aber ein Gesetz ändern. 
+ https://www.handelsblatt.com/finanzen/geldpolitik/geldpolitik-russische-zentralbank-laesst-leitzins-unveraendert/100279013.html 
+ Geldpolitik 
+ Fri, 18 Dec 2026 15:37:48 GMT 
+
+ REUTERS 
+ NONE 
+ Bloomberg, Reuters 
+
+Geldanlage: Nachgerechnet: So hoch ist der Steuervorteil beim Altersvorsorgedepot wirklich 
+ Das neue staatlich geförderte Depot soll die Rente der Deutschen aufbessern. Doch ist es steuerlich günstiger als ein normales Depot? Exklusive Berechnungen zeigen, wer am Ende mehr behält. 
+ https://www.handelsblatt.com/finanzen/steuern-recht/steuern/rente-wann-das-altersvorsorgedepot-steuerlich-besser-ist-als-ein-depot/100268247.html 
+ Steuern 
+ Fri, 18 Dec 2026 14:02:00 GMT 
+
+ HB/ChatGPT 
+ Katharina Schneider 
+
+Vermögen: Risiko Pflegeheim – wann Sie für Ihre Eltern zahlen müssen 
+ Zahlt das Sozialamt das Pflegeheim, werden Kinder in Regress genommen. Doch die Rechte des Amts sind begrenzt und ein neues Urteil gibt für die Rückforderung von Geldschenkungen weniger Zeit. 
+ https://www.handelsblatt.com/finanzen/steuern-recht/recht/vermoegen-wann-muessen-sich-kinder-an-den-pflegeheimkosten-der-eltern-beteiligen/100246311.html 
+ Recht 
+ Fri, 18 Dec 2026 13:39:00 GMT 
+
+ Getty Images [M] 
+ Laura de la Motte 
+
+Immobilien: Uwe Reppegather kommt nach Geständnis gegen Millionenkaution frei 
+ Der prominente Unternehmer soll vor seiner milliardenschweren Privatinsolvenz massiv Vermögen verschoben haben. Reppegather bestritt dies lange. Jetzt trat er die Flucht nach vorn an. 
+ https://www.handelsblatt.com/finanzen/immobilien/immobilien-uwe-reppegather-nach-gestaendnis-gegen-millionenkaution-frei/100278514.html 
+ Immobilien 
+ Fri, 18 Dec 2026 13:19:27 GMT 
+
+ Landeshauptstadt Düsseldorf 
+ René Bender, Michael Verfürden 
+
+Hinzuverdienst bei Rente: So viel dürfen Sie 2027 ohne Rentenabzüge hinzuverdienen 
+ Seit 2023 dürfen Frührentner unbegrenzt hinzuverdienen. Für Erwerbsminderungsrente und Hinterbliebenenrente gelten weiterhin Hinzuverdienstgrenzen. Ein Überblick über die aktuellen Regelungen. 
+ https://www.handelsblatt.com/finanzen/hinzuverdienst-bei-rente-so-viel-duerfen-sie-2027-ohne-rentenabzuege-hinzuverdienen/27848200.html 
+ Fri, 18 Dec 2026 13:15:00 GMT 
+
+ IMAGO / Shotshop 
+ Jan Wöller 
+
+Inditex-Gründer: Zara-Milliardärsfamilie kauft eine der prominentesten Geschäftsimmobilien Frankfurts 
+ Die Familie des spanischen Textilmilliardärs Amancio Ortega baut ihr Immobilienengagement in Deutschland aus. Sie nutzt dafür die aktuelle Marktschwäche aus. 
+ https://www.handelsblatt.com/finanzen/immobilien/immobilien-zara-milliardaersfamilie-taetigt-grosstransaktion-in-frankfurt/100278956.html 
+ Fri, 18 Dec 2026 12:47:30 GMT 
+
+ Luwin Real Estate 
+ Carsten Herz 
+
+Immobilien: Käufermarkt in Sicht: Das bedeutet die EZB-Zinserhöhung für die Bauzinsen 
+ Während die Leitzinsen weiter steigen, sind die Finanzierungskonditionen für Immobilien zuletzt wieder gesunken. Worauf Käufer jetzt achten müssen. 
+ https://www.handelsblatt.com/finanzen/immobilien/immobilien-fuer-hauskaeufer-ergeben-sich-gelegenheiten/100277615.html 
+ Fri, 18 Dec 2026 12:31:14 GMT 
+
+ Karl-Josef Hildenbrand/dpa/dpa-t 
+ Julian Trauthig 
+
+Immobilien: „Der vergangene Superzyklus war die Ausnahme, nicht die Regel“ 
+ Savills-Deutschlandchef Draženko Grahovac fordert mehr Realitätssinn bei der Bewertung von Immobilien und kritisiert die Vorstellung, Wertschöpfung entstehe nur bei einem Verkauf. 
+ https://www.handelsblatt.com/finanzen/immobilien/immobilien-der-vergangene-superzyklus-war-die-ausnahme-nicht-die-regel/100276654.html 
+ Fri, 18 Dec 2026 11:45:32 GMT 
+
+ Savills 
+ Julia Rieder 
+
+Banken: Was deutsche Banken vom Schweizer „Kleinbankenregime“ lernen können 
+ Erstmals zeigt eine Studie die Vorteile des reduzierten Regelwerks konkret auf. Aufseher sähen dieselben Vorteile gern für deutsche Banken. Doch das scheitert an der EU. 
+ https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-was-deutsche-banken-vom-schweizer-kleinbankenregime-lernen-koennen/100278646.html 
+ Banken 
+ Fri, 18 Dec 2026 11:37:51 GMT 
+
+ Imago, Getty Images brckmnn [M] 
+ Elisabeth Atzler, Yasmin Osman 
+
+Geldanlage: So investiert die Rolex-Familie ihr Vermögen 
+ Die Familie des Rolex-Gründers Hans Wilsdorf hat ihr Erbe in ein Family-Office überführt, um das Geld zu bewahren – und zu mehren. Dabei setzt sie auch auf ungewöhnliche Investments. 
+ https://www.handelsblatt.com/finanzen/anlagestrategie/vermoegen-auf-welche-ungewoehnlichen-geldanlagen-die-rolex-familie-setzt/100247042.html 
+ Anlagestrategie 
+ Fri, 18 Dec 2026 10:22:00 GMT 
+
+ PR [M] 
+ Benjamin Ansari 
+
+Leitzins: EZB-Prognose sieht 2027 noch eine weitere Zinserhöhung vor 
+ Einen Tag nach der Anhebung auf 2,75 Prozent gibt EZB-Rat Kocher einen weiteren Ausblick auf die Zinspolitik. Ob und wann der Schritt kommt, sei allerdings offen. 
+ https://www.handelsblatt.com/finanzen/geldpolitik/leitzins-ezb-prognose-sieht-2027-noch-eine-weitere-zinserhoehung-vor/100278911.html 
+ Fri, 18 Dec 2026 09:37:27 GMT 
+
+ Reuters 
+
+Nach EZB-Entscheidung: Maechler löst de Cos an der BIZ-Spitze ab 
+ Pablo Hernandez de Cos wechselt zur EZB. Darum braucht die Bank für Internationalen Zahlungsausgleich (BIZ) eine neue Führung. Die Nachfolgerin steht bereits fest. 
+ https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/nach-ezb-entscheidung-maechler-loest-de-cos-an-der-biz-spitze-ab/100278903.html 
+ Fri, 18 Dec 2026 09:12:48 GMT 
+
+
+Geldanlage: Aktien, Anleihen, ETFs, Optionen: So klappt es mit dem Nebenverdienst ohne Arbeit 
+ Nichts tun und das Geld fließt trotzdem: Damit die Verheißung vom passiven Einkommen wahr werden kann, gilt es, häufige Fehler zu vermeiden – und sich von einer Illusion zu verabschieden. 
+ https://www.handelsblatt.com/finanzen/anlagestrategie/geldanlage-wie-viel-vermoegen-sie-fuer-ein-passives-einkommen-benoetigen/100188789.html 
+ Fri, 18 Dec 2026 09:12:00 GMT 
+
+ Thomas Kuhlenbeck 
+ Markus Hinterberger 
+
+Geldpolitik: Bank of Japan hebt Leitzins auf höchsten Stand seit 1995 
+ Japans Notenbank hält mit der US-Fed mit. In der schon dritten Zinsanhebung seit Juni erhöht sie den Leitzins auf 1,5 Prozent. Beobachter rechnen mit zwei weiteren Schritten im Jahr 2027. 
+ https://www.handelsblatt.com/finanzen/geldpolitik/geldpolitik-bank-of-japan-hebt-leitzins-auf-hoechsten-stand-seit-1995/100278810.html 
+ Fri, 18 Dec 2026 08:12:28 GMT 
+
+ Martin Kölling 
+
+Neobroker: Das steckt hinter Trade Republics Versicherungsoffensive 
+ Trade Republic bietet Kunden beim neuen Altersvorsorgedepot auch eine Versicherungsoption an. Kritiker hinterfragen das Garantieversprechen – und wie sicher das Angebot ist. 
+ https://www.handelsblatt.com/finanzen/banken-versicherunge
+
+[… gekürzt: 1496 weitere Zeichen.]
+
+==============================================================================
+QUELLE: https://www.wiwo.de/contentexport/feed/rss/finanzen
+==============================================================================
+STATUS: 200
+DATUM:  Sat, 19 Dec 2026 05:29:56 GMT
+------------------------------------------------------------------------------
+WirtschaftsWoche Online Schlagzeilen 
+ Das Online-Portal des führenden Wirtschaftsmagazins in Deutschland. Das Entscheidende zu Unternehmen, Finanzen, Erfolg und Technik. 
+ https://www.wiwo.de/ 
+ Handelsblatt GmbH 
+ Sat, 19 Dec 2026 05:22:22 GMT 
+
+ de 
+ 10 
+
+Riedls Dax-Radar: Warum die Schwäche von Gold und Bitcoin Anlegern zu denken geben sollte 
+ Kurssprünge bei US-Hightechs geben den Aktienmärkten etwas Luft. Ob die Kraft für eine neue Hausse reicht, ist angesichts ernster Schwächesignale fraglich. Eine Kolumne. 
+ https://www.wiwo.de/finanzen/boerse/riedls-dax-radar-warum-die-schwaeche-von-gold-und-bitcoin-anlegern-zu-denken-geben-sollte/100277022.html 
+ Börse 
+ Fri, 18 Dec 2026 14:09:17 GMT 
+
+ Patrick Zeh unter Verwendung von KI 
+ WIWO_PLUS 
+ Anton Riedl 
+
+Neobroker: Das steckt hinter Trade Republics Versicherungsoffensive 
+ Trade Republic bietet Kunden beim neuen Altersvorsorgedepot auch eine Versicherungsoption an. Kritiker hinterfragen das Garantieversprechen – und wie sicher das Angebot ist. 
+ https://www.wiwo.de/finanzen/geldanlage/trade-republic-versicherung-wie-sicher-ist-die-beitragsgarantie/100278337.html 
+ Geldanlage 
+ Fri, 18 Dec 2026 13:14:37 GMT 
+
+ PR 
+ NONE 
+ Philipp Frohn 
+
+Cybersecurity: Drei ETFs für den Megatrend Cybersicherheit 
+ Cyberangriffe nehmen zu, Unternehmen müssen aufrüsten. Mit diesen drei Cybersecurity-ETFs können Anleger von dieser Entwicklung profitieren. 
+ https://www.wiwo.de/finanzen/geldanlage/cybersecurity-etfs-im-vergleich-drei-indexfonds-fuer-anleger/100277668.html 
+ Fri, 18 Dec 2026 12:38:30 GMT 
+
+ Marcel Reyle, imago images 
+ Julia Leonhardt 
+
+Börse USA: US-Aktien erholen sich – Stimmung für Techwerte hellt sich massiv auf 
+ Die Erholung der KI-Werte setzt sich an der Tech-Börse in den USA fort. Auch in der Pharmabranche gibt es einen großen Gewinner. 
+ https://www.wiwo.de/finanzen/boerse/boerse-usa-us-aktien-erholen-sich-stimmung-fuer-techwerte-hellt-sich-massiv-auf/100278748.html 
+ Thu, 17 Dec 2026 18:50:00 GMT 
+
+ Andres Kudacki/FR170905 AP/dpa 
+ dpa-AFX 
+
+Exklusive Umfrage: So unzufrieden sind die Deutschen mit der Wohnungspolitik 
+ Der Bundestag hat sich für mehr Mieterschutz ausgesprochen. Eine Umfrage zeigt, dass das sogar bei Vermietern auf Zustimmung stoßen könnte. 
+ https://www.wiwo.de/finanzen/immobilien/exklusive-umfrage-so-unzufrieden-sind-die-deutschen-mit-der-wohnungspolitik/100278331.html 
+ Immobilien 
+ Thu, 17 Dec 2026 16:52:28 GMT 
+
+ IMAGO/Dirk Sattler 
+ Saskia Littmann 
+
+BörsenTag: Die Angst vor Inflation und Zinsdruck geht um 
+ Wie erwartet hat die EZB den Leitzins angehoben. Über die weitere Entwicklung an den Finanzmärkten entscheidet nun vor allem der Ausblick. 
+ https://www.wiwo.de/finanzen/boerse/ezb-zinserhoehung-was-der-zinsschritt-fuer-die-maerkte-bedeutet/100278565.html 
+ Thu, 17 Dec 2026 16:07:32 GMT 
+
+ REUTERS 
+
+Geldanlage 2027: Was diese Anlageprofis vom Börsenjahr 2027 erwarten 
+ Aktien, Anleihen, Gold: Renommierte Kapitalmarktprofis sorgen für Durchblick im Börsenchaos und verraten ihre Top-Tipps und Strategien für 2027. 
+ https://www.wiwo.de/finanzen/geldanlage/boersenausblick-2027-die-top-aktien-und-tipps-der-fondsprofis/100278376.html 
+ Thu, 17 Dec 2026 10:54:09 GMT 
+
+ Katrin Binner 
+ Julia Groth, Heike Schwerdtfeger 
+
+Baufinanzierung: Sollte ich auch günstige Kredite schnell tilgen? 
+ Die Zeiten niedriger Zinsen sind vorbei. Was heißt das für Kreditnehmer, deren Immobiliendarlehen einen niedrigen Zins hat? Sollen sie bei Geldzufluss trotzdem maximal viel tilgen? 
+ https://www.wiwo.de/finanzen/geldanlage/baufinanzierung-sollte-ich-auch-guenstige-kredite-schnell-tilgen-/29464438.html 
+ Thu, 17 Dec 2026 10:26:00 GMT 
+
+ IMAGO/Westend61 
+ Torsten Sabitzer 
+
+Zugewinnausgleich: Wie viel können sich Eheleute steuerfrei vererben? 
+ Unser Leser und seine Frau sind gut 40 Jahre verheiratet. Sie machen sich Gedanken über die Erbschaftsteuer – und sind auf einen besonderen Steuervorteil gestoßen. 
+ https://www.wiwo.de/finanzen/steuern-recht/zugewinn-ausgleich-wie-viel-koennen-sich-eheleute-steuerfrei-vererben/29786394.html 
+ Steuern & Recht 
+ Thu, 17 Dec 2026 10:25:00 GMT 
+
+ Fotolia 
+ Susanne Thonemann-Micker 
+
+Goldpreis: Erhält das Finanzamt eine Mitteilung über meinen Goldverkauf? 
+ Können Privatanleger ihr Gold steuerfrei verkaufen, wenn es keinen Kaufnachweis gibt? Würde das Finanzamt überhaupt etwas mitbekommen? Das rät ein Experte. 
+ https://www.wiwo.de/finanzen/steuern-recht/goldpreis-legt-zu-erfaehrt-das-finanzamt-vom-gold-verkauf/29567740.html 
+ Thu, 17 Dec 2026 10:24:00 GMT 
+
+ Uli Deck/dpa 
+ Karsten Lorenz 
+
+Vermögensaufbau: Warum die Frühstartrente eine Steuerfalle ist 
+ Die Frühstartrente soll Kindern eine Rücklage für später verschaffen. Zuzahlungen sind möglich – doch während die Förderung sich lohnt, haben die Zuzahlungen Steuernachteile. 
+ https://www.wiwo.de/finanzen/vorsorge/steuerfalle-fruehstartrente-wie-eigene-zuzahlungen-zu-steuerlichen-nachteilen-werden/100277851.html 
+ Vorsorge 
+ Thu, 17 Dec 2026 10:02:00 GMT 
+
+ Niklas Hoyer 
+
+Vonovia: Vonovias Neubau-Aus ist kein Untergang für das Land 
+ Europas größter Wohnkonzern kürzt sein Neubaugeschäft zusammen. Für Vonovia ist der Schritt ökonomisch richtig – und er deutet auf ein größeres Problem hin. Ein Kommentar. 
+ https://www.wiwo.de/finanzen/immobilien/vonovia-das-neubau-aus-ist-kein-untergang-fuer-deutschland/100277009.html 
+ Thu, 17 Dec 2026 10:01:00 GMT 
+
+ Annette Riedl/dpa 
+
+Nvidia-Chef: Wenn Nvidias Verwaltungsrat Jensen Huang gewähren lässt, zahlen die Aktionäre 
+ Nvidias Börsenwert hat sich halbiert, das Kontrollgremium hätte seine Verantwortung gegenüber den Aktionären ernster nehmen müssen. Ein Kommentar. 
+ https://www.wiwo.de/finanzen/boerse/jensen-huang-nvidias-verwaltungsrat-hat-seine-aufgabe-nicht-erledigt/100278211.html 
+ Thu, 17 Dec 2026 10:00:00 GMT 
+
+ J. Scott Applewhite/AP/dpa 
+ Susanne Bickel 
+
+Aktien Frankfurt: Dax rutscht weiter ab – Jahresgewinn schmilzt auf 1,4 Prozent 
+ Die Sorgen um die Konjunktur und die Ungewissheit um KI- und Zinsentwicklungen spiegeln sich auch an den Börsen wider. Doch es gibt auch Gewinner. 
+ https://www.wiwo.de/finanzen/boerse/aktien-frankfurt-dax-rutscht-weiter-ab-jahresgewinn-schmilzt-auf-14-prozent/100278370.html 
+ Wed, 16 Dec 2026 17:50:00 GMT 
+
+
+BörsenTag: Warum die schwache Konjunktur zum Problem für den Aktienmarkt wird 
+ Die Rohstoffpreise fallen und die Konjunktursignale in den USA bleiben schwach. Erste Investmentbanken senken bereits ihre Börsenprognosen für das kommende Jahr. 
+ https://www.wiwo.de/finanzen/boerse/boersentag-warum-die-schwache-konjunktur-zum-problem-fuer-den-aktienmarkt-wird/100278220.html 
+ Wed, 16 Dec 2026 15:37:28 GMT 
+
+ WirtschaftsWoche 
+
+Aktien Deutschland: Zinssorgen belasten Europas Börsen – Dax fällt unter 25.000 Punkte 
+ Die schwächelnde Konjunktur sorgt auch an der Börse für Vorsicht. Die Ölpreise steigen ebenfalls wieder. 
+ https://www.wiwo.de/finanzen/boerse/zinssorgen-belasten-europas-boersen-dax-faellt-unter-25.000-punkte/100278295.html 
+ Wed, 16 Dec 2026 13:15:00 GMT 
+
+ Hannes P Albert/dpa 
+ Reuters 
+
+Geldanlage: Union Investment greift mit einem Altersvorsorgedepot für 0,1 Prozent an 
+ Die Genossen machen ein Billigprodukt für Selbstentscheider, um Deka, Trade Republic und Co. Paroli zu bieten. Aber es wird erst spät kommen. 
+ https://www.wiwo.de/finanzen/vorsorge/altersvorsorgedepot-wie-union-investment-die-konkurrenz-kontert/100278104.html 
+ Wed, 16 Dec 2026 09:00:13 GMT 
+
+ imago images 
+ Heike Schwerdtfeger 
+
+Altersvorsorge: Diese vier Fälle zeigen, wer vom Altersvorsorgedepot wirklich profitiert 
+ Das Altersvorsorgedepot läutet eine neue Ära der geförderten Vorsorge ein. Deutschland verabschiedet sich von Garantien und setzt auf Aktien. Das müssen Sie beachten. 
+ https://www.wiwo.de/finanzen/vorsorge/altersvorsorgedepot-2027-fuer-wen-sich-das-neue-vorsorgedepot-wirklich-lohnt/100267511.html 
+ Wed, 16 Dec 2026 08:11:00 GMT 
+
+ Francesco Ciccolella 
+ Niklas Hoyer, Heike Schwerdtfeger 
+
+Geldanlage: Dieser Immobilientyp w
+
+[… gekürzt: 704 weitere Zeichen.]
+
+==============================================================================
+QUELLE: https://www.faz.net/rss/aktuell/finanzen/
+==============================================================================
+STATUS: 302 – nicht abrufbar
+
+==============================================================================
+QUELLE: https://www.cnbc.com/id/100003114/device/rss/rss.html
+==============================================================================
+STATUS: 200
+DATUM:  Sat, 19 Dec 2026 05:29:56 GMT
+------------------------------------------------------------------------------
+en-us 
+ 60 
+ US Top News and Analysis 
+
+100003114 
+ franchise 
+ section 
+ https://www.cnbc.com/us-top-news-and-analysis/ 
+
+Fri, 18 Dec 2026 23:36 GMT 
+ CNBC is the world leader in business news and real-time financial market coverage. Find fast, actionable information. 
+
+https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html 
+ 108575009 
+ cnbcnewsstory 
+ false 
+ Anthropic soars 12% to close above $2 trillion market cap for the first time 
+ Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut. 
+ Fri, 18 Dec 2026 22:13:40 GMT 
+
+https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html 
+ 108574611 
+ An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry 
+ Fri, 18 Dec 2026 15:15:23 GMT 
+
+https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html 
+ 108575072 
+ U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid 
+ Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing. 
+ Sat, 19 Dec 2026 04:28:46 GMT 
+
+https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html 
+ 108574643 
+ Prediction market odds of Lutnick leaving Commerce fall after Senate hearing 
+ Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well. 
+ Fri, 18 Dec 2026 22:43:03 GMT 
+
+https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html 
+ 108574764 
+ Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing 
+ The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China. 
+ Fri, 18 Dec 2026 21:38:05 GMT 
+
+https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html 
+ 108573354 
+ The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’? 
+ The central bank's famous "dot plot" faces an uncertain future. 
+ Fri, 18 Dec 2026 17:11:02 GMT 
+
+https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html 
+ 108574762 
+ Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning 
+ The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems. 
+ Fri, 18 Dec 2026 19:58:58 GMT 
+
+https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html 
+ 108574826 
+ Amazon signs deal with rival Zipline to boost drone deliveries 
+ Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year. 
+ Fri, 18 Dec 2026 19:25:48 GMT 
+
+https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html 
+ 108571383 
+ Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet 
+ After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival? 
+ Fri, 18 Dec 2026 21:26:06 GMT 
+
+https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html 
+ 108562586 
+ Airlines bet on the rich like never before to fuel profits for years to come 
+ Airlines including United and Delta say premium travel is the key to steady profits in the future. 
+ Fri, 18 Dec 2026 15:21:21 GMT 
+
+https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html 
+ 108573474 
+ Micron offers year-end reassurance on AI buildout. But skepticism remains 
+ Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight. 
+ Fri, 18 Dec 2026 21:27:34 GMT 
+
+https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html 
+ 108574601 
+ Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend 
+ Disney's and Marvel's "Avengers: Doomsday" has been panned by critics, but that won't impact a record-breaking opening weekend, box office analysts say. 
+ Fri, 18 Dec 2026 17:50:23 GMT 
+
+https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html 
+ 108574729 
+ Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America' 
+ The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term. 
+ Fri, 18 Dec 2026 21:47:27 GMT 
+
+https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html 
+ 108574558 
+ New York Fed President Williams says AI-driven inflation likely will require higher interest rates 
+ Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices. 
+ Fri, 18 Dec 2026 19:54:20 GMT 
+
+https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html 
+ 108574838 
+ Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain 
+ Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading. 
+ Fri, 18 Dec 2026 19:31:31 GMT 
+
+https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html 
+ 108565750 
+ Jim Cramer’s guide to investing: two lessons every investor should learn 
+ CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street. 
+ Fri, 18 Dec 2026 23:14:06 GMT 
+
+https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html 
+ 108574126 
+ Google launches Gemini Helium AI model that can cut coding costs 
+ Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said. 
+ Fri, 18 Dec 2026 19:20:57 GMT 
+
+https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html 
+ 108574132 
+ Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction 
+ Elizabeth Holmes is asking a federal judge to overturn her Theranos fraud conviction. She is serving a prison sentence of more than 10 years. 
+ Fri, 18 Dec 2026 10:34:01 GMT 
+
+https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html 
+ 108572892 
+ Nvidia is making AI cloud providers police their customers’ customers, documents show 
+ Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC. 
+ Fri, 18 Dec 2026 13:49:13 GMT 
+
+https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html 
+ 108573426 
+ Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know 
+ Congress passed a legislative package that includes updates to Secure 2.0 retirement rules as well as changes to IRS refund tracking and tax preparer oversight. 
+ Fri, 18 Dec 2026 15:08:54 GMT 
+
+https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html 
+ 108572043 
+ Nike misses earnings and revenue estimates as sales drop in all key markets 
+ Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill. 
+ Thu, 17 Dec 2026 22:15:31 GMT 
+
+https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html 
+ 108571279 
+ Family offices butt heads as they try to boost headcount 
+ As banks slim down, personal investment firms of the ultra-wealthy are continuing to hire and pay existing staff more. 
+ Fri, 18 Dec 2026 15:54:28 GMT 
+
+https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html 
+ 108573070 
+ Anthropic is set to join the Nasdaq-100. The shares should be in demand 
+ Shares could pop despite expiring lock-ups and hedge fund dumping. 
+ Fri, 18 Dec 2026 15:00:53 GMT 
+
+https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-
+
+[… gekürzt: 2356 weitere Zeichen.]
+
+==============================================================================
+ERGEBNIS: 10 von 13 Adressen mit Inhalt.
