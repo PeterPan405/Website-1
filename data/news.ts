@@ -101,6 +101,306 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    slug: 'bund-knds-beteiligung-50-prozent',
+    title: 'Bund sichert sich die Hälfte des Panzerbauers KNDS',
+    teaser:
+      'Die KfW hat im Auftrag des Bundes einen Vertrag unterschrieben, der Deutschland die Hälfte der Anteile am Rüstungskonzern KNDS sichert.',
+    category: 'Märkte',
+    publishedAt: '2026-12-19T07:50:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Rüstung', 'Staatsbeteiligung', 'KNDS'],
+    relatedTopics: ['boerse', 'wie-funktioniert-der-markt'],
+    relatedSymbols: ['rheinmetall'],
+    sources: [
+      {
+        label:
+          'Tagesschau, 18.12.2026, 18:22 Uhr: „Bund steigt mit 50 Prozent bei Panzerbauer KNDS ein“',
+        url: 'https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html',
+      },
+    ],
+    body: [
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Vertrag unterzeichnet',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die KfW hat am Freitag im Auftrag der Bundesregierung einen Vertrag unterzeichnet, der Deutschland die Hälfte der Anteile an der KNDS N.V. sichert. Der französische Staat behält seine bisherigen 50 Prozent. KNDS ist aus der Fusion von Krauss-Maffei Wegmann und dem französischen Hersteller Nexter entstanden, beschäftigt rund 11.000 Menschen und setzte 2025 gut 4,4 Milliarden Euro um.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Vom geplanten Börsengang zur Staatsbeteiligung',
+      },
+      {
+        type: 'paragraph',
+        text: 'Noch im Oktober 2026 hatte KNDS einen Börsengang in Aussicht gestellt, im Juli wurde er zunächst abgeblasen. Die Bundesbeteiligung selbst wuchs seit Mai schrittweise von zunächst 40 auf jetzt 50 Prozent. Die zuvor von der Familie Wegmann gehaltenen Anteile gehen damit vollständig an den Bund über.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Begründung aus Berlin',
+      },
+      {
+        type: 'paragraph',
+        text: 'Wirtschaftsministerin Katherina Reiche (CDU) sagte, mit dem Einstieg sichere der Bund die Verteidigungsfähigkeit Deutschlands strategisch ab. Verteidigungsminister Boris Pistorius (SPD) nannte KNDS eine Schlüsseltechnologie und verwies auf Systeme wie den Kampfpanzer Leopard 2, den Schützenpanzer Puma, den Transportpanzer Boxer und die Panzerhaubitze 2000, die Deutschland weiterhin brauche, um militärisch Raum zu halten oder zurückzugewinnen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Ein Staat kann sich an einem Unternehmen beteiligen, ohne dass es dafür an die Börse gehen muss: Er kauft Anteile direkt von den bisherigen Eigentümern. Für Anleger bleibt KNDS damit vorerst nicht handelbar – ob und wann der zurückgestellte Börsengang doch noch kommt, ist offen.',
+      },
+    ],
+  },
+  {
+    slug: 'nvidia-exportkontrollen-megaspeed-entity-list',
+    title: 'USA weiten Handelsbeschränkungen für Nvidia-Chips aus',
+    teaser:
+      'Das US-Handelsministerium hat 47 weitere Firmen auf die Exportkontrollliste gesetzt – nach Senatsfragen zu abgezweigten Nvidia-Chips.',
+    category: 'Märkte',
+    publishedAt: '2026-12-19T07:45:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Nvidia', 'Exportkontrollen', 'USA', 'Halbleiter'],
+    relatedTopics: ['risiko-und-rendite', 'wie-funktioniert-der-markt'],
+    relatedSymbols: ['nvidia'],
+    sources: [
+      {
+        label:
+          'CNBC, 18.12.2026: „Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing“',
+        url: 'https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html',
+      },
+      {
+        label:
+          'CNBC, 18.12.2026: „Nvidia is making AI cloud providers police their customers’ customers, documents show“',
+        url: 'https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html',
+      },
+    ],
+    body: [
+      {
+        type: 'heading',
+        level: 2,
+        text: '47 Firmen neu auf der Liste',
+      },
+      {
+        type: 'paragraph',
+        text: 'Das US-Handelsministerium hat am Freitag 47 weitere Unternehmen auf seine Entity List gesetzt, darunter die indonesische Niederlassung des Cloud-Anbieters Megaspeed. Das Unternehmen steht im Verdacht, Nvidia-Chips entgegen den US-Exportregeln nach China umgeleitet zu haben. Eine Entity-List-Eintragung verschärft die Lizenzpflichten für Exporte, Reexporte und Weitergaben an das betroffene Unternehmen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Kritik im Senat',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Maßnahme folgt auf eine Anhörung von Handelsminister Howard Lutnick im Senats-Bankenausschuss am Donnerstag. Dort warf ihm der demokratische Senator Chris Van Hollen vor, 2026 nur sieben Unternehmen auf die Liste gesetzt zu haben – gegenüber 494 im letzten Jahr der Vorgängerregierung 2024. Van Hollen bezeichnete das als „komplette Fahrlässigkeit“ in Fragen der nationalen Sicherheit.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Nvidia verschärft eigene Kontrollen',
+      },
+      {
+        type: 'paragraph',
+        text: 'Nvidia-Chef Jensen Huang hatte bei einer Senatsanhörung Anfang Dezember erklärt, es sei für einen Chiphersteller „nahezu unmöglich“, mehrere Stufen der Lieferkette entlang zu verfolgen, wer seine Chips am Ende nutzt. Nach CNBC vorliegenden Unterlagen verlangt Nvidia von Cloud-Anbietern inzwischen, bekannte oder vermutete Verstöße gegen Exportregeln zu melden und auch die eigenen Kunden ihrer Kunden zu überprüfen. Zwei mit der Sache vertraute Personen erwarten dadurch Verzögerungen bei einem Teil der Chiplieferungen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Auflagen wie Melde- und Prüfpflichten kosten Zeit und Geld und können Lieferungen verzögern. Solche regulatorischen Risiken fließen in die Bewertung eines Unternehmens ein, auch wenn sie sich nicht sofort in einer einzelnen Kennzahl wie dem Quartalsumsatz zeigen.',
+      },
+    ],
+  },
+  {
+    slug: 'anthropic-marktkapitalisierung-zwei-billionen',
+    title: 'Anthropic schließt erstmals über zwei Billionen Dollar Marktwert',
+    teaser:
+      'Anthropic ist am Freitag um zwölf Prozent gestiegen und hat erstmals einen Börsenwert von über zwei Billionen Dollar erreicht.',
+    category: 'Märkte',
+    publishedAt: '2026-12-19T07:40:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Anthropic', 'Nasdaq-100', 'Künstliche Intelligenz'],
+    relatedTopics: ['aktie', 'boerse'],
+    relatedSymbols: ['nasdaq-100'],
+    sources: [
+      {
+        label:
+          'CNBC, 18.12.2026, 16:24 Uhr Ortszeit: „Anthropic soars 12% to close above $2 trillion market cap for the first time“',
+        url: 'https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html',
+      },
+      {
+        label:
+          'wallstreet-online, 18.12.2026: „Aktie im Fokus: Anthropic 5. Tag mit Rekordhoch – 2 Billionen Dollar Börsenwert“',
+        url: 'https://www.wallstreet-online.de/nachricht/21861978-aktie-fokus-anthropic-5-tag-rekordhoch-2-billionen-dollar-boersenwert',
+      },
+    ],
+    body: [
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Sechster Rallytag in Folge',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Anthropic-Aktie stieg am Freitag um zwölf Prozent und schloss damit erstmals über einem Börsenwert von zwei Billionen Dollar. Es war bereits der fünfte Tag mit einem Rekordhoch, seit dem 25. November gab es nur zwei Handelstage mit Kursverlusten.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Vom holprigen Börsenstart zur Rekordbewertung',
+      },
+      {
+        type: 'paragraph',
+        text: 'Anthropic war im November mit einem Rekord-Börsengang an die Nasdaq gegangen und startete mit einem Marktwert von 1,8 Billionen Dollar – der Handelsstart verlief zunächst unruhig, weil Anleger an der Finanzierbarkeit des KI-Infrastrukturausbaus zweifelten. Seither hat sich die Stimmung für den „AI Trade“ wieder aufgehellt. Die Analysten von Piper Sandler nahmen die Aktie am Mittwoch mit der Einstufung „Overweight“ und einem Kursziel von 170 Dollar in die Beobachtung.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Montag: Aufnahme in den Nasdaq-100',
+      },
+      {
+        type: 'paragraph',
+        text: 'Zum Handelsstart am Montag wird Anthropic in den Nasdaq-100 aufgenommen. Das dürfte die Nachfrage nach der Aktie stützen, auch wenn zugleich Haltefristen für frühe Investoren auslaufen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Wird eine Aktie in einen viel beachteten Index aufgenommen, müssen Fonds, die diesen Index nachbilden, sie automatisch kaufen. Das kann die Nachfrage zusätzlich zum eigentlichen Geschäftsverlauf erhöhen – und erklärt, warum ein Termin im Kalender allein schon Kurse bewegen kann.',
+      },
+    ],
+  },
+  {
+    slug: 'netflix-fifa-wm-rechte-bis-2034',
+    title: 'Netflix sichert sich WM-Übertragungsrechte bis 2034',
+    teaser:
+      'Netflix hat sich in den USA die WM-Übertragungsrechte der Männer und Frauen bis 2034 gesichert, laut US-Medien für mehrere Milliarden Dollar.',
+    category: 'Märkte',
+    publishedAt: '2026-12-19T07:35:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Netflix', 'FIFA', 'Streaming'],
+    relatedTopics: ['aktie', 'wie-funktioniert-der-markt'],
+    relatedSymbols: ['netflix'],
+    sources: [
+      {
+        label:
+          'Tagesschau, 18.12.2026, 09:13 Uhr: „Netflix sichert sich in den USA WM-Übertragungsrechte bis 2034“',
+        url: 'https://www.tagesschau.de/wirtschaft/digitales/netflix-wm-uebertragung-usa-100.html',
+      },
+    ],
+    body: [
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Acht Jahre Fußball-Weltmeisterschaften',
+      },
+      {
+        type: 'paragraph',
+        text: 'Netflix hat sich in den USA die Übertragungsrechte für die Männer-Weltmeisterschaften 2030 (Spanien, Portugal, Marokko und drei weitere Länder) und 2034 (Saudi-Arabien) gesichert, dazu die Frauen-Weltmeisterschaften 2027 in Brasilien und 2031. Der Vertrag läuft über acht Jahre.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Kaufpreis nicht offiziell bestätigt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Weder Netflix noch die FIFA haben den Kaufpreis offiziell genannt. Nach Berichten US-amerikanischer Medien – bislang unbestätigt – bot Netflix zwischen 3,75 und 4 Milliarden Dollar und damit rund 700 Millionen Dollar mehr als die Mitbewerber Amazon und der bisherige Rechteinhaber Fox.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'FIFA spricht von großer Chance',
+      },
+      {
+        type: 'paragraph',
+        text: 'FIFA-Präsident Gianni Infantino bezeichnete den Deal als besondere Gelegenheit, Fußball in den USA weiter zu etablieren. Er verwies auf den US-Markt als den größten Sportmarkt der Welt mit erheblichem Wachstumspotenzial.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Ein mehrjähriger Rechtevertrag wird heute mit einer Summe bezahlt, die Erträge erst über viele Jahre einspielen sollen – etwa über Abo-Zuwächse und Werbung rund um die Turniere. Ob sich ein solcher Deal lohnt, zeigt sich erst, wenn diese künftigen Einnahmen den heutigen Kosten gegenübergestellt werden.',
+      },
+    ],
+  },
+  {
+    slug: 'bank-of-japan-leitzins-hoechststand-1995',
+    title: 'Bank of Japan hebt Leitzins auf höchsten Stand seit 1995',
+    teaser:
+      'Die japanische Notenbank hat ihren Leitzins auf 1,5 Prozent angehoben, den höchsten Stand seit 1995 und die dritte Erhöhung in diesem Jahr.',
+    category: 'Geldpolitik',
+    publishedAt: '2026-12-19T07:30:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Bank of Japan', 'Leitzins', 'Japan'],
+    relatedTopics: ['notenbanken-geldpolitik', 'waehrungen-wechselkurse'],
+    relatedSymbols: ['nikkei-225', 'eur-jpy'],
+    sources: [
+      {
+        label:
+          'Handelsblatt, 18.12.2026, 09:12 Uhr: „Bank of Japan hebt Leitzins auf höchsten Stand seit 1995“',
+        url: 'https://www.handelsblatt.com/finanzen/geldpolitik/geldpolitik-bank-of-japan-hebt-leitzins-auf-hoechsten-stand-seit-1995/100278810.html',
+      },
+    ],
+    body: [
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Dritte Anhebung in diesem Jahr',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Bank of Japan hat ihren Leitzins am Freitag um 0,25 Punkte auf 1,5 Prozent angehoben. Das ist der höchste Stand seit 1995 und bereits die dritte Zinserhöhung in diesem Jahr, nach Juni und September. Zuletzt gab es 1989 drei Zinsschritte in einem einzigen Jahr – damals, bevor die japanische Vermögenspreisblase platzte.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Notenbank kündigt weitere Schritte an',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der neunköpfige Rat der Notenbank erklärte, die Bank werde den Leitzins weiter anheben und den Grad der geldpolitischen Lockerung anpassen – je nach Konjunktur, Preisentwicklung und finanziellen Rahmenbedingungen. Der Ökonom Stefan Angrick von Moody’s Analytics rechnet für 2027 mit zwei weiteren Schritten auf dann 2 Prozent.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Ende einer langen Nullzinsphase',
+      },
+      {
+        type: 'paragraph',
+        text: 'Japan hatte rund ein Vierteljahrhundert lang Zinsen nahe oder unter null, bis die Bank of Japan 2024 damit begann, sie schrittweise anzuheben. Die USA erhöhen ihre Zinsen im selben Zeitraum ebenfalls weiter, sodass sich der Zinsabstand zwischen beiden Ländern verändert.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Steigen die Zinsen in einem Land stärker als anderswo, wird die dortige Währung für Anleger tendenziell attraktiver. Das kann sich auf den Wechselkurs auswirken und auf Geschäfte, die auf Zinsunterschieden zwischen Ländern beruhen – etwa Kredite in einer Niedrigzinswährung, die in einer anderen Währung angelegt werden.',
+      },
+    ],
+  },
+  {
     slug: 'wall-street-rally-nasdaq-nvidia-dezember-2026',
     title: 'Wall Street legt den zweiten Tag in Folge kräftig zu',
     teaser:

@@ -1,0 +1,26 @@
+{
+  "zusammenfassung": "Der Bund steigt bei KNDS ein, die USA verschärfen Chip-Exportkontrollen, Anthropic knackt zwei Billionen Dollar Börsenwert, Netflix sichert sich die WM-Rechte bis 2034, und die Bank of Japan hebt den Leitzins an.",
+  "kacheln": [
+    {
+      "titel": "Bund steigt bei KNDS ein",
+      "text": "Der Bund hat sich die Hälfte des Panzerbauers KNDS gesichert. Frankreich hält weiterhin die andere Hälfte der Anteile."
+    },
+    {
+      "titel": "USA sperren mehr Chip-Firmen",
+      "text": "Die USA setzten 47 weitere Firmen auf die Exportkontrollliste für Nvidia-Chips. Nvidia verlangt nun selbst mehr Kontrollen von seinen Cloud-Partnern."
+    },
+    {
+      "titel": "Anthropic knackt 2 Billionen",
+      "text": "Anthropic stieg um zwölf Prozent und ist erstmals über zwei Billionen Dollar wert. Am Montag folgt die Aufnahme in den Nasdaq-100."
+    },
+    {
+      "titel": "Netflix sichert sich die WM",
+      "text": "Netflix holte sich die US-Rechte an den Fußball-Weltmeisterschaften bis 2034. Den Kaufpreis nannten beide Seiten offiziell nicht."
+    },
+    {
+      "titel": "Japans Notenbank hebt Zins",
+      "text": "Die Bank of Japan erhöhte ihren Leitzins auf 1,5 Prozent, den höchsten Stand seit 1995. Es ist die dritte Erhöhung in diesem Jahr."
+    }
+  ],
+  "schlagworte": ["nvidia", "leitzins", "anthropic", "börse", "aktien"]
+}

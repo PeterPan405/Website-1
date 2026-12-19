@@ -147,6 +147,7 @@ import { edition as edition20261215 } from './2026-12-15'
 import { edition as edition20261216 } from './2026-12-16'
 import { edition as edition20261217 } from './2026-12-17'
 import { edition as edition20261218 } from './2026-12-18'
+import { edition as edition20261219 } from './2026-12-19'
 
 /**
  * Alle veröffentlichten Tagesausgaben.
@@ -162,6 +163,7 @@ import { edition as edition20261218 } from './2026-12-18'
  * auf, statt still zu verschwinden.
  */
 export const editions: DailyEdition[] = [
+  edition20261219,
   edition20261218,
   edition20261217,
   edition20261216,
