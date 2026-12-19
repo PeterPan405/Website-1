@@ -1,0 +1,15 @@
+
+==============================================================================
+QUELLE: https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=KNDS%20logo%20filetype:svg&srnamespace=6&format=json
+==============================================================================
+STATUS: 429 – nicht abrufbar
+
+==============================================================================
+QUELLE: https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Nvidia%20logo%20filetype:svg&srnamespace=6&format=json
+==============================================================================
+STATUS: 429 – nicht abrufbar
+
+==============================================================================
+QUELLE: https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Anthropic%20logo%20filetype:svg&srnamespace=6&format=json
+==============================================================================
+STATUS: 429 – nicht abrufbar
