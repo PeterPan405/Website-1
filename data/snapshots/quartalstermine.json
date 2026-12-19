@@ -1,5 +1,5 @@
 {
-  "abgerufenAm": "2026-12-18T11:32:00.691Z",
+  "abgerufenAm": "2026-12-19T10:56:50.580Z",
   "quelle": {
     "label": "US-Börsenaufsicht SEC – Formular 8-K, Punkt 2.02",
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany",
@@ -11,7 +11,7 @@
       "von": "2026-11-25",
       "bis": "2027-01-28",
       "zeilen": 663,
-      "kommendGesamt": 438,
+      "kommendGesamt": 435,
       "spalten": [
         "１０月に四半期末又は期末を迎えた決算発表予定会社の一覧 List of companies scheduled to announce earnings whose end of quarters or fiscal years in October 2026年12月3日 現在 As of 2026/12/3 決算発表予定日\r\nScheduled Dates for Earnings Announcements | コード\r\nCode | 会社名 | Issue Name | 決算期末\r\nFiscal Year-end | 業種名 | Industry | 種別 | Fiscal Year/Quarter | 市場区分 | Market Segment",
         "１１月に四半期末又は期末を迎えた決算発表予定会社の一覧 List of companies scheduled to announce earnings whose end of quarters or fiscal years in November 2026年12月17日 現在 As of 2026/12/17 決算発表予定日\r\nScheduled Dates for Earnings Announcements | コード\r\nCode | 会社名 | Issue Name | 決算期末\r\nFiscal Year-end | 業種名 | Industry | 種別 | Fiscal Year/Quarter | 市場区分 | Market Segment"
@@ -9190,24 +9190,24 @@
     "CCL": {
       "name": "Carnival Corp Ltd.",
       "bisher": [
+        "2026-12-18",
         "2026-09-29",
         "2026-06-23",
         "2026-03-27",
         "2025-12-19",
         "2025-09-29",
         "2025-06-24",
-        "2025-03-21",
-        "2024-12-20"
+        "2025-03-21"
       ],
       "bisherZeiten": {
+        "2026-12-18": "09:16",
         "2026-09-29": "05:16",
         "2026-06-23": "09:16",
         "2026-03-27": "09:18",
         "2025-12-19": "09:17",
         "2025-09-29": "09:16",
         "2025-06-24": "09:17",
-        "2025-03-21": "09:16",
-        "2024-12-20": "09:17"
+        "2025-03-21": "09:16"
       },
       "vorhersagen": [
         {
@@ -9227,6 +9227,12 @@
           "basis": "2026-09-29",
           "streuungTage": 1,
           "newYorkerZeit": "05:16"
+        },
+        {
+          "erwartet": "2027-12-17",
+          "basis": "2026-12-18",
+          "streuungTage": 0,
+          "newYorkerZeit": "09:16"
         }
       ]
     },
@@ -18354,7 +18360,7 @@
     "WKL.AS": "2026-12-16",
     "WLN.PA": "2026-12-17",
     "WOW.AX": "2026-12-18",
-    "WPM.TO": "2026-08-18",
+    "WPM.TO": "2026-12-19",
     "WPP.L": "2026-08-18",
     "WRT1V.HE": "2026-08-18",
     "WTB.L": "2026-08-18",
