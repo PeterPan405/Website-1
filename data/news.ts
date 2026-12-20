@@ -101,6 +101,313 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    slug: 'bundesbank-deutschland-prognose-aufschwung-2029',
+    title: 'Bundesbank erwartet Aufschwung – doch die Inflation bleibt hoch',
+    teaser:
+      'Die Bundesbank rechnet bis 2029 mit anhaltendem Wachstum, warnt aber vor hartnäckig hoher Inflation durch hohe Energiepreise.',
+    category: 'Geldpolitik',
+    publishedAt: '2026-12-20T07:50:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Bundesbank', 'Konjunktur', 'Inflation', 'Deutschland'],
+    relatedTopics: ['notenbanken-geldpolitik', 'inflation'],
+    relatedSymbols: [],
+    sources: [
+      {
+        label:
+          'Bundesbank, Pressemitteilung, 18.12.2026, „Deutschland-Prognose der Bundesbank: Deutsche Wirtschaft im Aufschwung"',
+        url: 'https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die Bundesbank hat ihre neue Deutschland-Prognose vorgelegt. Die Konjunktur habe sich zuletzt stärker gezeigt als in der Prognose vom Juni erwartet, erklärte Bundesbankpräsident Joachim Nagel.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Drei Treibkräfte für den Aufschwung',
+      },
+      {
+        type: 'paragraph',
+        text: 'Für 2026 rechnet die Bundesbank mit einem Wachstum von 1,0 Prozent, für 2027 mit 1,1 Prozent, für 2028 mit 1,0 Prozent und für 2029 mit 0,9 Prozent. Getragen werde der Aufschwung von drei Kräften: höheren Staatsausgaben, steigenden Exporten und einer sich allmählich erholenden privaten Binnennachfrage. Das Potenzialwachstum selbst liegt den Angaben zufolge nur bei rund 0,4 Prozent im Jahr.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Inflation bleibt hartnäckig',
+      },
+      {
+        type: 'paragraph',
+        text: 'Bei der Inflation rechnet die Bundesbank für 2026 mit 2,7 Prozent, für 2027 mit 3,2 Prozent, für 2028 mit 2,6 Prozent und für 2029 mit 2,1 Prozent. Die Kerninflation ohne Energie und Nahrungsmittel liegt mit 2,5, 3,1, 2,4 und 2,3 Prozent in denselben Jahren noch darüber. Grund seien vor allem die gestiegenen Energiepreise und deren Wirkung auf andere Güterpreise, so Nagel.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Schulden steigen, KI als möglicher Lichtblick',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Defizitquote steigt laut Prognose von 4,1 Prozent im laufenden Jahr auf 5,2 Prozent im Jahr 2029, die Schuldenquote nach Maastricht-Abgrenzung auf 71,4 Prozent. Als Bremsen nennt die Bundesbank den demografischen Wandel, der die Erwerbsbevölkerung um rund 0,3 Prozent pro Jahr schrumpfen lasse, dazu Bürokratie, Regulierung und wachsende Exportkonkurrenz vor allem aus China sowie anhaltenden Fachkräftemangel. Als möglichen Lichtblick nennt die Bundesbank generative KI, die nach eigenen Schätzungen die Produktivität gegen Ende des Jahrzehnts zunehmend stärken könnte.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Termine der Woche',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Bundesbank selbst veröffentlicht am Montag, den 21. Dezember, ihren nächsten Monatsbericht. Am selben Tag entscheidet auch die chinesische Notenbank PBoC über ihren Leitzins.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Eine Wachstumszahl allein sagt wenig darüber, ob Menschen davon etwas spüren. Erst zusammen mit der Inflationsprognose zeigt sich, ob ein Aufschwung die Kaufkraft tatsächlich erhöht oder von steigenden Preisen aufgezehrt wird.',
+      },
+    ],
+  },
+  {
+    slug: 'bundesrat-spritpreisdeckel-laenderoeffnungsklausel',
+    title: 'Bundesrat gibt Spritpreisdeckel frei, Länder dürfen abweichen',
+    teaser:
+      'Der Bundesrat stimmt dem Spritpreisdeckel zum 6. Januar zu. Der Tankrabatt und die 12-Uhr-Regel für Tankstellen laufen zum Jahreswechsel aus.',
+    category: 'Steuern & Recht',
+    publishedAt: '2026-12-20T07:45:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 5,
+    tags: ['Spritpreisdeckel', 'Bundesrat', 'Kraftstoffpreise', 'Verbraucherschutz'],
+    relatedTopics: ['budget-und-sparquote', 'rohstoffe'],
+    relatedSymbols: ['brent', 'wti'],
+    sources: [
+      {
+        label:
+          'tagesschau.de, 18.12.2026, 11:23 Uhr, „Nach Zugeständnissen der Regierung: Bundesrat beschließt Spritpreisdeckel"',
+        url: 'https://www.tagesschau.de/inland/innenpolitik/bundesrat-spritpreisdeckel-zustimmung-100.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Der Bundesrat hat dem Spritpreisdeckel der Bundesregierung zugestimmt. Er kann damit wie geplant am 6. Januar zum ersten Mal greifen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Zugeständnis an die Länder',
+      },
+      {
+        type: 'paragraph',
+        text: 'Um einen Vermittlungsausschuss und eine mögliche wochenlange Verzögerung zu verhindern, hatte es zuvor Verhandlungen zwischen Bund und Ländern gegeben. Im Zentrum stand eine Länderöffnungsklausel, die es den Ländern erlaubt, selbst nach oben oder unten abweichende Höchstpreise festzulegen, um mögliche Versorgungsengpässe zu verhindern – unter den Ländern war sie wegen des hohen Verwaltungsaufwands umstritten. Laut einer Protokollerklärung des Bundes soll diese Klausel bereits im Januar 2027 durch eine andere Regelung ersetzt werden: Länder sollen der Bundesregierung dann nur noch anzeigen, dass eine Anpassung des Höchstpreises nötig ist, wenn ihre Versorgungssicherheit gefährdet ist.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Reiche: ein befristeter Eingriff, kein Rabatt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Wirtschaftsministerin Katherina Reiche (CDU) betonte, der Spritpreisdeckel sei keine Entlastungsmaßnahme wie der Tankrabatt: „Er ist ein befristeter Markteingriff, um den Preisanstieg zu dämpfen." Die Versorgungssicherheit müsse dabei gewährleistet bleiben.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Tankrabatt und 12-Uhr-Regel laufen aus',
+      },
+      {
+        type: 'paragraph',
+        text: 'Zum Jahreswechsel endet der Tankrabatt, der die Steuerlast um knapp 17 Cent je Liter gesenkt hatte – nach Berechnungen des Instituts RWI dürfte der Spritpreisdeckel dessen Wirkung bei Weitem nicht erreichen und vor allem einzelne Preisspitzen kappen. Zusätzlich läuft die erst im April eingeführte 12-Uhr-Regel aus, nach der Tankstellen ihre Preise nur einmal täglich, mittags, anheben durften. Das Gesetz tritt mit Ablauf des 31. Dezember außer Kraft, Tankstellen dürfen die Preise danach wieder jederzeit ändern.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Mecklenburg-Vorpommerns Ministerpräsidentin Manuela Schwesig sagte, der Deckel könne Preissprünge abfedern, reiche aber nicht aus – nach dem Ende des Tankrabatts erwarte sie „heftige Preissprünge", die vor allem im ländlichen Raum für Unmut sorgen würden. Sie sprach sich für eine Übergewinnsteuer auf Krisenprofite der Mineralölkonzerne aus. Bundesfinanzminister Lars Klingbeil will eine solche Steuer auf EU-Ebene, wofür es bislang keine Anzeichen gibt. Bremens Finanzsenator Björn Fecker hatte zuvor vor einem „Flickenteppich" unterschiedlicher Länderregelungen gewarnt.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Ein Preisdeckel und ein Steuerrabatt wirken unterschiedlich. Der Rabatt senkt die Grundlast an der Zapfsäule für jeden Liter, der Deckel kappt nur die Ausreißer nach oben – wer das verwechselt, überschätzt leicht, wie viel der Wechsel tatsächlich verändert.',
+      },
+    ],
+  },
+  {
+    slug: 'russische-zentralbank-leitzins-14-prozent-drohnenangriffe',
+    title: 'Russlands Zentralbank hält Zinssatz bei 14 Prozent',
+    teaser:
+      'Russlands Notenbank lässt den Leitzins zum dritten Mal unverändert und warnt wegen hoher Inflation vor möglichen weiteren Zinsschritten.',
+    category: 'Geldpolitik',
+    publishedAt: '2026-12-20T07:40:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Russland', 'Notenbank', 'Leitzins', 'Inflation'],
+    relatedTopics: ['notenbanken-geldpolitik', 'waehrungen-wechselkurse'],
+    relatedSymbols: [],
+    sources: [
+      {
+        label:
+          'handelsblatt.com, 18.12.2026, 16:37 Uhr, „Geldpolitik: Russische Zentralbank lässt Leitzins unverändert – Höhere Zinsen wegen Drohnenangriffen möglich"',
+        url: 'https://www.handelsblatt.com/finanzen/geldpolitik/geldpolitik-russische-zentralbank-laesst-leitzins-unveraendert/100279013.html',
+      },
+      {
+        label: 'cbr.ru, 18.12.2026, „Bank of Russia keeps the key rate at 14.00% p.a."',
+        url: 'https://www.cbr.ru/eng/press/pr/?file=18122026_133000key_e.htm',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Russlands Notenbank hat ihren Leitzins am Freitag zum dritten Mal in Folge unverändert bei 14 Prozent belassen – das bestätigt auch die eigene Übersicht der Notenbank über ihre Zinsentscheidungen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Drohnenangriffe als Grund',
+      },
+      {
+        type: 'paragraph',
+        text: 'Als Grund nannte die Notenbank einmalige Faktoren: Drohnenangriffe auf Raffinerien und höhere Militärausgaben hätten Produktionskapazitäten in Teilen der Wirtschaft vorübergehend verringert, das habe zu Engpässen und höheren Preisen geführt, besonders bei Kraftstoff.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Inflation über der eigenen Zielspanne',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Inflation liegt nach Angaben des russischen Wirtschaftsministeriums bei 7,7 Prozent und damit über der eigenen Prognosespanne der Notenbank von 7,1 bis 7,6 Prozent für 2026. Erstmals seit März 2025 signalisierte die Notenbank, bei kommenden Sitzungen eine Zinserhöhung zu prüfen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Nabiullina schließt Lockerung aus',
+      },
+      {
+        type: 'paragraph',
+        text: 'Notenbankchefin Elvira Nabiullina schloss eine Zinssenkung beim nächsten Treffen am 12. Februar aus und sprach von praktisch keinem Spielraum dafür. Anhaltender Inflationsdruck könne stattdessen einen deutlichen Schritt von mehr als 50 Basispunkten erfordern. Präsident Wladimir Putin wolle Nabiullina für eine weitere Amtszeit, dafür müsste sich nach Angaben des Berichts aber erst ein Gesetz ändern.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Ein unveränderter Leitzins ist nicht automatisch ein beruhigendes Signal. Wer zum ersten Mal seit Monaten weitere Erhöhungen ankündigt, beschreibt damit eine andere Lage als eine Notenbank, die einfach nur abwartet.',
+      },
+    ],
+  },
+  {
+    slug: 'commerzbank-kursziel-gold-4100-dollar-2027',
+    title: 'Commerzbank setzt neues Kursziel für Gold bei 4100 Dollar',
+    teaser:
+      'Die Commerzbank erhöht ihr Kursziel für Gold auf 4.100 und für Silber auf 50 Dollar je Feinunze bis Ende 2027.',
+    category: 'Märkte',
+    publishedAt: '2026-12-20T07:35:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['Gold', 'Silber', 'Rohstoffe', 'Commerzbank'],
+    relatedTopics: ['rohstoffe'],
+    relatedSymbols: ['gold', 'silber'],
+    sources: [
+      {
+        label:
+          'goldreporter.de, 18.12.2026, „Commerzbank erwartet 4.100 Dollar für Gold und 50 für Silber"',
+        url: 'https://www.goldreporter.de/commerzbank-erwartet-4-100-dollar-fuer-gold-und-50-fuer-silber/banken/263957/',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die Commerzbank hat ihr Kursziel für Gold bis Ende 2027 auf 4.100 Dollar je Feinunze angehoben, das sind nach Angaben der Bank knapp 12 Prozent mehr als am Freitagmorgen. Für Silber nennt sie ein Ziel von 50 Dollar, rund 17 Prozent höher als zu diesem Zeitpunkt.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Fritsch erwartet das Ende der Fed-Zinserhöhungen',
+      },
+      {
+        type: 'paragraph',
+        text: 'Rohstoffanalyst Carsten Fritsch begründet das Goldziel damit, dass die US-Notenbank Fed ihren Zinserhöhungszyklus im ersten Quartal 2027 beenden dürfte. Danach dürften steigende Staatsschulden und anhaltende Goldkäufe von Notenbanken den Preis stärker prägen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Lambrecht sieht bei Silber eine Chance',
+      },
+      {
+        type: 'paragraph',
+        text: 'Analystin Barbara Lambrecht sieht im niedrigeren Silberpreis eine Chance: Hersteller von Solarmodulen hätten dann weniger Anreiz, ihren Silberverbrauch weiter zu senken, zudem könnte sich die Schmucknachfrage erholen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Gold-Silber-Verhältnis sinkt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Das Verhältnis zwischen Gold- und Silberpreis liegt aktuell bei rund 86. Träfen beide Ziele ein, würde es laut Commerzbank auf etwa 82 sinken.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Das Gold-Silber-Verhältnis zeigt nur, wie beide Preise zueinander stehen, nicht wohin sie sich einzeln bewegen. Ein sinkendes Verhältnis bedeutet, dass Silber stärker zulegt als Gold – nicht, dass beide zwangsläufig teurer werden.',
+      },
+    ],
+  },
+  {
+    slug: 'patrizia-verlaesst-sdax-borussia-dortmund-rueckt-nach',
+    title: 'Patrizia verlässt den SDax, Borussia Dortmund rückt nach',
+    teaser:
+      'Großaktionär Wolfgang Egger bietet 8,20 Euro je Patrizia-Aktie. Der Immobilienkonzern verlässt den SDax, Borussia Dortmund rückt zum 23. Dezember nach.',
+    category: 'Märkte',
+    publishedAt: '2026-12-20T07:30:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['SDax', 'Patrizia', 'Borussia Dortmund', 'Übernahmeangebot'],
+    relatedTopics: ['aktie'],
+    relatedSymbols: ['sdax'],
+    sources: [
+      {
+        label:
+          'onvista.de, dpa-AFX, 18.12.2026, 20:02 Uhr, „ROUNDUP 2: Patrizia verlässt SDax vor Weihnachten – Offerte von Großaktionär"',
+        url: 'https://www.onvista.de/news/2026/12-18-roundup-2-patrizia-verlaesst-sdax-vor-weihnachten-offerte-von-grossaktionaer-0-10-26594678',
+      },
+      {
+        label:
+          'onvista.de, dpa-AFX, 18.12.2026, 19:14 Uhr, „INDEX-MONITOR: Borussia Dortmund ersetzt Patrizia im SDax"',
+        url: 'https://www.onvista.de/news/2026/12-18-index-monitor-borussia-dortmund-ersetzt-patrizia-im-sdax-0-10-26594666',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Patrizia-Gründer Wolfgang Egger will über seine Holding First Capital Partner (FCP) seinen Anteil am Immobilienkonzern aufstocken. Er bietet 8,20 Euro je Aktie, die Annahmefrist läuft bis zum 22. Januar.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'FCP will auf bis zu 73 Prozent aufstocken',
+      },
+      {
+        type: 'paragraph',
+        text: 'FCP hält bereits 68,3 Prozent der Anteile und peilt mit dem Angebot bis zu 73 Prozent an. Es richtet sich an 4,7 Prozentpunkte beziehungsweise rund 4,3 Millionen Aktien; bei Überzeichnung soll anteilig zugeteilt werden. Die Patrizia-Aktie notierte zuletzt bei 7,88 Euro, ein Minus von 0,25 Prozent und damit unter dem Angebotspreis.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Wechsel vom regulierten Markt in den Scale',
+      },
+      {
+        type: 'paragraph',
+        text: 'Patrizia wechselt, wie bereits im November angekündigt, vom regulierten Markt in das Börsensegment Scale und verlässt damit automatisch den SDax.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Borussia Dortmund rückt nach',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der Indexanbieter Stoxx, eine Tochter der Deutschen Börse, teilte am Freitagabend mit, dass Borussia Dortmund zum 23. Dezember an Patrizias Stelle in den SDax aufrückt.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Ein Index wie der SDax verlangt einen Mindestanteil frei handelbarer Aktien. Zieht sich ein Großaktionär per Übernahmeangebot stärker in ein Unternehmen hinein, kann das den Streubesitz so weit verringern, dass der Ausschluss folgt – unabhängig vom Börsenwert der Aktie.',
+      },
+    ],
+  },
+  {
     slug: 'bund-knds-beteiligung-50-prozent',
     title: 'Bund sichert sich die Hälfte des Panzerbauers KNDS',
     teaser:

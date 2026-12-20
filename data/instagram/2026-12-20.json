@@ -1,0 +1,22 @@
+{
+  "zusammenfassung": "Die Top-News: Bundesbank-Prognose, Spritpreisdeckel, Russlands Leitzins-Entscheid und ein neues Commerzbank-Kursziel für Gold und Silber.",
+  "kacheln": [
+    {
+      "titel": "Bundesbank sieht Aufschwung",
+      "text": "Die Bundesbank erwartet bis 2029 ein moderates Wachstum von rund einem Prozent pro Jahr. Die Inflation soll dabei hoch bleiben, 2027 sogar bei 3,2 Prozent."
+    },
+    {
+      "titel": "Spritpreisdeckel kommt",
+      "text": "Der Bundesrat hat den Spritpreisdeckel gebilligt, er greift ab dem 6. Januar. Gleichzeitig laufen der Tankrabatt und die 12-Uhr-Regel für Tankstellen zum Jahreswechsel aus."
+    },
+    {
+      "titel": "Russland hält den Leitzins",
+      "text": "Russlands Notenbank lässt ihren Leitzins zum dritten Mal unverändert bei 14 Prozent. Wegen hoher Inflation warnt sie erstmals seit Monaten vor möglichen weiteren Erhöhungen."
+    },
+    {
+      "titel": "Commerzbank hebt Goldziel an",
+      "text": "Die Commerzbank erhöht ihr Kursziel für Gold bis Ende 2027 auf 4.100 Dollar und für Silber auf 50 Dollar je Feinunze."
+    }
+  ],
+  "schlagworte": ["leitzins", "gold", "spritpreis", "börse", "wirtschaft"]
+}
