@@ -101,6 +101,298 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    slug: 'huthi-drohnenangriff-gasanlage-dschidda-oelmaerkte',
+    title: 'Huthi-Drohne trifft Gasanlage in Saudi-Arabiens Dschidda',
+    teaser:
+      'Eine von den Huthi-Rebellen verantwortete Drohne traf eine Flüssiggasanlage in Dschidda. Was das für die Ölmärkte und den Jahresabschluss bedeutet.',
+    category: 'Märkte',
+    publishedAt: '2026-12-21T07:50:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Öl', 'Geopolitik', 'Energie', 'Nahost'],
+    relatedTopics: ['rohstoffe'],
+    relatedSymbols: ['brent', 'wti'],
+    sources: [
+      {
+        label:
+          'CNBC, 20.12.2026, 13:26 Uhr GMT: „Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says“',
+        url: 'https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html',
+      },
+      {
+        label: 'ariva.de, Wochenvorschau: Termine bis 29. Dezember 2026',
+        url: 'https://www.ariva.de/news/wochenvorschau-termine-bis-29-dezember-2026-12242377',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Eine Drohne hat am Sonntag die Flüssiggas-Anlage des Unternehmens Khazeen im westsaudischen Dschidda getroffen. Das teilte die von Saudi-Arabien angeführte Militärkoalition mit. Die vom Iran unterstützten Huthi-Rebellen aus dem Jemen gelten als Urheber des Angriffs. Zu Opfern oder zum Ausmaß der Schäden an der Anlage liegen keine Angaben vor.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Drohkulisse am Roten Meer',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Huthi hatten den Angriff nach eigener Darstellung als Reaktion auf das Abfangen mehrerer Schiffe nahe Ras Isa am Wochenende zuvor angekündigt und gedroht, künftig Dschidda und alle saudischen Häfen am Roten Meer ins Visier zu nehmen. Warum die Gruppe ihre Drohungen gerade jetzt umsetzte, geht aus der Meldung nicht hervor.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Risikoprämie statt Angebotsausfall',
+      },
+      {
+        type: 'paragraph',
+        text: 'Anlagen wie die in Dschidda liefern selbst kein Rohöl, liegen aber in unmittelbarer Nähe zentraler Verladehäfen am Roten Meer. Für den Ölpreis zählt deshalb weniger der unmittelbare Ausfall als die eingepreiste Risikoprämie: Je häufiger Schiffe oder Anlagen in der Region angegriffen werden, desto höher kalkulieren Händler das Risiko künftiger Lieferunterbrechungen ein – unabhängig davon, ob am selben Tag tatsächlich ein Fass weniger verschifft wird.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was heute ansteht',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die chinesische Notenbank PBoC entscheidet am Montag um 2:15 Uhr deutscher Zeit über ihren Leitzins. Um 9:30 Uhr folgen Polens Industrieproduktion und Erzeugerpreise für November, um 12 Uhr der Monatsbericht der Bundesbank. In den USA steht um 14:30 Uhr der CFNA-Index für November an, in der Eurozone um 16 Uhr das vorläufige Verbrauchervertrauen für Dezember. Für das deutsche DIW-Konjunkturbarometer nennt die Quelle kein festes Uhrzeitfenster.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Ein einzelner Drohnenvorfall sagt wenig darüber, wie sich der Ölpreis in den kommenden Wochen entwickelt. Er zeigt aber, wie stark die Preisbildung an einem global gehandelten Rohstoff von der Einschätzung eines Risikos abhängt, das sich nicht in Barrel messen lässt.',
+      },
+    ],
+  },
+  {
+    slug: 'eu-praemie-elektroautos-china-produktion',
+    title: 'E-Auto-Förderung kommt überproportional chinesischen Herstellern zugute',
+    metaTitle: 'E-Auto-Prämie nützt überproportional China',
+    teaser:
+      'Gut ein Viertel der in Deutschland geförderten Elektroautos stammt laut einer Studie aus chinesischer Produktion. Was das für die Kaufprämie bedeutet.',
+    category: 'Steuern & Recht',
+    publishedAt: '2026-12-21T07:45:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['E-Autos', 'Subventionen', 'China', 'Industriepolitik'],
+    relatedTopics: ['aktien-laender-branchen'],
+    relatedSymbols: ['volkswagen', 'bmw', 'mercedes-benz'],
+    sources: [
+      {
+        label:
+          'tagesschau.de, 18.12.2026, 15:09 Uhr: „Chinas Autohersteller profitieren besonders von E-Auto-Prämie“',
+        url: 'https://www.tagesschau.de/wirtschaft/unternehmen/china-profitiert-stark-von-e-auto-praemie-100.html',
+      },
+      {
+        label:
+          'autohaus.de, 18.12.2026, 8:43 Uhr (dpa): „Elektroauto-Prämie: Rund jedes vierte Auto kommt aus China“',
+        url: 'https://www.autohaus.de/nachrichten/politik/elektroauto-praemie-rund-jedes-vierte-auto-kommt-aus-china-3966995',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: '25,4 Prozent der mit der staatlichen Kaufprämie geförderten Elektroautos in Deutschland stammen aus chinesischer Produktion, bei Plug-in-Hybriden sind es 38 Prozent. Das geht aus einer Studie der Organisation Transport & Environment hervor, die Daten des Bundesamts für Wirtschaft und Ausfuhrkontrolle (Bafa, Stand 1. November) mit Produktionsdaten von GlobalData abgleicht.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Mehr als ein Drittel außerhalb der EU gebaut',
+      },
+      {
+        type: 'paragraph',
+        text: 'Insgesamt wurden laut der Studie rund 37 Prozent der geförderten Fahrzeuge außerhalb der EU produziert, bei den Plug-in-Hybriden fast die Hälfte. Der Bund hat für das Förderprogramm bislang rund 3 Milliarden Euro bereitgestellt. Ob und wie die Herkunft der Fahrzeuge bei der Prämie künftig stärker berücksichtigt werden soll, nennt die Studie selbst nicht.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Fördergeld kennt keine Werksadresse',
+      },
+      {
+        type: 'paragraph',
+        text: 'Eine Kaufprämie soll die heimische Nachfrage nach einer Technologie ankurbeln – sie bindet sich aber an das Fahrzeug, nicht an den Produktionsstandort. Wenn ein großer Teil der Hersteller außerhalb der EU fertigt, fließt ein entsprechender Teil des Fördergeldes an Werke in Drittstaaten, ohne dass die europäische Industriepolitik dafür einen eigenen Hebel vorgesehen hätte.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Deutsche Hersteller zwischen Heimatmarkt und Exportdruck',
+      },
+      {
+        type: 'paragraph',
+        text: 'Für deutsche Konzerne wie Volkswagen, BMW und Mercedes-Benz verschärft der Befund eine ohnehin bekannte Lage: Sie konkurrieren im eigenen Fördermarkt mit günstiger produzierten E-Autos aus China, während sie gleichzeitig versuchen, in China selbst Marktanteile zu halten.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Eine Förderquote sagt noch nichts darüber, ob ein Programm sein eigentliches Ziel erreicht. Wer eine Kaufprämie bewertet, muss deshalb nicht nur fragen, wie viele Autos sie verkauft, sondern auch, wessen Produktion sie damit stützt.',
+      },
+    ],
+  },
+  {
+    slug: 'berkshire-delta-anteil-zehn-prozent',
+    title: 'Berkshire baut Delta-Anteil über die Zehn-Prozent-Schwelle aus',
+    teaser:
+      'Warren Buffetts Holding hat seit Ende September mehr als fünf Millionen Delta-Aktien hinzugekauft. Warum die Zehn-Prozent-Schwelle für Berkshire wichtig ist.',
+    category: 'Märkte',
+    publishedAt: '2026-12-21T07:40:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Berkshire Hathaway', 'Aktienrückkäufe', 'Luftfahrt', 'Meldepflichten'],
+    relatedTopics: ['aktie'],
+    relatedSymbols: ['berkshire'],
+    sources: [
+      {
+        label:
+          'CNBC, 20.12.2026, 12:30 Uhr GMT: „New Berkshire buys push its Delta stake above 10%“',
+        url: 'https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Berkshire Hathaway hat seinen Anteil an Delta Air Lines seit dem Ende des dritten Quartals am 30. September um mehr als fünf Millionen Aktien aufgestockt, wie die Holding am späten Freitag mitteilte. Allein am Mittwoch, Donnerstag und Freitag kaufte Berkshire 3,8 Millionen Aktien für mehr als 308 Millionen Dollar, im Schnitt zu 80,83 Dollar je Aktie.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Warum die Zehn-Prozent-Marke zählt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der Gesamtbestand liegt nun bei 69,6 Millionen Aktien im Wert von rund 5,7 Milliarden Dollar, das entspricht 10,6 Prozent der ausstehenden Delta-Aktien. Oberhalb von zehn Prozent muss Berkshire jede Veränderung seiner Position binnen zwei Handelstagen melden – bis dahin reichte die vierteljährliche 13F-Meldung.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Rückkehr zu einer Branche, die Buffett 2020 verließ',
+      },
+      {
+        type: 'paragraph',
+        text: 'Berkshire war 2020 vollständig aus allen Fluggesellschaften ausgestiegen und zu Delta erst im Lauf dieses Jahres zurückgekehrt. Zum Ende des dritten Quartals hielt die Holding bereits 64,5 Millionen Delta-Aktien.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Eine Meldepflicht, die sich an einer Prozentschwelle statt an einem festen Termin orientiert, macht einzelne Positionen von Großanlegern zeitnäher sichtbar – ein Hinweis darauf, dass Transparenzregeln nicht nur davon abhängen, wie groß eine Position ist, sondern auch davon, wie sie überschritten wird.',
+      },
+    ],
+  },
+  {
+    slug: 'sec-vorwuerfe-freedom-holding-turlov',
+    title:
+      'US-Börsenaufsicht erhebt Betrugsvorwürfe gegen Schach-Weltverbandspräsidenten',
+    metaTitle: 'SEC wirft Freedom-Holding-Chef Turlov Betrug vor',
+    teaser:
+      'Die SEC wirft dem Broker Freedom Holding und seinem Chef Timur Turlov vor, Kundengelder in Höhe von rund vier Milliarden Dollar falsch verbucht zu haben.',
+    category: 'Märkte',
+    publishedAt: '2026-12-21T07:35:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 5,
+    tags: ['Betrugsvorwürfe', 'Börsenaufsicht', 'Broker', 'Kundengelder'],
+    relatedTopics: ['einlagensicherung', 'depot-und-broker'],
+    relatedSymbols: [],
+    sources: [
+      {
+        label:
+          'wallstreet-online.de, 20.12.2026: „Aktienkäufe vorgetäuscht? Betrugsvorwürfe gegen Weltschachpräsidenten: Es geht um fast 4 Milliarden Dollar“',
+        url: 'https://www.wallstreet-online.de/nachricht/21853830-aktienkaeufe-vorgetaeuscht-betrugsvorwuerfe-weltschachpraesidenten-4-milliarden-dollar',
+      },
+      {
+        label: 'SEC, Litigation Release Nr. 26699, 4.12.2026',
+        url: 'https://sec.gov/enforcement-litigation/litigation-releases/lr-26699',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die US-Börsenaufsicht SEC hat am 4. Dezember Zivilklage gegen den Broker Freedom Holding Corp. und dessen Vorstandschef Timur Turlov eingereicht. Der Vorwurf: Freedom Holding habe Gebühren für mehr als 83 Millionen IPO-Aktien kassiert, die das Unternehmen nie tatsächlich beschafft habe, und diese nicht existierenden Wertpapiere in Kundendepots ausgewiesen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Hunderte Millionen an verbuchten Provisionen',
+      },
+      {
+        type: 'paragraph',
+        text: 'Laut SEC verbuchte Freedom Holding auf diesem Weg Provisionseinnahmen in Höhe von mehreren hundert Millionen Dollar, denen keine entsprechenden Verbindlichkeiten in der Bilanz gegenüberstanden. Der Betrag, den das Unternehmen Kunden für US-Aktienbestände schuldet, stieg nach SEC-Angaben von rund 400 Millionen Dollar im Jahr 2020 auf rund 4 Milliarden Dollar im laufenden Jahr.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Vergütung des Vorstandschefs verhundertfacht',
+      },
+      {
+        type: 'paragraph',
+        text: 'Turlovs eigene Vergütung stieg im selben Zeitraum von 122.885 Dollar im Jahr 2019 auf mehr als 17 Millionen Dollar – etwa das 139-Fache. Die SEC fordert Geldstrafen, die Herausgabe erzielter Gewinne sowie ein Verbot für Turlov, als Vorstand oder Aufsichtsrat eines börsennotierten Unternehmens tätig zu sein.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Unternehmen weist Vorwürfe zurück',
+      },
+      {
+        type: 'paragraph',
+        text: 'Freedom Holding bestreitet die Vorwürfe. Der Weltschachverband Fide, dessen Präsident Turlov seit 2022 ist, stellte sich hinter ihn. Die Freedom-Holding-Aktie schloss am Freitag, dem 19. Dezember, bei 196,67 Dollar und damit 2,01 Prozent höher als am Vortag.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Der Fall zeigt, wie wenig ein Kontoauszug über die tatsächliche Deckung eines Wertpapierbestands aussagt, wenn der Broker selbst die ausgewiesenen Positionen manipuliert – ein Risiko, das keine Einlagensicherung automatisch abdeckt.',
+      },
+    ],
+  },
+  {
+    slug: 'us-senat-chip-exportgesetze-nvidia-skandal',
+    title: 'US-Senat beschließt schärfere Exportkontrollen für KI-Chips',
+    teaser:
+      'Der US-Senat hat drei Gesetze zu Chip-Exportkontrollen gebilligt, nachdem sie aus dem Verteidigungshaushalt gefallen waren. Nun entscheidet das Haus.',
+    category: 'Märkte',
+    publishedAt: '2026-12-21T07:30:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 5,
+    tags: ['Exportkontrollen', 'Nvidia', 'Halbleiter', 'Gesetzgebung'],
+    relatedTopics: ['aktien-laender-branchen'],
+    relatedSymbols: ['nvidia'],
+    sources: [
+      {
+        label:
+          'CNBC, 20.12.2026, 20:06 Uhr GMT: „Senate approves AI chip export control bills amid Nvidia scandal, sends to House“',
+        url: 'https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Der US-Senat hat in der Nacht zum Sonntag im Einvernehmen aller Fraktionen ein Gesetzespaket zu Exportkontrollen für KI-Chips gebilligt. Es enthält Formulierungen aus drei zuvor vieldiskutierten Vorlagen: dem AI Overwatch Act, dem Chip Security Act und dem MATCH Act.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Drei Gesetze, ein Ziel',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der AI Overwatch Act verbietet den Export der leistungsfähigsten KI-Chips an als gegnerisch eingestufte Staaten, darunter China, Iran, Kuba und Nordkorea. Der Chip Security Act verlangt eine Standortverifizierung für fortgeschrittene KI-Chips, um deren Umleitung zu erschweren. Der MATCH Act untersagt Unternehmen in diesen Staaten den Kauf von Chip-Fertigungsanlagen und droht auch verbündeten Staaten mit Beschränkungen, falls sie sich nicht daran halten.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Herausgefallen aus dem Verteidigungshaushalt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die drei Vorlagen waren ursprünglich an den jährlichen Verteidigungshaushalt (NDAA) angehängt, der nach Angaben von CNBC erstmals seit mehr als 60 Jahren nicht verabschiedet wurde. Deshalb brachte der Senat sie als eigenständiges Paket ein. Das Repräsentantenhaus muss noch zustimmen, möglicherweise schon in der kommenden Woche.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Hintergrund: Ermittlungen gegen Megaspeed',
+      },
+      {
+        type: 'paragraph',
+        text: 'Mitglieder des Bankenausschusses des Senats kritisierten die Durchsetzung bestehender Exportregeln durch Handelsminister Howard Lutnick. Senator Chuck Schumer drängte auf eine rasche Zustimmung des Repräsentantenhauses und äußerte sich kritisch zu Nvidia. Im Hintergrund steht eine laufende Untersuchung des US-Handelsministeriums gegen das in Singapur ansässige Unternehmen Megaspeed wegen des Verdachts, Nvidia-Chips nach China umgeleitet zu haben.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Wenn ein Gesetz erst außerhalb eines größeren Haushaltspakets eine Mehrheit findet, zeigt das, wie unterschiedlich Abgeordnete einzelne Vorhaben gewichten, sobald sie nicht mehr an anderen Streitpunkten hängen.',
+      },
+    ],
+  },
+  {
     slug: 'bundesbank-deutschland-prognose-aufschwung-2029',
     title: 'Bundesbank erwartet Aufschwung – doch die Inflation bleibt hoch',
     teaser:

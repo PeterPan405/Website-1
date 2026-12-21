@@ -1,0 +1,26 @@
+{
+  "zusammenfassung": "Heute im Fokus: ein Drohnenangriff auf eine Gasanlage in Saudi-Arabien, Chinas Anteil an der deutschen E-Auto-Prämie, Berkshires Delta-Einstieg über zehn Prozent sowie neue US-Chipexportregeln samt Betrugsvorwürfen gegen einen Börsenmakler.",
+  "kacheln": [
+    {
+      "titel": "Drohne trifft Gasanlage",
+      "text": "Eine Drohne traf die Flüssiggasanlage Khazeen im saudischen Dschidda. Die Huthi-Rebellen aus dem Jemen gelten als Urheber, Opferzahlen oder Schäden sind nicht bekannt."
+    },
+    {
+      "titel": "China profitiert von Prämie",
+      "text": "25 Prozent der mit deutscher Kaufprämie geförderten E-Autos stammen aus China. Insgesamt wurde rund ein Drittel der Fahrzeuge außerhalb der EU gebaut."
+    },
+    {
+      "titel": "Berkshire kauft bei Delta zu",
+      "text": "Warren Buffetts Holding kaufte seit Ende September über fünf Millionen Delta-Aktien dazu. Der Anteil liegt nun bei 10,6 Prozent und löst strengere Meldepflichten aus."
+    },
+    {
+      "titel": "Schachchef unter Verdacht",
+      "text": "Die SEC wirft Börsenmakler Timur Turlov vor, Kundengeldern in Milliardenhöhe nicht existierende Aktien gutgeschrieben zu haben. Er weist die Vorwürfe zurück."
+    },
+    {
+      "titel": "Senat verschärft Chipregeln",
+      "text": "Der Senat billigte ein Gesetzespaket gegen Chip-Exporte an Staaten wie China und Iran. Hintergrund sind Ermittlungen zu umgeleiteten Nvidia-Chips."
+    }
+  ],
+  "schlagworte": ["öl", "china", "nvidia", "börse", "wirtschaft"]
+}
