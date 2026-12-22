@@ -1,0 +1,26 @@
+{
+  "zusammenfassung": "Die Top-Themen: US-Zinsen steigen über 5 Prozent, bei VW drohen Warnstreiks, MTU bietet um Melrose mit, Microsofts Nadella warnt vor KI-Cyberkosten, und Commerzbanks Vorstand bietet den Rückzug an.",
+  "kacheln": [
+    {
+      "titel": "US-Zinsen über 5 Prozent",
+      "text": "Die Rendite zehnjähriger US-Staatsanleihen kletterte über 5 Prozent, während Chinas Pendant auf ein Rekordtief fiel. Grund ist unter anderem der erwartete Inflationswert vom Mittwoch."
+    },
+    {
+      "titel": "VW: Warnstreiks drohen",
+      "text": "Die Friedenspflicht bei Volkswagen endet am 31. Dezember. Die IG Metall bereitet sich auf Warnstreiks vor, weil VW die 35-Stunden-Woche ohne Lohnausgleich beenden will."
+    },
+    {
+      "titel": "MTU bietet um Melrose mit",
+      "text": "Der Triebwerksbauer MTU prüft eine Übernahme des britischen Luftfahrtkonzerns Melrose. Finanzinvestoren bieten für das Unternehmen bereits 8,8 Milliarden Pfund."
+    },
+    {
+      "titel": "Nadella warnt vor KI-Kosten",
+      "text": "Microsoft-Chef Satya Nadella nennt die Kosten der KI-Cyberabwehr eine dauerhafte Steuer. Jeder Fortschritt bei Angreifern bringe mehr und schnellere Attacken hervor."
+    },
+    {
+      "titel": "Commerzbank-Vorstand geht",
+      "text": "Chefin Bettina Orlopp und drei weitere Vorstände boten dem Aufsichtsrat ihren Rückzug an. Großaktionär Unicredit zog im Gegenzug seine Forderung nach einem Vertrauensentzug zurück."
+    }
+  ],
+  "schlagworte": ["zinsen", "commerzbank", "aktien", "börse", "wirtschaft"]
+}

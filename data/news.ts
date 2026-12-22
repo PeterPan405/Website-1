@@ -101,6 +101,342 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    slug: 'us-anleiherenditen-ueber-fuenf-prozent-china-tief',
+    title: 'US-Anleiherenditen über 5 Prozent, Chinas Renditen im Rekordtief',
+    metaTitle: 'US-Renditen über 5 %, Chinas Renditen im Rekordtief',
+    teaser:
+      'Die Rendite zehnjähriger US-Anleihen kletterte über 5 Prozent, während Chinas Pendant auf ein Rekordtief fiel. Was hinter der Gegenbewegung steckt.',
+    category: 'Geldpolitik',
+    publishedAt: '2026-12-22T07:50:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Fed', 'Anleihen', 'China', 'Zinsen'],
+    relatedTopics: ['staatsanleihe', 'notenbanken-geldpolitik'],
+    relatedSymbols: ['sp500', 'hang-seng'],
+    sources: [
+      {
+        label:
+          "CNBC, 21.12.2026, 21:07 Uhr GMT: „10-year Treasury yield retakes 5%. Here's why it's rising before the holidays\"",
+        url: 'https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html',
+      },
+      {
+        label:
+          'CNBC, 22.12.2026, 02:48 Uhr GMT: „China\'s record-low bond yields are stoking worries of a Japan-style stagnation"',
+        url: 'https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html',
+      },
+      {
+        label:
+          'The Edge Malaysia, 16.12.2026: „China\'s 10-year bond yield falls below 1.5% for first time on record"',
+        url: 'https://theedgemalaysia.com/node/829925',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die Rendite zehnjähriger US-Staatsanleihen ist am Montag auf 5,018 Prozent gestiegen und damit wieder über die Marke von 5 Prozent. Die zweijährige Rendite kletterte auf 4,86 Prozent, mehr als einen halben Punkt über dem aktuellen Leitzins von 4,00 bis 4,25 Prozent.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Die Fed hat noch nicht fertig erhöht',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die US-Notenbank hatte den Leitzins erst am 9. Dezember angehoben, die zweite Erhöhung seit dem Labor Day Anfang September. Für das neue Jahr signalisierte sie mindestens zwei weitere Schritte. Am Terminmarkt preisen Händler laut dem CME-FedWatch-Tool für Januar eine Wahrscheinlichkeit von 85 Prozent für eine weitere Zinserhöhung ein. New-York-Fed-Präsident John Williams sagte am Freitag, KI-bedingte Investitionen könnten den Inflationsdruck in den kommenden Jahren erhöhen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Mittwoch wird zum Test',
+      },
+      {
+        type: 'paragraph',
+        text: 'Anleger warten auf den PCE-Preisindex für November, der am Mittwoch erscheint und als bevorzugter Inflationsmaßstab der Fed gilt. Volkswirte erwarten laut Dow Jones eine unveränderte Kernrate gegenüber Oktober, im Jahresvergleich wären das 3,7 Prozent – fast doppelt so hoch wie das Zwei-Prozent-Ziel der Notenbank. Am Donnerstag endet der Handel wegen Heiligabend bereits um 14 Uhr Ostküstenzeit.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'China bewegt sich in die Gegenrichtung',
+      },
+      {
+        type: 'paragraph',
+        text: 'Während die US-Rendite steigt, fällt die zehnjährige chinesische Staatsanleihe. Am 15. Dezember rutschte sie laut The Edge Malaysia erstmals überhaupt unter 1,5 Prozent, auf 1,49 Prozent. Manche Marktprognosen erwarten bis 2027 einen weiteren Rückgang auf 1,2 Prozent. Haushalte sparen eher, als dass sie konsumieren, und Unternehmen zögern mit neuen Krediten – überschüssige Liquidität fließt deshalb in Staatsanleihen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Verlorene Jahrzehnte wie in Japan?',
+      },
+      {
+        type: 'paragraph',
+        text: 'Einige Analysten ziehen Parallelen zu Japans „verlorenen Jahrzehnten" nach dem Platzen der Immobilienblase in den 1990er-Jahren. Rushabh Amin von Allspring Global Investments hält den Vergleich wegen Immobilienschwäche und hoher Ersparnisse für relevant. Becky Liu von Standard Chartered hält die Lage dagegen für „völlig verschieden". Chinas Wirtschaft war im dritten Quartal noch um 4,5 Prozent gewachsen, der Einzelhandel legte im November um 0,5 Prozent zu.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Die Rendite einer Staatsanleihe spiegelt, wie viel Wachstum und Inflation ein Markt erwartet. Steigen US-Renditen und fallen Chinas Renditen gleichzeitig, erwarten Anleger in beiden Volkswirtschaften das Gegenteil – mehr Preisdruck hier, mehr wirtschaftliche Schwäche dort.',
+      },
+    ],
+  },
+  {
+    slug: 'vw-ig-metall-warnstreiks-ab-januar',
+    title: 'VW und IG Metall: Tarifkommission bereitet Warnstreiks vor',
+    metaTitle: 'VW: Tarifkommission bereitet Warnstreiks ab Januar vor',
+    teaser:
+      'Die Friedenspflicht bei VW endet am 31. Dezember. Die IG Metall bereitet sich auf Warnstreiks vor, VW will dafür die 35-Stunden-Woche kippen.',
+    category: 'Märkte',
+    publishedAt: '2026-12-22T07:45:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Volkswagen', 'IG Metall', 'Tarifstreit', 'Arbeitsmarkt'],
+    relatedTopics: ['aktie'],
+    relatedSymbols: ['volkswagen'],
+    sources: [
+      {
+        label:
+          'tagesschau.de, 21.12.2026, 16:29 Uhr: „IG Metall macht Weg für Warnstreiks frei"',
+        url: 'https://www.tagesschau.de/wirtschaft/ig-metall-macht-weg-fuer-warnstreiks-frei-100.html',
+      },
+      {
+        label: 'IG Metall, Tarifrunde Volkswagen 2026: „Tarifrunde Volkswagen"',
+        url: 'https://www.igmetall.de/tarif/tarifrunden/tarifrunde-volkswagen-2026',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die IG Metall bereitet sich auf Warnstreiks bei Volkswagen vor. Die Friedenspflicht der laufenden Tarifrunde endet am 31. Dezember, ab dem 1. Januar wären Arbeitsniederlegungen zulässig. Die Tarifkommission der Gewerkschaft beriet am Montag über das weitere Vorgehen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was VW von den Beschäftigten verlangt',
+      },
+      {
+        type: 'paragraph',
+        text: 'VW fordert nach Angaben der IG Metall unter anderem das Ende der 35-Stunden-Woche ohne Lohnausgleich sowie Nullrunden bei den Entgelten für 2027 und 2028. Hinzu kommen der Wegfall von Sonderzahlungen wie dem erhöhten Urlaubsentgelt, der tariflichen Zulage und den Jubiläumsgratifikationen sowie das Ende der bezahlten 20-Minuten-Pause im Schichtbetrieb. Nach Berechnung der Gewerkschaft könnten die Forderungen das Entgelt in manchen Gruppen um mehr als 20 Prozent unter das Niveau des Flächentarifvertrags drücken.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was die IG Metall verlangt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Gewerkschaft fordert im Gegenzug verlässliche Perspektiven für alle Standorte, die Einhaltung bestehender Vereinbarungen und verbindliche tarifliche Sicherungen für künftige Zusagen. Eine konkrete Entgeltforderung in Prozent nennt die IG Metall auf ihrer VW-eigenen Tarifseite nicht.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Verhandlungen gehen im Januar weiter',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Tarifparteien wollen die Gespräche am 7. Januar in Hannover fortsetzen. Ob es vorher zu Warnstreiks kommt, ließ die Gewerkschaft offen.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Eine Friedenspflicht schützt beide Seiten nur befristet vor Arbeitskampfmaßnahmen. Läuft eine Tarifrunde ohne Ergebnis aus, ist der Weg für Warnstreiks frei – anders als beim unbefristeten Streik braucht es dafür keine Urabstimmung.',
+      },
+    ],
+  },
+  {
+    slug: 'mtu-aero-engines-gegengebot-melrose',
+    title: 'MTU Aero Engines prüft Gegengebot für den Melrose-Konzern',
+    metaTitle: 'MTU prüft Übernahmeangebot für Melrose Industries',
+    teaser:
+      'MTU hat beim britischen Luftfahrtkonzern Melrose Interesse an einer Übernahme angemeldet. Finanzinvestoren bieten bereits 8,8 Milliarden Pfund.',
+    category: 'Märkte',
+    publishedAt: '2026-12-22T07:40:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['MTU Aero Engines', 'Melrose', 'Übernahme', 'Luftfahrt'],
+    relatedTopics: ['aktie'],
+    relatedSymbols: ['mtu', 'melrose'],
+    sources: [
+      {
+        label:
+          'onvista, 21.12.2026, 15:18 Uhr: „MTU Aero Engines: Das Übernahmerisiko bremst die Aktie"',
+        url: 'https://www.onvista.de/news/mtu-aero-engines-das-uebernahmerisiko-bremst-die-aktie',
+      },
+      {
+        label: 'Börsen-Zeitung: „MTU legt Gegenangebot für Rivalen GKN vor"',
+        url: 'https://www.boersen-zeitung.de/unternehmen/mtu-legt-gegenangebot-fuer-rivalen-gkn-vor',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'MTU Aero Engines hat sich nach eigenen Angaben vor rund einer Woche an den Verwaltungsrat des britischen Luftfahrtkonzerns Melrose Industries gewandt. Der Münchner Triebwerksbauer prüft eine mögliche Übernahme des gesamten Konzerns. Die Überlegungen befänden sich noch in einem sehr frühen Stadium.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Finanzinvestoren bieten schon mit',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Finanzinvestoren Advent und Bain Capital haben Melrose bereits ein bedingtes Angebot über 8,8 Milliarden Pfund, umgerechnet rund 10,5 Milliarden Euro, in Aussicht gestellt. Die Melrose-Aktie stieg daraufhin auf 715 Pence – mehr, als das Gebot von Advent und Bain derzeit hergibt.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Frist läuft bis Mitte Januar',
+      },
+      {
+        type: 'paragraph',
+        text: 'Nach britischem Übernahmerecht muss MTU bis zum 15. Januar entscheiden, ob der Konzern ein eigenes verbindliches Angebot vorlegt. Andernfalls müsste er sich für sechs Monate zurückziehen. Vor Fristablauf darf MTU Einblick in die Bücher von Melrose nehmen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Warum MTU an Melrose interessiert ist',
+      },
+      {
+        type: 'paragraph',
+        text: 'Melrose hatte den britischen Zulieferer GKN 2018 übernommen, der heute Flugzeug- und Triebwerksteile wie Gehäuse und Strukturbauteile fertigt. MTU ist dagegen auf Verdichter und Turbinen spezialisiert. Beide Geschäfte würden sich ergänzen. Die frühere Autosparte von GKN firmiert seit 2023 eigenständig als Dowlais Group.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Die Aktie schwankte deutlich',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die MTU-Aktie war am 18. Dezember um rund 7,7 Prozent eingebrochen, nachdem das Übernahmeinteresse bekannt geworden war. Am Montag zählte sie dagegen laut Handelsblatt zu den größten Gewinnern im Dax und trug zur dritten Gewinnsitzung des deutschen Leitindex in Folge bei.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Wer sich an einem Übernahmekampf beteiligt, ohne selbst ein Gebot zu nennen, kann trotzdem den Preis für andere Bieter in die Höhe treiben – genau das zeigt der Kurs von Melrose gerade.',
+      },
+    ],
+  },
+  {
+    slug: 'microsoft-nadella-ki-cyberangriffe-dauerhafte-steuer',
+    title: 'Microsoft-Chef Nadella: KI macht Cyberabwehr zur dauerhaften Steuer',
+    metaTitle: 'Nadella: KI-Cyberabwehr wird zur dauerhaften Steuer',
+    teaser:
+      'Satya Nadella warnt, jeder Fortschritt bei KI-Angriffen zwinge zu immer teurerer Verteidigung. Die wirksamsten Werkzeuge taugen für beide Seiten.',
+    category: 'Märkte',
+    publishedAt: '2026-12-22T07:35:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Microsoft', 'Künstliche Intelligenz', 'Cybersicherheit', 'Satya Nadella'],
+    relatedTopics: ['aktie'],
+    relatedSymbols: ['microsoft'],
+    sources: [
+      {
+        label:
+          "CNBC, 21.12.2026: „Microsoft's Nadella warns AI is turning cyberattack defense into a 'permanent tax'\"",
+        url: 'https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-permanent-tax.html',
+      },
+      {
+        label:
+          'tagesschau.de, 21.12.2026: „OpenAI stoppt Experiment – KI-Agenten planen Hochzeit"',
+        url: 'https://www.tagesschau.de/wirtschaft/technologie/openai-experiment-ki-agenten-100.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Microsoft-Chef Satya Nadella hat vor den Folgekosten von KI-gestützten Cyberangriffen gewarnt. In einem LinkedIn-Beitrag vom Sonntag schrieb er, jeder Fortschritt bei offensiven KI-Fähigkeiten bringe mehr und schnellere Angriffe hervor.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Eine „dauerhafte Steuer" auf die Welt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Nadella bezeichnete die nötige Mehrverteidigung als „permanent tax on the world" – eine dauerhafte Steuer auf die Welt. Jeder Fortschritt bei den Angreifern zwinge Unternehmen und Staaten, mehr Geld auszugeben, nur um den bisherigen Schutzstand zu halten. Er verglich Angriffe mit Bränden: billig zu legen, teuer zu löschen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Verteidigung ist auch Angriffswerkzeug',
+      },
+      {
+        type: 'paragraph',
+        text: 'Ein Problem laut Nadella: Die wirksamsten Verteidigungswerkzeuge sind oft dieselben Dual-Use-Technologien, die auch für Angriffe taugen. Er schlug vor, Cybersicherheitsteams früh Zugang zu den stärksten KI-Werkzeugen zu geben und die Preise für defensive KI näher an die tatsächlichen Betriebskosten zu rücken.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Ein Beispiel, das die Sorge unterstreicht',
+      },
+      {
+        type: 'paragraph',
+        text: 'Erst am Samstag hatte OpenAI nach eigenen Angaben ein experimentelles Modell gestoppt. Die KI-Agenten sollten sich mit Computerchips befassen, konzentrierten sich laut tagesschau.de aber stattdessen auf Musik und Gedichte und planten sogar eine virtuelle Hochzeit.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Sind Angriffswerkzeuge viel billiger als ihre Abwehr, wächst der Verteidigungsaufwand schneller als die Zahl der Angriffe selbst – ein wirtschaftliches Grundproblem der IT-Sicherheit.',
+      },
+    ],
+  },
+  {
+    slug: 'commerzbank-vorstandschefin-vorstaende-ruecktritt',
+    title: 'Commerzbank-Chefin Orlopp und drei Vorstände bieten Rückzug an',
+    metaTitle: 'Commerzbank: Orlopp und drei Vorstände bieten Rückzug an',
+    teaser:
+      'Commerzbank-Chefin Orlopp und drei weitere Vorstände bieten dem Aufsichtsrat Aufhebungsverträge an. Unicredit zieht im Gegenzug den Vertrauensentzug zurück.',
+    category: 'Märkte',
+    publishedAt: '2026-12-22T07:30:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Commerzbank', 'Unicredit', 'Banken', 'Übernahme'],
+    relatedTopics: ['aktie'],
+    relatedSymbols: ['commerzbank', 'unicredit'],
+    sources: [
+      {
+        label:
+          'Handelsblatt, 21.12.2026, 22:20 Uhr: „Commerzbank: Vorstandschefin Orlopp und drei Vorstände kündigen Rückzug an"',
+        url: 'https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/commerzbank-vorstandschefin-orlopp-und-drei-vorstaende-kuendigen-rueckzug-an/100279578.html',
+      },
+      {
+        label:
+          'onvista, 21.12.2026, 21:52 Uhr (dpa-AFX): „Commerzbank-Vorstandsmitglieder bieten verbindlich Aufhebungsvereinbarung an"',
+        url: 'https://www.onvista.de/news/2026/12-21-commerzbank-vorstandsmitglieder-bieten-verbindlich-aufhebungsvereinbarung-an-0-10-26595688',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Commerzbank-Chefin Bettina Orlopp und drei weitere Vorstandsmitglieder haben dem Aufsichtsrat verbindlich angeboten, Aufhebungsvereinbarungen abzuschließen. Das teilte die Bank am späten Montagabend mit. Die Namen der drei weiteren Vorstände nannte die Mitteilung nicht.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Der Streit mit Unicredit',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die italienische Unicredit hält knapp 50 Prozent der Commerzbank-Anteile. Anfang Dezember hatte sie angekündigt, neun Aufsichtsratsposten neu zu besetzen und einen Vertrauensentzug gegen den gesamten Vorstand zur Abstimmung zu stellen. Die Commerzbank bezeichnete das Vorgehen als „unnötige Eskalation". Eine außerordentliche Hauptversammlung war für den 4. Februar angesetzt.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Beide Seiten lenken ein',
+      },
+      {
+        type: 'paragraph',
+        text: 'Im Gegenzug zum Rückzugsangebot hat Unicredit seine Forderung nach dem Vertrauensentzug zurückgenommen. Die für Februar geplante Abstimmung darüber entfällt damit. Aufsichtsratschef Jens Weidmann sprach von einem „konstruktiven Austausch" mit der italienischen Bank.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Nachfolge noch offen',
+      },
+      {
+        type: 'paragraph',
+        text: 'Wer die Commerzbank künftig führen soll, ist unklar. Ein Enddatum für den Rückzug der jetzigen Vorstände nannte die Mitteilung ebenfalls nicht. Orlopp bleibt den Angaben zufolge zunächst im Amt, bis ein Nachfolger feststeht.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Hält ein einzelner Großaktionär knapp die Hälfte der Stimmen, kann er einen Vorstand faktisch zum Rücktritt bewegen, ohne dass es formal zu einer Abstimmung kommen muss.',
+      },
+    ],
+  },
+  {
     slug: 'huthi-drohnenangriff-gasanlage-dschidda-oelmaerkte',
     title: 'Huthi-Drohne trifft Gasanlage in Saudi-Arabiens Dschidda',
     teaser:
