@@ -3117,5 +3117,53 @@
       "urheber": "ajay_suresh",
       "suche": "von Hand gewählt"
     }
+  ],
+  "2026-12-22": [
+    {
+      "stelle": 1,
+      "datei": "2026-12-22-1-5f9edbbf.jpg",
+      "titel": "File:Stock Exchange and Brewery Building.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Stock_Exchange_and_Brewery_Building.jpg",
+      "lizenz": "CC BY-SA 2.0",
+      "urheber": "Clay Gilliland",
+      "suche": "United States stock exchange building"
+    },
+    {
+      "stelle": 2,
+      "datei": "2026-12-22-2-9b09b5fd.jpg",
+      "titel": "File:Federal Reserve Police car.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Federal_Reserve_Police_car.jpg",
+      "lizenz": "CC BY-SA 4.0",
+      "urheber": "Daniel Schwen",
+      "suche": "Federal Reserve"
+    },
+    {
+      "stelle": 3,
+      "datei": "2026-12-22-3-8bb8580d.jpg",
+      "titel": "File:Witten - IG Metall Warnstreik 2012 28 ies.JPG",
+      "seite": "https://commons.wikimedia.org/wiki/File:Witten_-_IG_Metall_Warnstreik_2012_28_ies.JPG",
+      "lizenz": "CC BY-SA 3.0",
+      "urheber": "Frank Vincentz",
+      "suche": "IG Metall Warnstreik"
+    },
+    {
+      "stelle": 4,
+      "datei": "2026-12-22-4-1c369bc6.jpg",
+      "titel": "File:City of London from Canary Wharf.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:City_of_London_from_Canary_Wharf.jpg",
+      "lizenz": "CC BY-SA 4.0",
+      "urheber": "Saytosid",
+      "suche": "City of London"
+    },
+    {
+      "stelle": 6,
+      "datei": "",
+      "titel": "Kurs: commerzbank",
+      "seite": "",
+      "lizenz": "Kursgrafik",
+      "urheber": "",
+      "suche": "kein Markenfoto – Kursverlauf",
+      "kurs": "commerzbank"
+    }
   ]
 }
