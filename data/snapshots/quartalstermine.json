@@ -1,5 +1,5 @@
 {
-  "abgerufenAm": "2026-12-21T13:21:54.968Z",
+  "abgerufenAm": "2026-12-22T12:54:16.027Z",
   "quelle": {
     "label": "US-Börsenaufsicht SEC – Formular 8-K, Punkt 2.02",
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany",
@@ -11,7 +11,7 @@
       "von": "2026-11-25",
       "bis": "2027-01-28",
       "zeilen": 663,
-      "kommendGesamt": 435,
+      "kommendGesamt": 434,
       "spalten": [
         "１０月に四半期末又は期末を迎えた決算発表予定会社の一覧 List of companies scheduled to announce earnings whose end of quarters or fiscal years in October 2026年12月3日 現在 As of 2026/12/3 決算発表予定日\r\nScheduled Dates for Earnings Announcements | コード\r\nCode | 会社名 | Issue Name | 決算期末\r\nFiscal Year-end | 業種名 | Industry | 種別 | Fiscal Year/Quarter | 市場区分 | Market Segment",
         "１１月に四半期末又は期末を迎えた決算発表予定会社の一覧 List of companies scheduled to announce earnings whose end of quarters or fiscal years in November 2026年12月17日 現在 As of 2026/12/17 決算発表予定日\r\nScheduled Dates for Earnings Announcements | コード\r\nCode | 会社名 | Issue Name | 決算期末\r\nFiscal Year-end | 業種名 | Industry | 種別 | Fiscal Year/Quarter | 市場区分 | Market Segment"
@@ -18363,7 +18363,7 @@
     "WPM.TO": "2026-12-19",
     "WPP.L": "2026-12-20",
     "WRT1V.HE": "2026-12-21",
-    "WTB.L": "2026-08-18",
+    "WTB.L": "2026-12-22",
     "XOM": "2026-08-18",
     "XRO.AX": "2026-08-18",
     "YAR.OL": "2026-08-18",
