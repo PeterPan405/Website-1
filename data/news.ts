@@ -101,6 +101,261 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    slug: 'pce-inflationsdaten-fed-praeferenz',
+    title: 'Die Fed bekommt heute ihre bevorzugte Inflationszahl',
+    teaser:
+      'Am Mittwoch veröffentlichen die USA den PCE-Preisindex für November. Er gilt als Favorit der Notenbank und könnte die Zinswende im Januar mitentscheiden.',
+    category: 'Geldpolitik',
+    publishedAt: '2026-12-23T07:50:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Fed', 'Inflation', 'PCE', 'Zinsen', 'USA'],
+    relatedTopics: ['notenbanken-geldpolitik', 'inflation'],
+    relatedSymbols: ['sp500'],
+    sources: [
+      {
+        label:
+          'CNBC, 22.12.2026, 21:02 Uhr GMT: „10-year yield remains above 5% as investors look ahead to a key inflation gauge"',
+        url: 'https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Heute kommt die Zahl, auf die die US-Notenbank am meisten schaut. Das Handelsministerium veröffentlicht den PCE-Preisindex für November. Ökonomen, die Dow Jones befragt hat, erwarten eine Jahresrate von 3,7 Prozent und eine stabile Monatsrate.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Warum ausgerechnet der PCE, nicht die bekanntere Verbraucherpreisrate',
+      },
+      {
+        type: 'paragraph',
+        text: 'In den Nachrichten taucht meist die Verbraucherpreisrate CPI auf. Die Fed selbst richtet sich aber nach dem PCE-Index. Er bildet einen breiteren Warenkorb ab und passt die Gewichtung laufend an, wenn Verbraucher zum Beispiel von teurem Rindfleisch auf günstigeres Hähnchen umsteigen. Die CPI-Gewichtung bleibt dagegen über längere Zeiträume fest.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Rendite zehnjähriger US-Staatsanleihen notiert bereits seit Tagen über 5 Prozent. Am Terminmarkt preisen Händler laut CNBC eine Wahrscheinlichkeit von 85 Prozent für eine weitere Zinserhöhung im Januar ein. Ein PCE-Wert über der Erwartung würde diese Wette weiter stützen, ein niedrigerer Wert sie infrage stellen.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der Unterschied lässt sich kurz zusammenfassen. Die CPI hat einen festen Warenkorb, der selten angepasst wird. Die PCE-Gewichtung ändert sich laufend mit dem tatsächlichen Konsum. Die Fed strebt mittelfristig 2 Prozent PCE-Inflation an, nicht 2 Prozent CPI.',
+      },
+    ],
+  },
+  {
+    slug: 'trump-konten-529-plaene-jahresfrist',
+    title: 'Trump-Konten für Kinder: Die Einzahlfrist für 2026 endet am 31. Dezember',
+    metaTitle: 'Trump-Konten: Einzahlfrist für 2026 endet bald',
+    teaser:
+      'Für die neuen „Trump-Konten“ von US-Kindern endet die Einzahlfrist für 2026 am 31. Dezember. Wir vergleichen sie mit 529-Sparplänen und Kinderdepots.',
+    category: 'Vorsorge',
+    publishedAt: '2026-12-23T07:45:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['USA', 'Vorsorge', 'Kinder', 'Sparen', 'Steuern'],
+    relatedTopics: ['zinseszins', 'portfolio-aufbau'],
+    relatedSymbols: [],
+    sources: [
+      {
+        label:
+          'CNBC, 22.12.2026, 11:11 Uhr EST: „Trump touts SpaceX stock gift. How Trump Accounts compare with 529s and custodial accounts"',
+        url: 'https://www.cnbc.com/2026/12/22/trump-accounts-529-plans-custodial-accounts-year-end-gifts.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'In den USA laufen die neuen „Trump-Konten“ an, offiziell als 530A-Konten bezeichnet. US-Bürger, die zwischen 2025 und 2028 geboren werden, erhalten einmalig 1.000 Dollar vom Finanzministerium. Zum 21. Dezember gab es laut IRS-Chef Frank Bisignano mehr als 70 Millionen solcher Konten, über 60 Millionen davon automatisch angelegt.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Drei Modelle für das Ersparte der Kinder',
+      },
+      {
+        type: 'paragraph',
+        text: 'Für 2026 dürfen Eltern und Angehörige bis zu 5.000 Dollar in ein Trump-Konto einzahlen, Frist dafür ist der 31. Dezember. Investiert wird dabei ausschließlich in US-Aktienfonds. Auszahlungen vor dem 18. Geburtstag sind nur in engen Ausnahmefällen möglich.',
+      },
+      {
+        type: 'paragraph',
+        text: '529-Sparpläne erlauben 2026 steuerfreie Schenkungen von bis zu 19.000 Dollar pro Kind und Elternteil. Bei vorgezogener Zahlung über fünf Jahre sind sogar bis zu 95.000 Dollar auf einmal möglich. Erträge wachsen steuerfrei, bis zu 20.000 Dollar dürfen auch für die Schulzeit vor dem College genutzt werden.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Klassische Kinderdepots nach dem UGMA/UTMA-Modell kennen keine feste Einzahlgrenze, laufende Erträge werden aber schon beim Kind besteuert. Nach Angaben von CNBC kamen über Geschenke wie SpaceX-Aktien bislang mehr als 13 Milliarden Dollar in Trump-Konten zusammen, davon 1,5 Milliarden Dollar von Familie und Freunden.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Welches Konto zu wem passt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Nach Angaben von CNBC raten Fachleute dazu, ein Trump-Konto in jedem Fall zu eröffnen, allein wegen der staatlichen Starthilfe von 1.000 Dollar. Für das gezielte Ansparen auf ein Studium gilt der 529-Plan weiterhin als erste Wahl.',
+      },
+    ],
+  },
+  {
+    slug: 'spacex-starship-doppelter-fang',
+    title: 'SpaceX fängt erstmals Booster und Raumschiff im selben Flug auf',
+    metaTitle: 'SpaceX fängt erstmals beide Starship-Stufen auf',
+    teaser:
+      'Beim 16. Testflug von Starship gelang SpaceX erstmals die Rückkehr beider Raketenstufen zum Startturm – samt 24 neuen Starlink-Satelliten im All.',
+    category: 'Märkte',
+    publishedAt: '2026-12-23T07:40:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['SpaceX', 'Starship', 'Raumfahrt', 'Starlink'],
+    relatedTopics: [],
+    relatedSymbols: [],
+    sources: [
+      {
+        label:
+          'CNBC, 22.12.2026, 21:20 Uhr GMT: „SpaceX recovers Starship\'s booster and spacecraft for the first time in test flight"',
+        url: 'https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html',
+      },
+      {
+        label:
+          'wallstreet-online, 22.12.2026, dpa-AFX: „Erstmals beide Raketenstufen bei Starship-Test aufgefangen"',
+        url: 'https://www.wallstreet-online.de/nachricht/21876684-erstmals-raketenstufen-starship-test-aufgefangen',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'SpaceX hat beim 16. Testflug von Starship erstmals beide Stufen der Rakete zurückgeholt. Der Start erfolgte am Montag von der texanischen Basis Starbase, nachdem ein erster Versuch am Sonntag abgebrochen worden war.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Erst der Booster, einen Tag später das Raumschiff',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Boosterstufe landete rund sechs Minuten nach dem Start zurück am Startturm, obwohl ein Triebwerk nicht wieder zündete. Das Oberstück, Ship 43, folgte am Dienstag gegen 14:45 Uhr Ostküstenzeit, nach einem rund 22-stündigen Flug. Dabei setzte die Rakete 24 neue Starlink-V3-Satelliten aus.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Nach Angaben von SpaceX ist damit erstmals eine Trägerrakete vollständig zur Startrampe zurückgekehrt. Im November hatte das Unternehmen bereits ein Oberstück nach 14 Erdumrundungen aufgefangen, damals aber ohne den Booster. Firmenchef Elon Musk erklärte, beide Teile seien in gutem Zustand und sollten erneut fliegen.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Dahinter steckt ein wirtschaftliches Kalkül. Die teuersten Teile einer Rakete sind Triebwerke und Treibstofftanks. Wer sie wegwirft, zahlt sie bei jedem Start neu. Eine Rakete, die wie ein Flugzeug mehrfach startet, verteilt diese Kosten auf viele Flüge. Starlink-Satelliten sind dabei zugleich eigene Fracht, die SpaceX nicht extern bezahlen muss.',
+      },
+    ],
+  },
+  {
+    slug: 'moderna-groesster-gewinner-sp500-2026',
+    title: 'Moderna ist der größte Gewinner im S&P 500 des Jahres 2026',
+    teaser:
+      'Nicht ein KI-Wert führt 2026 den S&P 500 an, sondern Moderna. Zwei Studienerfolge bei Krebstherapien trieben die Aktie um mehr als 730 Prozent nach oben.',
+    category: 'Märkte',
+    publishedAt: '2026-12-23T07:35:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['Moderna', 'Aktien', 'S&P 500', 'Biotech'],
+    relatedTopics: ['aktie', 'risiko-und-rendite'],
+    relatedSymbols: [],
+    sources: [
+      {
+        label:
+          "CNBC, 22.12.2026, 14:58 Uhr EST: „The S&P 500's biggest winner this year isn't an AI name. How to trade it from here\"",
+        url: 'https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Der Pharmakonzern Moderna steuert auf das beste Börsenjahr aller S&P-500-Mitglieder zu. Die Aktie hat sich seit Jahresbeginn mehr als verachtfacht, ein Plus von über 730 Prozent. Das schafft nach Angaben von CNBC kein einziger KI-Titel im Index.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Zwei Studienergebnisse als Auslöser',
+      },
+      {
+        type: 'paragraph',
+        text: 'Am 19. August sprang der Kurs um 177 Prozent, nachdem Moderna und Partner Merck positive Daten einer späten Studienphase zu einer mRNA-Therapie gegen Hautkrebs gemeldet hatten. Seit dem Schlusskurs vom 20. August legte die Aktie um weitere gut 80 Prozent zu.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Am 17. Dezember folgte der nächste Schub. Eine Phase-2-Studie zu Blasenkrebs erreichte einen ersten Wirksamkeits-Meilenstein. Die Aktie stieg an diesem Tag zeitweise um bis zu 28 Prozent und schloss knapp 10 Prozent im Plus.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Auch heftige Rückschläge gehörten dazu',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der Weg verlief nicht geradlinig. Im Oktober brach der Kurs an einem Tag um bis zu 25 Prozent ein, nachdem Details der Hautkrebs-Studie vorzeitig durchgesickert waren. Zwischen dem 9. und dem 20. November fiel die Aktie von 269 auf 195 Dollar, ein Rückgang von mehr als 25 Prozent.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Trotz des Rekordjahres liegt die Aktie laut CNBC noch immer rund 49 Prozent unter ihrem Rekordschlusskurs aus dem Jahr 2021.',
+      },
+    ],
+  },
+  {
+    slug: 'sp-stuft-nvidia-herab',
+    title: 'S&P stuft Nvidia wegen Exportkontrollen und Führungsfragen herab',
+    metaTitle: 'S&P senkt Nvidias Kreditwürdigkeit auf AA-',
+    teaser:
+      'Die Ratingagentur S&P Global senkt Nvidias Kreditwürdigkeit von AA auf AA-. Grund sind neue US-Exportkontrollen und Zweifel an der Unternehmensführung.',
+    category: 'Märkte',
+    publishedAt: '2026-12-23T07:30:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Nvidia', 'Rating', 'Exportkontrollen', 'USA', 'Chips'],
+    relatedTopics: ['aktie'],
+    relatedSymbols: ['nvidia', 'asml'],
+    sources: [
+      {
+        label:
+          'Handelsblatt, 22.12.2026, 11:54 Uhr GMT: „Dow, S&P 500, Nasdaq: US-Börsen schließen im Minus – S&P stuft Nvidia wegen Governance-Risiken herab"',
+        url: 'https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-im-minus-sp-stuft-nvidia-wegen-governance-risiken-herab/100279719.html',
+      },
+      {
+        label:
+          'wallstreet-online, 22.12.2026: „Wegen US-Gesetz: Nvidia: Ratingagentur stuft den Chipriesen runter"',
+        url: 'https://www.wallstreet-online.de/nachricht/21876225-us-gesetz-nvidia-ratingagentur-stuft-chipriesen-runter',
+      },
+      {
+        label:
+          'CNBC, 22.12.2026, 22:38 Uhr GMT: „Trump leaves open whether he\'ll sign AI chip export control bill"',
+        url: 'https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'S&P Global Ratings hat die langfristige Kreditwürdigkeit von Nvidia am Dienstag um eine Stufe gesenkt, von AA auf AA-. Der Ausblick bleibt negativ. Damit ist eine weitere Herabstufung möglich, falls sich die Vorwürfe gegen das Unternehmen erhärten.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Zwei Gründe, ein Gesetz',
+      },
+      {
+        type: 'paragraph',
+        text: 'S&P nennt zum einen laufende Ermittlungen zu möglichen Verstößen gegen Exportkontrollen. Zum anderen kritisiert die Agentur Mängel in der Aufsichtspraxis des Managements. Dabei verweist sie auch auf die Rückkehr von Firmenchef Jensen Huang, der zuvor in Skandale verwickelt war.',
+      },
+      {
+        type: 'paragraph',
+        text: "Hintergrund ist ein neues US-Gesetzespaket zu Chip-Exporten, das unter anderem den sogenannten Match Act enthält und strengere Kontrollen für Fertigungsanlagen vorsieht, die in Länder wie China gehen könnten. Der Kongress hat das Paket verabschiedet. Ob Präsident Trump es unterschreibt, ließ er am Dienstag offen: „We'll see“, sagte er auf Nachfrage von Journalisten.",
+      },
+      {
+        type: 'paragraph',
+        text: 'An den Märkten zeigte das Wirkung. Die Kosten für Kreditausfallversicherungen auf Nvidia-Anleihen stiegen laut wallstreet-online um 50 Basispunkte. Die Rendite einer Nvidia-Anleihe mit Fälligkeit 2031 kletterte um 5 Basispunkte auf 5,686 Prozent. Die Aktie gab im nachbörslichen Handel um knapp 5 Prozent auf 125,60 Dollar nach.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Ein Rating ist dabei etwas anderes als ein Aktienkurs. Es bewertet, wie wahrscheinlich ein Unternehmen seine Schulden bedient, nicht wie gut das Geschäft gerade läuft. S&P betont ausdrücklich, Nvidias Geschäftszahlen blieben weiterhin stark. Die Aktie reagiert vor allem auf Stimmung, eine Ratingstufe dagegen auf künftige Finanzierungskosten.',
+      },
+    ],
+  },
+  {
     slug: 'us-anleiherenditen-ueber-fuenf-prozent-china-tief',
     title: 'US-Anleiherenditen über 5 Prozent, Chinas Renditen im Rekordtief',
     metaTitle: 'US-Renditen über 5 %, Chinas Renditen im Rekordtief',

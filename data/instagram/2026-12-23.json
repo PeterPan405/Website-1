@@ -1,0 +1,26 @@
+{
+  "zusammenfassung": "Die Themen des Tages: Amerikas wichtigste Inflationszahl, die Frist für US-Kindersparkonten, SpaceX' doppelter Raketenfang, Moderna als Börsenjahr-Gewinner und eine Rating-Herabstufung bei Nvidia.",
+  "kacheln": [
+    {
+      "titel": "Fed bekommt Inflationszahl",
+      "text": "Die USA veröffentlichen heute den wichtigsten Inflationswert für die Notenbank. Ökonomen erwarten für November eine Jahresrate von 3,7 Prozent."
+    },
+    {
+      "titel": "US-Sparkonten laufen aus",
+      "text": "In den USA endet am 31. Dezember die Einzahlfrist für die neuen Trump-Konten. Jedes Kind erhält vom Staat einmalig 1000 Dollar vom Finanzministerium."
+    },
+    {
+      "titel": "SpaceX fängt Rakete doppelt",
+      "text": "SpaceX hat beim Testflug von Starship erstmals Booster und Raumschiff im selben Flug zurückgeholt. Dabei gelangten 24 neue Starlink-Satelliten ins All."
+    },
+    {
+      "titel": "Moderna ist Börsenjahr-Star",
+      "text": "Die Moderna-Aktie ist 2026 der größte Einzelgewinner im S&P 500. Zwei Studienerfolge bei Krebstherapien ließen den Kurs um mehr als 730 Prozent steigen."
+    },
+    {
+      "titel": "S&P stuft Nvidia ab",
+      "text": "Die Ratingagentur S&P Global senkte die Kreditwürdigkeit von Nvidia von AA auf AA-. Grund sind Exportkontrollen und Fragen zur Unternehmensführung."
+    }
+  ],
+  "schlagworte": ["inflation", "nvidia", "moderna", "börse", "aktien"]
+}
