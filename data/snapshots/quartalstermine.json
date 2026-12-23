@@ -1,5 +1,5 @@
 {
-  "abgerufenAm": "2026-12-22T12:54:16.027Z",
+  "abgerufenAm": "2026-12-23T12:33:41.575Z",
   "quelle": {
     "label": "US-Börsenaufsicht SEC – Formular 8-K, Punkt 2.02",
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany",
@@ -11,7 +11,7 @@
       "von": "2026-11-25",
       "bis": "2027-01-28",
       "zeilen": 663,
-      "kommendGesamt": 434,
+      "kommendGesamt": 432,
       "spalten": [
         "１０月に四半期末又は期末を迎えた決算発表予定会社の一覧 List of companies scheduled to announce earnings whose end of quarters or fiscal years in October 2026年12月3日 現在 As of 2026/12/3 決算発表予定日\r\nScheduled Dates for Earnings Announcements | コード\r\nCode | 会社名 | Issue Name | 決算期末\r\nFiscal Year-end | 業種名 | Industry | 種別 | Fiscal Year/Quarter | 市場区分 | Market Segment",
         "１１月に四半期末又は期末を迎えた決算発表予定会社の一覧 List of companies scheduled to announce earnings whose end of quarters or fiscal years in November 2026年12月17日 現在 As of 2026/12/17 決算発表予定日\r\nScheduled Dates for Earnings Announcements | コード\r\nCode | 会社名 | Issue Name | 決算期末\r\nFiscal Year-end | 業種名 | Industry | 種別 | Fiscal Year/Quarter | 市場区分 | Market Segment"
@@ -9435,24 +9435,24 @@
     "PAYX": {
       "name": "PAYCHEX INC",
       "bisher": [
+        "2026-12-22",
         "2026-09-23",
         "2026-06-24",
         "2026-03-25",
         "2025-12-19",
         "2025-09-30",
         "2025-06-25",
-        "2025-03-26",
-        "2024-12-19"
+        "2025-03-26"
       ],
       "bisherZeiten": {
+        "2026-12-22": "08:35",
         "2026-09-23": "08:41",
         "2026-06-24": "08:38",
         "2026-03-25": "08:34",
         "2025-12-19": "08:36",
         "2025-09-30": "08:41",
         "2025-06-25": "08:35",
-        "2025-03-26": "08:43",
-        "2024-12-19": "08:40"
+        "2025-03-26": "08:43"
       },
       "vorhersagen": [
         {
@@ -9472,6 +9472,12 @@
           "basis": "2026-09-23",
           "streuungTage": 6,
           "newYorkerZeit": "08:41"
+        },
+        {
+          "erwartet": "2027-12-21",
+          "basis": "2026-12-22",
+          "streuungTage": 4,
+          "newYorkerZeit": "08:35"
         }
       ]
     },
@@ -18365,7 +18371,7 @@
     "WRT1V.HE": "2026-12-21",
     "WTB.L": "2026-12-22",
     "XOM": "2026-08-18",
-    "XRO.AX": "2026-08-18",
+    "XRO.AX": "2026-12-23",
     "YAR.OL": "2026-08-18",
     "YPF": "2026-08-18",
     "Z74.SI": "2026-08-18",
