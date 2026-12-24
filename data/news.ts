@@ -101,6 +101,296 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    slug: 'usa-china-handelspause-sechs-monate',
+    title: 'USA und China verlängern ihre Handelspause um sechs Monate',
+    teaser:
+      'Die USA und China haben ihre Handelspause um sechs Monate bis Juli 2027 verlängert, während Trump über schärfere Chip-Exportregeln entscheidet.',
+    category: 'Märkte',
+    publishedAt: '2026-12-24T07:50:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['handelspolitik', 'usa', 'china'],
+    relatedTopics: ['wie-funktioniert-der-markt', 'aktien-laender-branchen'],
+    relatedSymbols: ['sp500', 'nasdaq-100'],
+    sources: [
+      {
+        label:
+          'CNBC, 23.12.2026, 22:12 Uhr GMT: „U.S., China extend trade truce by six months as Trump weighs AI chip export bill"',
+        url: 'https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html',
+      },
+      {
+        label:
+          'onvista, 23.12.2026, 22:40 Uhr, dpa-AFX: „ROUNDUP/Trump: Handelsstreit-Pause mit China sechs Monate verlängert"',
+        url: 'https://www.onvista.de/news/2026/12-23-roundup-trump-handelsstreit-pause-mit-china-sechs-monate-verlaengert-0-10-26596585',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die USA und China verlängern ihre Handelspause um sechs Monate, bis zum 10. Juli 2027. Das meldeten beide Länder am Dienstagabend, bestätigt von CNBC und von dpa-AFX. US-Präsident Donald Trump prüft parallel ein Gesetz des Kongresses zu schärferen Exportkontrollen für KI-Chips. Unterschrieben hat er es bislang nicht.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Eine Frist ist keine Lösung',
+      },
+      {
+        type: 'paragraph',
+        text: 'Eine verlängerte Pause setzt einen Streit nicht bei, sie schiebt ihn auf. Die zugrunde liegenden Fragen – Zölle, Exportkontrollen, der Zugang zu Technologie – bleiben ungeklärt. Für Anleger heißt das: Die Unsicherheit über die Handelsbeziehung verschwindet nicht, sie bekommt nur einen neuen Termin.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Warum die Börsen kaum reagierten',
+      },
+      {
+        type: 'paragraph',
+        text: 'Eine Verlängerung der bestehenden Pause hatten viele Marktteilnehmer erwartet, nachdem beide Seiten zuletzt Gesprächsbereitschaft signalisiert hatten. Was eingepreist ist, bewegt Kurse kaum noch. Stärker beobachtet wird deshalb die noch unterschriftsreife Gesetzesvorlage zu KI-Chip-Exporten, denn sie träfe gezielt einzelne Technologiewerte, während die Fristverlängerung den gesamten Handel betrifft.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Wer in globale Technologiewerte investiert, trägt damit auch ein politisches Risiko, das sich nicht aus Bilanzen ablesen lässt. Ob die neue Frist hält oder das Exportkontrollgesetz dazwischenkommt, entscheidet sich erst in den kommenden Monaten.',
+      },
+    ],
+  },
+  {
+    slug: 'dow-und-dax-schliessen-auf-neuen-schwellen',
+    title: 'Dow schließt über 50.000 Punkten, Dax über 26.000',
+    teaser:
+      'Am letzten Handelstag vor Weihnachten kletterten Dow Jones und Dax über neue Marken. Ein Blick auf die Zahlen zeigt, warum ein Vergleich beider Indizes hinkt.',
+    category: 'Märkte',
+    publishedAt: '2026-12-24T07:45:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['dow-jones', 'dax', 'boerse'],
+    relatedTopics: ['boerse', 'wie-funktioniert-der-markt'],
+    relatedSymbols: ['dow-jones', 'dax'],
+    sources: [
+      {
+        label:
+          'Handelsblatt, 23.12.2026, 19:09 Uhr GMT: „Dow, S&P 500, Nasdaq: Wall Street schließt im Plus – Seltene-Erden-Aktien legen zu"',
+        url: 'https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-dow-jones-steigt-ueber-50.000-punkte-seltene-erden-aktien-legen-zu/100279949.html',
+      },
+      {
+        label:
+          'onvista, 23.12.2026, 21:34 Uhr, dpa-AFX: „ROUNDUP/Aktien New York Schluss: Weiter aufwärts - Dow über 50.000 Punkten"',
+        url: 'https://www.onvista.de/news/2026/12-23-roundup-aktien-new-york-schluss-weiter-aufwaerts-dow-ueber-50-000-punkten-0-10-26596575',
+      },
+      {
+        label:
+          'Handelsblatt, 23.12.2026, 16:59 Uhr GMT: „Dax aktuell: Dax setzt seine Gewinnserie fort – und schließt über der 26.000-Punkte-Marke"',
+        url: 'https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-setzt-gewinnserie-fort-und-schliesst-ueber-26.000-punkten/100279912.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die Wall Street schloss am Mittwoch im Plus, am letzten vollen Handelstag vor Weihnachten. Der Dow Jones beendete den Handel über der Marke von 50.000 Punkten, bestätigt von Handelsblatt und von dpa-AFX. Der deutsche Leitindex Dax schloss am selben Tag über 26.000 Punkten und setzte damit seine Gewinnserie fort. Aktien aus dem Bereich Seltene Erden legten an der Wall Street zu, während mögliche Exportbeschränkungen für die Technologiebranche die Kurse weiter beschäftigten.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Zwei Indizes, zwei Rechenweisen',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der Dow Jones ist ein Kursindex. Er addiert die Aktienkurse seiner Mitgliedsunternehmen und teilt sie durch einen Divisor, ausgeschüttete Dividenden fließen nicht ein. Der Dax dagegen ist ein Performanceindex, Dividenden werden dort rechnerisch sofort wieder angelegt. Zwei Indizes, die über 50.000 beziehungsweise über 26.000 Punkte steigen, sagen deshalb nichts darüber aus, welcher Markt sich für Anleger tatsächlich besser entwickelt hat.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was eine runde Marke bedeutet – und was nicht',
+      },
+      {
+        type: 'paragraph',
+        text: 'Eine Schwelle wie 50.000 oder 26.000 Punkte ist für Schlagzeilen griffig, wirtschaftlich aber beliebig. Der Index hätte bei 49.999 oder 26.001 Punkten dieselbe Entwicklung hinter sich. Relevanter als die runde Zahl ist die Gewinnserie, die beide Indizes laut den Berichten zuletzt zeigten.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Wer Dow und Dax wegen ihres Punktestands vergleicht, vergleicht zwei unterschiedliche Maßstäbe. Für die eigene Geldanlage zählt weniger die Marke, die ein Index gerade überschreitet, als die Zusammensetzung des eigenen Depots.',
+      },
+    ],
+  },
+  {
+    slug: 'wohnimmobilienpreise-deutschland-sinken',
+    title: 'Immobilienpreise in Deutschland fallen erstmals seit zwei Jahren',
+    teaser:
+      'Häuser und Wohnungen waren im dritten Quartal günstiger als ein Jahr zuvor – nach sieben steigenden Quartalen in Folge.',
+    category: 'Geldanlage',
+    publishedAt: '2026-12-24T07:40:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['immobilien', 'wohnimmobilien', 'deutschland'],
+    relatedTopics: ['immobilien'],
+    relatedSymbols: [],
+    sources: [
+      {
+        label:
+          'tagesschau.de, 23.12.2026, 11:55 Uhr: „Statistisches Bundesamt: Wohnimmobilien verbilligen sich leicht"',
+        url: 'https://www.tagesschau.de/wirtschaft/verbraucher/immobilienpreise-deutschland-statistisches-bundesamt-100.html',
+      },
+      {
+        label:
+          'Handelsblatt, 23.12.2026, 08:01 Uhr GMT: „Wohnimmobilien: Immobilienpreise in Deutschland fallen erstmals seit zwei Jahren"',
+        url: 'https://www.handelsblatt.com/finanzen/immobilien/wohnimmobilien-immobilienpreise-in-deutschland-fallen-erstmals-seit-zwei-jahren/100279919.html',
+      },
+      {
+        label:
+          'WirtschaftsWoche, 23.12.2026, 08:59 Uhr: „Häuser und Wohnungen: Immobilienpreise sinken erstmals seit zwei Jahren"',
+        url: 'https://www.wiwo.de/finanzen/immobilien/haeuser-und-wohnungen-immobilienpreise-sinken-erstmals-seit-zwei-jahren/100279918.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Wohnimmobilien in Deutschland waren im dritten Quartal 2026 günstiger als ein Jahr zuvor. Das meldet das Statistische Bundesamt, berichtet von Tagesschau, Handelsblatt und der WirtschaftsWoche am 23. Dezember. Es ist der erste Rückgang nach sieben Quartalen mit steigenden Preisen in Folge. In den Metropolen sanken die Preise den Berichten zufolge besonders stark, während sie auf dem Land teilweise weiter anzogen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Ein Durchschnitt kann Gegenläufiges verdecken',
+      },
+      {
+        type: 'paragraph',
+        text: 'Eine bundesweite Preisveränderung ist ein Mittelwert über sehr unterschiedliche Teilmärkte. Fallen die Preise in den großen Städten, während sie auf dem Land steigen, kann der Durchschnitt trotzdem sinken, obwohl sich beide Teilmärkte gegenläufig entwickeln. Wer nur die bundesweite Zahl liest, sieht diese Gegenbewegung nicht.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Warum die Entwicklung je Region unterschiedlich ausfällt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Berichte nennen als Grund für die Unterschiede eine je nach Region und Immobilientyp sehr unterschiedliche Entwicklung, ohne das im Einzelnen zu beziffern. Nachfrage, Zuzug und das Angebot an Bauland wirken in Metropolen anders als in ländlichen Regionen, und ein einzelner Bundesdurchschnitt kann das nicht abbilden.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Wer eine Immobilie als Geldanlage oder zur Altersvorsorge plant, sollte die Preisentwicklung am eigenen Standort prüfen und sich nicht allein auf eine bundesweite Schlagzeile verlassen.',
+      },
+    ],
+  },
+  {
+    slug: 'dax-dividenden-prognose-2027',
+    title: 'DAX-Konzerne stellen für 2027 Rekorddividenden in Aussicht',
+    teaser:
+      'Die DekaBank rechnet für 2027 mit Rekordausschüttungen der DAX-Konzerne. Was eine Dividende von einem Aktienrückkauf unterscheidet – und warum beides zählt.',
+    category: 'Geldanlage',
+    publishedAt: '2026-12-24T07:35:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['dividenden', 'dax', 'geldanlage'],
+    relatedTopics: ['aktie', 'portfolio-aufbau'],
+    relatedSymbols: ['dax', 'allianz'],
+    sources: [
+      {
+        label:
+          'tagesschau.de, 23.12.2026, 15:16 Uhr: „DAX-Aktionäre können auf Rekord-Dividenden hoffen"',
+        url: 'https://www.tagesschau.de/wirtschaft/boerse/dividenden-rekord-dax-unternehmen-deka-100.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'DAX-Unternehmen könnten im Jahr 2027 so viel an ihre Aktionäre ausschütten wie nie zuvor. Das geht aus einer Prognose der DekaBank hervor, über die die Tagesschau am 23. Dezember berichtete. Die Fondsgesellschaft rechnet mit rund 58,4 Milliarden Euro Dividenden. Spitzenreiter unter den Ausschüttern bleibt demnach die Allianz. Eine zweite, unabhängige Quelle für die genaue Summe lag zum Zeitpunkt der Veröffentlichung nicht vor.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Dividende ist nicht die einzige Form der Kapitalrückgabe',
+      },
+      {
+        type: 'paragraph',
+        text: 'Ein Unternehmen kann Geld auf zwei Wegen an seine Aktionäre zurückgeben. Die Dividende ist die bekanntere: eine Auszahlung je Aktie, meist einmal im Jahr. Der Aktienrückkauf wirkt anders. Das Unternehmen kauft eigene Aktien am Markt zurück und zieht sie ein. Dadurch verteilt sich der Gewinn auf weniger verbliebene Aktien, und der Gewinn je Aktie steigt rechnerisch, ohne dass das Unternehmen insgesamt mehr verdient hätte.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Warum die Unterscheidung für Anleger zählt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Eine Dividende ist steuerlich sofort wirksam und fließt dem Anleger direkt zu. Ein Rückkauf verschiebt den Effekt in den Kurs und wird erst beim Verkauf der Aktie steuerlich relevant. Wer die Gesamtausschüttung eines Unternehmens beurteilen will, sollte deshalb beide Wege zusammen betrachten, nicht nur die ausgewiesene Dividendenrendite.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Eine hohe angekündigte Dividendensumme ist zunächst eine Prognose, keine beschlossene Zahlung. Wer sie in die eigene Planung einbezieht, sollte sie als Richtwert verstehen und nicht als zugesicherten Betrag.',
+      },
+    ],
+  },
+  {
+    slug: 'pce-index-november-kernrate-steigt',
+    title: 'PCE-Index der Fed sinkt im November nicht',
+    teaser:
+      'Das bevorzugte Inflationsmaß der Fed fiel im November nicht, die Kernrate stieg sogar an. Warum die Kernrate mehr zählt als die Gesamtrate.',
+    category: 'Geldpolitik',
+    publishedAt: '2026-12-24T07:30:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['pce', 'inflation', 'fed'],
+    relatedTopics: ['notenbanken-geldpolitik', 'inflation'],
+    relatedSymbols: [],
+    sources: [
+      {
+        label:
+          'Handelsblatt, 23.12.2026, 13:32 Uhr GMT: „PCE-Index: Wichtigstes Inflationsmaß der Fed sinkt nicht – Kern-Teuerung steigt sogar"',
+        url: 'https://www.handelsblatt.com/finanzen/geldpolitik/pce-index-wichtigstes-inflationsmass-der-fed-sinkt-nicht/100279996.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Der PCE-Index ist im November nicht gefallen. Das meldete Handelsblatt am 23. Dezember unter Berufung auf die aktuellen Daten. Der PCE-Index ist das von der US-Notenbank bevorzugte Inflationsmaß. Die Kernrate, die schwankende Energie- und Lebensmittelpreise ausklammert, stieg sogar leicht an. Beide Werte liegen laut dem Bericht weiterhin klar über dem Inflationsziel der Notenbank. Ein weiterer Zinsschritt gilt deshalb als so gut wie ausgemacht. Eine zweite, unabhängige Quelle für die genauen Werte lag zum Zeitpunkt der Veröffentlichung nicht vor.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Kernrate gegen Gesamtrate',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Gesamtrate des PCE-Index schließt alle Preise ein, auch die stark schwankenden für Energie und Lebensmittel. Die Kernrate rechnet beide heraus. Sie gilt deshalb als der verlässlichere Hinweis auf den zugrunde liegenden Preistrend, weil einzelne Ausreißer bei Öl oder Lebensmitteln sie nicht verzerren.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Warum die Fed gerade auf diese Zahl schaut',
+      },
+      {
+        type: 'paragraph',
+        text: 'Steigt die Kernrate, obwohl die Gesamtrate stabil bleibt, wertet die Notenbank das als Signal für einen breiteren Preisdruck in der Wirtschaft. Das ist ein Grund, warum Beobachter einen weiteren Zinsschritt für wahrscheinlich halten, auch wenn die Gesamtrate für sich genommen keine Verschärfung nahelegt.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Wer die Zinspolitik der Fed einschätzen will, achtet auf die Kernrate und nicht nur auf die Gesamtrate. Ob der nächste Zinsschritt tatsächlich kommt, entscheidet sich erst bei der nächsten Sitzung der Notenbank.',
+      },
+    ],
+  },
+  {
     slug: 'pce-inflationsdaten-fed-praeferenz',
     title: 'Die Fed bekommt heute ihre bevorzugte Inflationszahl',
     teaser:

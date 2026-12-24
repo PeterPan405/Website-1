@@ -1,0 +1,26 @@
+{
+  "zusammenfassung": "Handelspause zwischen USA und China verlängert, Dow und Dax auf neuen Marken, Immobilienpreise erstmals seit zwei Jahren gesunken, Rekorddividenden in Aussicht und die Kerninflation der Fed bleibt hartnäckig.",
+  "kacheln": [
+    {
+      "titel": "Handelspause bis Sommer",
+      "text": "Die USA und China verlängern ihre Handelspause um sechs Monate, bis Juli 2027. Trump prüft weiter ein schärferes Gesetz zu KI-Chip-Exporten."
+    },
+    {
+      "titel": "Dow und Dax auf neuen Marken",
+      "text": "Dow Jones und Dax schlossen am letzten Handelstag vor Weihnachten über runden Marken. Seltene-Erden-Aktien legten an der Wall Street zu."
+    },
+    {
+      "titel": "Immobilienpreise sinken",
+      "text": "Wohnimmobilien in Deutschland waren im dritten Quartal günstiger als ein Jahr zuvor. In Metropolen sanken die Preise stärker als auf dem Land."
+    },
+    {
+      "titel": "DAX winkt Rekorddividende",
+      "text": "Die DekaBank rechnet für 2027 mit Rekordausschüttungen der DAX-Konzerne. Spitzenreiter bei den Dividenden bleibt die Allianz."
+    },
+    {
+      "titel": "Inflationsmaß der Fed hoch",
+      "text": "Das von der Fed bevorzugte Inflationsmaß fiel im November nicht, die Kernrate stieg sogar an. Ein weiterer Zinsschritt gilt als nahezu sicher."
+    }
+  ],
+  "schlagworte": ["dax", "immobilien", "inflation", "börse", "wirtschaft"]
+}
