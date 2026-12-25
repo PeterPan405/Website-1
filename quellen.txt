@@ -1,0 +1,25 @@
+
+==============================================================================
+QUELLE: https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&format=json&srlimit=8&srsearch=Signal%20Iduna%20logo%20filetype:svg
+==============================================================================
+STATUS: 429 – nicht abrufbar
+
+==============================================================================
+QUELLE: https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&format=json&srlimit=8&srsearch=Hanseatic%20Bank%20logo%20filetype:svg
+==============================================================================
+STATUS: 429 – nicht abrufbar
+
+==============================================================================
+QUELLE: https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&format=json&srlimit=8&srsearch=Republican%20Party%20logo%20filetype:svg
+==============================================================================
+STATUS: 429 – nicht abrufbar
+
+==============================================================================
+QUELLE: https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&format=json&srlimit=8&srsearch=World%20Liberty%20Financial%20filetype:svg
+==============================================================================
+STATUS: 429 – nicht abrufbar
+
+==============================================================================
+QUELLE: https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&format=json&srlimit=8&srsearch=Flag%20of%20the%20United%20Arab%20Emirates%20filetype:svg
+==============================================================================
+STATUS: 429 – nicht abrufbar
