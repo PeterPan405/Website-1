@@ -1,5 +1,5 @@
 {
-  "abgerufenAm": "2026-12-24T01:58:21.271Z",
+  "abgerufenAm": "2026-12-25T01:54:17.705Z",
   "quelle": {
     "label": "Yahoo Finance: Dividendenereignisse der Kurshistorie",
     "url": "https://finance.yahoo.com/"
@@ -2687,6 +2687,10 @@
       {
         "date": "2026-09-30",
         "amount": 0.4
+      },
+      {
+        "date": "2026-12-23",
+        "amount": 0.4
       }
     ],
     "abbott": [
@@ -2846,6 +2850,10 @@
       },
       {
         "date": "2026-09-25",
+        "amount": 0.72
+      },
+      {
+        "date": "2026-12-23",
         "amount": 0.72
       }
     ],
@@ -7991,10 +7999,6 @@
     ],
     "british-american-tobacco": [
       {
-        "date": "2021-12-23",
-        "amount": 53.899998
-      },
-      {
         "date": "2022-03-24",
         "amount": 54.45
       },
@@ -8068,6 +8072,10 @@
       },
       {
         "date": "2026-10-01",
+        "amount": 61.260002
+      },
+      {
+        "date": "2026-12-24",
         "amount": 61.260002
       }
     ],
@@ -23993,10 +24001,6 @@
     ],
     "american-tower": [
       {
-        "date": "2021-12-23",
-        "amount": 1.39
-      },
-      {
         "date": "2022-04-12",
         "amount": 1.4
       },
@@ -26005,6 +26009,10 @@
       {
         "date": "2026-09-24",
         "amount": 0.74
+      },
+      {
+        "date": "2026-12-23",
+        "amount": 0.76
       }
     ],
     "corning": [
@@ -28363,10 +28371,6 @@
     ],
     "halma": [
       {
-        "date": "2021-12-23",
-        "amount": 7.35
-      },
-      {
         "date": "2022-07-14",
         "amount": 11.53
       },
@@ -29221,6 +29225,10 @@
       {
         "date": "2026-08-06",
         "amount": 5.87
+      },
+      {
+        "date": "2026-12-24",
+        "amount": 2.5
       }
     ],
     "severn-trent": [
