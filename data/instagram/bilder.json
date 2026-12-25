@@ -3264,12 +3264,30 @@
   "2026-12-25": [
     {
       "stelle": 1,
-      "datei": "2026-12-25-1-91a5b944.jpg",
-      "titel": "File:President Trump Delivers a Speech on National Security Policy.jpg",
-      "seite": "https://commons.wikimedia.org/wiki/File:President_Trump_Delivers_a_Speech_on_National_Security_Policy.jpg",
-      "lizenz": "Public domain",
-      "urheber": "Official White House Photo",
-      "suche": "speech deepcat:\"Donald Trump\""
+      "datei": "2026-12-25-1-c7c90027.jpg",
+      "titel": "File:Bitcoin BTC golden coin with the symbol.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bitcoin_BTC_golden_coin_with_the_symbol.jpg",
+      "lizenz": "CC BY-SA 2.0",
+      "urheber": "Satheesh Sankaran",
+      "suche": "von Hand gewählt"
+    },
+    {
+      "stelle": 2,
+      "datei": "2026-12-25-2-86a3ef8d.jpg",
+      "titel": "File:Bitcoin on Laptop Keyboard.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bitcoin_on_Laptop_Keyboard.jpg",
+      "lizenz": "CC BY 2.0",
+      "urheber": "Satheesh Sankaran",
+      "suche": "von Hand gewählt"
+    },
+    {
+      "stelle": 3,
+      "datei": "2026-12-25-3-54730b91.jpg",
+      "titel": "File:Hamburg waterfront 2023.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Hamburg_waterfront_2023.jpg",
+      "lizenz": "CC BY-SA 4.0",
+      "urheber": "Niels Johannes",
+      "suche": "von Hand gewählt"
     },
     {
       "stelle": 4,
@@ -3279,6 +3297,24 @@
       "lizenz": "CC BY-SA 3.0",
       "urheber": "dontworry",
       "suche": "Deutsche Bundesbank Frankfurt"
+    },
+    {
+      "stelle": 5,
+      "datei": "2026-12-25-5-8554f316.jpg",
+      "titel": "File:\"Газпром\" со стороны Хлебобулочного проезда. - panoramio.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:%22%D0%93%D0%B0%D0%B7%D0%BF%D1%80%D0%BE%D0%BC%22_%D1%81%D0%BE_%D1%81%D1%82%D0%BE%D1%80%D0%BE%D0%BD%D1%8B_%D0%A5%D0%BB%D0%B5%D0%B1%D0%BE%D0%B1%D1%83%D0%BB%D0%BE%D1%87%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BF%D1%80%D0%BE%D0%B5%D0%B7%D0%B4%D0%B0._-_panoramio.jpg",
+      "lizenz": "CC BY 3.0",
+      "urheber": "Boris Chimit-Dorzhie…",
+      "suche": "von Hand gewählt"
+    },
+    {
+      "stelle": 6,
+      "datei": "2026-12-25-6-3b317e08.jpg",
+      "titel": "File:Republican Election Night Party (DSM) (30873238485).jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Republican_Election_Night_Party_(DSM)_(30873238485).jpg",
+      "lizenz": "CC BY 2.0",
+      "urheber": "Max Goldberg from USA",
+      "suche": "von Hand gewählt"
     }
   ]
 }
