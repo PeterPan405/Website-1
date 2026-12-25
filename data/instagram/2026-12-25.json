@@ -1,0 +1,26 @@
+{
+  "zusammenfassung": "VAE-Investoren verlassen Trumps Krypto-Bank, deutsche Finanzfirmen schränken vor Weihnachten ihre Online-Dienste ein, die Bundesbank hebt den Basiszinssatz an, Russlands Energieeinnahmen sinken und das Wirtschaftsvertrauen der Republikaner bricht ein.",
+  "kacheln": [
+    {
+      "titel": "VAE verlassen Krypto-Bank",
+      "text": "Investoren aus den Emiraten haben ihren Anteil an der Holding hinter Trumps Krypto-Bank World Liberty Financial komplett abgegeben, wenige Wochen vor dem Machtwechsel im Kongress."
+    },
+    {
+      "titel": "Banken schränken Dienste ein",
+      "text": "Hanseatic Bank, Paycenter und Signal Iduna haben vor Weihnachten Teile ihrer Online-Dienste abgeschaltet, aus Sorge vor Cyberangriffen über die Feiertage."
+    },
+    {
+      "titel": "Bundesbank hebt Basiszins an",
+      "text": "Die Bundesbank hebt den Basiszinssatz zum 1. Januar 2027 von 1,52 auf 2,02 Prozent an. Grundlage ist der gestiegene Leitzins der EZB vom 22. Dezember."
+    },
+    {
+      "titel": "Russlands Öleinnahmen sinken",
+      "text": "Russlands Öl- und Gaseinnahmen dürften dieses Jahr um rund sechs Prozent fallen, den niedrigsten Stand seit 2020. Grund sind Steuerrabatte und weniger Förderung."
+    },
+    {
+      "titel": "Republikaner verlieren Mut",
+      "text": "Das Wirtschaftsvertrauen von US-Republikanern ist laut Conference Board auf den niedrigsten Stand seit zwei Jahren gefallen. Jobsorgen gelten als ein Grund dafür."
+    }
+  ],
+  "schlagworte": ["bundesbank", "krypto", "zinsen", "börse", "wirtschaft"]
+}

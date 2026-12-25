@@ -101,6 +101,297 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    slug: 'vae-investoren-verlassen-trumps-krypto-bank',
+    title: 'VAE-Investoren verlassen Trumps geplante Krypto-Bank komplett',
+    teaser:
+      'Investoren aus den Emiraten geben ihren Anteil an der Holding hinter Trumps Krypto-Bank World Liberty Financial komplett an eine US-Stiftung ab.',
+    category: 'Märkte',
+    publishedAt: '2026-12-25T07:50:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['World Liberty Financial', 'Krypto', 'Trump', 'VAE', 'USA'],
+    relatedTopics: ['bitcoin-krypto'],
+    relatedSymbols: [],
+    sources: [
+      {
+        label:
+          'Handelsblatt, 23.12.2026, 18:53 Uhr GMT: „USA: Emirate ziehen sich aus Trumps Krypto-Firma zurück“',
+        url: 'https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/usa-emirate-ziehen-sich-aus-trumps-krypto-firma-zurueck/100280046.html',
+      },
+      {
+        label:
+          "CNBC, 24.12.2026, 23:09 Uhr GMT: „How a UAE sheikh's spy ties to Trump's crypto bank quietly unwound“",
+        url: 'https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Investoren aus den Vereinigten Arabischen Emiraten haben sich vollständig aus der Holdinggesellschaft zurückgezogen, die hinter Donald Trumps geplanter Krypto-Bank World Liberty Financial steht. Das berichtet der Sender CNBC unter Berufung auf eigene Recherchen, Handelsblatt greift den Bericht auf. Die Investoren, verbunden mit Scheich Tahnoon bin Zayed Al Nahyan, hielten zuvor 49 Prozent der Holding.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Eine Stiftung ohne Verbindung zu den Emiraten',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Emirate hatten den Anteil vier Tage vor Trumps Amtsantritt im Januar 2025 für 500 Millionen Dollar erworben. Nun ist der Anteil an einen gemeinnützigen Treuhandfonds übergegangen, den der frühere demokratische Senator Tom Harkin aus Iowa leitet. CNBC zufolge wurde Harkin unter anderem deshalb ausgewählt, weil er keine geschäftlichen Verbindungen zu den Emiraten hat. Ein zitierter Insider sagt wörtlich: „The UAE investors are fully exited, bank included.“',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Der Zeitpunkt vor dem Machtwechsel im Kongress',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der Rückzug fällt in die Wochen vor dem Jahreswechsel, in denen die Demokraten im neuen Kongress mehr Möglichkeiten erhalten, Unterlagen anzufordern. Der demokratische Senator Richard Blumenthal hat dem Bericht zufolge eine Frist bis zum 4. Januar gesetzt, bis zu der Dokumente zu dem Geschäft vorgelegt werden sollen. CNBC berichtet zudem, zwei Unternehmen aus Trumps familiärem Umfeld hätten 2025 rund 263 Millionen Dollar aus dem Verkauf von WLFI- und Stablecoin-Geschäften erhalten.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Chip-Exporte und ein bestrittener Zusammenhang',
+      },
+      {
+        type: 'paragraph',
+        text: 'Etwa vier Monate nach der ursprünglichen Investition einigte sich die US-Regierung mit den Emiraten auf einen Zugang zu fortschrittlichen KI-Chips. Im Juli wurden zudem Exportbeschränkungen für zwei Unternehmen gelockert, die dem Scheich zugerechnet werden. Die US-Regierung bestreitet laut CNBC jeden Zusammenhang zwischen der Investition und diesen Entscheidungen. World Liberty Financial, das Weiße Haus und die Botschaft der Emirate hätten auf Anfragen von CNBC zum Zeitpunkt der Veröffentlichung nicht reagiert.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Für Anleger zeigt der Vorgang, wie eng private Geschäfte von Amtsträgern und politische Entscheidungen miteinander verflochten sein können – und wie schwer sich ein Zusammenhang im Nachhinein belegen oder entkräften lässt. Welche Rolle der Kontrollwechsel bei World Liberty Financial selbst künftig spielt, bleibt nach jetzigem Stand offen.',
+      },
+    ],
+  },
+  {
+    slug: 'deutsche-finanzfirmen-schraenken-dienste-cyberangst-ein',
+    title: 'Deutsche Finanzfirmen schränken vor Weihnachten ihre Online-Dienste ein',
+    metaTitle: 'Deutsche Finanzfirmen schränken Online-Dienste ein',
+    teaser:
+      'Hanseatic Bank, Paycenter und Signal Iduna legen Teile ihrer digitalen Angebote lahm, aus Sorge vor Cyberangriffen über die Feiertage.',
+    category: 'Vorsorge',
+    publishedAt: '2026-12-25T07:45:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Cyberangriff', 'Banken', 'Versicherungen', 'IT-Sicherheit'],
+    relatedTopics: ['einlagensicherung'],
+    relatedSymbols: [],
+    sources: [
+      {
+        label:
+          'Handelsblatt, 23.12.2026, 19:13 Uhr GMT: „Cyberbedrohung: Mehrere Finanzfirmen schränken vor Weihnachten ihre Online-Dienste ein“',
+        url: 'https://www.handelsblatt.com/finanzen/banken-versicherungen/cyberbedrohung-mehrere-finanzfirmen-schraenken-vor-weihnachten-ihre-online-dienste-ein/100280031.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Mehrere deutsche Finanzfirmen haben vor Weihnachten Teile ihrer digitalen Angebote eingeschränkt. Das berichtet das Handelsblatt. Betroffen sind nach dessen Angaben unter anderem die Hanseatic Bank, der Zahlungsdienstleister Paycenter und der Versicherer Signal Iduna.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was bei welchem Anbieter abgeschaltet ist',
+      },
+      {
+        type: 'paragraph',
+        text: 'Bei Paycenter ist laut Handelsblatt der Online-Bereich nicht erreichbar. Die Hanseatic Bank hat Online-Banking und App abgeschaltet, eine Ursache nennt die Quelle nicht. Signal Iduna hat sein Kundenportal und die zugehörige App vorsorglich bis zum 4. Januar abgeschaltet, aus Sorge vor Cyberangriffen über die Feiertage. Bei dem Berliner Fintech Kontist haben Kunden laut Handelsblatt auch Wochen nach einem Hackerangriff weiterhin keinen vollständigen Zugriff auf ihre Konten.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Mehr Vorfälle, dünnere Besetzung',
+      },
+      {
+        type: 'paragraph',
+        text: 'Das Bundesamt für Sicherheit in der Informationstechnik und das europäische Cybersicherheitsteam CERT-EU rechnen laut Handelsblatt über Weihnachten und den Jahreswechsel mit weiteren Angriffen, da IT-Abteilungen in dieser Zeit dünner besetzt sind. Anneli Tuominen von der europäischen Bankenaufsicht wird mit den Worten zitiert, Bankkunden müssten mit „mehr Verzögerungen und Ausfällen“ rechnen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Verdopplung der gemeldeten Vorfälle',
+      },
+      {
+        type: 'paragraph',
+        text: 'Nach Angaben Tuominens, die das Handelsblatt wiedergibt, hat sich die Zahl der bei von der EZB beaufsichtigten Banken gemeldeten Cybervorfälle 2026 gegenüber dem Vorjahr etwa verdoppelt, von 45 auf 90 Fälle. Die meisten davon seien in der zweiten Jahreshälfte gemeldet worden.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Für Kundinnen und Kunden bedeutet ein abgeschaltetes Online-Banking zunächst nur einen eingeschränkten Zugriff, keinen Verlust der Einlagen – die Einlagensicherung greift unabhängig von der Erreichbarkeit einer App. Wie lange einzelne Dienste über die Feiertage ausfallen, hängt von Anbieter zu Anbieter ab.',
+      },
+    ],
+  },
+  {
+    slug: 'bundesbank-hebt-basiszinssatz-auf-2-02-prozent-an',
+    title: 'Bundesbank hebt Basiszinssatz zum Jahreswechsel auf 2,02 Prozent an',
+    metaTitle: 'Bundesbank hebt Basiszinssatz auf 2,02 Prozent an',
+    teaser:
+      'Die Bundesbank setzt den Basiszinssatz zum 1. Januar 2027 von 1,52 auf 2,02 Prozent herauf, Grundlage ist der gestiegene EZB-Leitzins.',
+    category: 'Geldpolitik',
+    publishedAt: '2026-12-25T07:40:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['Bundesbank', 'Basiszinssatz', 'EZB', 'Leitzins'],
+    relatedTopics: ['notenbanken-geldpolitik'],
+    relatedSymbols: [],
+    sources: [
+      {
+        label:
+          'Deutsche Bundesbank, Pressemitteilung: „Bekanntgabe des Basiszinssatzes zum 1. Januar 2027: Anpassung auf 2,02 %“',
+        url: 'https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die Deutsche Bundesbank hat den Basiszinssatz zum 1. Januar 2027 auf 2,02 Prozent festgesetzt. Das teilte die Bundesbank in einer Pressemitteilung mit. Bisher lag der Satz bei 1,52 Prozent, die Anpassung beträgt damit 0,50 Prozentpunkte.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Wofür der Basiszinssatz gebraucht wird',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der Basiszinssatz dient nach Angaben der Bundesbank vor allem als Grundlage für die Berechnung gesetzlicher Verzugszinsen nach Paragraf 288 Absatz 1 Satz 2 des Bürgerlichen Gesetzbuchs. Er wird jeweils zum 1. Januar und zum 1. Juli neu festgesetzt und orientiert sich an der Entwicklung des Leitzinses der Europäischen Zentralbank.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Grundlage ist der EZB-Leitzins',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Anhebung geht laut Bundesbank auf den Hauptrefinanzierungssatz der EZB zurück, der bei der Entscheidung vom 22. Dezember 2026 auf 2,90 Prozent stieg. Im Juni 2026 hatte dieser Leitzins noch bei 2,40 Prozent gelegen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Ein höherer Basiszinssatz verteuert ab Jahresbeginn Verzugszinsen bei verspäteten Zahlungen, etwa zwischen Unternehmen oder gegenüber Verbrauchern. Für Sparerinnen und Sparer hat der Satz selbst keine unmittelbare Bedeutung, er spiegelt aber dieselbe Zinsentwicklung wider, die auch Tagesgeld- und Kreditkonditionen prägt.',
+      },
+    ],
+  },
+  {
+    slug: 'russlands-oel-und-gaseinnahmen-sinken-trotz-hoher-preise',
+    title: 'Russlands Öl- und Gaseinnahmen sinken trotz hoher Energiepreise',
+    teaser:
+      'Russland dürfte dieses Jahr rund sechs Prozent weniger Öl- und Gaseinnahmen erzielen als geplant, den niedrigsten Stand seit 2020, trotz hoher Energiepreise.',
+    category: 'Märkte',
+    publishedAt: '2026-12-25T07:35:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Russland', 'Öl', 'Gas', 'Staatshaushalt'],
+    relatedTopics: ['rohstoffe'],
+    relatedSymbols: ['brent'],
+    sources: [
+      {
+        label:
+          'Handelsblatt, 23.12.2026, 16:37 Uhr GMT: „Rohstoff: Russlands Öl- und Gaseinnahmen dürften spürbar fallen“',
+        url: 'https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/rohstoff-russlands-oel-und-gaseinnahmen-duerften-spuerbar-fallen/100279969.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Russlands Einnahmen aus Öl- und Gasgeschäften dürften dieses Jahr um rund sechs Prozent sinken. Das berichtet das Handelsblatt unter Berufung auf Reuters. Es wäre der niedrigste Stand seit 2020 – trotz höherer globaler Energiepreise infolge des Kriegs mit dem Iran.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Steuerrabatte und weniger Fördermenge',
+      },
+      {
+        type: 'paragraph',
+        text: 'Als Gründe nennt der Bericht hohe Steuerrabatte für Kraftstoffproduzenten sowie eine geringere Ölförderung, die durch ukrainische Angriffe auf russische Raffinerien verursacht wird. Die Regierung rechnet den Angaben zufolge mit einem Rückgang der Rohölförderung um 17,2 Millionen Tonnen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Die Zahlen im Einzelnen',
+      },
+      {
+        type: 'paragraph',
+        text: 'Für 2026 werden Einnahmen von rund 7,94 Billionen Rubel erwartet, umgerechnet etwa 90,3 Milliarden Euro. Das liegt elf Prozent unter dem ursprünglichen Haushaltsziel von rund 8,92 Billionen Rubel, aber über der im September nach unten korrigierten Schätzung des Finanzministeriums von 7,6 Billionen Rubel. Energieeinnahmen machen demnach etwa ein Fünftel der russischen Staatseinnahmen aus, die Militärausgaben liegen bei rund acht Prozent der Wirtschaftsleistung.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Für den russischen Staatshaushalt bedeutet der Rückgang einen engeren finanziellen Spielraum, gerade weil die Energiepreise selbst nicht der Grund für den Einnahmerückgang sind, sondern die Fördermenge und steuerliche Entlastungen. Wie sich das auf andere Haushaltsposten auswirkt, geht aus dem Bericht nicht hervor.',
+      },
+    ],
+  },
+  {
+    slug: 'us-republikaner-wirtschaftsvertrauen-bricht-ein',
+    title: 'Wirtschaftsvertrauen von US-Republikanern bricht auf Zweijahrestief ein',
+    metaTitle: 'Wirtschaftsvertrauen der Republikaner bricht ein',
+    teaser:
+      'Das Vertrauen republikanischer Wähler in die US-Wirtschaft ist laut Conference Board im Dezember auf den niedrigsten Stand seit zwei Jahren gefallen.',
+    category: 'Märkte',
+    publishedAt: '2026-12-25T07:30:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['USA', 'Verbrauchervertrauen', 'Conference Board', 'Republikaner'],
+    relatedTopics: ['anlegerpsychologie'],
+    relatedSymbols: ['sp500'],
+    sources: [
+      {
+        label:
+          "CNBC, 23.12.2026: „Republicans' confidence in the economy is crumbling under Trump“",
+        url: 'https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Das Vertrauen republikanischer Wähler in die US-Wirtschaft ist im Dezember auf den niedrigsten Stand seit mindestens zwei Jahren gefallen. Das zeigt eine Auswertung des Conference Board, über die CNBC berichtet. Der Wert sank gegenüber November um rund sechs Prozent und gegenüber dem Vorjahresmonat um rund elf Prozent.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Jobsorgen und Börsenentwicklung als Gründe',
+      },
+      {
+        type: 'paragraph',
+        text: 'Fergus McCormick vom Conference Board nennt laut CNBC Sorgen um den Arbeitsmarkt, die Entwicklung an den Aktienmärkten und den erwarteten Zinspfad als Gründe für den Rückgang. Der Bericht zufolge sank das Vertrauen über alle politischen Lager hinweg, nicht nur bei Republikanern.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Auch die CNBC-Umfrage zeigt den Rückgang',
+      },
+      {
+        type: 'paragraph',
+        text: 'In der CNBC-Umfrage „All-America Economic Survey“ sank der Anteil der Republikaner, die die Wirtschaft als „ausgezeichnet“ oder „gut“ bewerten, von über 50 Prozent im ersten und zweiten Quartal auf 39 Prozent im dritten Quartal. 61 Prozent bewerteten die Lage als „mittelmäßig“ oder „schlecht“. Das ergibt einen negativen Stimmungssaldo von minus 22 unter Republikanern. Die Umfrageautoren führen das unter anderem auf den Inflationsdruck nach dem Krieg der USA mit dem Iran Ende Februar zurück.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Christopher Rupkey von Fwdbonds wird mit den Worten zitiert, Republikaner seien „am Morgen nach den Zwischenwahlen wie unter Schock“ gewesen, und die gedämpfte Stimmung dürfte bis weit ins neue Jahr anhalten. Micah Roberts von Public Opinion Strategies nennt den Vertrauensverlust innerhalb der eigenen Partei „sehr wichtig“. Republikaner erwarten laut CNBC dennoch für das kommende Jahr eine Verbesserung.',
+      },
+    ],
+  },
+  {
     slug: 'usa-china-handelspause-sechs-monate',
     title: 'USA und China verlängern ihre Handelspause um sechs Monate',
     teaser:
