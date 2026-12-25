@@ -3260,5 +3260,25 @@
       "urheber": "Kidfly182",
       "suche": "von Hand gewählt"
     }
+  ],
+  "2026-12-25": [
+    {
+      "stelle": 1,
+      "datei": "2026-12-25-1-91a5b944.jpg",
+      "titel": "File:President Trump Delivers a Speech on National Security Policy.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:President_Trump_Delivers_a_Speech_on_National_Security_Policy.jpg",
+      "lizenz": "Public domain",
+      "urheber": "Official White House Photo",
+      "suche": "speech deepcat:\"Donald Trump\""
+    },
+    {
+      "stelle": 4,
+      "datei": "2026-12-25-4-40be23b9.jpg",
+      "titel": "File:G20 Summit in Turkey (P-029271-00-19).jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:G20_Summit_in_Turkey_(P-029271-00-19).jpg",
+      "lizenz": "CC BY 4.0",
+      "urheber": "Europäische Kommission - Audiovisueller Dienst, CE - Service audiovisuel, EC - Audiovisual Service, AFP-Services, Johanna Leguerre",
+      "suche": "deepcat:\"Christine Lagarde\""
+    }
   ]
 }
