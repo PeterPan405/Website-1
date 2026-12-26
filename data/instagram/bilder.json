@@ -3328,6 +3328,16 @@
       "suche": "Wall Street sign"
     },
     {
+      "stelle": 2,
+      "datei": "",
+      "titel": "Kurs: kupfer",
+      "seite": "",
+      "lizenz": "Kursgrafik",
+      "urheber": "",
+      "suche": "von Hand: Kursverlauf",
+      "kurs": "kupfer"
+    },
+    {
       "stelle": 3,
       "datei": "2026-12-26-3-9c6af898.jpg",
       "titel": "File:Wiesbadener Volksbank, Erbach branch, Hauptstraße 27 20150222 1.jpg",
@@ -3344,6 +3354,16 @@
       "lizenz": "CC BY 2.0",
       "urheber": "Steve Jurvetson",
       "suche": "Tesla headquarters"
+    },
+    {
+      "stelle": 6,
+      "datei": "",
+      "titel": "Kurs: nikkei-225",
+      "seite": "",
+      "lizenz": "Kursgrafik",
+      "urheber": "",
+      "suche": "von Hand: Kursverlauf",
+      "kurs": "nikkei-225"
     }
   ]
 }
