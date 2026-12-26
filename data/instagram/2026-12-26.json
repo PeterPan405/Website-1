@@ -1,0 +1,26 @@
+{
+  "zusammenfassung": "Die Top-News: Kupfer markiert ein Jahrestief, Volksbanken kosten Milliarden, eine Übernahmewelle bahnt sich an, Tesla darf assistiert fahren, Asiens Börsen fallen wegen Chipexport-Sorgen.",
+  "kacheln": [
+    {
+      "titel": "Kupfer auf Jahrestief",
+      "text": "Der Kupferpreis liegt 23 Prozent unter seinem Rekordhoch vom September. Bis 2050 fehlen laut einer Berechnung 332 Milliarden Dollar an Minen-Investitionen."
+    },
+    {
+      "titel": "Milliarden für Volksbanken",
+      "text": "Der Bundesverband der Volksbanken hat zehn Institute in drei Jahren mit 2,5 Milliarden Euro gestützt. Besonders betroffen: eine Bank aus Thüringen."
+    },
+    {
+      "titel": "Übernahmewelle für 2027",
+      "text": "Banker erwarten für 2027 mehr Übernahmen. Kone will TK Elevator für 29,4 Milliarden Euro kaufen, Uber will den Lieferdienst Delivery Hero übernehmen."
+    },
+    {
+      "titel": "Tesla darf assistiert fahren",
+      "text": "Tesla darf sein Assistenzsystem TAD ab sofort auch in Deutschland anbieten. Es unterstützt beim Lenken, Bremsen und Beschleunigen auf dem Weg zu autonomem Fahren."
+    },
+    {
+      "titel": "Asiens Börsen im Minus",
+      "text": "Nikkei und Topix fielen am Freitag, der CSI 300 näherte sich einem Achtzehn-Monats-Tief. Grund ist die Sorge vor neuen US-Exportregeln für KI-Chips."
+    }
+  ],
+  "schlagworte": ["börse", "aktien", "finanzen", "kupfer", "übernahmen"]
+}

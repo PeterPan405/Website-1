@@ -101,6 +101,339 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    slug: 'kupfer-jahrestief-investitionsluecke',
+    title:
+      'Kupfer fällt auf Jahrestief, während eine Investitionslücke von 332 Milliarden Dollar droht',
+    metaTitle: 'Kupfer auf Jahrestief trotz Investitionslücke',
+    teaser:
+      'Der Kupferpreis liegt 23 Prozent unter seinem Rekordhoch vom September. Bis 2050 fehlen laut BloombergNEF 332 Milliarden Dollar an Minen-Investitionen.',
+    category: 'Märkte',
+    publishedAt: '2026-12-26T07:50:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Kupfer', 'Rohstoffe', 'Bergbau'],
+    relatedTopics: ['rohstoffe'],
+    relatedSymbols: ['kupfer'],
+    sources: [
+      {
+        label: 'CNBC, Natalie Feary, 24.12.2026, 21:26 Uhr Eastern Time',
+        url: 'https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html',
+      },
+      {
+        label: 'BloombergNEF, Pressemitteilung, Transition Metals Outlook 2026',
+        url: 'https://about.bnef.com/insights/commodities/bloombergnefs-transition-metals-outlook-2026-global-metal-supply-shortages-set-to-ease-but-copper-faces-a-332-billion-investment-gap/',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Kupfer ist so billig wie seit einem Jahr nicht mehr. Der Dreimonats-Kontrakt an der Londoner Metallbörse fiel am 15. Dezember auf rund 11.500 Dollar je Tonne – gut 23 Prozent unter dem Rekordhoch von 14.875 Dollar, das der Preis am 10. September erreicht hatte.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was Banken für 2027 erwarten',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Bank ING rechnet für die erste Jahreshälfte 2027 mit einem Durchschnittspreis von rund 12.900 Dollar je Tonne, für das vierte Quartal mit 13.400 Dollar. Der aktuelle Rückgang wäre demnach eine vorübergehende Delle und keine dauerhafte Trendwende.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Eine Lücke von 332 Milliarden Dollar',
+      },
+      {
+        type: 'paragraph',
+        text: 'Parallel dazu hat der Finanzdienst BloombergNEF berechnet, dass weltweit bis 2050 insgesamt 332 Milliarden Dollar an zusätzlichen Investitionen in neue Minen nötig wären, um die erwartete Nachfrage zu decken. Bleibt dieses Geld aus, könnte die Lücke zwischen Angebot und Nachfrage bis 2050 auf 20 Millionen Tonnen pro Jahr wachsen – fast 44 Prozent der dann erwarteten weltweiten Nachfrage.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Warum Preis und Fundamentaldaten auseinanderlaufen können',
+      },
+      {
+        type: 'paragraph',
+        text: 'Ein fallender Preis und eine wachsende langfristige Angebotslücke widersprechen sich nicht: Der Preis bildet die Stimmung der nächsten Wochen ab, eine neue Mine braucht dagegen oft über zehn Jahre von der Planung bis zur ersten Förderung. Kupfer gilt wegen seiner Rolle in Kabeln, Elektromotoren und Stromnetzen als Schlüsselrohstoff der Elektrifizierung.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Wer nur auf den Tagespreis schaut, sieht einen schwachen Rohstoff. Wer auf die Jahrzehnte bis 2050 schaut, sieht ein Angebotsproblem, das sich mit dem aktuellen Preis kaum lösen lässt – eine Spannung, die Kupfer von vielen anderen Rohstoffen unterscheidet.',
+      },
+    ],
+  },
+  {
+    slug: 'volksbanken-krise-institutssicherung',
+    title:
+      'Zehn Genossenschaftsbanken mussten binnen drei Jahren mit 2,5 Milliarden Euro gestützt werden',
+    metaTitle: 'Volksbanken: Zehn Institute seit 2023 gestützt',
+    teaser:
+      'Der Bundesverband der Volksbanken hat zehn Institute aufgefangen. Besonders betroffen: eine thüringische Bank mit riskanten Investments fern ihrer Region.',
+    category: 'Vorsorge',
+    publishedAt: '2026-12-26T07:45:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Genossenschaftsbanken', 'Bankenaufsicht', 'Einlagensicherung'],
+    relatedTopics: ['einlagensicherung'],
+    relatedSymbols: [],
+    sources: [
+      {
+        label:
+          'Handelsblatt, Elisabeth Atzler und Volker Votsmeier, 23.12.2026, 19:33 Uhr',
+        url: 'https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/volksbanken-die-krise-der-bodenstaendigen/100279286.html',
+      },
+      {
+        label: 'Börsen-Zeitung, 01.10.2026',
+        url: 'https://www.boersen-zeitung.de/banken-finanzen/die-teure-bilanz-der-genossenschaftlichen-nothilfe',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Der Bundesverband der Deutschen Volksbanken und Raiffeisenbanken hat in den vergangenen drei Jahren zehn seiner Institute mit insgesamt 2,5 Milliarden Euro stützen müssen. Das Geld kam aus der verbandseigenen Sicherungseinrichtung, die von allen angeschlossenen Banken finanziert wird.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Eine Bank aus Thüringen im Mittelpunkt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Besonders betroffen ist die VR-Bank Bad Salzungen Schmalkalden. Sie benötigt seit Ende 2023 Unterstützung und hat seitdem Garantien und Zuschüsse von 560 Millionen Euro erhalten.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Fußballvereine, Ferienimmobilien und ein Bordell-Grundstück',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Bank hatte unter anderem Fußballvereine finanziert, was für eine Regionalbank untypisch ist, zudem in Ferienimmobilien auf Mallorca sowie in Wind- und Solarparks investiert. Sie hielt außerdem ein Bordell-Grundstück in Oberhausen. Sie tätigte damit viele Geschäfte weit außerhalb ihrer Heimatregion und ging deutlich höhere Risiken ein als die übrigen mehr als 600 Genossenschaftsbanken. Mit der Aufsicht Bafin lag sie zudem über Jahre im Streit.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Wie die Institutssicherung funktioniert',
+      },
+      {
+        type: 'paragraph',
+        text: 'Anders als bei der gesetzlichen Einlagensicherung springt bei den Genossenschaftsbanken zunächst die eigene Sicherungseinrichtung des Verbands ein, bevor ein Institut überhaupt insolvent werden könnte. Kunden bemerken davon in der Regel nichts – bezahlt wird die Rettung letztlich über Beiträge, die alle angeschlossenen Banken gemeinsam aufbringen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Genossenschaftsbanken gelten als bodenständig und regional verwurzelt. Der Fall zeigt, dass einzelne Institute davon abweichen können – und dass die Kosten dafür am Ende von der gesamten Gruppe getragen werden, nicht nur vom einzelnen Haus.',
+      },
+    ],
+  },
+  {
+    slug: 'finanzinvestoren-uebernahmewelle-2027',
+    title: 'Finanzinvestoren planen für 2027 mit einer neuen Welle an Übernahmen',
+    metaTitle: 'Finanzinvestoren erwarten 2027 mehr Übernahmen',
+    teaser:
+      'Banker sehen weltweit 4,7 Billionen Dollar an Kapital für Übernahmen bereit. Kone will TK Elevator kaufen, Uber will Delivery Hero übernehmen.',
+    category: 'Geldanlage',
+    publishedAt: '2026-12-26T07:40:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Übernahmen', 'Private Equity', 'M&A'],
+    relatedTopics: ['boerse'],
+    relatedSymbols: ['uber'],
+    sources: [
+      {
+        label: 'Handelsblatt, Hannah Krolle, 25.12.2026, 11:03 Uhr',
+        url: 'https://www.handelsblatt.com/finanzen/maerkte/ma-markt-das-jahr-der-uebernahmen-was-experten-fuer-deutschland-erwarten/100274044.html',
+      },
+      {
+        label: 'Euronews, 29.04.2026',
+        url: 'https://de.euronews.com/2026/04/29/aufzugriese-kone-kauft-deutschen-rivalen-tke-fur-294-milliarden-euro',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Investmentbanker rechnen für 2027 mit einer der aktivsten Übernahmephasen der vergangenen Jahre. Nach ihrer Einschätzung stehen weltweit rund 4,7 Billionen Dollar an Kapital bereit, das Finanzinvestoren in neue Deals stecken könnten.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Der größte angekündigte Deal: Kone kauft TK Elevator',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der finnische Aufzugbauer Kone will den deutschen Hersteller TK Elevator für einen Unternehmenswert von rund 29,4 Milliarden Euro übernehmen. Die Finanzinvestoren Advent und Cinven hatten TK Elevator 2020 für 17,2 Milliarden Euro gekauft und wollten das Unternehmen nun weiterreichen. Der Abschluss des Deals wird für das zweite Quartal des kommenden Jahres erwartet.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Uber will Delivery Hero übernehmen',
+      },
+      {
+        type: 'paragraph',
+        text: 'Parallel dazu will der Fahrdienst Uber den Essens-Lieferdienst Delivery Hero für rund 13 Milliarden Euro übernehmen. Der Deal ist noch nicht abgeschlossen. Als weitere Felder für Übernahmen gelten Aufzugtechnik, Lieferdienste und Mobilitätsplattformen, Rechenzentren sowie Abspaltungen aus großen Konzernen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Warum gerade jetzt so viel Kapital drängt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Viele Private-Equity-Fonds stehen unter Druck, Beteiligungen aus den Jahren vor der Zinswende zu verkaufen, um ihren eigenen Geldgebern Kapital zurückzuzahlen. Das erklärt, warum nun mehrere große Deals gleichzeitig öffentlich werden, statt gestreckt über mehrere Jahre.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Für Anleger zeigt eine solche Übernahmewelle vor allem, wie viel Kapital derzeit nach Anlagemöglichkeiten sucht. Ob einzelne der angekündigten Deals tatsächlich wie geplant abgeschlossen werden, bleibt abzuwarten.',
+      },
+    ],
+  },
+  {
+    slug: 'tesla-fahrassistent-tad-zulassung-deutschland',
+    title: 'Teslas Fahrassistent TAD erhält Zulassung für deutsche Straßen',
+    teaser:
+      'Deutschland erkennt seit dem 22. Dezember eine niederländische Typgenehmigung für Teslas Assistenzsystem TAD an. Nötig sind Hardware 4 und ein Abo für 99 Euro.',
+    category: 'Märkte',
+    publishedAt: '2026-12-26T07:35:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['Tesla', 'Fahrassistenz', 'Elektroauto'],
+    relatedTopics: ['aktie'],
+    relatedSymbols: ['tesla'],
+    sources: [
+      {
+        label: 'Electrive, 23.12.2026',
+        url: 'https://www.electrive.net/2026/12/23/tesla-assisted-driving-deutschland/',
+      },
+      {
+        label: 'Tagesschau, Wirtschaft, Meldung vom 23.12.2026',
+        url: 'https://www.tagesschau.de/wirtschaft/technologie/tesla-vorstufe-autonomes-fahren-assistenzsystem-100.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Deutschland erlaubt das Fahrassistenzsystem Tesla Assisted Driving (TAD) seit dem 22. Dezember. Das Bundesverkehrsministerium erkennt damit eine niederländische Typgenehmigung an, die die EU-Mitgliedstaaten am 15. Dezember gemeinsam unterstützt hatten.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was das System kann',
+      },
+      {
+        type: 'paragraph',
+        text: 'TAD übernimmt Lenken, Bremsen und Beschleunigen, fährt durch Kreuzungen und wechselt selbstständig die Spur. Es stützt sich vor allem auf die Außenkameras des Autos und wertet die Daten im bordeigenen Rechner aus. Rechtlich bleibt es ein Assistenzsystem der Stufe 2: Der Fahrer muss den Verkehr durchgehend beobachten und jederzeit eingreifen können.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Nötig sind neue Hardware und ein Abo',
+      },
+      {
+        type: 'paragraph',
+        text: 'Das System benötigt die Recheneinheit Hardware 4. Ältere Fahrzeuge mit Hardware 3 bleiben zunächst außen vor. Tesla verlangt dafür ein Abonnement von 99 Euro im Monat.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Zugeständnisse an die europäischen Behörden',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der Zulassung gingen monatelange Abstimmungen zwischen Tesla, der niederländischen Behörde RDW und den EU-Mitgliedstaaten voraus. Tesla musste den Namen von „Full Self-Driving“ zu „Tesla Assisted Driving“ ändern, die einstellbare Geschwindigkeitstoleranz von 50 auf höchstens 10 Prozent senken und verlangt oberhalb von 130 Kilometern pro Stunde die Hände am Lenkrad.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Für Käufer eines Tesla in Deutschland ändert sich mit der Zulassung, welche Unterstützung das Auto im Alltag leisten darf. Autonomes Fahren im rechtlichen Sinn ist das System weiterhin nicht.',
+      },
+    ],
+  },
+  {
+    slug: 'asien-boersen-fallen-chip-exportsorgen',
+    title:
+      'Börsen in Japan und China fallen wegen Sorge vor schärferen US-Chipexportregeln',
+    metaTitle: 'Asiens Börsen fallen wegen US-Chipexportsorgen',
+    teaser:
+      'Nikkei und Topix fielen am Freitag, der CSI 300 näherte sich einem Achtzehn-Monats-Tief. Grund ist die Sorge vor neuen US-Exportkontrollen für KI-Chips.',
+    category: 'Märkte',
+    publishedAt: '2026-12-26T07:30:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Asien', 'Börse', 'Chipindustrie', 'Exportkontrollen'],
+    relatedTopics: ['boerse', 'aktien-laender-branchen'],
+    relatedSymbols: ['nikkei-225'],
+    sources: [
+      {
+        label: 'Handelsblatt, Marktbericht vom 25.12.2026, 10:46 Uhr',
+        url: 'https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-und-topix-boersen-in-japan-und-china-im-minus-techwerte-belasten/100280225.html',
+      },
+      {
+        label: 'Swissinfo/Bloomberg, Markets Wrap, 23.12.2026',
+        url: 'https://www.swissinfo.ch/eng/asian-stocks-set-to-fall-as-us-chip-curbs-weigh:-markets-wrap/92586361',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'An den asiatischen Börsen ging es am Freitag überwiegend abwärts. Der japanische Leitindex Nikkei 225 verlor 0,6 Prozent auf 60.259 Punkte, der breiter gefasste Topix gab 0,4 Prozent auf 3.911 Punkte nach. In Shanghai fiel der Composite-Index um 0,7 Prozent, der CSI 300 verlor ebenfalls 0,7 Prozent und näherte sich damit einem Achtzehn-Monats-Tief bei 3.903 Punkten.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Schwache US-Technologiewerte als Auslöser',
+      },
+      {
+        type: 'paragraph',
+        text: 'Belastet wurden vor allem Chip- und Zulieferwerte: Der japanische Testgerätehersteller Advantest verlor 2,2 Prozent, Tokyo Electron 1,8 Prozent. Ein Index chinesischer Chipausrüster gab um rund 5 Prozent nach. Auslöser war eine schwache Sitzung der US-Technologiewerte, bei der besonders Halbleiterhersteller unter Druck gerieten.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Die Furcht vor einem neuen Exportgesetz',
+      },
+      {
+        type: 'paragraph',
+        text: 'Hintergrund ist die Sorge der Anleger vor einem vom US-Kongress verabschiedeten Gesetz zu schärferen Exportkontrollen für KI-Chips und die dazugehörige Fertigungsausrüstung, über dessen Unterzeichnung Präsident Trump derzeit entscheidet. China und die EU hatten das Vorhaben zuvor kritisiert. Peking wiederum soll laut Berichten breite Exportbeschränkungen für Seltene Erden erwägen – ein Rohstoff, der in Motoren, Batterien und vielen weiteren Industrieprodukten steckt.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Seltene Erden als Gegenpol',
+      },
+      {
+        type: 'paragraph',
+        text: 'Während Chipwerte verloren, legten Aktien von Förderern Seltener Erden zu – Anleger setzen offenbar darauf, dass mögliche chinesische Exportbeschränkungen diese Unternehmen begünstigen würden. Die japanische Bank Nomura verwies zugleich auf zuletzt gesunkene Ölpreise und einen ruhigen Anleihemarkt als stabilisierende Faktoren.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Ob aus der Sorge ein tatsächliches Gesetz und eine tatsächliche Gegenreaktion Pekings werden, ist offen. Für Anleger zeigt der Tag vor allem, wie eng Technologie- und Rohstoffmärkte mittlerweile mit politischen Entscheidungen über Lieferketten verknüpft sind – lange bevor eine Entscheidung überhaupt gefallen ist.',
+      },
+    ],
+  },
+  {
     slug: 'vae-investoren-verlassen-trumps-krypto-bank',
     title: 'VAE-Investoren verlassen Trumps geplante Krypto-Bank komplett',
     teaser:
