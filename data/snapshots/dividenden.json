@@ -1,5 +1,5 @@
 {
-  "abgerufenAm": "2026-12-25T01:54:17.705Z",
+  "abgerufenAm": "2026-12-26T01:49:38.712Z",
   "quelle": {
     "label": "Yahoo Finance: Dividendenereignisse der Kurshistorie",
     "url": "https://finance.yahoo.com/"
@@ -18817,6 +18817,10 @@
       {
         "date": "2026-10-02",
         "amount": 1.6
+      },
+      {
+        "date": "2026-12-24",
+        "amount": 1.6
       }
     ],
     "altria": [
@@ -20451,6 +20455,10 @@
       {
         "date": "2026-09-17",
         "amount": 1.5
+      },
+      {
+        "date": "2026-12-24",
+        "amount": 1.5
       }
     ],
     "carnival": [
@@ -22036,6 +22044,10 @@
       },
       {
         "date": "2026-10-30",
+        "amount": 0.885
+      },
+      {
+        "date": "2026-12-24",
         "amount": 0.885
       }
     ],
