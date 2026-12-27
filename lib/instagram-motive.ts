@@ -615,13 +615,21 @@ const NAMEN: [RegExp, string][] = marketDefinitions
  * Chart. Das ist ein bisschen unsensibel.“). Gefragt werden Überschrift und
  * erster Satz – nur Wörter des Sterbens, nicht „Tod“ allein (das steht auch
  * in „Todesstrafe“ oder „Todeszone“).
+ *
+ * Auch der Nachlass einer Person (27.12.2026: „Buffetts Erbe hält
+ * Berkshire“ – „Der Nachlass von Warren Buffett hält …“ ging mit Chart
+ * hinaus). Nur mit Vor- und Nachnamen dahinter: Ein „Nachlass von 10
+ * Prozent“ ist ein Rabatt.
  */
 const STERBEN =
   /(?<![\p{L}])(gestorben|verstorben|stirbt|starb|verstirbt|verstarb|ist tot|tot aufgefunden|ums Leben gekommen|kam ums Leben|Nachruf|trauert um|Trauer um)(?![\p{L}])/iu
+/* Groß und klein zählen hier: Hinter dem Nachlass steht ein Name. */
+const NACHLASS =
+  /(?<![\p{L}])Nachlass(?:es)? (?:von|des verstorbenen) \p{Lu}\p{L}+ \p{Lu}/u
 
 export function todesnachricht(k: { titel: string; text: string }): boolean {
   const ersterSatz = k.text.split(/(?<=[.!?])\s/)[0] ?? ''
-  return STERBEN.test(k.titel) || STERBEN.test(ersterSatz)
+  return [k.titel, ersterSatz].some((t) => STERBEN.test(t) || NACHLASS.test(t))
 }
 
 export function kursZurKachel(titel: string): string | null {
