@@ -448,6 +448,21 @@ pruefe(
       text: 'Der Gründer starb am Montag. Mehr folgt.',
     })
   )
+  /* 27.12.2026: Der Nachlass ging mit Berkshire-Chart hinaus. */
+  pruefe(
+    'Todesnachricht: „Der Nachlass von Warren Buffett“ erkannt',
+    todesnachricht({
+      titel: 'Buffetts Erbe hält Berkshire',
+      text: 'Der Nachlass von Warren Buffett hält 29,6 Prozent der Stimmrechte bei Berkshire Hathaway. Mehr folgt.',
+    })
+  )
+  pruefe(
+    'Todesnachricht: ein „Nachlass von 10 Prozent“ ist ein Rabatt',
+    !todesnachricht({
+      titel: 'Händler gewähren Nachlass',
+      text: 'Ein Nachlass von 10 Prozent gilt bis Montag.',
+    })
+  )
   /* Gegenprobe: Wörter, die nur ähnlich aussehen, lösen nichts aus. */
   pruefe(
     'Todesnachricht: „Todeszone“, „Totalausfall“, „tote Hose“ sind keine',
