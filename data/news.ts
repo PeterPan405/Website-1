@@ -101,6 +101,291 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    slug: 'gold-silber-nach-dem-boom-jahr-2026',
+    title: 'Gold und Silber nach dem Boom-Jahr: Was die Zinsen damit zu tun haben',
+    metaTitle: 'Gold und Silber nach dem Boom-Jahr 2026',
+    teaser:
+      'Silber ist nach einem Rekordjahr um mehr als 40 Prozent eingebrochen, Gold liegt nahe seinem Jahrestief. Steigende Anleiherenditen setzen beide unter Druck.',
+    category: 'Märkte',
+    publishedAt: '2026-12-27T07:50:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Gold', 'Silber', 'Zinsen', 'Rohstoffe'],
+    relatedTopics: ['rohstoffe', 'notenbanken-geldpolitik'],
+    relatedSymbols: ['gold', 'silber'],
+    sources: [
+      {
+        label: 'Goldreporter, Marktbericht vom 23.12.2026, 8:15 Uhr',
+        url: 'https://www.goldreporter.de/goldpreis-3600-dollar-anleiherenditen-steigen/marktbericht-gold/264062/',
+      },
+      {
+        label:
+          'Handelsblatt, 26.12.2026, 14:00 Uhr: „Schafft Silber das Comeback nach dem Crash?“',
+        url: 'https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/silberpreis-schafft-silber-das-comeback-nach-dem-crash/100273680.html',
+      },
+      {
+        label: 'wallstreet-online, 26.12.2026, 13:00 Uhr: „Gold: Fahrplan zum Comeback“',
+        url: 'https://www.wallstreet-online.de/nachricht/21888177-gold-fahrplan-comeback-goldpreis-absturz-2026-gold-2027-positiv-ueberraschen',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Silber hat 2026 einen der schärfsten Einbrüche seiner jüngeren Geschichte hingelegt. Gold steht zum Jahresende nahe seinem Tief.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Laut Handelsblatt stand Silber Anfang 2026 bei einem Rekordhoch von rund 122 Dollar je Feinunze, nachdem es 2025 bereits um 141 Prozent gestiegen war. Mittlerweile kostet die Feinunze nur noch etwa 40 Dollar – ein Rückgang von mehr als 40 Prozent seit dem Hoch. Gold notierte laut Goldreporter am 23. Dezember bei 3.594,90 Dollar, 16,7 Prozent unter dem Jahresanfang. Das Jahrestief liegt laut Chartanalyse bei 3.535 Dollar in Reichweite, die nächste Unterstützung bei 3.425 Dollar.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Warum steigende Zinsen Gold schwerer machen',
+      },
+      {
+        type: 'paragraph',
+        text: 'Gold und Silber zahlen keine Zinsen. Steigen die Renditen sicherer Anleihen, wird das Halten von Edelmetall im Vergleich teurer – Anleger verzichten auf einen höheren risikofreien Ertrag. Laut Goldreporter lag die Rendite zehnjähriger US-Staatsanleihen zuletzt bei 5,02 Prozent, die zehnjährige deutsche Bundesanleihe bei 3,23 Prozent nach 3,11 Prozent in der Vorwoche, und die japanische Zehnjahresrendite stieg von 2,54 auf 2,72 Prozent. Dieser Anstieg mehrerer großer Anleihemärkte gleichzeitig gilt als ein Grund für den Druck auf die Edelmetallpreise.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Ein Einbruch braucht mehr Erholung, als er Verlust war',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der Rückgang bei Silber zeigt eine Eigenschaft von Verlusten, die leicht übersehen wird: Ein Minus von 40 Prozent lässt sich nicht mit einem Plus von 40 Prozent ausgleichen. Um von 40 Dollar wieder auf das alte Hoch von 122 Dollar zu kommen, wäre ein Anstieg von mehr als 200 Prozent nötig. Je tiefer ein Kurs fällt, desto größer muss die anschließende prozentuale Erholung ausfallen, um den Verlust aufzuholen.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Für 2027 nennt wallstreet-online mehrere Szenarien: Hält Gold die Zone zwischen 3.500 und 3.450 Dollar, rechnen die zitierten Beobachter mit einer Erholung in Richtung 4.000 Dollar. Fällt der Preis unter 3.500 Dollar, wird ein weiterer Rückgang bis in Richtung 3.000 Dollar für möglich gehalten. Als ein Faktor für 2027 gilt, ob die US-Notenbank im Januar tatsächlich ein weiteres Mal an der Zinsschraube dreht oder ob sinkende Ölpreise diesen Schritt überflüssig machen.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Was daraus folgt: Wer den Kursverlauf von Gold und Silber allein am Jahresendstand misst, übersieht, wie unterschiedlich beide Metalle auf dieselbe Zinsbewegung reagiert haben – und wie viel ein scheinbar moderater Rückgang in Wahrheit an Erholung verlangt, bevor er wieder ausgeglichen ist.',
+      },
+    ],
+  },
+  {
+    slug: 'buffett-erbe-kontrolliert-berkshire',
+    title: 'Buffetts Erbe kontrolliert Berkshire – aber nicht zu gleichen Teilen',
+    metaTitle: 'Buffetts Erbe kontrolliert Berkshire',
+    teaser:
+      'Der Nachlass von Warren Buffett hält laut SEC-Meldung 29,6 Prozent der Stimmrechte bei Berkshire, aber nur 12,9 Prozent des wirtschaftlichen Anteils.',
+    category: 'Märkte',
+    publishedAt: '2026-12-27T07:45:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Berkshire Hathaway', 'Warren Buffett', 'Unternehmensführung', 'USA'],
+    relatedTopics: ['aktie', 'boerse'],
+    relatedSymbols: ['berkshire'],
+    sources: [
+      {
+        label:
+          "CNBC, 26.12.2026, 8:52 Uhr ET: „Buffett's children remain in control at Berkshire, for now“",
+        url: 'https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html',
+      },
+      {
+        label: 'SEC EDGAR, Schedule 13D/A, Amendment No. 83, Ereignisdatum 14.12.2026',
+        url: 'https://www.sec.gov/Archives/edgar/data/0001067983/000119312526505717/primary_doc.xml',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Der Nachlass von Warren Buffett hält inzwischen die Mehrheit der Stimmrechte bei Berkshire Hathaway – aber einen deutlich kleineren Anteil am wirtschaftlichen Wert des Unternehmens.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Laut einer SEC-Meldung vom 14. Dezember hält der Nachlass 182.140 Aktien der Klasse A, das sind 38,4 Prozent aller A-Aktien, dazu 1.162 Aktien der Klasse B. Daraus ergeben sich 29,6 Prozent aller Stimmrechte bei Berkshire, aber nur 12,9 Prozent des wirtschaftlichen Anteils am Unternehmen. Zum Schlusskurs vom Donnerstag waren die gehaltenen Aktien laut CNBC rund 160,6 Milliarden Dollar wert.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Zwei Aktienklassen, zwei Gewichte',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Lücke zwischen 29,6 Prozent Stimmrecht und 12,9 Prozent wirtschaftlichem Anteil entsteht, weil Berkshires A-Aktien je Stück ein weit höheres Stimmgewicht tragen als B-Aktien, obwohl beide am Unternehmenswert unterschiedlich stark beteiligt sind. Wer fast ausschließlich A-Aktien hält, wie es beim Nachlass der Fall ist, gewinnt dadurch überproportional viel Kontrolle im Verhältnis zum eingesetzten Kapital.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Verwaltet wird der Nachlass seit dem 14. Dezember gemeinsam von Buffetts drei Kindern Susan, Howard und Peter Buffett, die vom zuständigen Nachlassgericht im Douglas County, Nebraska, als gemeinsame Vertreter eingesetzt wurden und bei Abstimmungen einstimmig handeln müssen. Vorstandsvorsitzender von Berkshire ist weiterhin Greg Abel. Der Governance-Experte Lawrence Cunningham rechnet laut CNBC über Jahre hinweg nicht mit einer Herausforderung durch aktivistische Investoren.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Buffett hatte sich bereits früher verpflichtet, alle seine Berkshire-Aktien bis Ende 2034 zu spenden, und hatte zu Thanksgiving 5,5 Milliarden Dollar an vier Familienstiftungen übertragen. Berkshire selbst verfügte zum 30. September laut CNBC über 377,4 Milliarden Dollar an Barmitteln.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Was daraus folgt: Die Verteilung von Stimmrecht und wirtschaftlichem Anteil zeigt, dass Kontrolle über ein Unternehmen und finanzielle Beteiligung daran zwei verschiedene Größen sind, die bei Aktien mit mehreren Klassen weit auseinanderfallen können.',
+      },
+    ],
+  },
+  {
+    slug: 'japans-boerse-2027-ausblick',
+    title: 'Japans Börse zeigt sich robuster als die großen Westmärkte',
+    teaser:
+      'Der Nikkei 225 liegt 22 Prozent über dem Jahresanfang, nach zwischenzeitlich 15 Prozent Rückgang. Strategen setzen laut Handelsblatt auch 2027 auf Japan.',
+    category: 'Märkte',
+    publishedAt: '2026-12-27T07:40:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Japan', 'Nikkei 225', 'Aktienmärkte', 'Asien'],
+    relatedTopics: ['aktien-laender-branchen', 'boerse'],
+    relatedSymbols: ['nikkei-225'],
+    sources: [
+      {
+        label:
+          'Handelsblatt, 26.12.2026, 16:00 Uhr: „Warum Strategen auch 2027 auf Japan setzen“',
+        url: 'https://www.handelsblatt.com/finanzen/maerkte/anleger-tipp-warum-japans-boerse-2027-wieder-top-sein-koennte-auch-wegen-ki/100274829.html',
+      },
+      {
+        label: 'aktiencheck.de, Nikkei-225-Analyse vom 24.12.2026',
+        url: 'https://aktiencheck.de/artikel/nikkei-225-analyse-des-tages-2026-12-24',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Japans Aktienmarkt hat das Börsenjahr 2026 deutlich robuster überstanden als Dow Jones und Dax.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Laut Handelsblatt stand der Nikkei 225 zuletzt bei 61.428 Punkten, 22 Prozent über dem Jahresanfang, nachdem er zwischenzeitlich 15 Prozent von seinem Sommerhoch gefallen war. Der breiter gefasste Topix lag bei 3.748 Punkten, ein Plus von 14,7 Prozent. Dow Jones und Dax dagegen fielen nach dem Kursrutsch im Sommer, ausgelöst durch Sorgen um KI-Bewertungen, zeitweise bis auf ihre Jahresanfangsstände zurück.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Eine unabhängige Analyse vom 24. Dezember zeigt ein ähnliches Bild mit anderen Stichtagen: Der Nikkei schloss an diesem Tag bei 60.615,39 Punkten, ein Plus von 20,4 Prozent seit Jahresbeginn. Das bisherige Rekordhoch von 72.366,34 Punkten stammt aus dem Juni 2026 – der aktuelle Stand liegt damit rund 16 Prozent darunter.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Ein Jahresgewinn erzählt nicht, wie er entstand',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Jahresendzahl von plus 22 Prozent verdeckt, dass der Nikkei zwischenzeitlich 15 Prozent seines Werts verloren hatte. Wer in dieser Phase verkaufte, erlebte ein anderes Börsenjahr als jemand, der die Schwankung aussaß – obwohl beide am Ende auf denselben Index schauen. Eine Jahresrendite beschreibt nur Anfangs- und Endpunkt, nicht den Weg dazwischen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was für 2027 genannt wird – und was offenbleibt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Laut Handelsblatt trauen Strategen Japans Börse zu, auch 2027 zu den gefragteren Märkten zu zählen, auch wegen der dortigen KI-bezogenen Unternehmen. Welche drei Risiken der Artikel für 2027 nennt, geht aus dem frei zugänglichen Teil des Texts nicht hervor – das bleibt an dieser Stelle offen, statt es zu erraten.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Was daraus folgt: Ein Jahresplus von 20 oder 22 Prozent sagt wenig darüber, wie ruhig oder unruhig das Jahr für Anleger tatsächlich verlief – und noch weniger darüber, wie es 2027 weitergeht.',
+      },
+    ],
+  },
+  {
+    slug: 'ki-cyberattacken-versicherer-preise',
+    title: 'Warum Cyberversicherer wegen KI-Attacken an der Preisschraube drehen',
+    metaTitle: 'Cyberversicherer drehen an der Preisschraube',
+    teaser:
+      'Munich Re verkleinert laut Handelsblatt sein Cybergeschäft, weil Schäden schneller wachsen als eingepreist. CNBC: Angriffe dauern oft nur noch Stunden.',
+    category: 'Märkte',
+    publishedAt: '2026-12-27T07:35:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Cyberversicherung', 'Künstliche Intelligenz', 'Munich Re', 'Versicherer'],
+    relatedTopics: ['risiko-und-rendite', 'aktie'],
+    relatedSymbols: ['munich-re'],
+    sources: [
+      {
+        label:
+          'Handelsblatt, 26.12.2026, 10:01 Uhr: „Wie die aktuelle Angriffswelle den Markt für Cyberversicherungen verändert“',
+        url: 'https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/versicherung-zu-knapp-kalkuliert-cyberversicherer-muessen-preise-erhoehen/100278511.html',
+      },
+      {
+        label: 'CNBC, 24.12.2026, 1:00 Uhr ET: „AI is accelerating cyberattacks“',
+        url: 'https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Munich Re verkleinert nach eigenen Angaben sein Geschäft mit Cyberversicherungen leicht, weil die Schäden aus Cyberangriffen schneller wachsen, als viele Policen das einpreisen.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Laut Handelsblatt kam Munich Re 2025 auf ein Prämienvolumen von rund 1,7 Milliarden Dollar im Cybergeschäft; den weltweiten Markt schätzt der Konzern auf 15 bis 16 Milliarden Dollar. Cyberchef Jürgen Reinhart sagte, es bleibe abzuwarten, wie viele Cyberversicherer in den vergangenen Jahren falsch kalkuliert hätten. Er rechnet damit, dass einige Anbieter ihre Prämien erhöhen oder sich aus Teilen des Markts zurückziehen müssen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Die Angriffe laufen schneller, als Policen das einpreisen',
+      },
+      {
+        type: 'paragraph',
+        text: 'Laut einem CNBC-Bericht dauerten Cyberangriffe früher oft Wochen oder Monate von der ersten Lücke bis zum eigentlichen Schaden; die US-Bundespolizei FBI geht inzwischen von teils weniger als drei Stunden aus. CrowdStrike zählte im Oktober und November rund 600 Angriffsversuche mit erkennbarem KI-Einsatz. Eine Reuters-Umfrage unter 16 Unternehmen ergab, dass die meisten im Oktober einen Anstieg von Sicherheitsverletzungen um 30 bis 100 Prozent meldeten.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Als Beispiele nennt CNBC unter anderem den Diebstahl von Passdaten von 1,7 Millionen Reisenden am Flughafen Changi in Singapur, einen zwölftägigen Systemausfall beim Versicherer Principal Financial Group mit Hinweisen auf KI-Beteiligung sowie Angriffe auf Kühlsysteme europäischer Supermärkte mit Schäden im zweistelligen Millionen-Euro-Bereich.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Was daraus folgt: Wenn Schäden schneller wachsen als die Kalkulation dahinter, bleibt Versicherern nur die Wahl zwischen höheren Preisen oder weniger Geschäft – eine Spannung, die sich in den kommenden Prämienrunden zeigen dürfte, ohne dass heute schon feststeht, wer sie wie auflöst.',
+      },
+    ],
+  },
+  {
+    slug: 'coinbase-hack-firmengeld-kundengeld',
+    title: 'Coinbase meldet gestohlenes Firmengeld – Kundenkonten bleiben unberührt',
+    metaTitle: 'Coinbase meldet gestohlenes Firmengeld',
+    teaser:
+      'Ein Fehler in der Einzahlungsverarbeitung von Coinbase verschaffte Hackern am 25. Dezember Zugriff auf Firmengeld. Kundengelder seien nicht betroffen.',
+    category: 'Märkte',
+    publishedAt: '2026-12-27T07:30:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['Coinbase', 'Krypto', 'Cybersicherheit', 'Bitcoin'],
+    relatedTopics: ['bitcoin-krypto', 'risiko-und-rendite'],
+    relatedSymbols: ['bitcoin', 'ethereum'],
+    sources: [
+      {
+        label:
+          'Handelsblatt, 27.12.2026, 1:32 Uhr: „Hacker erbeuten Firmengelder bei Kryptobörse Coinbase“',
+        url: 'https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/krypto-hacker-erbeuten-firmengelder-bei-kryptoboerse-coinbase/100280358.html',
+      },
+      {
+        label: 'The Hacker News, 25.12.2026: „Hackers Exploit Coinbase Deposit Bug“',
+        url: 'https://www.thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Ein Fehler in der Einzahlungsverarbeitung der Kryptobörse Coinbase hat Hackern am Weihnachtstag Zugriff auf einen Teil des Firmengeldes verschafft.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Coinbase bestätigte über Sicherheitschef Jeff Lunglhofer, dass ein inzwischen behobener „Deposit Processing Bug“ am 25. Dezember ausgenutzt wurde. Betroffen sei nach Angaben des Unternehmens nur „eine kleine Menge“ an Firmengeld. Kundenkonten, Kundengelder und die übrigen Systeme seien nicht betroffen gewesen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Eine Zahl aus der Blockchain ist keine Zahl von Coinbase',
+      },
+      {
+        type: 'paragraph',
+        text: 'Mehrere Blockchain-Analysten, darunter MLM Onchain und Lookonchain, schätzen die abgeflossene Summe auf 80 bis 86 Millionen Dollar, umgewandelt überwiegend in die Kryptowährungen USDC, Ether und DAI. Coinbase selbst nennt bislang keine eigene Summe und hat diese Schätzung nicht bestätigt. Wer solche Zahlen aus Blockchain-Analysen liest, liest eine Beobachtung von außen, keine Aussage des betroffenen Unternehmens.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Zum 30. September verwahrte Coinbase laut Quartalsbericht 8,6 Milliarden Dollar an eigenen Barmitteln getrennt von 4,46 Milliarden Dollar an Kundengeldern in Verwahrung. Diese Trennung von Firmen- und Kundenvermögen ist der Grund, warum ein Angriff auf das eine Konto nicht automatisch Verluste beim anderen bedeutet.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Was daraus folgt: Der Vorfall zeigt, wie unterschiedlich ein Angriff auf eine Börse ausfallen kann, je nachdem, ob er Firmenvermögen oder Kundenvermögen trifft – und wie wichtig es ist, bei solchen Meldungen zwischen bestätigten Fakten und bloßen Schätzungen zu unterscheiden.',
+      },
+    ],
+  },
+  {
     slug: 'kupfer-jahrestief-investitionsluecke',
     title:
       'Kupfer fällt auf Jahrestief, während eine Investitionslücke von 332 Milliarden Dollar droht',

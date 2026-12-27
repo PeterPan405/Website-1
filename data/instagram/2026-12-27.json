@@ -1,0 +1,26 @@
+{
+  "zusammenfassung": "Gold und Silber nach dem Rekordjahr, Buffetts Erbe kontrolliert Berkshire, Japans Börse trotzt dem Ausverkauf, Cyberversicherer unter Druck und ein Hackerangriff auf Coinbase.",
+  "kacheln": [
+    {
+      "titel": "Silber bricht ein",
+      "text": "Silber ist von seinem Rekordhoch bei 122 Dollar auf rund 40 Dollar je Feinunze gefallen. Gold notiert 16,7 Prozent unter dem Jahresanfang, nahe am Jahrestief."
+    },
+    {
+      "titel": "Buffetts Erbe hält Berkshire",
+      "text": "Der Nachlass von Warren Buffett hält 29,6 Prozent der Stimmrechte bei Berkshire Hathaway, aber nur 12,9 Prozent des wirtschaftlichen Anteils, zeigt eine SEC-Meldung."
+    },
+    {
+      "titel": "Japan trotzt Ausverkauf",
+      "text": "Der Nikkei 225 liegt 22 Prozent über dem Jahresanfang, nach einem zwischenzeitlichen Rückgang von 15 Prozent. Strategen setzen auch 2027 auf Japan."
+    },
+    {
+      "titel": "Cyberversicherer teurer",
+      "text": "Munich Re verkleinert sein Cybergeschäft, weil Angriffe durch KI schneller laufen als eingepreist. Das FBI spricht von teils unter drei Stunden pro Angriff."
+    },
+    {
+      "titel": "Hacker erbeuten Firmengeld",
+      "text": "Ein Fehler in der Einzahlungsverarbeitung von Coinbase verschaffte Hackern Zugriff auf Firmengeld. Kundenkonten waren laut Coinbase nicht betroffen."
+    }
+  ],
+  "schlagworte": ["gold", "silber", "berkshire", "japan", "cybersicherheit"]
+}
