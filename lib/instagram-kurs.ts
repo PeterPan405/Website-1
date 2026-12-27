@@ -25,6 +25,7 @@
 import { marketDefinitions } from '@/data/markets'
 import type { KachelKurs } from '@/lib/instagram-bild'
 import { formatNumber } from '@/lib/format'
+import { boersenkuerzel } from '@/lib/handelsfreie-tage'
 import {
   getQuotes,
   getSparkline,
@@ -78,6 +79,52 @@ export function letzterHandelstag(datum: string): string {
 }
 
 /**
+ * Wie weit der Markt des Instruments gekommen ist – der jüngste Tag, den
+ * eine **andere** Reihe desselben Markts trägt.
+ *
+ * `letzterHandelstag()` kennt Wochenenden, aber keine Feiertage. Am
+ * 27.12.2026 erwartete er Kurse vom 25.12. – Weihnachten, an dem keine Börse
+ * handelte. Silber, Berkshire und Munich Re fielen als „veraltet" heraus, die
+ * Silber-Kachel blieb ohne Bild. Eine Feiertagsliste aus dem Gedächtnis
+ * gibt es hier bewusst nicht (`lib/handelsfreie-tage.ts`); der Bestand weiß
+ * es selbst: Hat **kein** Nachbar einen späteren Tag, war der Markt zu.
+ *
+ * Nachbarn: dieselbe Gattung, bei Aktien derselbe Handelsplatz, sonst
+ * dieselbe Einheit. Nur Reihen, die höchstens zehn Tage vor der Ausgabe
+ * enden – eine erzeugte Reihe ohne Abruf zählt nicht als Markt.
+ */
+export function marktstand(
+  symbol: string,
+  nachbarn: { symbol: string; letzterTag: string | undefined }[],
+  datum: string
+): string | undefined {
+  const grenze = new Date(`${datum}T12:00:00Z`)
+  grenze.setUTCDate(grenze.getUTCDate() - 10)
+  const ab = grenze.toISOString().slice(0, 10)
+  let stand: string | undefined
+  for (const n of nachbarn)
+    if (n.symbol !== symbol && n.letzterTag && n.letzterTag >= ab && n.letzterTag < datum)
+      if (!stand || n.letzterTag > stand) stand = n.letzterTag
+  return stand
+}
+
+function nachbarnVon(symbol: string): string[] {
+  const eigen = marketDefinitions.find((m) => m.symbol === symbol)
+  if (!eigen) return []
+  return marketDefinitions
+    .filter(
+      (m) =>
+        m.symbol !== symbol &&
+        m.kind === eigen.kind &&
+        (eigen.kind === 'stock'
+          ? boersenkuerzel(m.ticker) === boersenkuerzel(eigen.ticker)
+          : m.unit === eigen.unit)
+    )
+    .slice(0, 12)
+    .map((m) => m.symbol)
+}
+
+/**
  * Rechnet die Grafik – oder sagt, warum es keine gibt.
  *
  * Ohne `kachel` und `datum` (Aufruf aus Tests oder ohne Ausgabe) entfallen
@@ -89,7 +136,8 @@ export function kursFuerKachel(
   reihe: SeriesPoint[],
   kurs: MarketQuote | undefined,
   kachel?: { titel: string; text: string },
-  datum?: string
+  datum?: string,
+  markt?: string
 ): { kurs: KachelKurs } | { grund: string } {
   const definition = marketDefinitions.find((m) => m.symbol === symbol)
   if (!definition) return { grund: `${symbol} steht nicht im Kursbestand.` }
@@ -109,9 +157,13 @@ export function kursFuerKachel(
       ? kurs.changePercent
       : ((letzter.value - vortag) / vortag) * 100
 
-  if (datum && letzter.t < letzterHandelstag(datum))
+  /* Ein Feiertag ist erst einer, wenn kein Nachbar an ihm gehandelt hat (`marktstand()`). */
+  const soll =
+    datum &&
+    (markt && markt < letzterHandelstag(datum) ? markt : letzterHandelstag(datum))
+  if (soll && letzter.t < soll)
     return {
-      grund: `${symbol}: Der Kurs endet am ${letzter.t}, die Meldung handelt vom ${letzterHandelstag(datum)}.`,
+      grund: `${symbol}: Der Kurs endet am ${letzter.t}, die Meldung handelt vom ${soll}.`,
     }
 
   if (kachel) {
@@ -156,11 +208,20 @@ export async function kachelKurs(
   kachel?: { titel: string; text: string },
   datum?: string
 ): Promise<KachelKurs | null> {
-  const [reihe, [kurs]] = await Promise.all([
+  const [reihe, [kurs], nachbarn] = await Promise.all([
     getSparkline(symbol, KURS_TAGE),
     getQuotes([symbol]),
+    datum
+      ? Promise.all(
+          nachbarnVon(symbol).map(async (s) => ({
+            symbol: s,
+            letzterTag: (await getSparkline(s, KURS_TAGE)).at(-1)?.t.slice(0, 10),
+          }))
+        )
+      : [],
   ])
-  const ergebnis = kursFuerKachel(symbol, reihe, kurs, kachel, datum)
+  const markt = datum ? marktstand(symbol, nachbarn, datum) : undefined
+  const ergebnis = kursFuerKachel(symbol, reihe, kurs, kachel, datum, markt)
   if ('grund' in ergebnis) {
     console.warn(`[instagram] Keine Kursgrafik – ${ergebnis.grund}`)
     return null
