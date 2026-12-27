@@ -3373,5 +3373,25 @@
       "suche": "von Hand: Kursverlauf",
       "kurs": "nikkei-225"
     }
+  ],
+  "2026-12-27": [
+    {
+      "stelle": 4,
+      "datei": "2026-12-27-4-77cd0175.jpg",
+      "titel": "File:View towards Mount Fuji from Arakurayama Sengen Park in Fujiyoshida, Yamanashi, Japan, 2024 May - 2.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:View_towards_Mount_Fuji_from_Arakurayama_Sengen_Park_in_Fujiyoshida,_Yamanashi,_Japan,_2024_May_-_2.jpg",
+      "lizenz": "CC BY-SA 4.0",
+      "urheber": "Ximonic (Simo Räsänen)",
+      "suche": "Mount Fuji"
+    },
+    {
+      "stelle": 6,
+      "datei": "2026-12-27-6-2a47e29b.jpg",
+      "titel": "File:Abandoned shopping cart in Rotterdam.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Abandoned_shopping_cart_in_Rotterdam.jpg",
+      "lizenz": "CC BY 4.0",
+      "urheber": "trougnouf",
+      "suche": "shopping cart"
+    }
   ]
 }
