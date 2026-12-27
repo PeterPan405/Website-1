@@ -18,6 +18,7 @@ import {
   kachelKurs,
   kursFuerKachel,
   letzterHandelstag,
+  marktstand,
   preiseIn,
 } from '@/lib/instagram-kurs'
 import type { MarketQuote } from '@/lib/markets'
@@ -286,6 +287,72 @@ pruefe(
 pruefe(
   'letzter Handelstag vor Mittwoch ist Dienstag',
   letzterHandelstag('2026-10-21') === '2026-10-20'
+)
+
+/*
+  Der Fall vom 27.12.2026: Weihnachten am Freitag. `letzterHandelstag()`
+  erwartete den 25.12., an dem keine Börse handelte – Silber, Berkshire und
+  Munich Re fielen als „veraltet" heraus, die Silber-Kachel blieb leer.
+  Ein Feiertag ist, woran kein Nachbar gehandelt hat.
+*/
+const reihe2412 = [
+  ['2026-12-18', 70],
+  ['2026-12-21', 69],
+  ['2026-12-22', 68],
+  ['2026-12-23', 67],
+  ['2026-12-24', 66],
+].map(([t, value]) => ({ t: t as string, value: value as number }))
+const weihnachtsmarkt = marktstand(
+  'silber',
+  [
+    { symbol: 'gold', letzterTag: '2026-12-24' },
+    { symbol: 'kupfer', letzterTag: '2026-12-23' },
+    { symbol: 'alt', letzterTag: '2026-07-24' },
+  ],
+  '2026-12-27'
+)
+pruefe(
+  '27.12.: der Markt kam bis zum 24.12.',
+  weihnachtsmarkt === '2026-12-24',
+  weihnachtsmarkt
+)
+pruefe(
+  '27.12.: eine Reihe bis Heiligabend ist nicht veraltet',
+  'kurs' in
+    kursFuerKachel(
+      'silber',
+      reihe2412,
+      undefined,
+      undefined,
+      '2026-12-27',
+      weihnachtsmarkt
+    )
+)
+pruefe(
+  '27.12.: ohne Nachbarn bleibt es bei der Ablehnung',
+  'grund' in kursFuerKachel('silber', reihe2412, undefined, undefined, '2026-12-27')
+)
+pruefe(
+  'handelte ein Nachbar später, ist die Reihe veraltet',
+  'grund' in
+    kursFuerKachel(
+      'silber',
+      reihe2412.slice(0, 4),
+      undefined,
+      undefined,
+      '2026-12-27',
+      weihnachtsmarkt
+    )
+)
+pruefe(
+  'eine erzeugte Reihe ohne Abruf zählt nicht als Markt',
+  marktstand('silber', [{ symbol: 'alt', letzterTag: '2026-07-24' }], '2026-12-27') ===
+    undefined
+)
+pruefe(
+  'das Instrument ist nicht sein eigener Nachbar',
+  marktstand('silber', [{ symbol: 'silber', letzterTag: '2026-12-24' }], '2026-12-27') ===
+    undefined
 )
 
 /* Achsen (Betreiber 17.10.: „immer eine X- und Y-Achse mit den Koordinaten"). */
