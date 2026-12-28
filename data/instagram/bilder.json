@@ -3431,5 +3431,34 @@
       "urheber": "Coinbase",
       "suche": "Logo auf #FFFFFF"
     }
+  ],
+  "2026-12-28": [
+    {
+      "stelle": 1,
+      "datei": "2026-12-28-1-762b30f2.jpg",
+      "titel": "File:Trump National Golf Club Colts Neck Clubhouse, Top-Down Aerial (August 2025).jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Trump_National_Golf_Club_Colts_Neck_Clubhouse,_Top-Down_Aerial_(August_2025).jpg",
+      "lizenz": "CC BY-SA 4.0",
+      "urheber": "Szeremeta",
+      "suche": "deepcat:\"Donald Trump\""
+    },
+    {
+      "stelle": 2,
+      "datei": "2026-12-28-2-91a5b944.jpg",
+      "titel": "File:President Trump Delivers a Speech on National Security Policy.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:President_Trump_Delivers_a_Speech_on_National_Security_Policy.jpg",
+      "lizenz": "Public domain",
+      "urheber": "Official White House Photo",
+      "suche": "speech deepcat:\"Donald Trump\""
+    },
+    {
+      "stelle": 5,
+      "datei": "2026-12-28-5-e6892bd8.jpg",
+      "titel": "File:Panoramic view of Taj Palace Hotel and Taj Tower with the iconic Gateway of India in the background.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Taj_Palace_Hotel_and_Taj_Tower_with_the_iconic_Gateway_of_India_in_the_background.jpg",
+      "lizenz": "CC BY-SA 4.0",
+      "urheber": "iMahesh",
+      "suche": "Gateway of India"
+    }
   ]
 }
