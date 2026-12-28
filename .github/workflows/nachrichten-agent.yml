@@ -100,7 +100,15 @@ jobs:
     # bis in den Vormittag und blockierte über die Nebenläufigkeitsgruppe
     # den zweiten Anlauf. Die Grenze der Züge steht weiter unten und ist die
     # großzügige; **diese** hier ist die harte.
-    timeout-minutes: 25
+    #
+    # 40 statt 25 seit dem 28. Dezember 2026: Die erfolgreichen Läufe vom
+    # 23. bis 27.12. brauchten 16 bis 23 Minuten, am 27.12. brach der erste
+    # Anlauf an der Grenze ab, am 28.12. alle drei – keine Ausgabe, kein
+    # Beitrag. Eine Grenze, die den guten Tag gerade eben trägt, ist eine
+    # Wette (ENTSCHEIDUNGEN.md). 40 passt in den Takt des Weckers (alle 40
+    # Minuten); einen zweiten Lauf hält der Riegel „Läuft schon ein Agent?"
+    # in `quellen-sammeln.yml` ab.
+    timeout-minutes: 40
     permissions:
       contents: write
       # Zum Anstoßen des Quellensammlers, falls die Datei fehlt.
@@ -327,8 +335,8 @@ jobs:
           #
           # 120 kostet nichts, solange sie nicht gebraucht wird – Züge
           # werden verbraucht, nicht bezahlt. Was den Lauf wirklich
-          # begrenzt, ist `timeout-minutes` am Job: 25 Minuten, gemessen am
-          # Abstand zu `nachrichten.yml`.
+          # begrenzt, ist `timeout-minutes` am Job: 40 Minuten (bis 27.12.2026
+          # 25 – zu knapp, siehe dort).
           claude_args: |
             --model claude-sonnet-5
             --max-turns 120
