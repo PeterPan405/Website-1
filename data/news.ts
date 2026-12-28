@@ -101,6 +101,258 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    slug: 'trump-nennt-notenbank-groessten-feind',
+    title: 'Trump nennt die US-Notenbank „größten Feind“ der USA',
+    teaser:
+      'Donald Trump bezeichnet die US-Notenbank als größten und gefährlichsten Feind der Vereinigten Staaten und fordert deutlich niedrigere Leitzinsen.',
+    category: 'Geldpolitik',
+    publishedAt: '2026-12-28T07:50:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['US-Notenbank', 'Leitzins', 'Donald Trump'],
+    relatedTopics: ['notenbanken-geldpolitik', 'inflation'],
+    relatedSymbols: ['sp500'],
+    sources: [
+      {
+        label: 'CNBC',
+        url: 'https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Donald Trump hat die US-Notenbank in der Nacht zum Sonntag als größte Bedrohung für die Vereinigten Staaten bezeichnet. In einem Beitrag auf seiner Plattform Truth Social schrieb er, nicht China oder Russland, sondern die Notenbank sei „der größte und gefährlichste Feind“ des Landes.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Zahlen mit Lücken',
+      },
+      {
+        type: 'paragraph',
+        text: 'Trump verlangt deutlich niedrigere Zinsen und verweist auf die Schweiz, Japan und die Eurozone, die er für „weit weniger kreditwürdig“ hält. Mehrere seiner Vergleichswerte sind veraltet: Japans Leitzins liegt bei 1,5 statt der genannten 1,25 Prozent, der Leitzins der Europäischen Zentralbank bei 2,75 statt 2,5 Prozent. Die Schweiz wird zudem von allen drei großen Ratingagenturen besser bewertet als die USA, Kanada von zweien.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Erst am 9. Dezember hatte die Notenbank ihren Leitzins um 0,25 Punkte auf eine Spanne von 4,00 bis 4,25 Prozent angehoben. Notenbankchef Kevin Warsh begründete den Schritt mit einer weiterhin zu hohen Inflation, sah die Lage aber nicht als sich verschlechternd an. Im November lag die Teuerung in den USA bei 3,7 Prozent – deutlich über dem Zwei-Prozent-Ziel der Notenbank.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Zinskosten im Haushalt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Trump nennt die Zinskosten den größten Kostenpunkt des Bundeshaushalts. Im Haushaltsjahr bis September 2026 beliefen sie sich auf 1,05 Billionen Dollar – tatsächlich der drittgrößte Posten, hinter Sozialversicherung und Medicare. Die Verteidigungsausgaben lagen mit 965 Milliarden Dollar an fünfter Stelle.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Diesen Montag blicken Anleger auf zwei US-Konjunkturdaten: Um 14:30 Uhr erscheinen die vorläufigen Großhandelslagerbestände für November, um 16:30 Uhr der Dallas-Fed-Index für die verarbeitende Industrie im Dezember. Die Börsen in Australien und Großbritannien bleiben wegen eines Feiertags geschlossen.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Wie unabhängig eine Notenbank von politischem Druck bleibt, entscheidet sich nicht an einem einzelnen Beitrag. Wer die Zinsentwicklung verfolgt, wird in den kommenden Wochen beobachten, ob aus Worten Taten werden – und ob die nächste Sitzung der Notenbank diese Spannung widerspiegelt.',
+      },
+    ],
+  },
+  {
+    slug: 'usa-pruefen-militaeraktion-gegen-kuba',
+    title: 'USA erwägen offenbar einen Militärschlag gegen Kuba',
+    teaser:
+      'Nach wochenlangen Drohungen deutet Trump ein mögliches militärisches Vorgehen gegen Kuba an. Abgeordnete beider Parteien warnen vor einem neuen Krieg.',
+    category: 'Märkte',
+    publishedAt: '2026-12-28T07:45:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Kuba', 'Trump', 'Geopolitik'],
+    relatedTopics: ['risiko-und-rendite'],
+    relatedSymbols: [],
+    sources: [
+      {
+        label: 'CNBC',
+        url: 'https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html',
+      },
+      {
+        label: 'CNBC',
+        url: 'https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'US-Präsident Donald Trump hat seine Drohungen gegen Kuba am Sonntag verschärft. In einem Interview mit Fox News sagte er: „Wir haben die Chance, Kuba zu befreien.“ Er behauptete, die kommunistisch geführte Regierung baue ihr Arsenal an Drohnen und Raketen aus.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Schiffe vor der kubanischen Küste',
+      },
+      {
+        type: 'paragraph',
+        text: 'Das Wall Street Journal hatte zuvor berichtet, Trump erwäge Optionen bis hin zur Tötung oder Gefangennahme führender kubanischer Politiker oder einem Angriff auf Teile der Streitkräfte des Landes. Zu Weihnachten entdeckten Kreuzfahrtpassagiere ein US-Kriegsschiff vor Kuba, nachdem zuvor weitere Flugzeuge und Schiffe in die Karibik verlegt worden waren.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Widerstand aus dem Kongress',
+      },
+      {
+        type: 'paragraph',
+        text: 'Mehrere Abgeordnete beider Parteien reagierten ablehnend. Der demokratische Senator Ruben Gallego, selbst Irak-Veteran, schrieb, Kriege aus freien Stücken hätten Folgen, „auch gegen kleine Länder wie Kuba“. Der republikanische Senator Bill Cassidy, der im Januar aus dem Amt scheidet, verlangte eine Zustimmung des Kongresses, sollte keine unmittelbare Bedrohung vorliegen – es habe „null Anstrengung“ gegeben, eine solche zu belegen. Senator Rand Paul schrieb knapp: „Können wir bitte keinen neuen Krieg anfangen.“',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der Krieg gegen Iran, den Trump im Februar des vergangenen Jahres begonnen hatte, nähert sich seinem einjährigen Jahrestag. Die Demokraten, die kommende Woche die Mehrheit in beiden Kongresskammern übernehmen, kündigten entschiedenen Widerstand gegen neue militärische Konflikte an.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Ob aus der Rhetorik ein tatsächlicher Einsatz wird, ist offen. Für Beobachter bleibt die Frage, wie ein neuer Konflikt so kurz nach dem Iran-Krieg aufgenommen würde – im Kongress wie an den Märkten.',
+      },
+    ],
+  },
+  {
+    slug: 'iw-umfrage-deutsche-wirtschaft-mehr-produktion',
+    title: 'IW-Umfrage: Firmen erwarten mehr Produktion, aber kaum neue Jobs',
+    teaser:
+      'Das Institut der deutschen Wirtschaft hat 50 Verbände zu 2027 befragt. Die Hälfte rechnet mit mehr Produktion, nur fünf mit zusätzlichen Jobs.',
+    category: 'Märkte',
+    publishedAt: '2026-12-28T07:40:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['IW', 'Konjunktur', 'Arbeitsmarkt'],
+    relatedTopics: ['risiko-und-rendite'],
+    relatedSymbols: ['dax'],
+    sources: [
+      {
+        label: 'tagesschau.de',
+        url: 'https://www.tagesschau.de/wirtschaft/iw-konjunktur-zuversicht-100.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Das Institut der deutschen Wirtschaft hat 50 Branchenverbände zu ihren Erwartungen für das kommende Jahr befragt. Die Hälfte der Verbände rechnet mit einer höheren Produktion als im laufenden Jahr.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Bei den Jobaussichten fällt das Bild deutlich zurückhaltender aus: Nur fünf der 50 befragten Verbände erwarten, dass zusätzliche Arbeitsplätze entstehen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Wachstum ohne neue Stellen',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Meldung nennt keinen Grund für diese Lücke zwischen Produktions- und Beschäftigungserwartung. Offen bleibt, ob Unternehmen auf bestehendes Personal setzen, Investitionen zurückhalten oder aus anderen Gründen vorsichtig planen.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Für Beschäftigte ist das eine andere Ausgangslage als ein klassischer Aufschwung: Mehr Produktion bedeutet nicht automatisch mehr Jobs, wenn Unternehmen stattdessen auf vorhandene Kapazitäten setzen.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Wie sich diese Erwartungen 2027 tatsächlich erfüllen, zeigt sich erst im Jahresverlauf. Wer die Lage am Arbeitsmarkt verfolgt, wird genau hinschauen, ob Produktionszuwächse diesmal an der Beschäftigung vorbeigehen.',
+      },
+    ],
+  },
+  {
+    slug: 'japanische-banken-setzen-auf-indiens-kreditboom',
+    title: 'MUFG, SMBC und Mizuho wetten Milliarden auf Indiens Kreditboom',
+    teaser:
+      'Japans Bankengiganten investieren Milliarden in Indien. Indiens Wirtschaft wächst so schnell, dass selbst vorsichtige Institute nicht abseitsstehen wollen.',
+    category: 'Geldanlage',
+    publishedAt: '2026-12-28T07:35:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Indien', 'Japan', 'Banken'],
+    relatedTopics: ['aktien-laender-branchen'],
+    relatedSymbols: ['nifty-50'],
+    sources: [
+      {
+        label: 'CNBC',
+        url: 'https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die japanische MUFG Bank hat für rund 4,3 Milliarden Dollar einen Anteil von 20 Prozent am indischen Finanzierer Shriram Finance übernommen – einer der größten Zukäufe der Branche. Die Bank hatte den Abschluss bereits im April 2026 mitgeteilt.',
+      },
+      {
+        type: 'paragraph',
+        text: 'SMBC, seit vergangenem Jahr mit 24,9 Prozent größter Anteilseigner der Yes Bank, will diesen Anteil laut einem Reuters-Bericht vom Sonntag auf 51 Prozent erhöhen. Der Vorstand der Yes Bank wollte am Mittwoch über eine Kapitalmaßnahme beraten. Die Mizuho-Tochter hat zudem im vergangenen Monat eine Mehrheitsbeteiligung von 60 Prozent an der Investmentbank Avendus für 510 Millionen Dollar abgeschlossen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Warum gerade jetzt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Japan investierte von April bis September mehr als 7 Milliarden Dollar in Indien – fast doppelt so viel wie im gesamten vorangegangenen Geschäftsjahr und genug, um zur drittgrößten ausländischen Investitionsquelle nach Singapur und Mauritius zu werden. Indiens Wirtschaft wuchs im ersten und zweiten Quartal dieses Jahres um 7,8 beziehungsweise 7,9 Prozent, die Kreditvergabe der Banken zuletzt um rund 16 bis 18,5 Prozent. In einer Jetro-Umfrage gaben 81,9 Prozent der japanischen Unternehmen in Indien an, innerhalb von ein bis zwei Jahren weiter expandieren zu wollen.',
+      },
+      {
+        type: 'paragraph',
+        text: 'SMBC-Manager Kazuya Ikeda sagte, das Institut wolle in wachstumsstarken Märkten Asiens „eine zweite und dritte SMBC-Gruppe“ aufbauen. Nomura-Ökonom Kyohei Morita verweist auf Japans schrumpfende Bevölkerung und die lange Phase niedriger Zinsen im Inland als Treiber für das Auslandsgeschäft.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Ob sich das Tempo der japanischen Investitionen 2027 fortsetzt, hängt auch davon ab, wie robust Indiens Kreditwachstum bleibt. Für Sparer zeigt der Trend, wie stark sich globale Kapitalflüsse inzwischen nach Asien verschieben.',
+      },
+    ],
+  },
+  {
+    slug: 'singapur-klagt-megaspeed-an',
+    title: 'Singapur erhebt Anklage gegen Megaspeed wegen Nvidia-Servern',
+    teaser:
+      'Singapurs Staatsanwaltschaft klagt den früheren Nvidia-Kunden Megaspeed wegen mutmaßlich krimineller Erlöse aus 576 umgeleiteten Servern an.',
+    category: 'Märkte',
+    publishedAt: '2026-12-28T07:30:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Nvidia', 'Megaspeed', 'Chipexport'],
+    relatedTopics: ['aktie'],
+    relatedSymbols: ['nvidia'],
+    sources: [
+      {
+        label: 'CNBC',
+        url: 'https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Singapurs Staatsanwaltschaft hat am Montag Anklage gegen Megaspeed erhoben, einen früheren Kunden von Nvidia. Das Unternehmen soll 2024 mit Aperia International vereinbart haben, Server weiterzugeben, die Aperia anschließend an die Firma Superphi verkaufte – nach Ansicht der Ankläger Erlöse aus kriminellen Handlungen.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Anklage umfasst zwei Punkte: 512 Dell-H800-Server im Wert von 142,8 Millionen Dollar sowie 64 Asus-H800-Server im Wert von 19,04 Millionen Dollar – zusammen 576 Server im Wert von 161,84 Millionen Dollar. Beim zweiten Punkt sieht die Anklage „hinreichende Gründe“ für kriminelle Erlöse der Aperia Cloud Services.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Ermittlungen seit Anfang 2025',
+      },
+      {
+        type: 'paragraph',
+        text: 'Singapur untersucht Megaspeed bereits seit Februar 2025 wegen des Verdachts falscher Angaben bei Serverkäufen. Am 21. Dezember bestellte das Finanzministerium einen Prüfer für Megaspeed sowie drei weitere Firmen. Megaspeed-Chef James Tan ist zugleich alleiniger Direktor von Monster Investment und Eigentümer der Megaspeed-Mutter Swiftdata.',
+      },
+      {
+        type: 'paragraph',
+        text: 'In den USA wurde bereits am 8. Dezember eine Anklage gegen den chinesischen Manager Shuwei „Sam“ Shao öffentlich, dem vorgeworfen wird, Server mit fortschrittlichen Nvidia-Chips für Megaspeed und dessen Kunden nach China umgeleitet zu haben. Megaspeed bestreitet die Vorwürfe und erklärt, Shao sei nie autorisiert gewesen, für das Unternehmen zu handeln.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Aufmerksamkeit für Megaspeed war im November gewachsen, nachdem Nvidia-Chef Jensen Huang eine Affäre mit der früheren Managerin Alice Huang eingeräumt hatte. Die New York Times berichtete, US-Geheimdienste seien zu dem Schluss gekommen, sie habe für chinesische Nachrichtendienste gearbeitet – Peking wies das zurück. Jensen Huang selbst wird in diesem Zusammenhang nicht mit Geheimdienstvorwürfen in Verbindung gebracht.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der Fall zeigt, wie schwer sich US-Exportkontrollen für Spitzen-Chips in der Praxis durchsetzen lassen. Wie die Vorwürfe gegen Megaspeed juristisch ausgehen, wird sich erst in den kommenden Monaten zeigen.',
+      },
+    ],
+  },
+  {
     slug: 'gold-silber-nach-dem-boom-jahr-2026',
     title: 'Gold und Silber nach dem Boom-Jahr: Was die Zinsen damit zu tun haben',
     metaTitle: 'Gold und Silber nach dem Boom-Jahr 2026',

@@ -1,0 +1,26 @@
+{
+  "zusammenfassung": "Trump gegen die Notenbank, ein möglicher Militärschlag gegen Kuba, eine IW-Umfrage zu Jobs, Milliarden für Indiens Banken und Anklage gegen Megaspeed wegen Nvidia-Servern.",
+  "kacheln": [
+    {
+      "titel": "Trump gegen die Notenbank",
+      "text": "Donald Trump nennt die US-Notenbank den gefährlichsten Feind der USA und fordert deutlich niedrigere Zinsen. Zuletzt hatte die Notenbank die Leitzinsen auf 4,00 bis 4,25 Prozent angehoben."
+    },
+    {
+      "titel": "USA erwägen Schlag auf Kuba",
+      "text": "US-Präsident Trump deutet einen möglichen Militärschlag gegen Kuba an. Abgeordnete beider Parteien warnen vor einem neuen Krieg so kurz nach dem Iran-Konflikt."
+    },
+    {
+      "titel": "Mehr Produktion, kaum Jobs",
+      "text": "Das Institut der deutschen Wirtschaft hat 50 Verbände befragt. Die Hälfte erwartet 2027 mehr Produktion, aber nur fünf rechnen mit zusätzlichen Jobs."
+    },
+    {
+      "titel": "Banken wetten auf Indien",
+      "text": "Die japanischen Bankenriesen MUFG, SMBC und Mizuho investieren Milliarden in Indien. Grund ist Indiens Kreditboom bei einem Wirtschaftswachstum von rund acht Prozent."
+    },
+    {
+      "titel": "Anklage gegen Megaspeed",
+      "text": "Singapur klagt den früheren Nvidia-Kunden Megaspeed an. Es geht um 576 umgeleitete Server im Wert von 161,84 Millionen Dollar, die als kriminelle Erlöse gelten."
+    }
+  ],
+  "schlagworte": ["notenbank", "indien", "nvidia", "boerse", "wirtschaft"]
+}
