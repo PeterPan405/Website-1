@@ -101,6 +101,322 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    slug: 'commerzbank-aufsichtsrat-widerstand-unicredit-abwahl',
+    title: 'Commerzbank-Aufsichtsrat stemmt sich gegen Abwahl durch Unicredit',
+    teaser:
+      'Der von Jens Weidmann geführte Aufsichtsrat der Commerzbank widersetzt sich seiner geplanten Abwahl durch Großaktionär Unicredit am 4. Februar.',
+    category: 'Märkte',
+    publishedAt: '2026-12-29T07:50:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['commerzbank', 'unicredit', 'bankenfusion', 'aufsichtsrat'],
+    relatedTopics: ['aktie'],
+    relatedSymbols: ['commerzbank', 'unicredit'],
+    sources: [
+      {
+        label:
+          'Handelsblatt, 28.12.2026, 15:21 Uhr GMT: „Übernahme: Commerzbank-Aufsichtsräte wehren sich gegen Abwahl bei Unicredit-Hauptversammlung“',
+        url: 'https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/uebernahme-commerzbank-aufsichtsraete-wehren-sich-gegen-abwahl/100280677.html',
+      },
+      {
+        label:
+          'Börsen-Zeitung, 26.11.2026: „Unicredit stellt sechs Manager für Commerzbank-Aufsichtsrat vor“',
+        url: 'https://www.boersen-zeitung.de/banken-finanzen/unicredit-stellt-sechs-manager-fuer-commerzbank-aufsichtsrat-vor',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Der Aufsichtsrat der Commerzbank widersetzt sich seiner geplanten Abwahl durch den Großaktionär Unicredit. Unicredit hält nach eigenen Angaben knapp 50 Prozent der Anteile und will bei einer außerordentlichen Hauptversammlung am 4. Februar neun der zehn Anteilseignervertreter abwählen lassen, berichtet Handelsblatt. Der von Jens Weidmann geführte Aufsichtsrat erklärt dazu, eine Abberufung der Aufsichtsratsmitglieder sei „nicht geboten“.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Warum der Aufsichtsrat den Zeitpunkt für falsch hält',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der Aufsichtsrat argumentiert laut Handelsblatt mit dem Kalender: Die Jahresabschlüsse für 2026 müssen vor der regulären Hauptversammlung am 19. Mai geprüft werden, und die laufenden Mandate wären ohnehin erst dann ausgelaufen. Eine vorzeitige Neubesetzung könnte die Arbeitsfähigkeit und Kontrollfunktion des Gremiums beeinträchtigen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Wer in den neuen Aufsichtsrat einziehen soll',
+      },
+      {
+        type: 'paragraph',
+        text: 'Sechs der neun von Unicredit vorgeschlagenen Nachfolger arbeiten für die italienische Bank selbst, berichtet die Börsen-Zeitung. Nur Michael Gorriz soll im Gremium bleiben. Unicredit-Chef Andrea Orcel will nach eigenen Vorstellungen selbst den Vorsitz übernehmen. Nur vier der zehn Kandidaten gelten als unabhängig.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was mit dem Vorstand ist',
+      },
+      {
+        type: 'paragraph',
+        text: 'Einen zusätzlichen Antrag auf Vertrauensentzug gegen den gesamten Commerzbank-Vorstand hat Unicredit laut Handelsblatt zurückgezogen, nachdem vier der sieben Vorstandsmitglieder – darunter Vorstandschefin Bettina Orlopp – ihren Rückzug signalisiert hatten. Von den verbleibenden drei hat nur Thomas Schaufler einen Vertrag über das Jahr 2027 hinaus.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Setzt sich Unicredit am 4. Februar durch, würde mit Andrea Orcel erstmals der Chef eines ausländischen Großaktionärs den Aufsichtsratsvorsitz einer deutschen Großbank übernehmen. Für Beobachter der europäischen Bankenlandschaft ist das ein Testfall dafür, wie weit sich grenzüberschreitende Bankenübernahmen in der Praxis durchsetzen lassen.',
+      },
+    ],
+  },
+  {
+    slug: 'ruestungsexporte-deutschland-rekordjahr-2026',
+    title: 'Deutschland genehmigt Rüstungsexporte in Rekordhöhe',
+    teaser:
+      'Die Bundesregierung hat für 2026 Rüstungsexporte im Wert von 20,71 Milliarden Euro genehmigt – mehr als je zuvor. Größter Empfänger bleibt die Ukraine.',
+    category: 'Märkte',
+    publishedAt: '2026-12-29T07:45:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['ruestungsexporte', 'ukraine', 'israel', 'bundesregierung'],
+    relatedTopics: ['aktien-laender-branchen'],
+    relatedSymbols: ['rheinmetall'],
+    sources: [
+      {
+        label:
+          'tagesschau.de, 28.12.2026, 08:54 Uhr: „Rüstungsexporte 2026: Deutschland genehmigt Rekordsumme“',
+        url: 'https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die Bundesregierung hat für 2026 Rüstungsexporte im Wert von 20,71 Milliarden Euro genehmigt – nach Angaben von tagesschau.de so viel wie nie zuvor in einem Jahr. Diese Meldung liegt bislang nur in einer Quelle vor und ist durch keine zweite Berichterstattung bestätigt. Größter Empfänger ist erneut die Ukraine.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Ukraine bleibt größter Empfänger',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Bundesregierung bestätigt damit einen bereits länger bekannten Trend: Die Ukraine ist seit Jahren das Land, das die meisten der genehmigten deutschen Rüstungsexporte erhält. Einzelne Rüstungsgüter oder beteiligte Unternehmen nennt die vorliegende Meldung nicht.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Ausfuhren nach Israel bleiben umstritten',
+      },
+      {
+        type: 'paragraph',
+        text: 'Neben der Ukraine zählt auch Israel zu den Empfängerländern deutscher Rüstungsexporte. Die Genehmigungen dafür bezeichnet die Quelle selbst als umstritten, ohne das in der vorliegenden Meldung näher zu begründen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Für Beobachter der Rüstungsbranche zeigt die Rekordsumme, dass die Nachfrage nach deutschen Wehrtechnik-Exporten ungebrochen bleibt. Wie sich das auf einzelne börsennotierte Unternehmen der Branche auswirkt, hängt von den konkreten Aufträgen ab, die aus diesen Genehmigungen folgen.',
+      },
+    ],
+  },
+  {
+    slug: 'lufthansa-flugbegleiter-lehnen-tarifpaket-ab',
+    title: 'Lufthansa-Flugbegleiter lehnen Tarifpaket ab',
+    teaser:
+      'Die Tarifeinigung zwischen Lufthansa und der Kabinengewerkschaft UFO ist gescheitert. Nur rund ein Drittel der Mitglieder stimmte in der Urabstimmung zu.',
+    category: 'Märkte',
+    publishedAt: '2026-12-29T07:40:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['lufthansa', 'ufo', 'tarifstreit', 'kabinenpersonal'],
+    relatedTopics: ['aktie'],
+    relatedSymbols: ['lufthansa'],
+    sources: [
+      {
+        label:
+          'tagesschau.de, 28.12.2026, 15:28 Uhr: „Flugbegleitende lehnen bisherigen Lufthansa-Tarifkompromiss ab“',
+        url: 'https://www.tagesschau.de/wirtschaft/unternehmen/lufthansa-ufo-tarifstreit-flugbegleiter-100.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die Tarifeinigung zwischen Lufthansa und der Kabinengewerkschaft UFO ist gescheitert, berichtet tagesschau.de. Eine zweite Quelle für diese Meldung liegt bislang nicht vor. Nur rund ein Drittel der UFO-Mitglieder stimmte in der Urabstimmung für das ausgehandelte Paket.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was nun ansteht',
+      },
+      {
+        type: 'paragraph',
+        text: 'Nach dem gescheiterten Votum müssen Lufthansa und UFO neu verhandeln. Nach Angaben von tagesschau.de sind damit auch weitere Auseinandersetzungen zwischen beiden Seiten nicht ausgeschlossen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Scheitert auch ein neuer Anlauf, steigt das Risiko neuer Auseinandersetzungen zwischen Lufthansa und ihrem Kabinenpersonal – mit möglichen Folgen für Reisende.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Für Fluggäste bedeutet das vor allem Unsicherheit über die kommenden Monate, solange keine neue Einigung vorliegt.',
+      },
+    ],
+  },
+  {
+    slug: 'us-haeusermarkt-preise-trotz-schwacher-nachfrage',
+    title: 'US-Häusermarkt: Preise steigen trotz schwacher Nachfrage',
+    teaser:
+      'Der Verkauf von Häusern in den USA fällt auf den niedrigsten Stand seit Jahren, während die Preise weiter steigen – ein Widerspruch, den Ökonomen beobachten.',
+    category: 'Geldanlage',
+    publishedAt: '2026-12-29T07:35:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['immobilien', 'usa', 'hypothekenzinsen', 'wohnungsmarkt'],
+    relatedTopics: ['immobilien'],
+    relatedSymbols: [],
+    sources: [
+      {
+        label:
+          "CNBC, 28.12.2026: „The housing market is still struggling, but prices keep rising. Here's why“",
+        url: 'https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Der US-Immobilienmarkt zeigt im November ein widersprüchliches Bild. Der Verkauf neuer Häuser fiel binnen eines Jahres um rund ein Viertel auf den niedrigsten Stand seit vier Jahren, während der mittlere Preis für neue Häuser um gut zwei Prozent stieg, berichtet CNBC.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Bestehende Häuser verkaufen sich so langsam wie seit 2010 nicht mehr',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der Verkauf bestehender Häuser erreichte laut CNBC das langsamste Tempo seit Juli 2010. Für das Gesamtjahr rechnen Branchenbeobachter mit weniger als 4 Millionen verkauften Häusern – so wenig wie zuletzt 1995. Der mittlere Preis bestehender Häuser blieb dabei gegenüber dem Vorjahr unverändert.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Hohe Zinsen bremsen die Nachfrage',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Zinsen für 30-jährige Festzinshypotheken liegen seit Anfang September über 7 Prozent. Die Zahl der Kaufanträge für Hypotheken sank binnen eines Jahres um 18 Prozent, Anträge auf Anschlussfinanzierungen um 56 Prozent, meldet die Mortgage Bankers Association laut CNBC.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was Beobachter dazu sagen',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Immobilienökonomin Danielle Hale von Realtor.com beschreibt die Lage als „Patt, keine Immobilienrezession“. Molly Boesel vom Datenanbieter Cotality spricht laut CNBC weniger von einer breiten Preiskorrektur als von einem Markt, der sich allmählich neu einpendelt.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Wer in den USA eine Immobilie kaufen oder verkaufen will, sieht sich einem Markt gegenüber, in dem hohe Zinsen die Nachfrage bremsen, ein knappes Angebot die Preise aber stützt. Beide Kräfte wirken gegenläufig, nicht einseitig.',
+      },
+    ],
+  },
+  {
+    slug: 'dax-rekordlauf-wall-street-kuba-chipgesetz',
+    title: 'Dax verlängert Rekordlauf, Wall Street fällt nach Kuba-Angriff',
+    teaser:
+      'Der Dax gewann zum sechsten Mal in Folge, angeführt von Rheinmetall, während Wall Street und Gold nach dem US-Angriff auf Kuba nachgaben.',
+    category: 'Märkte',
+    publishedAt: '2026-12-29T07:30:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 5,
+    tags: ['dax', 'wall-street', 'gold', 'kuba', 'chipgesetz'],
+    relatedTopics: ['boerse'],
+    relatedSymbols: ['dax', 'rheinmetall', 'gold'],
+    sources: [
+      {
+        label:
+          'Handelsblatt, 28.12.2026, 16:50 Uhr GMT: „Dax aktuell: Sechster Dax-Gewinntag in Folge – Rüstungsaktie an der Spitze des Leitindex“',
+        url: 'https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-sechster-gewinntag-in-folge-dax-schliesst-erneut-im-plus/100280554.html',
+      },
+      {
+        label:
+          'Handelsblatt, 28.12.2026, 16:20 Uhr GMT: „Dow, S&P 500, Nasdaq: Kuba und Chipgesetz – US-Börsen schließen im Minus“',
+        url: 'https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-kuba-und-chipgesetz-us-boersen-schliessen-im-minus/100280659.html',
+      },
+      {
+        label:
+          'WirtschaftsWoche, 28.12.2026, 18:35 Uhr GMT: „US-Börsen unter Druck – Angriff in Kuba und Chip-Gesetz belasten die Märkte“',
+        url: 'https://www.wiwo.de/finanzen/boerse/us-boerse-us-boersen-unter-druck-angriff-in-kuba-und-chip-gesetz-belasten-die-maerkte/100280700.html',
+      },
+      {
+        label:
+          'Goldreporter, 28.12.2026: „Goldpreis unter 3.600 Dollar – US-Angriff auf Kuba“',
+        url: 'https://www.goldreporter.de/goldpreis-heute-us-angriff-kuba-dollar/marktbericht-gold/264104/',
+      },
+      {
+        label:
+          'tagesschau.de, 28.12.2026, 18:15 Uhr: „Marktbericht: Dax setzt Rally trotz US-Angriffs auf Kuba fort“',
+        url: 'https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-kuba-100.html',
+      },
+      {
+        label:
+          'tagesschau.de, 28.12.2026, 13:23 Uhr: „Was der US-Angriff auf Kuba für die Finanzmärkte bedeutet“',
+        url: 'https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/us-angriff-kuba-maerkte-100.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Der Dax hat seine Gewinnserie am Montag auf den sechsten Handelstag in Folge ausgeweitet und den höchsten Stand seit Mitte November erreicht. Angeführt wurde der Leitindex von der Rüstungsaktie Rheinmetall. Belastungsfaktoren wie der US-Angriff auf Kuba und das neue amerikanische Chip-Gesetz konnten den Dax nach Angaben von Handelsblatt und tagesschau.de nicht bremsen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Wall Street gibt nach, Chip-Gesetz tritt ohne Unterschrift in Kraft',
+      },
+      {
+        type: 'paragraph',
+        text: 'An der Wall Street schlossen Dow Jones nahezu unverändert bei 50.482 Punkten, der S&P 500 gab 0,2 Prozent auf 7.419 Punkte nach, der Nasdaq Composite verlor 0,4 Prozent auf 25.091 Punkte. Der US-Kongress hatte zuvor ein Gesetz verabschiedet, das den chinesischen Zugriff auf leistungsstarke Chips erschweren soll. Präsident Trump nannte das Gesetz am Sonntag „nicht notwendig“ und warnte vor „schwerem Schaden“ für die Beziehungen zu China, lässt es nun aber ohne seine Unterschrift in Kraft treten.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Thomas Altmann von QC Partners warnte laut Handelsblatt, das Gesetz berge das Risiko eines neuen Handelskonflikts zwischen den USA und China. China kündigte an, seine Exporte Seltener Erden zu stoppen, sollten die Kontrollen verschärft werden. Die Aktien von Nvidia gaben zwischenzeitlich mehr als 2 Prozent nach, erholten sich aber bis Handelsschluss. Qualcomm verlor 0,3 Prozent.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Gold fällt, Kryptowährungen geraten unter Druck',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der Goldpreis fiel nach dem US-Angriff auf Kuba laut Goldreporter unter 3.600 Dollar je Feinunze, während der Dollar zulegte. tagesschau.de berichtet, dass auch Kryptowährungen unter Druck gerieten, während sich der Dax robust zeigte.',
+      },
+      {
+        type: 'paragraph',
+        text: 'In den Tagen vor Weihnachten waren zudem aus dem größten Gold-ETF netto 265 Millionen Dollar abgeflossen, während der Silber-ETF SLV nach Angaben von Goldreporter rund 241 Tonnen hinzugewann.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Dass ein breiter Aktienindex wie der Dax robust bleibt, während einzelne Rohstoffe und Kryptowährungen nachgeben, zeigt, wie unterschiedlich Anlageklassen auf dieselbe geopolitische Nachricht reagieren können. Für die Einordnung einzelner Schlagzeilen lohnt sich deshalb der Blick auf mehrere Anlageklassen gleichzeitig, nicht nur auf einen Index.',
+      },
+    ],
+  },
+  {
     slug: 'trump-nennt-notenbank-groessten-feind',
     title: 'Trump nennt die US-Notenbank „größten Feind“ der USA',
     teaser:

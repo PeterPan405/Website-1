@@ -1,0 +1,26 @@
+{
+  "zusammenfassung": "Commerzbank wehrt sich gegen Unicredit, Lufthansas Tarifpaket scheitert, Rekord bei deutschen Rüstungsexporten, der US-Häusermarkt zwischen sinkenden Verkäufen und steigenden Preisen, und der Dax trotzt Kuba und Chipgesetz.",
+  "kacheln": [
+    {
+      "titel": "Commerzbank gegen Unicredit",
+      "text": "Der Commerzbank-Aufsichtsrat wehrt sich gegen seine geplante Abwahl durch Großaktionär Unicredit. Die Entscheidung fällt am 4. Februar."
+    },
+    {
+      "titel": "Lufthansa-Tarif gescheitert",
+      "text": "Die Tarifeinigung zwischen Lufthansa und der Kabinengewerkschaft UFO ist gescheitert. Nur rund ein Drittel der Mitglieder stimmte zu, nun drohen neue Verhandlungen."
+    },
+    {
+      "titel": "Rüstungsexporte im Rekord",
+      "text": "Die Bundesregierung hat 2026 Rüstungsexporte im Wert von 20,71 Milliarden Euro genehmigt – mehr als je zuvor. Größter Empfänger ist die Ukraine."
+    },
+    {
+      "titel": "US-Häusermarkt im Stillstand",
+      "text": "In den USA sinken die Hausverkäufe auf den niedrigsten Stand seit Jahren, während die Preise weiter steigen. Die Hypothekenzinsen liegen seit September über sieben Prozent."
+    },
+    {
+      "titel": "Dax hoch, Wall Street tiefer",
+      "text": "Der Dax verlängerte seine Gewinnserie trotz des US-Angriffs auf Kuba, angeführt von Rheinmetall. Wall Street und der Goldpreis gaben dagegen nach."
+    }
+  ],
+  "schlagworte": ["commerzbank", "lufthansa", "ruestungsexporte", "boerse", "wirtschaft"]
+}
