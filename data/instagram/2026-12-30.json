@@ -1,0 +1,26 @@
+{
+  "zusammenfassung": "Google meldet einen Hack bei Gemini, niederländische Banken sperren sich ab, Trump droht Kanada mit Autozöllen, Chinas Börsen fallen und ein US-Gericht bremst Krypto-Perpetuals.",
+  "kacheln": [
+    {
+      "titel": "Datendiebstahl bei Google",
+      "text": "Ein Hacker erbeutete Code aus zwei Gemini-KI-Modellen von Google. US-Börsen schlossen schwächer, während Cybersicherheits-Aktien wie CrowdStrike zulegten."
+    },
+    {
+      "titel": "Banken sperren sich ab",
+      "text": "Drei niederländische Banken sperrten ihre Online-Dienste aus Sorge vor Hackerangriffen. Die EZB rät Bürgern vorsorglich zu etwas Bargeld zu Hause."
+    },
+    {
+      "titel": "Zoll-Drohung gegen Kanada",
+      "text": "Trump droht, die Zölle auf kanadische Autos und Autoteile zum 1. Januar auf 50 Prozent zu verdoppeln. Einen Erlass gibt es bislang nicht."
+    },
+    {
+      "titel": "Chinas Börsen auf Talfahrt",
+      "text": "Chinas Aktienmärkte steuern auf ihr schwächstes Jahr seit 2022 zu. Südkoreas und Taiwans Börsen profitieren dagegen vom weltweiten KI-Boom."
+    },
+    {
+      "titel": "Gericht bremst Perpetuals",
+      "text": "Ein US-Gericht kippte die CFTC-Zulassung für Aktien-Perpetuals von Coinbase, Kalshi und Bitnomial. Die Behörde hat sieben Tage Zeit zu reagieren."
+    }
+  ],
+  "schlagworte": ["boerse", "cybersicherheit", "zoelle", "china", "wirtschaft"]
+}

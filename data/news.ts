@@ -101,6 +101,306 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    slug: 'google-gemini-hack-us-boersen-chip-sorgen',
+    title: 'Hacker stiehlt Google-Code für Gemini-KI – US-Börsen schließen schwächer',
+    metaTitle: 'Google-Hack und Chipsorgen drücken US-Börsen',
+    teaser:
+      'Ein Hacker erbeutete Code aus zwei Gemini-KI-Modellen von Google. Mit neuen Sorgen um Chip-Exporte schickte das die US-Börsen insgesamt ins Minus.',
+    category: 'Märkte',
+    publishedAt: '2026-12-30T07:50:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['google', 'cybersicherheit', 'ki', 'boerse'],
+    relatedTopics: ['boerse'],
+    relatedSymbols: ['alphabet', 'nvidia', 'dow-jones', 'sp500', 'nasdaq-100'],
+    sources: [
+      {
+        label:
+          'CNBC, 29.12.2026, 21:08 Uhr GMT: „Google says attacker stole code of Gemini AI models in cyber breach“',
+        url: 'https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html',
+      },
+      {
+        label:
+          'onvista/dpa-AFX, 29.12.2026: „ROUNDUP/Aktien New York Schluss: KI- und Chip-Sorgen lasten auf Tech-Kursen“',
+        url: 'https://www.onvista.de/news/2026/12-29-roundup-aktien-new-york-schluss-ki-und-chip-sorgen-lasten-auf-tech-kursen-0-10-26598121',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Ein Angreifer hat sich Zugriff auf Code von zwei Google-KI-Modellen verschafft. Das bestätigte die Google-Mutter Alphabet in einer Mitteilung an die US-Börsenaufsicht SEC. Betroffen sind Kopien von Code der Modelle Gemini 4 Hydrogen und Gemini 4 Carbon. Der Angreifer nutzte laut Alphabet gestohlene Zugangsdaten eines Mitarbeiters, um in eine Cloud-Testumgebung einzudringen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was Google zu dem Vorfall sagt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der Zugriff erfolgte laut Mitteilung am 24. und 25. Dezember. Googles Sicherheitsteams hätten den Angreifer anschließend blockiert. Nach Angaben des Unternehmens gibt es keine Hinweise auf Manipulation der Modelle, auf Beteiligung von Insidern oder auf Zugriff auf Kunden- oder Trainingsdaten. Auch unveröffentlichte Modelle der nächsten Generation seien nicht betroffen. Google arbeitet nach eigenen Angaben mit Strafverfolgungsbehörden zusammen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Wie die Börse reagierte',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Alphabet-Aktie verlor am Dienstag 1,6 Prozent. Die Cybersicherheitsanbieter CrowdStrike und Palo Alto Networks legten im Gegenzug um rund 1,5 Prozent zu. An der Gesamtbörse schlossen Dow Jones, S&P 500 und Nasdaq 100 schwächer: Der Dow gab 0,05 Prozent nach auf 50.455,94 Punkte, der S&P 500 verlor 0,34 Prozent auf 7.393,40 Punkte, der Nasdaq 100 fiel um 0,60 Prozent auf 27.755,77 Punkte, berichtet onvista unter Berufung auf dpa-AFX.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Chipwerte zusätzlich unter Druck',
+      },
+      {
+        type: 'paragraph',
+        text: 'Neben dem Hack belastete ein neues US-Gesetz die Stimmung, das den Kauf besonders leistungsstarker KI-Chips begrenzt. Investoren befürchten chinesische Vergeltungsmaßnahmen. Nvidia verlor 1,2 Prozent, der Speicherchip-Hersteller Micron 4,5 Prozent. Der Handel verlief laut dpa-AFX bei geringer Liquidität zum Jahresende.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Dass Cybersicherheitsaktien zulegten, während KI- und Chipwerte nachgaben, zeigt, wie unterschiedlich dieselbe Nachricht einzelne Branchen trifft. Ob die US-Regierung nach dem Vorfall strenger gegenüber KI-Entwicklern vorgeht, nennt keine der vorliegenden Quellen.',
+      },
+    ],
+  },
+  {
+    slug: 'niederlaendische-banken-sperren-online-dienste-cyberangst',
+    title: 'Niederländische Banken sperren Online-Zugänge aus Angst vor Hackern',
+    metaTitle: 'Banken sperren Online-Zugänge wegen Hackerangst',
+    teaser:
+      'Drei niederländische Banken haben ihre Online-Dienste eingeschränkt, aus Sorge vor Hackerangriffen. Die EZB rät Bürgern zu etwas Bargeld zu Hause.',
+    category: 'Geldpolitik',
+    publishedAt: '2026-12-30T07:45:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['ezb', 'cybersicherheit', 'banken'],
+    relatedTopics: ['geldsystem', 'einlagensicherung'],
+    relatedSymbols: [],
+    sources: [
+      {
+        label:
+          'Handelsblatt, 29.12.2026, 13:29 Uhr: „Banken: Drei niederländische Banken sperren Online-Dienste nach Cyber-Bedrohungen“',
+        url: 'https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-drei-niederlaendische-banken-sperren-dienste-nach-cyber-bedrohungen/100280867.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Drei niederländische Banken haben am Dienstag ihre Online-Dienste eingeschränkt oder vollständig gesperrt. NIBC und Ayvens Bank blockierten den Zugang zu ihren Sparkonten-Plattformen, berichtet Handelsblatt. Beide Institute haben in den Niederlanden jeweils rund 300.000 Sparkunden. Die staatliche Förderbank BNG, die unter anderem Kommunen, Schulen und Krankenhäuser betreut, schloss ihre Plattformen ebenfalls.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Warum die Banken reagierten',
+      },
+      {
+        type: 'paragraph',
+        text: 'NIBC und Ayvens begründen den Schritt mit zunehmender Hackeraktivität. Die BNG spricht von einem Sicherheitsproblem und will damit den Verlust von Kundendaten und Geld verhindern. Die niederländische Zentralbank hatte bereits im Vormonat vor Cyberangriffen gewarnt, die durch die rasante Entwicklung Künstlicher Intelligenz verstärkt würden. Sie zählt das Risiko zu den Hauptgefahren für die niederländische Finanzstabilität.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was die EZB rät',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Europäische Zentralbank prüft nach eigenen Angaben, wie sich Banken gegen Cyberrisiken durch hochentwickelte KI-Modelle wappnen können. EZB-Bankenaufseherin Anneli Tuominen empfahl Bürgerinnen und Bürgern im Euroraum im Handelsblatt-Interview, für den Fall einer Welle KI-gestützter Angriffe auf Banken etwas Bargeld zu Hause zu haben.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Wie lange die Sperren bei NIBC, Ayvens und BNG andauern, nennt die vorliegende Quelle nicht. Der Rat der EZB-Aufseherin zeigt aber, dass Cyberrisiken im Bankensystem inzwischen auch von der Notenbankaufsicht offen angesprochen werden – nicht nur als abstraktes Risiko, sondern mit einer konkreten Empfehlung an private Haushalte.',
+      },
+    ],
+  },
+  {
+    slug: 'trump-kanada-autozoelle-verdopplung-januar',
+    title: 'Weißes Haus droht Kanadas Autoindustrie mit Zoll-Verdopplung auf 50 Prozent',
+    metaTitle: 'Weißes Haus droht Kanada mit höheren Autozöllen',
+    teaser:
+      'US-Präsident Trump droht, die Zölle auf kanadische Autos und Autoteile zum 1. Januar auf 50 Prozent zu verdoppeln. Ein formeller Erlass fehlt bislang.',
+    category: 'Märkte',
+    publishedAt: '2026-12-30T07:40:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['zoelle', 'kanada', 'usa', 'autoindustrie'],
+    relatedTopics: ['aktien-laender-branchen'],
+    relatedSymbols: ['toyota'],
+    sources: [
+      {
+        label:
+          'CNBC, 28.12.2026: „Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1“',
+        url: 'https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'US-Präsident Donald Trump droht erneut mit höheren Zöllen auf kanadische Autos. In einem Truth-Social-Beitrag im August kündigte er an, die Zölle auf in Kanada gebaute Fahrzeuge, Lastwagen und Autoteile zum 1. Januar auf 50 Prozent zu verdoppeln. Einen formellen Erlass dazu gibt es laut CNBC bislang nicht.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was aktuell gilt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Derzeit gelten 25 Prozent Zoll auf in Kanada gebaute Fahrzeuge, seit April 2025 in Kraft nach Section 232, sowie 25 Prozent auf Autoteile, seit Mai 2025. Beide Sätze bleiben bestehen, obwohl der Oberste Gerichtshof große Teile von Trumps Zollpolitik gekippt hat.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Warum Trump droht',
+      },
+      {
+        type: 'paragraph',
+        text: 'Als Grund nennt Trump fehlende Fortschritte bei den Handelsgesprächen zwischen den USA und Kanada. US-Botschafter Pete Hoekstra sagte am 17. Dezember, eine Verzögerung der Erhöhung hänge vom Verlauf der Gespräche ab. Er nehme die Drohung aber sehr ernst: „Wir hoffen, dass wir einen Deal haben werden oder genug Fortschritt gemacht haben.“',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Wie die Autoindustrie reagiert',
+      },
+      {
+        type: 'paragraph',
+        text: 'Honda-Managerin Jennifer Thomas nannte die Zölle im Oktober potenziell katastrophal für die gesamte Branche. Toyota bezeichnet die Zölle als großes Problem. Branchenverbände bevorzugen eine trilaterale Lösung über das Freihandelsabkommen USMCA statt bilateraler Deals. Toyota und Honda bauten im vergangenen Jahr zusammen rund 1,23 Millionen Fahrzeuge in Kanada – das sind laut Global Automakers of Canada 76,5 Prozent der kanadischen Fahrzeugproduktion.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Ob es bei der Drohung bleibt oder die Zölle zum 1. Januar tatsächlich steigen, ist nach den vorliegenden Quellen offen. Für Autohersteller mit Werken in Kanada bedeutet allein die Unsicherheit schon einen Standortnachteil, unabhängig vom Ausgang.',
+      },
+    ],
+  },
+  {
+    slug: 'china-boerse-schlechtestes-jahr-seit-2022-korea-taiwan-ki-boom',
+    title: 'Chinas Börsen steuern auf schwächste Bilanz seit 2022 zu',
+    teaser:
+      'Chinas Aktienmärkte steuern auf ihr schwächstes Jahr seit 2022 zu, während Südkorea und Taiwan vom globalen KI-Infrastruktur-Boom profitieren.',
+    category: 'Märkte',
+    publishedAt: '2026-12-30T07:35:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['china', 'suedkorea', 'taiwan', 'aktienmarkt'],
+    relatedTopics: ['aktien-laender-branchen'],
+    relatedSymbols: ['hang-seng', 'kospi', 'taiex'],
+    sources: [
+      {
+        label:
+          "CNBC, 30.12.2026: „China's stock market is headed for its worst year since 2022. Here's what to expect in 2027“",
+        url: 'https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Chinas Aktienmärkte steuern auf ihr schwächstes Jahr seit 2022 zu. Der MSCI-China-Index liegt laut Daten von LSEG 22,2 Prozent im Minus seit Jahresbeginn. Der chinesische Festland-Index CSI 300 verlor 15,51 Prozent, der Hang Seng Tech Index in Hongkong sogar 36 Prozent.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Der Gegensatz zu Korea und Taiwan',
+      },
+      {
+        type: 'paragraph',
+        text: 'Ganz anders sieht es bei den Nachbarn aus. Der südkoreanische Kospi legte um mehr als 24 Prozent zu, der taiwanische Taiex um fast 34 Prozent. Grund sind laut CNBC die Speicherchip-Hersteller aus Südkorea und die Halbleiterhersteller aus Taiwan, die stark vom globalen Ausbau der KI-Infrastruktur profitieren.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Warum China trotz KI-Ambitionen zurückbleibt',
+      },
+      {
+        type: 'paragraph',
+        text: 'China gilt als einer der wichtigsten Herausforderer der USA im Bereich Künstliche Intelligenz. Dieser technologische Fortschritt hat sich bislang aber nicht in breiten Kursgewinnen niedergeschlagen. Als Gründe nennt CNBC die seit sechs Jahren anhaltende Immobilienkrise, schwache Inlandsnachfrage und geopolitischen Gegenwind, der auf die Unternehmensgewinne drückt. Neubaustarts lagen in den ersten zehn Monaten des Jahres 25 Prozent unter dem Vorjahreswert.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was Analysten für 2027 erwarten',
+      },
+      {
+        type: 'paragraph',
+        text: 'Analyst Homin Lee sieht die bisherigen Pekinger Maßnahmen als nicht ausreichend für eine nachhaltige Rally. Die Vermögensverwaltung Lombard Odier hält eine Erholung in der ersten Jahreshälfte 2027 für möglich. Invesco sieht Chancen in KI-Anwendungen für Industrie und Robotik, einen Markt, den das Unternehmen bis 2030 auf 3 bis 4 Billionen Dollar schätzt.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Dass ausgerechnet die Nachbarländer Südkorea und Taiwan vom KI-Boom profitieren, während China selbst zurückbleibt, zeigt: Technologischer Ehrgeiz allein trägt eine Börse nicht. Ob die niedrigen Bewertungen 2027 tatsächlich Käufer anlocken, bleibt nach den vorliegenden Einschätzungen offen.',
+      },
+    ],
+  },
+  {
+    slug: 'us-gericht-kippt-cftc-freigabe-aktien-perpetuals',
+    title: 'US-Gericht kippt CFTC-Freigabe für Aktien-Perpetuals',
+    teaser:
+      'Eine US-Bundesrichterin hat die CFTC-Genehmigung für Aktien-Perpetuals von Coinbase, Kalshi und Bitnomial für unrechtmäßig erklärt. Die Behörde muss reagieren.',
+    category: 'Geldanlage',
+    publishedAt: '2026-12-30T07:30:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['derivate', 'cftc', 'coinbase', 'regulierung'],
+    relatedTopics: ['derivat', 'risiko-und-rendite'],
+    relatedSymbols: [],
+    sources: [
+      {
+        label:
+          'Handelsblatt, 29.12.2026: „Derivate: Dämpfer für Coinbase & Co: US-Gericht blockiert Produkte“',
+        url: 'https://www.handelsblatt.com/finanzen/maerkte/boerse-inside/derivate-us-gericht-blockiert-produkte-daempfer-fuer-coinbase-co/100280933.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Eine US-Bundesrichterin hat die Zulassung sogenannter Aktien-Perpetuals durch die Terminmarktaufsicht CFTC gekippt. Lorna Schofield vom Bezirksgericht in Manhattan gab der Behörde sieben Tage Zeit, ihrem Urteil nachzukommen. Betroffen sind Produkte von Coinbase, Kalshi und Bitnomial.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was Aktien-Perpetuals sind',
+      },
+      {
+        type: 'paragraph',
+        text: 'Perpetuals sind Terminkontrakte ohne festes Laufzeitende, die die Kursentwicklung einzelner Aktien nachbilden. Die CFTC hatte die Produkte im November als Futures-Kontrakte eingestuft und zugelassen. Klägerinnen waren traditionelle Börsenbetreiber, berichtet Handelsblatt.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Warum die Richterin die Zulassung kippte',
+      },
+      {
+        type: 'paragraph',
+        text: 'Schofield hält die Einstufung der CFTC für rechtswidrig. Nach ihrer Begründung erlauben die Kontrakte Privatanlegern eine deutlich höhere Hebelwirkung, als der direkte Aktienhandel sie zuließe. Schon kleine Kursbewegungen könnten die Sicherheiten der Anleger aufzehren und zu Nachschussforderungen oder Zwangsverkäufen führen, was wiederum die Börse insgesamt destabilisieren könnte. Die CFTC habe unangemessen gehandelt, so die Richterin laut Handelsblatt.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was daraus folgt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Wie die CFTC auf die Frist reagiert, nennt die vorliegende Quelle nicht. Für Anleger, die mit hohem Hebel auf einzelne Aktien setzen, zeigt der Fall ein Grundprinzip von Derivaten: Je größer die Hebelwirkung, desto schneller kann ein kleiner Kursausschlag das eingesetzte Kapital übersteigen.',
+      },
+    ],
+  },
+  {
     slug: 'commerzbank-aufsichtsrat-widerstand-unicredit-abwahl',
     title: 'Commerzbank-Aufsichtsrat stemmt sich gegen Abwahl durch Unicredit',
     teaser:
