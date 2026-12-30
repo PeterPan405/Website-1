@@ -3526,5 +3526,34 @@
       "urheber": "Slyronit",
       "suche": "von Hand gewählt"
     }
+  ],
+  "2026-12-30": [
+    {
+      "stelle": 1,
+      "datei": "2026-12-30-1-91a5b944.jpg",
+      "titel": "File:President Trump Delivers a Speech on National Security Policy.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:President_Trump_Delivers_a_Speech_on_National_Security_Policy.jpg",
+      "lizenz": "Public domain",
+      "urheber": "Official White House Photo",
+      "suche": "speech deepcat:\"Donald Trump\""
+    },
+    {
+      "stelle": 2,
+      "datei": "2026-12-30-2-fd6245e6.jpg",
+      "titel": "File:Google Headquarters in Ireland Building Front Entrance.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Google_Headquarters_in_Ireland_Building_Front_Entrance.jpg",
+      "lizenz": "CC BY 2.0",
+      "urheber": "OutreachPete",
+      "suche": "Google headquarters"
+    },
+    {
+      "stelle": 3,
+      "datei": "2026-12-30-3-128fdf1f.jpg",
+      "titel": "File:G7BARIECONOMIA.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:G7BARIECONOMIA.jpg",
+      "lizenz": "CC BY 3.0 it",
+      "urheber": "ITALIAN G7 PRESIDENCY 2017",
+      "suche": "deepcat:\"Christine Lagarde\""
+    }
   ]
 }
