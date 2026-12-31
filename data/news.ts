@@ -101,6 +101,302 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    slug: 'fed-protokoll-zinsausblick-2027',
+    title: 'Fed-Protokoll: Fast alle für weitere Zinsschritte 2027',
+    teaser:
+      'Die Dezember-Protokolle der US-Notenbank zeigen eine breite Mehrheit für weitere Zinserhöhungen 2027, doch Wall Street bleibt sich über das Tempo uneinig.',
+    category: 'Geldpolitik',
+    publishedAt: '2026-12-31T07:50:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['fed', 'zinsen', 'usa', 'notenbank', 'anleihen'],
+    relatedTopics: ['notenbanken-geldpolitik', 'staatsanleihe'],
+    relatedSymbols: ['dow-jones', 'sp500', 'nasdaq-100'],
+    sources: [
+      {
+        label:
+          'Handelsblatt, 30.12.2026, 21:10 Uhr GMT: „Dow, S&P 500, Nasdaq: US-Börsen schließen im Minus – Fed stellt weitere Zinserhöhungen in Aussicht“',
+        url: 'https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-im-minus/100281136.html',
+      },
+      {
+        label:
+          'CNBC, 30.12.2026, 19:47 Uhr GMT: „Prediction market traders are split on rate outlook for 2027“',
+        url: 'https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html',
+      },
+      {
+        label:
+          'CNBC, 30.12.2026, 21:17 Uhr GMT: „Short-term Treasury yields inch lower as investors assess Fed minutes“',
+        url: 'https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html',
+      },
+      {
+        label:
+          'finanznachrichten.de, 31.12.2026: „Tagesvorschau: Termine am 31. Dezember 2026“',
+        url: 'https://www.finanznachrichten.de/nachrichten-2026-12/70492397-tagesvorschau-termine-am-31-dezember-2026-016.htm',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die US-Notenbank Fed hat am Mittwoch das Protokoll ihrer Dezember-Sitzung veröffentlicht. Darin heißt es, fast alle Teilnehmer hielten weitere Zinserhöhungen im Jahr 2027 für wahrscheinlich angemessen. Die Fed hatte den Leitzins im September und Dezember 2026 um insgesamt 0,5 Prozentpunkte auf eine Spanne von 4,00 bis 4,25 Prozent angehoben.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was im Protokoll steht',
+      },
+      {
+        type: 'paragraph',
+        text: 'Nach Angaben der Nachrichtenagentur dpa belasteten die Protokolle am Mittwoch zusätzlich die Stimmung an der Wall Street. Dow, S&P 500 und Nasdaq schlossen niedriger. Die Fed-Mitglieder sahen die Inflationsrisiken laut dem Protokoll weiterhin als erhöht und nach oben gerichtet an. Einige Mitglieder zeigten sich demnach offen für größere Zinsschritte als die üblichen 0,25 Prozentpunkte.',
+      },
+      {
+        type: 'paragraph',
+        text: 'In der eigenen Projektion der Fed vom Dezember liegt der Mittelwert bei zwei weiteren Zinserhöhungen um je 0,25 Prozentpunkte im Jahr 2027. Acht der Mitglieder rechnen sogar mit drei solchen Schritten. Die Terminbörse CME FedWatch sah zuletzt eine Wahrscheinlichkeit von 85 Prozent für eine weitere Anhebung bereits auf der Sitzung Ende Januar.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Markt uneins trotz klarer Tendenz',
+      },
+      {
+        type: 'paragraph',
+        text: 'Am Prognosemarkt Kalshi, auf dem Nutzer auf wirtschaftliche Ereignisse wetten können, verteilten sich die Einschätzungen für 2027 breiter. Eine Anhebung um 0,25 Prozentpunkte kam dort auf 26 Prozent Wahrscheinlichkeit, ein Schritt um 0,50 Prozentpunkte auf knapp ein Drittel und ein Schritt um 0,75 Prozentpunkte auf 21 Prozent. Die Rendite zweijähriger US-Staatsanleihen gab nach den Protokollen leicht nach, auf 4,845 Prozent, während die Rendite zehnjähriger Anleihen bei 5,064 Prozent unverändert blieb.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Später am Donnerstag richtet sich der Blick zusätzlich auf die wöchentlichen Erstanträge auf Arbeitslosenhilfe in den USA, die um 14:30 Uhr MEZ veröffentlicht werden. Zwischen dem eigenen Zinsausblick der Notenbank und den Wetten der Marktteilnehmer liegt derweil eine spürbare Lücke. Wie groß sie am Ende ausfällt, zeigt sich erst, wenn die Fed ihre nächsten Entscheidungen tatsächlich trifft.',
+      },
+    ],
+  },
+  {
+    slug: 'ezb-kreditvergabe-euroraum-november-2026',
+    title: 'EZB: Firmenkredite im Euroraum wachsen so stark wie seit 2023 nicht',
+    metaTitle: 'EZB: Firmenkredite wachsen so stark wie seit 2023 nicht mehr',
+    teaser:
+      'Banken im Euroraum haben im November so viele Firmenkredite vergeben wie seit dreieinhalb Jahren nicht mehr, während das Wachstum der Geldmenge M3 nachließ.',
+    category: 'Geldpolitik',
+    publishedAt: '2026-12-31T07:45:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['ezb', 'kredite', 'euroraum', 'geldmenge'],
+    relatedTopics: ['notenbanken-geldpolitik', 'schulden-und-kredit'],
+    relatedSymbols: ['euro-stoxx-50'],
+    sources: [
+      {
+        label:
+          'Handelsblatt, 30.12.2026, 11:43 Uhr: „EZB: Kreditvergabe an Firmen im Euro-Raum mit größtem Plus seit 2023“',
+        url: 'https://www.handelsblatt.com/finanzen/geldpolitik/ezb-kreditvergabe-an-firmen-im-euro-raum-mit-groesstem-plus-seit-2023/100281072.html',
+      },
+      {
+        label:
+          'Deutsche Bundesbank, 30.12.2026: „Geldmengenentwicklung im Euroraum: November 2026“ (Originalveröffentlichung der EZB-Daten)',
+        url: 'https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/geldmengenentwicklung-im-euroraum-november-2026-989032',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die Europäische Zentralbank hat am Mittwoch ihre monatlichen Daten zur Geldmenge und Kreditvergabe für November 2026 veröffentlicht. Die Kredite an Unternehmen im Euroraum wuchsen demnach im Jahresvergleich um 4,8 Prozent – das größte Plus seit März 2023. Im Oktober hatte die Wachstumsrate noch bei 4,5 Prozent gelegen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Kredite wachsen, Geldmenge bremst',
+      },
+      {
+        type: 'paragraph',
+        text: 'Bei privaten Haushalten fiel der Zuwachs schwächer aus: Die Kreditvergabe wuchs im November um 3,0 Prozent, nach 3,1 Prozent im Oktober. Die breiter gefasste Geldmenge M3 legte nur noch um 2,9 Prozent zu, nach 3,6 Prozent im Vormonat und damit unter der von Reuters befragten Analystenschätzung von 3,5 Prozent.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Beide Kennzahlen misst die EZB an denselben Banken im selben Währungsraum, doch sie entwickelten sich im November gegenläufig: mehr Kredite an Firmen, weniger Wachstum bei der gesamten Geldmenge.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Zwei Signale, eine Bilanz',
+      },
+      {
+        type: 'paragraph',
+        text: 'Mehr Firmenkredite deuten auf Investitionsbereitschaft hin, eine schwächere Geldmenge auf vorsichtigeres Sparen und Anlegen insgesamt. Welches der beiden Signale für die Konjunktur 2027 mehr Gewicht bekommt, dürfte sich erst in den kommenden Monatsdaten zeigen.',
+      },
+    ],
+  },
+  {
+    slug: 'tankrabatt-endet-sprit-teurer-2027',
+    title: 'Tankrabatt endet: Sprit wird zum Jahreswechsel teurer',
+    teaser:
+      'Mit dem Jahreswechsel endet der deutsche Tankrabatt, die Mittagsregel fällt weg – ein Preisdeckel des Kartellamts greift erst ab dem 6. Januar.',
+    category: 'Steuern & Recht',
+    publishedAt: '2026-12-31T07:40:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['sprit', 'steuern', 'tankstellen', 'verbraucher'],
+    relatedTopics: ['inflation'],
+    relatedSymbols: ['brent'],
+    sources: [
+      {
+        label: 'wallstreet-online, 30.12.2026: „Das ändert sich ab Neujahr beim Sprit“',
+        url: 'https://www.wallstreet-online.de/nachricht/21901152-10-euro-tankfuellung-aendert-neujahr-sprit',
+      },
+      {
+        label:
+          'Tagesschau, 30.12.2026, 05:10 Uhr: „Tankstellen rechnen mit Preissprung nach Silvester“',
+        url: 'https://www.tagesschau.de/wirtschaft/energie/spritpreise-jahreswechsel-100.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Zum Jahreswechsel läuft in Deutschland der befristete Steuernachlass auf Kraftstoffe aus. Nach Berechnungen von wallstreet-online verteuert das einen Liter Sprit um rund 17 Cent, der ADAC rechnet wegen zusätzlicher Klimaauflagen sogar mit bis zu 20 Cent. Bei einer Tankfüllung von 50 Litern könnten damit bis zu 10 Euro mehr fällig werden.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Zwei Regeln fallen, eine kommt später',
+      },
+      {
+        type: 'paragraph',
+        text: 'Gleichzeitig endet die sogenannte 12-Uhr-Regel, nach der Tankstellen ihre Preise bislang nur einmal am Tag zur Mittagszeit anheben durften. Ab dem neuen Jahr können die Preise jederzeit steigen. Der Tankstellenverband riet Autofahrern laut Tagesschau, möglichst noch vor Silvester und vormittags zu tanken.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Ein Preisdeckel des Bundeskartellamts, der Aufschläge an Autobahntankstellen auf 35 Cent begrenzen soll, greift erst ab dem 6. Januar um 12 Uhr. Für die ersten Tage des neuen Jahres bietet er damit keine Entlastung.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Teuerstes Tankjahr der Statistik',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der ADAC bezifferte 2026 bereits zuvor als das teuerste Tankjahr seit Beginn seiner Aufzeichnungen, mit einem Schnitt von 1,99 Euro für Super E10 und 2,07 Euro für Diesel. Als Ursache nannte der Verband den Krieg im Iran und die zeitweise blockierte Straße von Hormus.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Zwei Regeln, die bisher Preissprünge dämpften, fallen damit fast gleichzeitig weg, während die Regel, die begrenzen soll, erst mit einer Woche Verzögerung startet. Wie stark sich das an der Zapfsäule bemerkbar macht, wird sich an den ersten Januartagen zeigen.',
+      },
+    ],
+  },
+  {
+    slug: 'snap-vergleich-jugendschutz-usa-2026',
+    title: 'Snap zahlt bis zu 500 Millionen Dollar im Jugendschutz-Streit',
+    teaser:
+      'Snap einigt sich mit 38 US-Bundesstaaten und Washington D.C. auf eine Zahlung von bis zu 500 Millionen Dollar wegen Vorwürfen zur Gefährdung junger Nutzer.',
+    category: 'Märkte',
+    publishedAt: '2026-12-31T07:35:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['snap', 'jugendschutz', 'social-media', 'regulierung'],
+    relatedTopics: [],
+    relatedSymbols: ['meta'],
+    sources: [
+      {
+        label:
+          'CNBC, 30.12.2026, 22:21 Uhr GMT: „Snap agrees to pay up to $500 million in settlement with state AGs over child social media use“',
+        url: 'https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html',
+      },
+      {
+        label:
+          'Tagesschau, 30.12.2026, 19:35 Uhr: „Snap schließt Vergleich im Jugendschutz-Streit in den USA“',
+        url: 'https://www.tagesschau.de/wirtschaft/unternehmen/snap-vergleich-100.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Der Betreiber der App Snapchat hat sich mit einer Koalition aus Generalstaatsanwälten von 38 US-Bundesstaaten, Territorien und Washington D.C. auf einen Vergleich geeinigt. Den Vorwürfen zufolge machte Snapchat junge Nutzer gezielt süchtig. Snap zahlt nun bis zu 500 Millionen Dollar, davon rund 350 Millionen Dollar in acht jährlichen Raten, vorbehaltlich der Zustimmung der einzelnen Bundesstaaten.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Neue Regeln für Jugendliche',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Summe kann laut CNBC auf bis zu 500 Millionen Dollar steigen, falls weitere Bundesstaaten dem Vergleich beitreten. Eingeschlossen ist ein gesondertes Urteil mit dem Bundesstaat Nevada. Das Geld soll unter anderem in Programme für die psychische Gesundheit und das digitale Wohlbefinden Jugendlicher fließen. Der Vergleich tritt zum 1. Februar in Kraft.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Snap kündigte zudem neue Schutzfunktionen an: Chats von Jugendlichen sollen künftig sieben Tage lang gespeichert bleiben statt wie bisher standardmäßig nach 24 Stunden gelöscht zu werden, einstellbar durch die Nutzer selbst. Mögliche Nacktheit auf Fotos, die Jugendliche senden oder empfangen, soll künftig automatisch und standardmäßig unkenntlich gemacht werden. Hinzu kommen erweiterte Kontrollmöglichkeiten für Eltern bei Zeitlimits, Sichtbarkeit von Kontakten und Inhaltsvorschlägen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Deutlich kleinerer Betrag als bei Meta',
+      },
+      {
+        type: 'paragraph',
+        text: 'Kaliforniens Generalstaatsanwalt Rob Bonta erklärte, der Vergleich bringe die Bundesstaaten näher an zusätzliche Zahlungen und strengere Auflagen heran, die an den früheren Vergleich mit Meta gekoppelt seien. Meta hatte sich im August mit denselben Bundesstaaten auf rund 16,7 Milliarden Dollar geeinigt – Snaps Höchstbetrag liegt damit bei etwa drei Prozent dieser Summe.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Vier Monate nach Metas Einigung zieht nun der nächste große Anbieter nach. Ob sich daraus Mindeststandards für die ganze Branche ergeben, dürfte sich erst zeigen, wenn weitere Plattformen vor ähnlichen Verfahren stehen.',
+      },
+    ],
+  },
+  {
+    slug: 'dax-jahresbilanz-2026-acht-gewinntage',
+    title: 'Dax beendet 2026 mit Jahresplus von 8,5 Prozent',
+    teaser:
+      'Mit einem achten Gewinntag in Folge hat der Dax das Börsenjahr 2026 bei 26.585 Punkten beendet – ein Jahresplus von 8,5 Prozent nach einer ruhigen Schlussphase.',
+    category: 'Märkte',
+    publishedAt: '2026-12-31T07:30:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['dax', 'aktienmarkt', 'jahresbilanz', 'frankfurt'],
+    relatedTopics: ['boerse', 'aktie'],
+    relatedSymbols: ['dax'],
+    sources: [
+      {
+        label:
+          'onvista/Reuters, 30.12.2026, 14:56 Uhr: „Dax beendet 2026 mit Jahresplus von 8,5 Prozent“',
+        url: 'https://www.onvista.de/news/2026/12-30-dax-beendet-2026-mit-jahresplus-von-8-5-prozent-0-20-26598431',
+      },
+      {
+        label:
+          'Handelsblatt, 30.12.2026, 13:16 Uhr GMT: „Dax aktuell: Dax beendet Börsenjahr 2026 im Plus – Achter Gewinntag in Folge“',
+        url: 'https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-beendet-boersenjahr-2026-im-plus-achter-gewinntag-in-folge/100281042.html',
+      },
+      {
+        label:
+          'Tagesschau, 30.12.2026, 15:15 Uhr: „Marktbericht: DAX beendet Börsenjahr mit deutlichem Plus“',
+        url: 'https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Am letzten Handelstag des Jahres wurde an der Frankfurter Börse nur verkürzt bis 14 Uhr gehandelt. Der Dax legte an diesem Mittwoch um 0,3 Prozent zu und schloss bei 26.585 Punkten. Es war bereits der achte Gewinntag in Folge.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Acht Prozent im Jahresvergleich',
+      },
+      {
+        type: 'paragraph',
+        text: 'Für das gesamte Jahr 2026 steht laut Reuters ein Plus von 8,5 Prozent zu Buche, nachdem der Index Ende 2025 noch bei 24.490 Punkten gestartet war. Die Schlussrally der vergangenen Tage allein brachte dem Dax nach Angaben des Handelsblatts rund 7 Prozent.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Am Handel beteiligten sich zuletzt nur noch wenige Investoren. An den beiden Tagen zuvor lag das gehandelte Volumen jeweils unter 30 Millionen Dax-Aktien und damit klar unter dem Durchschnitt des Jahres. In der kleinen verbliebenen Gruppe dominierten laut Handelsblatt aber klar die Optimisten.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Ruhiger Ausklang, verhaltener Ausblick',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die Tagesschau berichtete, Fachleute erwarteten für 2027 weitere Kursgewinne, allerdings in moderatem Umfang. Konkrete Zielmarken nannte der Bericht nicht.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Ein Jahresergebnis, das in den letzten, dünn gehandelten Tagen entsteht, sagt wenig darüber aus, wie breit es im neuen Jahr getragen wird. Wie tragfähig die Rally war, zeigt sich erst, wenn wieder mehr Anleger mitreden.',
+      },
+    ],
+  },
+  {
     slug: 'google-gemini-hack-us-boersen-chip-sorgen',
     title: 'Hacker stiehlt Google-Code für Gemini-KI – US-Börsen schließen schwächer',
     metaTitle: 'Google-Hack und Chipsorgen drücken US-Börsen',

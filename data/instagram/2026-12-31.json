@@ -1,0 +1,26 @@
+{
+  "zusammenfassung": "Die Fed deutet weitere Zinsschritte für 2027 an, der Tankrabatt endet, Snap zahlt im Jugendschutz-Streit, Kredite im Euroraum wachsen stark und der Dax beendet sein bestes Börsenjahr seit Jahren.",
+  "kacheln": [
+    {
+      "titel": "Fed: Mehr Zinsen in Sicht",
+      "text": "Die US-Notenbank sieht laut ihrem Dezember-Protokoll 2027 weitere Zinserhöhungen als wahrscheinlich an. Der Leitzins liegt aktuell bei 4,00 bis 4,25 Prozent."
+    },
+    {
+      "titel": "Tanken wird teurer",
+      "text": "Zum Jahreswechsel endet der deutsche Tankrabatt. Sprit kann dadurch um bis zu 20 Cent pro Liter teurer werden, eine Tankfüllung bis zu 10 Euro mehr kosten."
+    },
+    {
+      "titel": "Snap: Jugendschutz-Strafe",
+      "text": "Snap einigt sich mit 38 US-Bundesstaaten auf eine Zahlung von bis zu 500 Millionen Dollar wegen Vorwürfen zur Jugendgefährdung. Snapchat bekommt neue Schutzregeln für Minderjährige."
+    },
+    {
+      "titel": "Mehr Kredite im Euroraum",
+      "text": "Firmen im Euroraum liehen sich im November so viel Geld wie seit 2023 nicht mehr. Die Kredite legten laut EZB um 4,8 Prozent zum Vorjahr zu."
+    },
+    {
+      "titel": "Dax mit starkem Jahresplus",
+      "text": "Der Dax hat das Börsenjahr 2026 mit einem Plus von 8,5 Prozent beendet. Acht Gewinntage in Folge brachten den Index zum Jahresschluss auf 26.585 Punkte."
+    }
+  ],
+  "schlagworte": ["zinsen", "sprit", "ezb", "dax", "aktien"]
+}
