@@ -3573,5 +3573,26 @@
       "urheber": "Pixelflake",
       "suche": "Forbidden City"
     }
+  ],
+  "2026-12-31": [
+    {
+      "stelle": 4,
+      "datei": "",
+      "titel": "Kurs: snap",
+      "seite": "",
+      "lizenz": "Kursgrafik",
+      "urheber": "",
+      "suche": "kein Markenfoto – Kursverlauf",
+      "kurs": "snap"
+    },
+    {
+      "stelle": 5,
+      "datei": "2026-12-31-5-40be23b9.jpg",
+      "titel": "File:G20 Summit in Turkey (P-029271-00-19).jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:G20_Summit_in_Turkey_(P-029271-00-19).jpg",
+      "lizenz": "CC BY 4.0",
+      "urheber": "Europäische Kommission - Audiovisueller Dienst, CE - Service audiovisuel, EC - Audiovisual Service, AFP-Services, Johanna Leguerre",
+      "suche": "deepcat:\"Christine Lagarde\""
+    }
   ]
 }
