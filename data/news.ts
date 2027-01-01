@@ -101,6 +101,271 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    slug: 'spanien-inflation-dezember-ueberraschung',
+    title: 'Spaniens Inflation fällt überraschend stark',
+    teaser:
+      'Spaniens Verbraucherpreise sind im Dezember auf 3,4 Prozent gefallen, stärker als Ökonomen erwartet. Vom EZB-Ziel bleibt die Rate trotzdem weit entfernt.',
+    category: 'Geldpolitik',
+    publishedAt: '2027-01-01T07:50:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Inflation', 'Spanien', 'EZB', 'Konjunktur'],
+    relatedTopics: ['inflation', 'notenbanken-geldpolitik'],
+    relatedSymbols: ['eur-usd'],
+    sources: [
+      {
+        label:
+          'Handelsblatt, Konjunktur: 3,4 Prozent – Spaniens Inflationsrate fällt zum Jahresende unerwartet stark, 30.12.2026, 10:34 Uhr',
+        url: 'https://www.handelsblatt.com/finanzen/geldpolitik/konjunktur-spaniens-inflationsrate-faellt-unerwartet-stark/100281050.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Spaniens Inflation ist im Dezember stärker gefallen, als Volkswirte erwartet hatten. Das Statistikamt INE meldete in seiner ersten Schätzung eine Jahresrate von 3,4 Prozent – Ökonomen hatten mit 3,8 Prozent gerechnet.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Der dritte Rückgang in Folge',
+      },
+      {
+        type: 'paragraph',
+        text: 'Im September lag die spanische Teuerung noch bei 5,0 Prozent. Seither sinkt sie drei Monate hintereinander. Im November fielen die Verbraucherpreise um 0,8 Prozent gegenüber dem Vormonat, im Dezember um weitere 0,3 Prozent. Volkswirte hatten für Dezember sogar mit einem leichten Anstieg von 0,1 Prozent gerechnet. Vom Ziel der Europäischen Zentralbank von 2 Prozent Jahresinflation ist Spanien damit zwar noch entfernt, der Abstand schrumpft aber schneller als gedacht.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Warum die Erwartung selbst eine Zahl ist',
+      },
+      {
+        type: 'paragraph',
+        text: 'Volkswirte veröffentlichen vor jeder Statistik eine Prognose, den sogenannten Konsens. Finanzmärkte reagieren nicht nur auf die tatsächliche Zahl, sondern auf den Abstand zwischen ihr und diesem Konsens. Eine Inflationsrate von 3,4 Prozent wäre vor einem Jahr eine schlechte Nachricht gewesen – gemessen an einer Erwartung von 3,8 Prozent wirkt sie wie eine gute. Wer nur die Zahl selbst liest, versteht die Reaktion darauf oft nicht.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Die erste Schätzung der INE kann bei der endgültigen Veröffentlichung noch nach oben oder unten korrigiert werden. Wer die spanische Inflation als frühen Hinweis auf den gesamten Euroraum liest, sollte deshalb abwarten, ob sich der Rückgang in den Zahlen der kommenden Monate bestätigt, statt aus einem einzelnen Wert einen Trend für die ganze Währungsunion abzuleiten.',
+      },
+    ],
+  },
+  {
+    slug: 'kupferpreis-sprung-einfuhrzoll',
+    title: 'Kupferpreis macht größten Sprung seit Juli 2025',
+    teaser:
+      'Seit Mitternacht gilt ein 15-Prozent-Zoll auf Kupfer-Importe in die USA. Der Preis sprang so stark wie seit Juli 2025 nicht mehr, Bergbauaktien legten zu.',
+    category: 'Märkte',
+    publishedAt: '2027-01-01T07:45:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Kupfer', 'Zölle', 'Rohstoffe', 'USA'],
+    relatedTopics: ['rohstoffe', 'wie-funktioniert-der-markt'],
+    relatedSymbols: ['kupfer'],
+    sources: [
+      {
+        label:
+          "CNBC, Copper prices jump the most since July 2025 after Trump's 15% tariff, 31.12.2026",
+        url: 'https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html',
+      },
+      {
+        label:
+          'wallstreet-online, Plus 15 % – Donald Trump sorgt für Preisschock bei Kupfer, 31.12.2026, 08:28 Uhr',
+        url: 'https://www.wallstreet-online.de/nachricht/21904722-gold-silber-betroffen-plus-15-donald-trump-sorgt-preisschock-kupfer',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die USA verlangen seit Mitternacht einen Einfuhrzoll von 15 Prozent auf raffiniertes Kupfer. Die von Donald Trump unterzeichnete Maßnahme trat zum 1. Januar in Kraft und soll 2028 auf 30 Prozent steigen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Der teuerste Handelstag seit Juli 2025',
+      },
+      {
+        type: 'paragraph',
+        text: 'An der Rohstoffbörse in New York sprang der meistgehandelte Kupfer-Kontrakt am Donnerstag um 10 Prozent auf 6,031 Dollar je Pfund – der stärkste Tagesgewinn seit Juli 2025. In London und Shanghai zog Kupfer zeitweise um bis zu 9 Prozent an. Der Bergbaukonzern Freeport-McMoRan gewann an der Börse 12,5 Prozent, Teck Resources 4,5 Prozent, Rio Tinto und BHP je 1,7 Prozent.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Wer einen Zoll am Ende bezahlt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Ein Einfuhrzoll wird formal vom Importeur an der Grenze gezahlt, nicht vom Hersteller im Ausland. Ob US-Kupferverarbeiter ihn aus eigener Marge stemmen oder an ihre Kunden weitergeben, zeigt sich erst in den kommenden Wochen an den Preisen für Kabel, Rohre und Bauteile. Nach Daten des U.S. Geological Survey deckten die USA 2025 rund 57 Prozent ihres Kupferbedarfs über Importe, vor allem aus Chile, Kanada, Peru und Mexiko – eine heimische Produktion lässt sich laut Analysten nicht innerhalb weniger Jahre aufbauen.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Ein höherer Kupferpreis ist für sich genommen weder gut noch schlecht – er verschiebt nur, wer die Kosten der Zollpolitik trägt: der US-Importeur, der Minenkonzern im Ausland oder am Ende der Käufer eines Produkts mit Kupfer darin. Welche Gruppe das stärker zu spüren bekommt, lässt sich erst an den Zahlen der nächsten Quartale ablesen.',
+      },
+    ],
+  },
+  {
+    slug: 'wall-street-jahresschluss-2026',
+    title: 'Wall Street schließt schwächstes Börsenjahr seit 2022 ab',
+    teaser:
+      'Dow, S&P 500 und Nasdaq haben 2026 mit dem schwächsten Jahresgewinn seit vier Jahren beendet. Am letzten Handelstag ging es noch einmal spürbar abwärts.',
+    category: 'Märkte',
+    publishedAt: '2027-01-01T07:40:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 5,
+    tags: ['Wall Street', 'Dow Jones', 'S&P 500', 'Nasdaq'],
+    relatedTopics: ['wie-funktioniert-der-markt', 'risiko-und-rendite'],
+    relatedSymbols: ['dow-jones', 'sp500', 'nasdaq-100'],
+    sources: [
+      {
+        label:
+          'Handelsblatt, Dow, S&P 500, Nasdaq: Wall Street beendet 2026 mit Verlusten, 31.12.2026, 21:33 Uhr',
+        url: 'https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-beendet-2026-mit-verlusten/100281282.html',
+      },
+      {
+        label:
+          'onvista, Aktien New York Schluss: Verluste am letzten Handelstag - Dow 2026 etwas höher, 31.12.2026, 21:13 Uhr, dpa-AFX',
+        url: 'https://www.onvista.de/news/2026/12-31-aktien-new-york-schluss-verluste-am-letzten-handelstag-dow-2026-etwas-hoeher-0-10-26598711',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die drei großen US-Indizes haben das Börsenjahr 2026 mit dem schwächsten Jahresgewinn seit vier Jahren beendet. Am letzten Handelstag verkauften Anleger noch einmal kräftig: Dow Jones, S&P 500 und Nasdaq Composite schlossen jeweils rund 0,9 Prozent tiefer.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Ein Jahr, drei sehr unterschiedliche Bilanzen',
+      },
+      {
+        type: 'paragraph',
+        text: 'Über das gesamte Jahr 2026 gerechnet, kommt der Dow Jones auf ein Plus von etwa 2,3 Prozent und schloss bei 49.520 Punkten. Der S&P 500 gewann 5,9 Prozent auf 7.265 Punkte – das kleinste Jahresplus seit vier Jahren und das erste einstellige seit drei Jahren. Der Nasdaq Composite legte um mehr als 5 Prozent zu. Am Donnerstag belasteten steigende Ölpreise und die Aussicht auf weitere Zinsschritte der US-Notenbank die Stimmung zusätzlich.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Warum ein Index nicht der andere ist',
+      },
+      {
+        type: 'paragraph',
+        text: 'Dass alle drei Indizes am selben Tag etwa gleich stark fielen, aber im Jahresvergleich weit auseinanderliegen, liegt an ihrer Berechnung. Der Dow Jones gewichtet seine 30 Mitglieder nach ihrem Aktienkurs, große Kursausschläge einzelner teurer Aktien bewegen ihn überproportional. S&P 500 und Nasdaq Composite gewichten dagegen nach Marktkapitalisierung: Ein Unternehmen zählt nach seinem gesamten Börsenwert, nicht nach dem Preis einer einzelnen Aktie. Das erklärt, warum ein Index über ein ganzes Jahr anders abschneiden kann als ein anderer, obwohl beide an den meisten einzelnen Tagen in dieselbe Richtung laufen.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Ein Jahresrückblick über „die Börse" verschweigt, dass drei verschiedene Indizes drei verschiedene Geschichten erzählen. Wer eine Zahl wie „plus 5,9 Prozent" einordnen will, sollte deshalb fragen, welcher Index gemeint ist und wie er seine Mitglieder gewichtet – nicht nur, ob das Jahr insgesamt gut oder schlecht war.',
+      },
+    ],
+  },
+  {
+    slug: 'bitcoin-ueber-50000-dollar-quantenschutz',
+    title: 'Bitcoin steigt zurück über 50.000 Dollar',
+    teaser:
+      'Bitcoin ist in der Nacht auf über 51.691 Dollar gestiegen. Ein Sicherheitsvorschlag gegen Quantencomputer und glattgestellte Shortwetten treiben den Kurs.',
+    category: 'Geldanlage',
+    publishedAt: '2027-01-01T07:35:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Bitcoin', 'Kryptowährungen', 'Quantencomputer'],
+    relatedTopics: ['bitcoin-krypto', 'risiko-und-rendite'],
+    relatedSymbols: ['bitcoin'],
+    sources: [
+      {
+        label:
+          'Handelsblatt, Krypto: Bitcoin über 50.000 Dollar – Hoffnung auf Quantenschutz, 31.12.2026, 07:47 Uhr',
+        url: 'https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/krypto-bitcoin-ueber-50.000-dollar-hoffnung-auf-quantenschutz/100281236.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Bitcoin ist in der Nacht auf über 51.691 Dollar gestiegen, ein Vierwochenhoch. Am Morgen notierte die größte Kryptowährung an der Börse Bitstamp bei rund 51.200 Dollar.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Vom Warnsignal zur Erholung',
+      },
+      {
+        type: 'paragraph',
+        text: 'Anfang Dezember war Bitcoin nach Warnungen vor Quantencomputern deutlich gefallen, die Verschlüsselung des Netzwerks gilt als angreifbar. Der Entwickler Matt Corallo hat seither einen Vorschlag namens „Waystone" vorgelegt, der das Netzwerk dagegen absichern soll. Ein Konsens der Entwickler-Community steht noch aus, ein konkurrierender Entwurf namens „Hashstone" liegt ebenfalls vor.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Zwei Erklärungen für einen Kurssprung',
+      },
+      {
+        type: 'paragraph',
+        text: 'Nach Angaben des Datendiensts Coinglass wurden binnen 24 Stunden Short-Wetten im Wert von rund 343 Millionen Dollar zwangsweise glattgestellt. Wer auf fallende Kurse gesetzt hatte, musste seine Position eindecken und dabei selbst Bitcoin kaufen – das kann einen Kursanstieg verstärken, unabhängig davon, ob die Hoffnung auf besseren Schutz vor Quantencomputern dafür der eigentliche Auslöser war.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Ob die Erholung dem Sicherheitsvorschlag oder den erzwungenen Rückkäufen der Shortseller zu verdanken ist, lässt sich an einem einzelnen Kurssprung nicht trennen. Erst wenn sich eine Bewegung über mehrere Tage ohne neue Zwangsverkäufe hält, lässt sich das eine vom anderen unterscheiden.',
+      },
+    ],
+  },
+  {
+    slug: 'oelpreis-rekordjahr-trump-iran',
+    title: 'Ölpreis beendet bestes Jahr seit 2021',
+    metaTitle: 'Ölpreis: Bestes Jahr seit 2021, neue Iran-Sorge',
+    teaser:
+      'Brent-Öl hat 2026 mit einem Plus von 48 Prozent beendet. Am letzten Handelstag trieb ein Bericht über mögliche neue US-Schläge gegen Iran den Preis weiter.',
+    category: 'Märkte',
+    publishedAt: '2027-01-01T07:30:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 5,
+    tags: ['Öl', 'Iran', 'Geopolitik', 'Rohstoffe'],
+    relatedTopics: ['rohstoffe', 'risiko-und-rendite'],
+    relatedSymbols: ['brent', 'wti'],
+    sources: [
+      {
+        label:
+          'CNBC, Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes, 31.12.2026',
+        url: 'https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html',
+      },
+      {
+        label:
+          'Handelsblatt, Rohstoffe: Weiterhin Krieg im Iran – Was heißt das für Öl und Gas 2027?, 30.12.2026, 14:58 Uhr',
+        url: 'https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/rohstoffe-weiterhin-krieg-im-iran-was-heisst-das-fuer-oel-und-gas-2027/100273678.html',
+      },
+      {
+        label:
+          'CNBC, Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says, 31.12.2026',
+        url: 'https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Brent-Öl hat das Jahr 2026 mit einem Plus von 48 Prozent beendet, dem stärksten Jahresgewinn seit fünf Jahren. Am Donnerstag zog der Preis um 7 Prozent auf 90,33 Dollar je Fass an. Die US-Sorte WTI gewann 5,9 Prozent auf 80,87 Dollar, ein Jahresplus von fast 41 Prozent – der größte seit 2021.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Der Grund für den Sprung am letzten Handelstag',
+      },
+      {
+        type: 'paragraph',
+        text: 'Auslöser war ein Bericht der „New York Times", wonach Präsident Donald Trump nach Angaben amerikanischer und israelischer Regierungsvertreter erneut größere Militärschläge gegen Iran erwägt. Eine endgültige Entscheidung gibt es laut dem Bericht noch nicht, Zeitpunkt und Umfang blieben offen. Das Weiße Haus und die iranische Regierung äußerten sich auf Anfrage von CNBC nicht, das Pentagon lehnte eine Stellungnahme ab. Irans Außenminister Abbas Araghchi schrieb auf Telegram, sein Land lasse sich „nicht durch Drohungen in die Knie zwingen" und solle nicht bedroht werden.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Ein Preis, der Risiko einpreist',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der Krieg zwischen den USA, Israel und Iran läuft seit Ende Februar. Zu Jahresbeginn hatte ein Fass Brent noch knapp über 60 Dollar gekostet; nach den ersten Angriffen auf Iran verdoppelte sich der Preis binnen zwei Monaten auf zeitweise 126 Dollar, weil Iran die Straße von Hormus blockierte – durch sie fließt nach Schätzungen rund ein Fünftel des weltweit auf See transportierten Öls. Ein Bericht über mögliche neue Angriffe reicht seither aus, um den Preis steigen zu lassen, auch ohne dass ein einziges Fass weniger gefördert wird: Der Markt preist schon das Risiko einer Unterbrechung ein, nicht erst ihren Eintritt.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Im südlichen Roten Meer entschärfte die von Saudi-Arabien geführte Koalition nach eigenen Angaben bislang 26 Treibminen, die der mit Iran verbündeten Huthi-Miliz zugeschrieben werden. Ein Koalitionssprecher nannte das Vorgehen „maritimen Terrorismus"; der Sicherheitsanalyst Daniel Mueller vom Unternehmen Ambrey äußerte Zweifel, dass die Minen bis in die Hauptschifffahrtsrouten treiben.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Was daraus folgt:** Ein Ölpreis, der auf einen Zeitungsbericht über eine mögliche Entscheidung reagiert, misst vor allem Unsicherheit – nicht tatsächlich verändertes Angebot. Ob sich diese Risikoprämie wieder auflöst oder zu echten Lieferausfällen wird, hängt von einer Entscheidung ab, die noch niemand getroffen hat.',
+      },
+    ],
+  },
+  {
     slug: 'fed-protokoll-zinsausblick-2027',
     title: 'Fed-Protokoll: Fast alle für weitere Zinsschritte 2027',
     teaser:

@@ -1,0 +1,26 @@
+{
+  "zusammenfassung": "Spaniens Inflation sinkt überraschend, ein neuer US-Zoll lässt den Kupferpreis springen, die Wall Street beendet ihr schwächstes Jahr seit 2022, Bitcoin klettert über 50.000 Dollar, und der Ölpreis schließt sein bestes Jahr seit 2021 ab.",
+  "kacheln": [
+    {
+      "titel": "Inflation in Spanien sinkt",
+      "text": "Die Inflation in Spanien ist im Dezember auf 3,4 Prozent gefallen, der dritte Rückgang in Folge und deutlich stärker als erwartet."
+    },
+    {
+      "titel": "Kupferpreis schnellt hoch",
+      "text": "Ein neuer US-Zoll auf Kupfer-Importe ließ den Preis am Donnerstag so stark steigen wie seit Juli 2025 nicht mehr. Bergbauaktien wie Freeport-McMoRan legten zweistellig zu."
+    },
+    {
+      "titel": "Wall Street schließt schwach",
+      "text": "Dow, S&P 500 und Nasdaq haben 2026 mit dem schwächsten Jahresgewinn seit vier Jahren beendet. Am letzten Handelstag ging es noch einmal spürbar bergab."
+    },
+    {
+      "titel": "Bitcoin über 50.000 Dollar",
+      "text": "Bitcoin ist in der Nacht auf über 51.000 Dollar gestiegen. Ein Sicherheitsvorschlag gegen Quantencomputer-Risiken und glattgestellte Wetten gegen den Kurs treiben den Anstieg."
+    },
+    {
+      "titel": "Ölpreis beendet starkes Jahr",
+      "text": "Brent-Öl hat 2026 mit einem Plus von 48 Prozent beendet. Am Donnerstag trieb ein Bericht über mögliche neue US-Schläge gegen Iran den Preis weiter nach oben."
+    }
+  ],
+  "schlagworte": ["kupfer", "bitcoin", "inflation", "börse", "wirtschaft"]
+}
