@@ -1,0 +1,5 @@
+
+==============================================================================
+QUELLE: https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=50&format=json&srsearch=intitle:bitcoin%20logo
+==============================================================================
+STATUS: 429 – nicht abrufbar
