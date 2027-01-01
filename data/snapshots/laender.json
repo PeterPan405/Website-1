@@ -1,5 +1,5 @@
 {
-  "abgerufenAm": "2026-12-01T23:09:50.459Z",
+  "abgerufenAm": "2027-01-01T13:11:58.248Z",
   "bezugsjahr": 2025,
   "quelle": {
     "label": "Weltbank (NY.GDP.MKTP.CD, SP.POP.TOTL) über die offenen CSV-Spiegel",
@@ -99,18 +99,18 @@
       "region": "Europe",
       "subregion": "Southern Europe",
       "waehrung": "ALL",
-      "bipUsd": 30540,
-      "einwohner": 2349580,
+      "bipUsd": 30512,
+      "einwohner": 2349622,
       "schuldenquote": {
-        "wert": 53.8,
-        "jahr": 2025
+        "wert": 49.7,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 12060,
+        "wert": 12040,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 28221,
+        "wert": 28194,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -139,8 +139,8 @@
       "bipUsd": 287031,
       "einwohner": 47435312,
       "schuldenquote": {
-        "wert": 52.1,
-        "jahr": 2025
+        "wert": 51.8,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 5850,
@@ -181,14 +181,14 @@
       "region": "Europe",
       "subregion": "Southern Europe",
       "waehrung": "EUR",
-      "bipUsd": 4501,
+      "bipUsd": 4572,
       "einwohner": 82904,
       "schuldenquote": {
-        "wert": 30.3,
-        "jahr": 2025
+        "wert": 27.8,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 53230,
+        "wert": 52180,
         "jahr": 2025
       },
       "bipProKopfKKP": {
@@ -206,14 +206,14 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "AOA",
-      "bipUsd": 122175,
+      "bipUsd": 121274,
       "einwohner": 39040039,
       "schuldenquote": {
-        "wert": 52.9,
-        "jahr": 2025
+        "wert": 51.5,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 2860,
+        "wert": 2850,
         "jahr": 2025
       },
       "bipProKopfKKP": {
@@ -253,18 +253,18 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "XCD",
-      "bipUsd": 2338,
+      "bipUsd": 2249,
       "einwohner": 94209,
       "schuldenquote": {
-        "wert": 70.2,
-        "jahr": 2025
+        "wert": 66.8,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 23790,
+        "wert": 23050,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 35832,
+        "wert": 34835,
         "jahr": 2025
       },
       "inflation": {
@@ -282,18 +282,18 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "ARS",
-      "bipUsd": 683098,
+      "bipUsd": 685207,
       "einwohner": 45851378,
       "schuldenquote": {
-        "wert": 80.1,
-        "jahr": 2025
+        "wert": 69.3,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 14650,
+        "wert": 14700,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 32587,
+        "wert": 32616,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -315,18 +315,18 @@
       "region": "Asia",
       "subregion": "Western Asia",
       "waehrung": "AMD",
-      "bipUsd": 29243,
-      "einwohner": 3086700,
+      "bipUsd": 29309,
+      "einwohner": 3086600,
       "schuldenquote": {
-        "wert": 46.9,
-        "jahr": 2025
+        "wert": 48.1,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 9020,
+        "wert": 9000,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 24754,
+        "wert": 24732,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -348,18 +348,19 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "AWG",
-      "einwohner": 108785,
+      "bipUsd": 4358,
+      "einwohner": 109545,
       "schuldenquote": {
-        "wert": 64.8,
-        "jahr": 2025
+        "wert": 59.6,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 35200,
-        "jahr": 2024
+        "wert": 38210,
+        "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 51712,
-        "jahr": 2024
+        "wert": 54296,
+        "jahr": 2025
       },
       "inflation": {
         "wert": 4.3,
@@ -376,11 +377,11 @@
       "region": "Oceania",
       "subregion": "Australia and New Zealand",
       "waehrung": "AUD",
-      "bipUsd": 1798519,
-      "einwohner": 27614411,
+      "bipUsd": 1804898,
+      "einwohner": 27611026,
       "schuldenquote": {
-        "wert": 51.9,
-        "jahr": 2025
+        "wert": 52.6,
+        "jahr": 2026
       },
       "durchschnittsgehalt": {
         "wert": 72018,
@@ -391,11 +392,11 @@
         "jahr": 2020
       },
       "bneProKopf": {
-        "wert": 64120,
+        "wert": 64360,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 71934,
+        "wert": 72198,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -417,11 +418,11 @@
       "region": "Europe",
       "subregion": "Western Europe",
       "waehrung": "EUR",
-      "bipUsd": 579470,
-      "einwohner": 9208163,
+      "bipUsd": 585553,
+      "einwohner": 9206585,
       "schuldenquote": {
-        "wert": 81.4,
-        "jahr": 2025
+        "wert": 82.4,
+        "jahr": 2026
       },
       "durchschnittsgehalt": {
         "wert": 78301,
@@ -432,11 +433,11 @@
         "jahr": 2021
       },
       "bneProKopf": {
-        "wert": 60360,
+        "wert": 60640,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 76778,
+        "wert": 77597,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -463,17 +464,17 @@
       "subregion": "Western Asia",
       "waehrung": "AZN",
       "bipUsd": 75938,
-      "einwohner": 10246996,
+      "einwohner": 10243620,
       "schuldenquote": {
-        "wert": 20.1,
-        "jahr": 2025
+        "wert": 16.5,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 7360,
+        "wert": 7380,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 26113,
+        "wert": 26121,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -495,18 +496,19 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "BSD",
+      "bipUsd": 17219,
       "einwohner": 403033,
       "schuldenquote": {
-        "wert": 71.7,
-        "jahr": 2025
+        "wert": 70.2,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 37020,
-        "jahr": 2024
+        "wert": 41190,
+        "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 41258,
-        "jahr": 2024
+        "wert": 46120,
+        "jahr": 2025
       },
       "arbeitslosenquote": {
         "wert": 9.2,
@@ -528,17 +530,17 @@
       "subregion": "Western Asia",
       "waehrung": "BHD",
       "bipUsd": 48966,
-      "einwohner": 1600366,
+      "einwohner": 1603260,
       "schuldenquote": {
-        "wert": 144.3,
-        "jahr": 2025
+        "wert": 162.8,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 28790,
+        "wert": 28740,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 70997,
+        "wert": 70869,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -563,8 +565,8 @@
       "bipUsd": 456319,
       "einwohner": 175686899,
       "schuldenquote": {
-        "wert": 42,
-        "jahr": 2025
+        "wert": 40.5,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 2840,
@@ -596,15 +598,15 @@
       "bipUsd": 8017,
       "einwohner": 282623,
       "schuldenquote": {
-        "wert": 96.2,
-        "jahr": 2025
+        "wert": 93.8,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 27080,
+        "wert": 27190,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 25894,
+        "wert": 25906,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -627,17 +629,17 @@
       "subregion": "Eastern Europe",
       "waehrung": "BYN",
       "bipUsd": 93397,
-      "einwohner": 9085991,
+      "einwohner": 9082690,
       "schuldenquote": {
-        "wert": 31.3,
-        "jahr": 2025
+        "wert": 31.1,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 9160,
+        "wert": 9200,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 34716,
+        "wert": 34729,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -660,10 +662,10 @@
       "subregion": "Western Europe",
       "waehrung": "EUR",
       "bipUsd": 725466,
-      "einwohner": 11941781,
+      "einwohner": 11919402,
       "schuldenquote": {
-        "wert": 107.9,
-        "jahr": 2025
+        "wert": 109.8,
+        "jahr": 2026
       },
       "durchschnittsgehalt": {
         "wert": 80009,
@@ -674,11 +676,11 @@
         "jahr": 2020
       },
       "bneProKopf": {
-        "wert": 59500,
+        "wert": 59680,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 74676,
+        "wert": 74816,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -704,18 +706,18 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "BZD",
-      "bipUsd": 3327,
+      "bipUsd": 3334,
       "einwohner": 422924,
       "schuldenquote": {
-        "wert": 66.9,
-        "jahr": 2025
+        "wert": 64.6,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 7530,
+        "wert": 7540,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 14966,
+        "wert": 14849,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -737,18 +739,18 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "XOF",
-      "bipUsd": 24566,
+      "bipUsd": 29089,
       "einwohner": 14814460,
       "schuldenquote": {
-        "wert": 59.3,
-        "jahr": 2025
+        "wert": 58.1,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 1600,
+        "wert": 1900,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 4817,
+        "wert": 5686,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -770,14 +772,15 @@
       "region": "Americas",
       "subregion": "Northern America",
       "waehrung": "BMD",
+      "bipUsd": 9420,
       "einwohner": 64555,
       "bneProKopf": {
-        "wert": 139370,
-        "jahr": 2024
+        "wert": 149760,
+        "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 118728,
-        "jahr": 2024
+        "wert": 122932,
+        "jahr": 2025
       },
       "geburtenziffer": {
         "wert": 1.41,
@@ -790,18 +793,18 @@
       "region": "Asia",
       "subregion": "Southern Asia",
       "waehrung": "INR,BTN",
-      "bipUsd": 3579,
+      "bipUsd": 3654,
       "einwohner": 796682,
       "schuldenquote": {
-        "wert": 102.6,
-        "jahr": 2025
+        "wert": 116.2,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 4310,
+        "wert": 4390,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 19594,
+        "wert": 19751,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -826,8 +829,8 @@
       "bipUsd": 64769,
       "einwohner": 12581843,
       "schuldenquote": {
-        "wert": 83.3,
-        "jahr": 2025
+        "wert": 100.2,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 4420,
@@ -863,18 +866,18 @@
       "region": "Europe",
       "subregion": "Southern Europe",
       "waehrung": "BAM",
-      "bipUsd": 32600,
+      "bipUsd": 33510,
       "einwohner": 3140095,
       "schuldenquote": {
-        "wert": 28.8,
-        "jahr": 2025
+        "wert": 31.4,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 9940,
+        "wert": 9960,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 25814,
+        "wert": 26554,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -896,14 +899,14 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "BWP",
-      "bipUsd": 19928,
+      "bipUsd": 19926,
       "einwohner": 2562122,
       "schuldenquote": {
-        "wert": 34,
-        "jahr": 2025
+        "wert": 40.3,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 7390,
+        "wert": 7510,
         "jahr": 2025
       },
       "bipProKopfKKP": {
@@ -939,11 +942,11 @@
       "bipUsd": 2279920,
       "einwohner": 212812405,
       "schuldenquote": {
-        "wert": 93.3,
-        "jahr": 2025
+        "wert": 97,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 10550,
+        "wert": 10570,
         "jahr": 2025
       },
       "bipProKopfKKP": {
@@ -988,18 +991,18 @@
       "region": "Asia",
       "subregion": "South-eastern Asia",
       "waehrung": "BND",
-      "bipUsd": 15032,
+      "bipUsd": 14997,
       "einwohner": 466330,
       "schuldenquote": {
-        "wert": 1.6,
-        "jahr": 2025
+        "wert": 1.3,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 34790,
+        "wert": 34830,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 92430,
+        "wert": 92719,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -1021,18 +1024,18 @@
       "region": "Europe",
       "subregion": "Eastern Europe",
       "waehrung": "EUR",
-      "bipUsd": 130777,
-      "einwohner": 6433302,
+      "bipUsd": 131375,
+      "einwohner": 6430284,
       "schuldenquote": {
-        "wert": 29.9,
-        "jahr": 2025
+        "wert": 32.9,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 17780,
+        "wert": 17640,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 44451,
+        "wert": 44675,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -1061,8 +1064,8 @@
       "bipUsd": 27627,
       "einwohner": 24074580,
       "schuldenquote": {
-        "wert": 53.2,
-        "jahr": 2025
+        "wert": 51,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 980,
@@ -1091,14 +1094,14 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "BIF",
-      "bipUsd": 3365,
+      "bipUsd": 3652,
       "einwohner": 14390003,
       "schuldenquote": {
-        "wert": 42,
-        "jahr": 2025
+        "wert": 40.4,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 240,
+        "wert": 250,
         "jahr": 2025
       },
       "bipProKopfKKP": {
@@ -1127,8 +1130,8 @@
       "bipUsd": 3057,
       "einwohner": 527326,
       "schuldenquote": {
-        "wert": 115.4,
-        "jahr": 2025
+        "wert": 109.9,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 5590,
@@ -1160,8 +1163,8 @@
       "bipUsd": 51267,
       "einwohner": 17847982,
       "schuldenquote": {
-        "wert": 25.5,
-        "jahr": 2025
+        "wert": 25.1,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 2750,
@@ -1190,18 +1193,18 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "XAF",
-      "bipUsd": 58933,
+      "bipUsd": 59241,
       "einwohner": 29879337,
       "schuldenquote": {
-        "wert": 40.5,
-        "jahr": 2025
+        "wert": 40.1,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 1860,
+        "wert": 1850,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 5788,
+        "wert": 5803,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -1223,11 +1226,11 @@
       "region": "Americas",
       "subregion": "Northern America",
       "waehrung": "CAD",
-      "bipUsd": 2319900,
+      "bipUsd": 2321182,
       "einwohner": 41651653,
       "schuldenquote": {
-        "wert": 113.6,
-        "jahr": 2025
+        "wert": 115.6,
+        "jahr": 2026
       },
       "durchschnittsgehalt": {
         "wert": 67901,
@@ -1238,11 +1241,11 @@
         "jahr": 2023
       },
       "bneProKopf": {
-        "wert": 56420,
+        "wert": 55690,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 66746,
+        "wert": 66783,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -1264,14 +1267,15 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "KYD",
+      "bipUsd": 8117,
       "einwohner": 75844,
       "bneProKopf": {
         "wert": 81920,
         "jahr": 2024
       },
       "bipProKopfKKP": {
-        "wert": 92201,
-        "jahr": 2024
+        "wert": 96050,
+        "jahr": 2025
       },
       "geburtenziffer": {
         "wert": 1.53,
@@ -1284,18 +1288,18 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "XAF",
-      "bipUsd": 3066,
+      "bipUsd": 4816,
       "einwohner": 5513282,
       "schuldenquote": {
-        "wert": 42.6,
-        "jahr": 2025
+        "wert": 43.5,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 560,
+        "wert": 860,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 1314,
+        "wert": 2044,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -1317,18 +1321,18 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "XAF",
-      "bipUsd": 21473,
+      "bipUsd": 21466,
       "einwohner": 21003705,
       "schuldenquote": {
-        "wert": 33.3,
-        "jahr": 2025
+        "wert": 31.1,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 970,
+        "wert": 980,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 2903,
+        "wert": 2890,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -1353,8 +1357,8 @@
       "bipUsd": 357371,
       "einwohner": 19859921,
       "schuldenquote": {
-        "wert": 41.5,
-        "jahr": 2025
+        "wert": 42.8,
+        "jahr": 2026
       },
       "durchschnittsgehalt": {
         "wert": 40626,
@@ -1390,8 +1394,8 @@
       "bipUsd": 19498039,
       "einwohner": 1406585000,
       "schuldenquote": {
-        "wert": 98.6,
-        "jahr": 2025
+        "wert": 104.4,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 14230,
@@ -1420,18 +1424,18 @@
       "region": "Asia",
       "subregion": "Eastern Asia",
       "waehrung": "HKD",
-      "bipUsd": 427310,
+      "bipUsd": 427063,
       "einwohner": 7498900,
       "schuldenquote": {
-        "wert": 12.1,
-        "jahr": 2025
+        "wert": 14.1,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 62500,
+        "wert": 62540,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 80423,
+        "wert": 80523,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -1453,14 +1457,14 @@
       "region": "Asia",
       "subregion": "Eastern Asia",
       "waehrung": "MOP",
-      "bipUsd": 52061,
+      "bipUsd": 51641,
       "einwohner": 685900,
       "bneProKopf": {
-        "wert": 69920,
-        "jahr": 2024
+        "wert": 76950,
+        "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 137031,
+        "wert": 135848,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -1496,11 +1500,11 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "COP",
-      "bipUsd": 457410,
+      "bipUsd": 457095,
       "einwohner": 53425635,
       "schuldenquote": {
-        "wert": 59.9,
-        "jahr": 2025
+        "wert": 59.5,
+        "jahr": 2026
       },
       "durchschnittsgehalt": {
         "wert": 30133,
@@ -1511,7 +1515,7 @@
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 22640,
+        "wert": 22625,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -1533,18 +1537,18 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "KMF",
-      "bipUsd": 1815,
+      "bipUsd": 1796,
       "einwohner": 882847,
       "schuldenquote": {
-        "wert": 30.5,
-        "jahr": 2025
+        "wert": 34.7,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 1950,
+        "wert": 1910,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 4238,
+        "wert": 4237,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -1569,8 +1573,8 @@
       "bipUsd": 16307,
       "einwohner": 6484437,
       "schuldenquote": {
-        "wert": 100.4,
-        "jahr": 2025
+        "wert": 80.5,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 2280,
@@ -1609,8 +1613,8 @@
       "bipUsd": 102905,
       "einwohner": 5152950,
       "schuldenquote": {
-        "wert": 60.4,
-        "jahr": 2025
+        "wert": 61.8,
+        "jahr": 2026
       },
       "durchschnittsgehalt": {
         "wert": 44431,
@@ -1643,22 +1647,22 @@
       "region": "Europe",
       "subregion": "Southern Europe",
       "waehrung": "EUR",
-      "bipUsd": 105060,
-      "einwohner": 3876200,
+      "bipUsd": 106248,
+      "einwohner": 3874993,
       "schuldenquote": {
         "wert": 56.3,
-        "jahr": 2025
+        "jahr": 2026
       },
       "medianvermoegen": {
         "wert": 79903,
         "jahr": 2020
       },
       "bneProKopf": {
-        "wert": 25360,
+        "wert": 25020,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 50946,
+        "wert": 51538,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -1704,14 +1708,15 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "XCG",
-      "einwohner": 156263,
+      "bipUsd": 3820,
+      "einwohner": 157060,
       "bneProKopf": {
-        "wert": 22570,
+        "wert": 22560,
         "jahr": 2024
       },
       "bipProKopfKKP": {
-        "wert": 32741,
-        "jahr": 2024
+        "wert": 35202,
+        "jahr": 2025
       },
       "inflation": {
         "wert": 2.6,
@@ -1728,18 +1733,18 @@
       "region": "Asia",
       "subregion": "Western Asia",
       "waehrung": "EUR",
-      "bipUsd": 41226,
+      "bipUsd": 43294,
       "einwohner": 1370754,
       "schuldenquote": {
-        "wert": 55,
-        "jahr": 2025
+        "wert": 51.4,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 36110,
+        "wert": 36710,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 64575,
+        "wert": 67815,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -1766,10 +1771,10 @@
       "subregion": "Eastern Europe",
       "waehrung": "CZK",
       "bipUsd": 391027,
-      "einwohner": 10886878,
+      "einwohner": 10912670,
       "schuldenquote": {
-        "wert": 44.2,
-        "jahr": 2025
+        "wert": 45.8,
+        "jahr": 2026
       },
       "durchschnittsgehalt": {
         "wert": 43607,
@@ -1780,11 +1785,11 @@
         "jahr": 2021
       },
       "bneProKopf": {
-        "wert": 32960,
+        "wert": 33560,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 60487,
+        "wert": 60344,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -1826,18 +1831,18 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "CDF",
-      "bipUsd": 91031,
+      "bipUsd": 92834,
       "einwohner": 112832473,
       "schuldenquote": {
-        "wert": 20.4,
-        "jahr": 2025
+        "wert": 23.7,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 720,
+        "wert": 730,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 1920,
+        "wert": 1919,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -1855,11 +1860,11 @@
       "region": "Europe",
       "subregion": "Northern Europe",
       "waehrung": "DKK",
-      "bipUsd": 462527,
+      "bipUsd": 470948,
       "einwohner": 6009169,
       "schuldenquote": {
-        "wert": 27.4,
-        "jahr": 2025
+        "wert": 26.4,
+        "jahr": 2026
       },
       "durchschnittsgehalt": {
         "wert": 78090,
@@ -1870,11 +1875,11 @@
         "jahr": 2022
       },
       "bneProKopf": {
-        "wert": 77190,
+        "wert": 78340,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 83218,
+        "wert": 84733,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -1900,18 +1905,18 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "DJF",
-      "bipUsd": 4625,
+      "bipUsd": 4489,
       "einwohner": 1184076,
       "schuldenquote": {
-        "wert": 31.3,
-        "jahr": 2025
+        "wert": 28.7,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 3960,
+        "wert": 3880,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 8452,
+        "wert": 8322,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -1933,18 +1938,18 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "XCD",
-      "bipUsd": 724,
+      "bipUsd": 738,
       "einwohner": 65871,
       "schuldenquote": {
-        "wert": 99.9,
-        "jahr": 2025
+        "wert": 99.7,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 10690,
+        "wert": 10810,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 22713,
+        "wert": 22861,
         "jahr": 2025
       },
       "inflation": {
@@ -1965,8 +1970,8 @@
       "bipUsd": 127407,
       "einwohner": 11520487,
       "schuldenquote": {
-        "wert": 59,
-        "jahr": 2025
+        "wert": 57.2,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 10620,
@@ -2031,8 +2036,8 @@
       "bipUsd": 365255,
       "einwohner": 118365995,
       "schuldenquote": {
-        "wert": 86.8,
-        "jahr": 2025
+        "wert": 84,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 3260,
@@ -2064,8 +2069,8 @@
       "bipUsd": 36708,
       "einwohner": 6365503,
       "schuldenquote": {
-        "wert": 87.6,
-        "jahr": 2025
+        "wert": 85,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 5410,
@@ -2097,8 +2102,8 @@
       "bipUsd": 12823,
       "einwohner": 1938431,
       "schuldenquote": {
-        "wert": 35.4,
-        "jahr": 2025
+        "wert": 32.9,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 5890,
@@ -2113,8 +2118,8 @@
         "jahr": 2025
       },
       "inflation": {
-        "wert": 2.9,
-        "jahr": 2024
+        "wert": 2.4,
+        "jahr": 2025
       },
       "geburtenziffer": {
         "wert": 4.12,
@@ -2147,11 +2152,11 @@
       "region": "Europe",
       "subregion": "Northern Europe",
       "waehrung": "EUR",
-      "bipUsd": 47031,
-      "einwohner": 1366475,
+      "bipUsd": 47318,
+      "einwohner": 1365370,
       "schuldenquote": {
-        "wert": 24,
-        "jahr": 2025
+        "wert": 27.5,
+        "jahr": 2026
       },
       "durchschnittsgehalt": {
         "wert": 41019,
@@ -2162,11 +2167,11 @@
         "jahr": 2021
       },
       "bneProKopf": {
-        "wert": 32310,
+        "wert": 32680,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 52106,
+        "wert": 52466,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -2192,18 +2197,18 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "SZL",
-      "bipUsd": 5161,
+      "bipUsd": 5401,
       "einwohner": 1256174,
       "schuldenquote": {
-        "wert": 44.8,
-        "jahr": 2025
+        "wert": 52.5,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 3730,
+        "wert": 3890,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 12529,
+        "wert": 12602,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -2228,8 +2233,8 @@
       "bipUsd": 126359,
       "einwohner": 135472051,
       "schuldenquote": {
-        "wert": 43.3,
-        "jahr": 2025
+        "wert": 40.7,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 1110,
@@ -2265,14 +2270,15 @@
       "region": "Europe",
       "subregion": "Northern Europe",
       "waehrung": "DKK",
-      "einwohner": 54900,
+      "bipUsd": 4452,
+      "einwohner": 54862,
       "bneProKopf": {
-        "wert": 73120,
-        "jahr": 2024
+        "wert": 80460,
+        "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 82089,
-        "jahr": 2024
+        "wert": 85738,
+        "jahr": 2025
       },
       "geburtenziffer": {
         "wert": 1.91,
@@ -2285,18 +2291,18 @@
       "region": "Oceania",
       "subregion": "Melanesia",
       "waehrung": "FJD",
-      "bipUsd": 6198,
+      "bipUsd": 6175,
       "einwohner": 933154,
       "schuldenquote": {
-        "wert": 77.1,
-        "jahr": 2025
+        "wert": 78.9,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 6230,
+        "wert": 6200,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 16338,
+        "wert": 16287,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -2318,11 +2324,11 @@
       "region": "Europe",
       "subregion": "Northern Europe",
       "waehrung": "EUR",
-      "bipUsd": 317039,
-      "einwohner": 5646436,
+      "bipUsd": 318410,
+      "einwohner": 5644426,
       "schuldenquote": {
-        "wert": 88.4,
-        "jahr": 2025
+        "wert": 90.6,
+        "jahr": 2026
       },
       "durchschnittsgehalt": {
         "wert": 63053,
@@ -2333,11 +2339,11 @@
         "jahr": 2019
       },
       "bneProKopf": {
-        "wert": 55250,
+        "wert": 55670,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 65884,
+        "wert": 66193,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -2363,11 +2369,11 @@
       "region": "Europe",
       "subregion": "Western Europe",
       "waehrung": "EUR",
-      "bipUsd": 3366316,
-      "einwohner": 68720337,
+      "bipUsd": 3379843,
+      "einwohner": 68997455,
       "schuldenquote": {
-        "wert": 115.5,
-        "jahr": 2025
+        "wert": 118.5,
+        "jahr": 2026
       },
       "durchschnittsgehalt": {
         "wert": 60483,
@@ -2378,11 +2384,11 @@
         "jahr": 2020
       },
       "bneProKopf": {
-        "wert": 48630,
+        "wert": 48640,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 63975,
+        "wert": 63974,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -2415,10 +2421,11 @@
       "region": "Oceania",
       "subregion": "Polynesia",
       "waehrung": "XPF",
+      "bipUsd": 6889,
       "einwohner": 282465,
       "bneProKopf": {
-        "wert": 24100,
-        "jahr": 2024
+        "wert": 25940,
+        "jahr": 2025
       },
       "arbeitslosenquote": {
         "wert": 11.7,
@@ -2442,18 +2449,18 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "XAF",
-      "bipUsd": 21427,
+      "bipUsd": 23752,
       "einwohner": 2593130,
       "schuldenquote": {
-        "wert": 84.2,
-        "jahr": 2025
+        "wert": 83.7,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 8090,
+        "wert": 8970,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 22218,
+        "wert": 22383,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -2475,18 +2482,18 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "GMD",
-      "bipUsd": 2594,
+      "bipUsd": 2802,
       "einwohner": 2822093,
       "schuldenquote": {
-        "wert": 73.7,
-        "jahr": 2025
+        "wert": 67.4,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 930,
+        "wert": 970,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 3706,
+        "wert": 3715,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -2508,18 +2515,18 @@
       "region": "Asia",
       "subregion": "Western Asia",
       "waehrung": "GEL",
-      "bipUsd": 38144,
+      "bipUsd": 39537,
       "einwohner": 3935766,
       "schuldenquote": {
-        "wert": 34.3,
-        "jahr": 2025
+        "wert": 33.1,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 8990,
+        "wert": 9130,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 29414,
+        "wert": 29682,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -2541,11 +2548,11 @@
       "region": "Europe",
       "subregion": "Western Europe",
       "waehrung": "EUR",
-      "bipUsd": 5050923,
-      "einwohner": 83491249,
+      "bipUsd": 5118496,
+      "einwohner": 83522129,
       "schuldenquote": {
-        "wert": 62.7,
-        "jahr": 2025
+        "wert": 64.6,
+        "jahr": 2026
       },
       "durchschnittsgehalt": {
         "wert": 76285,
@@ -2556,11 +2563,11 @@
         "jahr": 2021
       },
       "bneProKopf": {
-        "wert": 60200,
+        "wert": 60170,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 75407,
+        "wert": 76387,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -2589,8 +2596,8 @@
       "bipUsd": 114210,
       "einwohner": 35064272,
       "schuldenquote": {
-        "wert": 48.8,
-        "jahr": 2025
+        "wert": 51.7,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 2630,
@@ -2632,10 +2639,10 @@
       "subregion": "Southern Europe",
       "waehrung": "EUR",
       "bipUsd": 280636,
-      "einwohner": 10413962,
+      "einwohner": 10369461,
       "schuldenquote": {
-        "wert": 146.6,
-        "jahr": 2025
+        "wert": 136,
+        "jahr": 2026
       },
       "durchschnittsgehalt": {
         "wert": 32412,
@@ -2646,11 +2653,11 @@
         "jahr": 2021
       },
       "bneProKopf": {
-        "wert": 25360,
+        "wert": 25610,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 45264,
+        "wert": 45458,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -2692,18 +2699,18 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "XCD",
-      "bipUsd": 1420,
+      "bipUsd": 1460,
       "einwohner": 117303,
       "schuldenquote": {
-        "wert": 69.4,
-        "jahr": 2025
+        "wert": 66.8,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 11660,
+        "wert": 12070,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 21346,
+        "wert": 21791,
         "jahr": 2025
       },
       "inflation": {
@@ -2747,11 +2754,11 @@
       "bipUsd": 123306,
       "einwohner": 18687881,
       "schuldenquote": {
-        "wert": 26.7,
-        "jahr": 2025
+        "wert": 27.5,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 6360,
+        "wert": 6350,
         "jahr": 2025
       },
       "bipProKopfKKP": {
@@ -2784,18 +2791,18 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "GNF",
-      "bipUsd": 28346,
+      "bipUsd": 42451,
       "einwohner": 15099727,
       "schuldenquote": {
-        "wert": 36.3,
-        "jahr": 2025
+        "wert": 34.8,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 1730,
+        "wert": 2730,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 4935,
+        "wert": 7787,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -2817,18 +2824,18 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "XOF",
-      "bipUsd": 2528,
+      "bipUsd": 2525,
       "einwohner": 2249515,
       "schuldenquote": {
-        "wert": 75.1,
-        "jahr": 2025
+        "wert": 73.9,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 1090,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 3293,
+        "wert": 3282,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -2850,18 +2857,18 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "GYD",
-      "bipUsd": 27097,
+      "bipUsd": 26765,
       "einwohner": 835986,
       "schuldenquote": {
-        "wert": 28.9,
-        "jahr": 2025
+        "wert": 25.3,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 28470,
+        "wert": 28260,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 97899,
+        "wert": 97877,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -2886,8 +2893,8 @@
       "bipUsd": 32077,
       "einwohner": 11906095,
       "schuldenquote": {
-        "wert": 12.3,
-        "jahr": 2025
+        "wert": 10.5,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 2010,
@@ -2933,8 +2940,8 @@
       "bipUsd": 39601,
       "einwohner": 11005850,
       "schuldenquote": {
-        "wert": 40.3,
-        "jahr": 2025
+        "wert": 44,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 3270,
@@ -2964,10 +2971,10 @@
       "subregion": "Eastern Europe",
       "waehrung": "HUF",
       "bipUsd": 246490,
-      "einwohner": 9514251,
+      "einwohner": 9513965,
       "schuldenquote": {
-        "wert": 74.6,
-        "jahr": 2025
+        "wert": 78.7,
+        "jahr": 2026
       },
       "durchschnittsgehalt": {
         "wert": 39145,
@@ -2978,11 +2985,11 @@
         "jahr": 2020
       },
       "bneProKopf": {
-        "wert": 23850,
+        "wert": 24040,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 49838,
+        "wert": 49839,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -3008,22 +3015,22 @@
       "region": "Europe",
       "subregion": "Northern Europe",
       "waehrung": "ISK",
-      "bipUsd": 38583,
-      "einwohner": 392404,
+      "bipUsd": 38471,
+      "einwohner": 391884,
       "schuldenquote": {
-        "wert": 56.7,
-        "jahr": 2025
+        "wert": 54.6,
+        "jahr": 2026
       },
       "durchschnittsgehalt": {
         "wert": 79051,
         "jahr": 2024
       },
       "bneProKopf": {
-        "wert": 89220,
+        "wert": 89070,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 83431,
+        "wert": 83299,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -3045,18 +3052,18 @@
       "region": "Asia",
       "subregion": "Southern Asia",
       "waehrung": "INR",
-      "bipUsd": 3956067,
+      "bipUsd": 3908963,
       "einwohner": 1463865525,
       "schuldenquote": {
-        "wert": 84.3,
-        "jahr": 2025
+        "wert": 83.1,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 2760,
+        "wert": 2750,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 11748,
+        "wert": 11825,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -3081,8 +3088,8 @@
       "bipUsd": 1445643,
       "einwohner": 285721236,
       "schuldenquote": {
-        "wert": 40.9,
-        "jahr": 2025
+        "wert": 41.7,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 5120,
@@ -3111,18 +3118,18 @@
       "region": "Asia",
       "subregion": "Southern Asia",
       "waehrung": "IRR",
-      "bipUsd": 362682,
+      "bipUsd": 443228,
       "einwohner": 92417681,
       "schuldenquote": {
-        "wert": 35.6,
-        "jahr": 2025
+        "wert": 39.1,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 4650,
+        "wert": 5070,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 19699,
+        "wert": 20086,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -3144,18 +3151,18 @@
       "region": "Asia",
       "subregion": "Western Asia",
       "waehrung": "IQD",
-      "bipUsd": 254367,
+      "bipUsd": 229225,
       "einwohner": 47020774,
       "schuldenquote": {
-        "wert": 52.8,
-        "jahr": 2025
+        "wert": 71.1,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 5690,
+        "wert": 5170,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 14267,
+        "wert": 12857,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -3177,11 +3184,11 @@
       "region": "Europe",
       "subregion": "Northern Europe",
       "waehrung": "EUR",
-      "bipUsd": 721701,
-      "einwohner": 5484367,
+      "bipUsd": 680748,
+      "einwohner": 5475422,
       "schuldenquote": {
-        "wert": 34.8,
-        "jahr": 2025
+        "wert": 33.5,
+        "jahr": 2026
       },
       "durchschnittsgehalt": {
         "wert": 70113,
@@ -3192,11 +3199,11 @@
         "jahr": 2020
       },
       "bneProKopf": {
-        "wert": 87360,
+        "wert": 87070,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 155089,
+        "wert": 146528,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -3238,22 +3245,22 @@
       "region": "Asia",
       "subregion": "Western Asia",
       "waehrung": "ILS",
-      "bipUsd": 610778,
+      "bipUsd": 616595,
       "einwohner": 10122800,
       "schuldenquote": {
-        "wert": 67.9,
-        "jahr": 2025
+        "wert": 68.8,
+        "jahr": 2026
       },
       "durchschnittsgehalt": {
         "wert": 57426,
         "jahr": 2025
       },
       "bneProKopf": {
-        "wert": 56180,
+        "wert": 56630,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 59717,
+        "wert": 60286,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -3275,11 +3282,11 @@
       "region": "Europe",
       "subregion": "Southern Europe",
       "waehrung": "EUR",
-      "bipUsd": 2551557,
-      "einwohner": 58915656,
+      "bipUsd": 2559415,
+      "einwohner": 58943146,
       "schuldenquote": {
-        "wert": 137.1,
-        "jahr": 2025
+        "wert": 137.9,
+        "jahr": 2026
       },
       "durchschnittsgehalt": {
         "wert": 53864,
@@ -3294,7 +3301,7 @@
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 62803,
+        "wert": 62967,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -3323,8 +3330,8 @@
       "bipUsd": 99774,
       "einwohner": 32711547,
       "schuldenquote": {
-        "wert": 57.1,
-        "jahr": 2025
+        "wert": 57.8,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 2780,
@@ -3356,15 +3363,15 @@
       "bipUsd": 22705,
       "einwohner": 2837077,
       "schuldenquote": {
-        "wert": 66,
-        "jahr": 2025
+        "wert": 64.3,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 7790,
+        "wert": 7840,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 13291,
+        "wert": 13307,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -3389,8 +3396,8 @@
       "bipUsd": 4435163,
       "einwohner": 123366734,
       "schuldenquote": {
-        "wert": 204.8,
-        "jahr": 2025
+        "wert": 199.4,
+        "jahr": 2026
       },
       "durchschnittsgehalt": {
         "wert": 50183,
@@ -3401,7 +3408,7 @@
         "jahr": 2019
       },
       "bneProKopf": {
-        "wert": 38340,
+        "wert": 38430,
         "jahr": 2025
       },
       "bipProKopfKKP": {
@@ -3437,8 +3444,8 @@
       "bipUsd": 61610,
       "einwohner": 11520684,
       "schuldenquote": {
-        "wert": 83.6,
-        "jahr": 2025
+        "wert": 82.5,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 5260,
@@ -3467,14 +3474,14 @@
       "region": "Asia",
       "subregion": "Central Asia",
       "waehrung": "KZT",
-      "bipUsd": 306239,
+      "bipUsd": 306330,
       "einwohner": 20843754,
       "schuldenquote": {
-        "wert": 24.3,
-        "jahr": 2025
+        "wert": 23.8,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 13740,
+        "wert": 13750,
         "jahr": 2025
       },
       "bipProKopfKKP": {
@@ -3503,8 +3510,8 @@
       "bipUsd": 135941,
       "einwohner": 57532493,
       "schuldenquote": {
-        "wert": 71.3,
-        "jahr": 2025
+        "wert": 72.9,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 2200,
@@ -3533,18 +3540,18 @@
       "region": "Oceania",
       "subregion": "Micronesia",
       "waehrung": "AUD",
-      "bipUsd": 349,
+      "bipUsd": 383,
       "einwohner": 136488,
       "schuldenquote": {
-        "wert": 8,
-        "jahr": 2025
+        "wert": 7.7,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 3930,
+        "wert": 3970,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 3937,
+        "wert": 3904,
         "jahr": 2025
       },
       "inflation": {
@@ -3565,8 +3572,8 @@
       "bipUsd": 157209,
       "einwohner": 4865298,
       "schuldenquote": {
-        "wert": 14.6,
-        "jahr": 2025
+        "wert": 26.6,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 41110,
@@ -3598,11 +3605,11 @@
       "bipUsd": 22624,
       "einwohner": 7343064,
       "schuldenquote": {
-        "wert": 39.4,
-        "jahr": 2025
+        "wert": 34,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 2800,
+        "wert": 2820,
         "jahr": 2025
       },
       "bipProKopfKKP": {
@@ -3631,15 +3638,15 @@
       "bipUsd": 18303,
       "einwohner": 7873046,
       "schuldenquote": {
-        "wert": 88.8,
-        "jahr": 2025
+        "wert": 79.8,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 2150,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 10383,
+        "wert": 10412,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -3661,11 +3668,11 @@
       "region": "Europe",
       "subregion": "Northern Europe",
       "waehrung": "EUR",
-      "bipUsd": 48619,
-      "einwohner": 1847785,
+      "bipUsd": 49328,
+      "einwohner": 1852831,
       "schuldenquote": {
-        "wert": 46.9,
-        "jahr": 2025
+        "wert": 47,
+        "jahr": 2026
       },
       "durchschnittsgehalt": {
         "wert": 44709,
@@ -3676,11 +3683,11 @@
         "jahr": 2020
       },
       "bneProKopf": {
-        "wert": 24980,
+        "wert": 25170,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 46137,
+        "wert": 46682,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -3706,18 +3713,19 @@
       "region": "Asia",
       "subregion": "Western Asia",
       "waehrung": "LBP",
+      "bipUsd": 36878,
       "einwohner": 5849421,
       "schuldenquote": {
         "wert": 139.4,
         "jahr": 2025
       },
       "bneProKopf": {
-        "wert": 3560,
-        "jahr": 2024
+        "wert": 5320,
+        "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 11917,
-        "jahr": 2024
+        "wert": 11985,
+        "jahr": 2025
       },
       "arbeitslosenquote": {
         "wert": 11,
@@ -3738,18 +3746,18 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "LSL,ZAR",
-      "bipUsd": 2574,
+      "bipUsd": 2519,
       "einwohner": 2363325,
       "schuldenquote": {
-        "wert": 49.4,
-        "jahr": 2025
+        "wert": 47.5,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 1280,
+        "wert": 1290,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 3184,
+        "wert": 3243,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -3771,18 +3779,18 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "LRD",
-      "bipUsd": 5246,
+      "bipUsd": 5216,
       "einwohner": 5731206,
       "schuldenquote": {
-        "wert": 55.1,
-        "jahr": 2025
+        "wert": 54,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 830,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 1981,
+        "wert": 1982,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -3804,18 +3812,18 @@
       "region": "Africa",
       "subregion": "Northern Africa",
       "waehrung": "LYD",
-      "bipUsd": 48099,
+      "bipUsd": 44554,
       "einwohner": 7458555,
       "schuldenquote": {
-        "wert": 153.8,
-        "jahr": 2025
+        "wert": 125.2,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 7250,
+        "wert": 7260,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 16521,
+        "wert": 17247,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -3823,8 +3831,8 @@
         "jahr": 2025
       },
       "inflation": {
-        "wert": 1.8,
-        "jahr": 2025
+        "wert": 2.1,
+        "jahr": 2024
       },
       "geburtenziffer": {
         "wert": 2.3,
@@ -3837,10 +3845,10 @@
       "region": "Europe",
       "subregion": "Western Europe",
       "waehrung": "CHF",
-      "einwohner": 41024,
+      "einwohner": 41057,
       "schuldenquote": {
         "wert": 0.5,
-        "jahr": 2025
+        "jahr": 2026
       },
       "geburtenziffer": {
         "wert": 1.37,
@@ -3853,11 +3861,11 @@
       "region": "Europe",
       "subregion": "Northern Europe",
       "waehrung": "EUR",
-      "bipUsd": 95210,
-      "einwohner": 2888774,
+      "bipUsd": 96175,
+      "einwohner": 2889128,
       "schuldenquote": {
-        "wert": 39.5,
-        "jahr": 2025
+        "wert": 44.7,
+        "jahr": 2026
       },
       "durchschnittsgehalt": {
         "wert": 58112,
@@ -3868,11 +3876,11 @@
         "jahr": 2021
       },
       "bneProKopf": {
-        "wert": 30500,
+        "wert": 30870,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 56838,
+        "wert": 57407,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -3899,10 +3907,10 @@
       "subregion": "Western Europe",
       "waehrung": "EUR",
       "bipUsd": 101158,
-      "einwohner": 686970,
+      "einwohner": 686466,
       "schuldenquote": {
-        "wert": 26.5,
-        "jahr": 2025
+        "wert": 28.5,
+        "jahr": 2026
       },
       "durchschnittsgehalt": {
         "wert": 98530,
@@ -3913,11 +3921,11 @@
         "jahr": 2021
       },
       "bneProKopf": {
-        "wert": 95720,
+        "wert": 95170,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 156542,
+        "wert": 156657,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -3943,14 +3951,14 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "MGA",
-      "bipUsd": 19620,
+      "bipUsd": 19479,
       "einwohner": 32740678,
       "schuldenquote": {
-        "wert": 47.7,
-        "jahr": 2025
+        "wert": 49.8,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 560,
+        "wert": 550,
         "jahr": 2025
       },
       "bipProKopfKKP": {
@@ -3976,18 +3984,18 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "MWK",
-      "bipUsd": 14918,
+      "bipUsd": 14140,
       "einwohner": 22216120,
       "schuldenquote": {
-        "wert": 96.6,
-        "jahr": 2025
+        "wert": 78,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 600,
+        "wert": 590,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 1899,
+        "wert": 1910,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -4009,18 +4017,18 @@
       "region": "Asia",
       "subregion": "South-eastern Asia",
       "waehrung": "MYR",
-      "bipUsd": 472193,
+      "bipUsd": 472731,
       "einwohner": 35977838,
       "schuldenquote": {
-        "wert": 70.5,
-        "jahr": 2025
+        "wert": 69.2,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 12380,
+        "wert": 12400,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 41498,
+        "wert": 41529,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -4042,18 +4050,18 @@
       "region": "Asia",
       "subregion": "Southern Asia",
       "waehrung": "MVR",
-      "bipUsd": 7741,
+      "bipUsd": 7742,
       "einwohner": 529676,
       "schuldenquote": {
-        "wert": 129.4,
-        "jahr": 2025
+        "wert": 130.7,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 12950,
+        "wert": 12990,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 28555,
+        "wert": 28637,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -4075,11 +4083,11 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "XOF",
-      "bipUsd": 30069,
+      "bipUsd": 30134,
       "einwohner": 25198821,
       "schuldenquote": {
-        "wert": 40.3,
-        "jahr": 2025
+        "wert": 39.7,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 1120,
@@ -4108,18 +4116,18 @@
       "region": "Europe",
       "subregion": "Southern Europe",
       "waehrung": "EUR",
-      "bipUsd": 27772,
-      "einwohner": 579704,
+      "bipUsd": 27899,
+      "einwohner": 581252,
       "schuldenquote": {
-        "wert": 46.2,
-        "jahr": 2025
+        "wert": 46.4,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 41440,
+        "wert": 40640,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 72210,
+        "wert": 72347,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -4145,18 +4153,18 @@
       "region": "Oceania",
       "subregion": "Micronesia",
       "waehrung": "USD",
-      "bipUsd": 308,
+      "bipUsd": 303,
       "einwohner": 36282,
       "schuldenquote": {
-        "wert": 8.8,
-        "jahr": 2025
+        "wert": 13.9,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 9710,
+        "wert": 10010,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 8964,
+        "wert": 8867,
         "jahr": 2025
       },
       "geburtenziffer": {
@@ -4177,18 +4185,18 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "MRU",
-      "bipUsd": 11680,
+      "bipUsd": 12358,
       "einwohner": 5315065,
       "schuldenquote": {
-        "wert": 40.4,
-        "jahr": 2025
+        "wert": 38.3,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 2210,
+        "wert": 2230,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 7676,
+        "wert": 7614,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -4210,18 +4218,18 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "MUR",
-      "bipUsd": 16158,
+      "bipUsd": 17617,
       "einwohner": 1243741,
       "schuldenquote": {
-        "wert": 86.8,
-        "jahr": 2025
+        "wert": 87.6,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 14040,
+        "wert": 15080,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 33667,
+        "wert": 36239,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -4250,22 +4258,22 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "MXN",
-      "bipUsd": 1832641,
+      "bipUsd": 1835039,
       "einwohner": 131946900,
       "schuldenquote": {
-        "wert": 61.7,
-        "jahr": 2025
+        "wert": 62.1,
+        "jahr": 2026
       },
       "durchschnittsgehalt": {
         "wert": 24463,
         "jahr": 2025
       },
       "bneProKopf": {
-        "wert": 13730,
+        "wert": 13720,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 25868,
+        "wert": 25902,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -4287,18 +4295,18 @@
       "region": "Oceania",
       "subregion": "Micronesia",
       "waehrung": "USD",
-      "bipUsd": 502,
+      "bipUsd": 515,
       "einwohner": 113683,
       "schuldenquote": {
-        "wert": 8.8,
-        "jahr": 2025
+        "wert": 7.7,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 4760,
+        "wert": 4810,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 4604,
+        "wert": 4678,
         "jahr": 2025
       },
       "inflation": {
@@ -4316,6 +4324,7 @@
       "region": "Europe",
       "subregion": "Western Europe",
       "waehrung": "EUR",
+      "bipUsd": 11975,
       "einwohner": 38341,
       "geburtenziffer": {
         "wert": 2.1,
@@ -4329,17 +4338,17 @@
       "subregion": "Eastern Asia",
       "waehrung": "MNT",
       "bipUsd": 25369,
-      "einwohner": 3568978,
+      "einwohner": 3572835,
       "schuldenquote": {
-        "wert": 45,
-        "jahr": 2025
+        "wert": 44.1,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 6210,
+        "wert": 6300,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 20798,
+        "wert": 20775,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -4361,18 +4370,18 @@
       "region": "Europe",
       "subregion": "Southern Europe",
       "waehrung": "EUR",
-      "bipUsd": 9233,
-      "einwohner": 623129,
+      "bipUsd": 9344,
+      "einwohner": 623115,
       "schuldenquote": {
-        "wert": 63.5,
-        "jahr": 2025
+        "wert": 66.8,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 14150,
+        "wert": 14270,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 35423,
+        "wert": 35850,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -4401,18 +4410,18 @@
       "region": "Africa",
       "subregion": "Northern Africa",
       "waehrung": "MAD",
-      "bipUsd": 182374,
+      "bipUsd": 183973,
       "einwohner": 38430770,
       "schuldenquote": {
         "wert": 66.6,
-        "jahr": 2025
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 4360,
+        "wert": 4400,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 11112,
+        "wert": 11215,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -4434,18 +4443,18 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "MZN",
-      "bipUsd": 22338,
+      "bipUsd": 23538,
       "einwohner": 35631653,
       "schuldenquote": {
-        "wert": 90.3,
-        "jahr": 2025
+        "wert": 91,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 570,
+        "wert": 590,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 1698,
+        "wert": 1704,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -4467,14 +4476,14 @@
       "region": "Asia",
       "subregion": "South-eastern Asia",
       "waehrung": "MMK",
-      "bipUsd": 81666,
+      "bipUsd": 84502,
       "einwohner": 54850648,
       "schuldenquote": {
-        "wert": 51.9,
-        "jahr": 2025
+        "wert": 53.3,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 1320,
+        "wert": 1350,
         "jahr": 2025
       },
       "bipProKopfKKP": {
@@ -4504,7 +4513,7 @@
       "einwohner": 3092816,
       "schuldenquote": {
         "wert": 67.5,
-        "jahr": 2025
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 4340,
@@ -4536,8 +4545,8 @@
       "bipUsd": 176,
       "einwohner": 12025,
       "schuldenquote": {
-        "wert": 12.2,
-        "jahr": 2025
+        "wert": 2.6,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 20690,
@@ -4561,8 +4570,8 @@
       "bipUsd": 45490,
       "einwohner": 29618118,
       "schuldenquote": {
-        "wert": 47.4,
-        "jahr": 2025
+        "wert": 49.4,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 1570,
@@ -4591,11 +4600,11 @@
       "region": "Europe",
       "subregion": "Western Europe",
       "waehrung": "EUR",
-      "bipUsd": 1332768,
-      "einwohner": 18087633,
+      "bipUsd": 1322735,
+      "einwohner": 18087118,
       "schuldenquote": {
-        "wert": 44.7,
-        "jahr": 2025
+        "wert": 45.4,
+        "jahr": 2026
       },
       "durchschnittsgehalt": {
         "wert": 80136,
@@ -4606,11 +4615,11 @@
         "jahr": 2023
       },
       "bneProKopf": {
-        "wert": 68530,
+        "wert": 68490,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 87320,
+        "wert": 86665,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -4636,10 +4645,11 @@
       "region": "Oceania",
       "subregion": "Melanesia",
       "waehrung": "XPF",
+      "bipUsd": 8643,
       "einwohner": 295333,
       "bneProKopf": {
-        "wert": 30070,
-        "jahr": 2024
+        "wert": 30540,
+        "jahr": 2025
       },
       "arbeitslosenquote": {
         "wert": 11.2,
@@ -4659,8 +4669,8 @@
       "bipUsd": 264057,
       "einwohner": 5324700,
       "schuldenquote": {
-        "wert": 54.7,
-        "jahr": 2025
+        "wert": 57.1,
+        "jahr": 2026
       },
       "durchschnittsgehalt": {
         "wert": 60896,
@@ -4671,7 +4681,7 @@
         "jahr": 2018
       },
       "bneProKopf": {
-        "wert": 46630,
+        "wert": 48520,
         "jahr": 2025
       },
       "bipProKopfKKP": {
@@ -4700,8 +4710,8 @@
       "bipUsd": 22237,
       "einwohner": 7007502,
       "schuldenquote": {
-        "wert": 34.6,
-        "jahr": 2025
+        "wert": 31.7,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 2850,
@@ -4730,18 +4740,18 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "XOF",
-      "bipUsd": 21646,
+      "bipUsd": 21230,
       "einwohner": 27917831,
       "schuldenquote": {
-        "wert": 45.5,
-        "jahr": 2025
+        "wert": 46.3,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 750,
+        "wert": 740,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 2177,
+        "wert": 2175,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -4766,8 +4776,8 @@
       "bipUsd": 290794,
       "einwohner": 237527782,
       "schuldenquote": {
-        "wert": 36.1,
-        "jahr": 2025
+        "wert": 34.6,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 1360,
@@ -4822,18 +4832,18 @@
       "region": "Europe",
       "subregion": "Southern Europe",
       "waehrung": "MKD",
-      "bipUsd": 19101,
-      "einwohner": 1820909,
+      "bipUsd": 20222,
+      "einwohner": 1820509,
       "schuldenquote": {
-        "wert": 52.6,
-        "jahr": 2025
+        "wert": 53.8,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 9490,
+        "wert": 10220,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 28029,
+        "wert": 29683,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -4858,8 +4868,8 @@
       "bipUsd": 530756,
       "einwohner": 5610870,
       "schuldenquote": {
-        "wert": 54,
-        "jahr": 2025
+        "wert": 40,
+        "jahr": 2026
       },
       "durchschnittsgehalt": {
         "wert": 73462,
@@ -4870,7 +4880,7 @@
         "jahr": 2022
       },
       "bneProKopf": {
-        "wert": 97310,
+        "wert": 97230,
         "jahr": 2025
       },
       "bipProKopfKKP": {
@@ -4900,18 +4910,18 @@
       "region": "Asia",
       "subregion": "Western Asia",
       "waehrung": "OMR",
-      "bipUsd": 109605,
+      "bipUsd": 109727,
       "einwohner": 5494691,
       "schuldenquote": {
-        "wert": 34.7,
-        "jahr": 2025
+        "wert": 31.1,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 19520,
-        "jahr": 2024
+        "wert": 19510,
+        "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 42295,
+        "wert": 42248,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -4933,18 +4943,18 @@
       "region": "Asia",
       "subregion": "Southern Asia",
       "waehrung": "PKR",
-      "bipUsd": 407307,
+      "bipUsd": 408629,
       "einwohner": 255219554,
       "schuldenquote": {
-        "wert": 72.8,
-        "jahr": 2025
+        "wert": 69.8,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 1500,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 6573,
+        "wert": 6577,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -4966,18 +4976,18 @@
       "region": "Oceania",
       "subregion": "Micronesia",
       "waehrung": "USD",
-      "bipUsd": 345,
+      "bipUsd": 352,
       "einwohner": 17663,
       "schuldenquote": {
-        "wert": 52.8,
-        "jahr": 2025
+        "wert": 53.8,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 19890,
+        "wert": 20010,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 23052,
+        "wert": 22978,
         "jahr": 2025
       },
       "inflation": {
@@ -4995,18 +5005,18 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "PAB,USD",
-      "bipUsd": 90463,
+      "bipUsd": 90699,
       "einwohner": 4571189,
       "schuldenquote": {
-        "wert": 56.6,
-        "jahr": 2025
+        "wert": 56.4,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 19140,
+        "wert": 19100,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 43902,
+        "wert": 43913,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -5028,18 +5038,18 @@
       "region": "Oceania",
       "subregion": "Melanesia",
       "waehrung": "PGK",
-      "bipUsd": 32499,
+      "bipUsd": 33106,
       "einwohner": 10762817,
       "schuldenquote": {
-        "wert": 51.6,
-        "jahr": 2025
+        "wert": 46.8,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 2890,
+        "wert": 3020,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 5215,
+        "wert": 5243,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -5064,8 +5074,8 @@
       "bipUsd": 49278,
       "einwohner": 7013078,
       "schuldenquote": {
-        "wert": 38.2,
-        "jahr": 2025
+        "wert": 36.6,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 6750,
@@ -5097,11 +5107,11 @@
       "bipUsd": 334855,
       "einwohner": 34576665,
       "schuldenquote": {
-        "wert": 30.1,
-        "jahr": 2025
+        "wert": 28.6,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 8430,
+        "wert": 8420,
         "jahr": 2025
       },
       "bipProKopfKKP": {
@@ -5130,8 +5140,8 @@
       "bipUsd": 487086,
       "einwohner": 116786962,
       "schuldenquote": {
-        "wert": 59.1,
-        "jahr": 2025
+        "wert": 60.5,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 4850,
@@ -5167,11 +5177,11 @@
       "region": "Europe",
       "subregion": "Eastern Europe",
       "waehrung": "PLN",
-      "bipUsd": 1035492,
-      "einwohner": 36435861,
+      "bipUsd": 1041178,
+      "einwohner": 36415130,
       "schuldenquote": {
-        "wert": 59.7,
-        "jahr": 2025
+        "wert": 66.6,
+        "jahr": 2026
       },
       "durchschnittsgehalt": {
         "wert": 49074,
@@ -5182,11 +5192,11 @@
         "jahr": 2016
       },
       "bneProKopf": {
-        "wert": 25520,
+        "wert": 25670,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 54262,
+        "wert": 54591,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -5212,11 +5222,11 @@
       "region": "Europe",
       "subregion": "Southern Europe",
       "waehrung": "EUR",
-      "bipUsd": 346640,
-      "einwohner": 10804871,
+      "bipUsd": 348643,
+      "einwohner": 11405627,
       "schuldenquote": {
-        "wert": 89.7,
-        "jahr": 2025
+        "wert": 85.1,
+        "jahr": 2026
       },
       "durchschnittsgehalt": {
         "wert": 44937,
@@ -5227,11 +5237,11 @@
         "jahr": 2020
       },
       "bneProKopf": {
-        "wert": 29930,
+        "wert": 28330,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 53146,
+        "wert": 50637,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -5260,8 +5270,8 @@
       "bipUsd": 129368,
       "einwohner": 3184835,
       "schuldenquote": {
-        "wert": 17.6,
-        "jahr": 2025
+        "wert": 18.2,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 27320,
@@ -5287,17 +5297,17 @@
       "subregion": "Western Asia",
       "waehrung": "QAR",
       "bipUsd": 215560,
-      "einwohner": 2972215,
+      "einwohner": 2873401,
       "schuldenquote": {
-        "wert": 42.5,
-        "jahr": 2025
+        "wert": 46.4,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 74330,
+        "wert": 77260,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 128883,
+        "wert": 133383,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -5319,11 +5329,11 @@
       "region": "Asia",
       "subregion": "Eastern Asia",
       "waehrung": "KRW",
-      "bipUsd": 1872375,
+      "bipUsd": 1881748,
       "einwohner": 51684564,
       "schuldenquote": {
-        "wert": 52.4,
-        "jahr": 2025
+        "wert": 47.3,
+        "jahr": 2026
       },
       "durchschnittsgehalt": {
         "wert": 61259,
@@ -5334,11 +5344,11 @@
         "jahr": 2023
       },
       "bneProKopf": {
-        "wert": 37880,
+        "wert": 37960,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 63125,
+        "wert": 63441,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -5361,17 +5371,17 @@
       "subregion": "Eastern Europe",
       "waehrung": "MDL",
       "bipUsd": 20352,
-      "einwohner": 2360527,
+      "einwohner": 2377108,
       "schuldenquote": {
-        "wert": 39.2,
-        "jahr": 2025
+        "wert": 41.8,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 8050,
+        "wert": 8000,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 19996,
+        "wert": 19856,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -5400,18 +5410,18 @@
       "region": "Europe",
       "subregion": "Eastern Europe",
       "waehrung": "RON",
-      "bipUsd": 428678,
-      "einwohner": 19020271,
+      "bipUsd": 431700,
+      "einwohner": 19042237,
       "schuldenquote": {
-        "wert": 60.4,
-        "jahr": 2025
+        "wert": 62.6,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 20190,
+        "wert": 20250,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 50895,
+        "wert": 51195,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -5440,8 +5450,8 @@
       "bipUsd": 2561310,
       "einwohner": 143513328,
       "schuldenquote": {
-        "wert": 16.6,
-        "jahr": 2025
+        "wert": 19.3,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 15960,
@@ -5473,8 +5483,8 @@
       "bipUsd": 16372,
       "einwohner": 14569341,
       "schuldenquote": {
-        "wert": 64.7,
-        "jahr": 2025
+        "wert": 63.4,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 1150,
@@ -5517,18 +5527,18 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "XCD",
-      "bipUsd": 1184,
+      "bipUsd": 1174,
       "einwohner": 46922,
       "schuldenquote": {
-        "wert": 58.7,
-        "jahr": 2025
+        "wert": 65.1,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 24530,
+        "wert": 24370,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 36777,
+        "wert": 36574,
         "jahr": 2025
       },
       "inflation": {
@@ -5549,8 +5559,8 @@
       "bipUsd": 2656,
       "einwohner": 180149,
       "schuldenquote": {
-        "wert": 76.8,
-        "jahr": 2025
+        "wert": 78.1,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 13410,
@@ -5598,18 +5608,18 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "XCD",
-      "bipUsd": 1255,
+      "bipUsd": 1196,
       "einwohner": 99924,
       "schuldenquote": {
-        "wert": 107.7,
-        "jahr": 2025
+        "wert": 111.6,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 12000,
+        "wert": 11450,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 22799,
+        "wert": 22634,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -5634,8 +5644,8 @@
       "bipUsd": 1288,
       "einwohner": 219306,
       "schuldenquote": {
-        "wert": 21.2,
-        "jahr": 2025
+        "wert": 18.6,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 5640,
@@ -5666,8 +5676,8 @@
       "waehrung": "EUR",
       "einwohner": 34109,
       "schuldenquote": {
-        "wert": 59.8,
-        "jahr": 2025
+        "wert": 56.8,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 53910,
@@ -5692,14 +5702,14 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "STN",
-      "bipUsd": 981,
+      "bipUsd": 972,
       "einwohner": 240254,
       "schuldenquote": {
-        "wert": 59.1,
-        "jahr": 2025
+        "wert": 55.9,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 3800,
+        "wert": 3790,
         "jahr": 2025
       },
       "bipProKopfKKP": {
@@ -5725,18 +5735,18 @@
       "region": "Asia",
       "subregion": "Western Asia",
       "waehrung": "SAR",
-      "bipUsd": 1276943,
+      "bipUsd": 1273555,
       "einwohner": 36973555,
       "schuldenquote": {
-        "wert": 31.8,
-        "jahr": 2025
+        "wert": 35.4,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 36070,
+        "wert": 36060,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 73784,
+        "wert": 73849,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -5758,18 +5768,18 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "XOF",
-      "bipUsd": 37007,
+      "bipUsd": 42486,
       "einwohner": 18931966,
       "schuldenquote": {
         "wert": 127.7,
         "jahr": 2025
       },
       "bneProKopf": {
-        "wert": 1780,
+        "wert": 2040,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 5463,
+        "wert": 6184,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -5791,18 +5801,18 @@
       "region": "Europe",
       "subregion": "Southern Europe",
       "waehrung": "RSD",
-      "bipUsd": 99953,
-      "einwohner": 6549143,
+      "bipUsd": 101547,
+      "einwohner": 6549901,
       "schuldenquote": {
-        "wert": 42.2,
-        "jahr": 2025
+        "wert": 42.9,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 13480,
+        "wert": 13600,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 33910,
+        "wert": 34447,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -5831,8 +5841,8 @@
       "bipUsd": 2387,
       "einwohner": 122730,
       "schuldenquote": {
-        "wert": 51.2,
-        "jahr": 2025
+        "wert": 52.7,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 19200,
@@ -5860,8 +5870,8 @@
       "bipUsd": 7464,
       "einwohner": 8819794,
       "schuldenquote": {
-        "wert": 51.4,
-        "jahr": 2025
+        "wert": 50.1,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 830,
@@ -5893,8 +5903,8 @@
       "bipUsd": 603870,
       "einwohner": 6111175,
       "schuldenquote": {
-        "wert": 165.7,
-        "jahr": 2025
+        "wert": 166.4,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 81760,
@@ -5923,14 +5933,14 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "XCG",
-      "bipUsd": 1888,
+      "bipUsd": 1895,
       "einwohner": 43923,
       "bneProKopf": {
-        "wert": 38950,
-        "jahr": 2024
+        "wert": 41430,
+        "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 56491,
+        "wert": 56545,
         "jahr": 2025
       },
       "geburtenziffer": {
@@ -5945,10 +5955,10 @@
       "subregion": "Eastern Europe",
       "waehrung": "EUR",
       "bipUsd": 154530,
-      "einwohner": 5413813,
+      "einwohner": 5414429,
       "schuldenquote": {
-        "wert": 61.4,
-        "jahr": 2025
+        "wert": 62.2,
+        "jahr": 2026
       },
       "durchschnittsgehalt": {
         "wert": 37832,
@@ -5959,11 +5969,11 @@
         "jahr": 2021
       },
       "bneProKopf": {
-        "wert": 26410,
+        "wert": 26670,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 49309,
+        "wert": 49303,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -5989,11 +5999,11 @@
       "region": "Europe",
       "subregion": "Southern Europe",
       "waehrung": "EUR",
-      "bipUsd": 79648,
-      "einwohner": 2130986,
+      "bipUsd": 80422,
+      "einwohner": 2132979,
       "schuldenquote": {
-        "wert": 65.1,
-        "jahr": 2025
+        "wert": 63.5,
+        "jahr": 2026
       },
       "durchschnittsgehalt": {
         "wert": 63376,
@@ -6008,7 +6018,7 @@
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 59245,
+        "wert": 59764,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -6037,8 +6047,8 @@
       "bipUsd": 1750,
       "einwohner": 838645,
       "schuldenquote": {
-        "wert": 29.6,
-        "jahr": 2025
+        "wert": 32.1,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 2020,
@@ -6067,14 +6077,14 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "SOS",
-      "bipUsd": 12995,
+      "bipUsd": 13234,
       "einwohner": 19654739,
       "bneProKopf": {
-        "wert": 640,
+        "wert": 670,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 1643,
+        "wert": 1659,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -6092,18 +6102,18 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "ZAR",
-      "bipUsd": 427184,
+      "bipUsd": 449658,
       "einwohner": 64747319,
       "schuldenquote": {
-        "wert": 78.4,
-        "jahr": 2025
+        "wert": 78,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 6270,
+        "wert": 6580,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 15906,
+        "wert": 16540,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -6134,8 +6144,8 @@
       "waehrung": "SSP",
       "einwohner": 12188788,
       "schuldenquote": {
-        "wert": 64.2,
-        "jahr": 2025
+        "wert": 43.2,
+        "jahr": 2026
       },
       "arbeitslosenquote": {
         "wert": 12.4,
@@ -6156,11 +6166,11 @@
       "region": "Europe",
       "subregion": "Southern Europe",
       "waehrung": "EUR",
-      "bipUsd": 1906453,
-      "einwohner": 49355143,
+      "bipUsd": 1909685,
+      "einwohner": 49359198,
       "schuldenquote": {
-        "wert": 100.5,
-        "jahr": 2025
+        "wert": 97.6,
+        "jahr": 2026
       },
       "durchschnittsgehalt": {
         "wert": 57779,
@@ -6171,11 +6181,11 @@
         "jahr": 2021
       },
       "bneProKopf": {
-        "wert": 37120,
+        "wert": 37230,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 59868,
+        "wert": 59964,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -6204,8 +6214,8 @@
       "bipUsd": 108825,
       "einwohner": 21756000,
       "schuldenquote": {
-        "wert": 96.8,
-        "jahr": 2025
+        "wert": 95.2,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 4670,
@@ -6266,8 +6276,8 @@
       "bipUsd": 60163,
       "einwohner": 51662147,
       "schuldenquote": {
-        "wert": 204.4,
-        "jahr": 2025
+        "wert": 334.4,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 900,
@@ -6296,18 +6306,18 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "SRD",
-      "bipUsd": 4524,
+      "bipUsd": 4745,
       "einwohner": 639850,
       "schuldenquote": {
-        "wert": 96.9,
-        "jahr": 2025
+        "wert": 85.1,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 6140,
+        "wert": 6260,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 22652,
+        "wert": 22992,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -6336,22 +6346,22 @@
       "region": "Europe",
       "subregion": "Northern Europe",
       "waehrung": "SEK",
-      "bipUsd": 668999,
+      "bipUsd": 676540,
       "einwohner": 10596620,
       "schuldenquote": {
-        "wert": 34.5,
-        "jahr": 2025
+        "wert": 35.1,
+        "jahr": 2026
       },
       "durchschnittsgehalt": {
         "wert": 61443,
         "jahr": 2025
       },
       "bneProKopf": {
-        "wert": 63010,
+        "wert": 63620,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 72529,
+        "wert": 73347,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -6378,21 +6388,21 @@
       "subregion": "Western Europe",
       "waehrung": "CHF",
       "bipUsd": 1043530,
-      "einwohner": 9092436,
+      "einwohner": 9087659,
       "schuldenquote": {
-        "wert": 40.1,
-        "jahr": 2025
+        "wert": 38.3,
+        "jahr": 2026
       },
       "durchschnittsgehalt": {
         "wert": 92285,
         "jahr": 2025
       },
       "bneProKopf": {
-        "wert": 110330,
+        "wert": 107200,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 102513,
+        "wert": 102567,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -6414,13 +6424,13 @@
       "region": "Asia",
       "subregion": "Western Asia",
       "waehrung": "SYP",
-      "einwohner": 25620427,
+      "einwohner": 25731836,
       "schuldenquote": {
         "wert": 30,
         "jahr": 2010
       },
       "bneProKopf": {
-        "wert": 720,
+        "wert": 750,
         "jahr": 2022
       },
       "bipProKopfKKP": {
@@ -6447,8 +6457,8 @@
       "subregion": "Eastern Asia",
       "waehrung": "TWD",
       "schuldenquote": {
-        "wert": 23.6,
-        "jahr": 2025
+        "wert": 21.1,
+        "jahr": 2026
       }
     },
     "TJK": {
@@ -6460,8 +6470,8 @@
       "bipUsd": 17661,
       "einwohner": 10786734,
       "schuldenquote": {
-        "wert": 18.6,
-        "jahr": 2025
+        "wert": 18.3,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 2080,
@@ -6490,14 +6500,14 @@
       "region": "Asia",
       "subregion": "South-eastern Asia",
       "waehrung": "THB",
-      "bipUsd": 577010,
+      "bipUsd": 576950,
       "einwohner": 71619863,
       "schuldenquote": {
-        "wert": 64.7,
-        "jahr": 2025
+        "wert": 67.2,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 7690,
+        "wert": 7680,
         "jahr": 2025
       },
       "bipProKopfKKP": {
@@ -6523,18 +6533,18 @@
       "region": "Asia",
       "subregion": "South-eastern Asia",
       "waehrung": "USD",
-      "bipUsd": 1902,
+      "bipUsd": 2001,
       "einwohner": 1418517,
       "schuldenquote": {
-        "wert": 13.3,
-        "jahr": 2025
+        "wert": 13.9,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 1510,
+        "wert": 1620,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 4809,
+        "wert": 4923,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -6559,8 +6569,8 @@
       "bipUsd": 11890,
       "einwohner": 8591626,
       "schuldenquote": {
-        "wert": 64.9,
-        "jahr": 2025
+        "wert": 64.7,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 1350,
@@ -6596,18 +6606,18 @@
       "region": "Oceania",
       "subregion": "Polynesia",
       "waehrung": "TOP",
-      "bipUsd": 679,
+      "bipUsd": 684,
       "einwohner": 103742,
       "schuldenquote": {
-        "wert": 26.9,
-        "jahr": 2025
+        "wert": 24,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 6840,
+        "wert": 7130,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 8675,
+        "wert": 8832,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -6629,18 +6639,18 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "TTD",
-      "bipUsd": 25943,
+      "bipUsd": 25926,
       "einwohner": 1367764,
       "schuldenquote": {
-        "wert": 84,
-        "jahr": 2025
+        "wert": 84.6,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 18550,
+        "wert": 18680,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 37121,
+        "wert": 37335,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -6662,14 +6672,14 @@
       "region": "Africa",
       "subregion": "Northern Africa",
       "waehrung": "TND",
-      "bipUsd": 57503,
+      "bipUsd": 57279,
       "einwohner": 12348573,
       "schuldenquote": {
-        "wert": 81.7,
-        "jahr": 2025
+        "wert": 86.1,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 4300,
+        "wert": 4280,
         "jahr": 2025
       },
       "bipProKopfKKP": {
@@ -6695,22 +6705,22 @@
       "region": "Asia",
       "subregion": "Western Asia",
       "waehrung": "TRY",
-      "bipUsd": 1597293,
+      "bipUsd": 1602860,
       "einwohner": 85878556,
       "schuldenquote": {
-        "wert": 23.7,
-        "jahr": 2025
+        "wert": 22.5,
+        "jahr": 2026
       },
       "durchschnittsgehalt": {
         "wert": 57275,
         "jahr": 2024
       },
       "bneProKopf": {
-        "wert": 16300,
+        "wert": 16350,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 45288,
+        "wert": 45446,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -6739,8 +6749,8 @@
       "bipUsd": 49829,
       "einwohner": 7618847,
       "schuldenquote": {
-        "wert": 3.1,
-        "jahr": 2025
+        "wert": 2.9,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 6340,
@@ -6765,14 +6775,15 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "USD",
+      "bipUsd": 1839,
       "einwohner": 46855,
       "bneProKopf": {
-        "wert": 36760,
-        "jahr": 2024
+        "wert": 39020,
+        "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 38010,
-        "jahr": 2024
+        "wert": 40515,
+        "jahr": 2025
       },
       "geburtenziffer": {
         "wert": 1.45,
@@ -6785,18 +6796,18 @@
       "region": "Oceania",
       "subregion": "Polynesia",
       "waehrung": "AUD",
-      "bipUsd": 57,
+      "bipUsd": 70,
       "einwohner": 9492,
       "schuldenquote": {
-        "wert": 2.8,
-        "jahr": 2025
+        "wert": 2.5,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 9780,
+        "wert": 9700,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 6759,
+        "wert": 7263,
         "jahr": 2025
       },
       "geburtenziffer": {
@@ -6813,8 +6824,8 @@
       "bipUsd": 61986,
       "einwohner": 51384894,
       "schuldenquote": {
-        "wert": 53.2,
-        "jahr": 2025
+        "wert": 55.1,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 1120,
@@ -6846,11 +6857,11 @@
       "bipUsd": 214233,
       "einwohner": 38980376,
       "schuldenquote": {
-        "wert": 107.1,
-        "jahr": 2025
+        "wert": 111.8,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 5510,
+        "wert": 5530,
         "jahr": 2025
       },
       "bipProKopfKKP": {
@@ -6876,18 +6887,19 @@
       "region": "Asia",
       "subregion": "Western Asia",
       "waehrung": "AED",
+      "bipUsd": 614398,
       "einwohner": 11513149,
       "schuldenquote": {
-        "wert": 33.9,
-        "jahr": 2025
+        "wert": 32.8,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 51550,
-        "jahr": 2024
+        "wert": 56770,
+        "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 79344,
-        "jahr": 2024
+        "wert": 84730,
+        "jahr": 2025
       },
       "arbeitslosenquote": {
         "wert": 2.2,
@@ -6908,11 +6920,11 @@
       "region": "Europe",
       "subregion": "Northern Europe",
       "waehrung": "GBP",
-      "bipUsd": 4002588,
-      "einwohner": 69487000,
+      "bipUsd": 4008819,
+      "einwohner": 69502000,
       "schuldenquote": {
-        "wert": 102.1,
-        "jahr": 2025
+        "wert": 102,
+        "jahr": 2026
       },
       "durchschnittsgehalt": {
         "wert": 66299,
@@ -6923,11 +6935,11 @@
         "jahr": 2017
       },
       "bneProKopf": {
-        "wert": 54550,
+        "wert": 54420,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 64606,
+        "wert": 64693,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -6949,11 +6961,11 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "TZS",
-      "bipUsd": 90143,
+      "bipUsd": 95897,
       "einwohner": 70545865,
       "schuldenquote": {
-        "wert": 49.8,
-        "jahr": 2025
+        "wert": 48.1,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 1270,
@@ -6992,8 +7004,8 @@
       "bipUsd": 30769700,
       "einwohner": 341784857,
       "schuldenquote": {
-        "wert": 124.4,
-        "jahr": 2025
+        "wert": 126.8,
+        "jahr": 2026
       },
       "durchschnittsgehalt": {
         "wert": 86977,
@@ -7004,7 +7016,7 @@
         "jahr": 2022
       },
       "bneProKopf": {
-        "wert": 88810,
+        "wert": 89200,
         "jahr": 2025
       },
       "bipProKopfKKP": {
@@ -7050,14 +7062,14 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "waehrung": "UYU",
-      "bipUsd": 85348,
+      "bipUsd": 85347,
       "einwohner": 3384688,
       "schuldenquote": {
-        "wert": 65.6,
-        "jahr": 2025
+        "wert": 67.7,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 24020,
+        "wert": 23860,
         "jahr": 2025
       },
       "bipProKopfKKP": {
@@ -7083,18 +7095,18 @@
       "region": "Asia",
       "subregion": "Central Asia",
       "waehrung": "UZS",
-      "bipUsd": 147038,
+      "bipUsd": 169072,
       "einwohner": 37053428,
       "schuldenquote": {
-        "wert": 28.6,
-        "jahr": 2025
+        "wert": 27.6,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 3670,
+        "wert": 4200,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 13601,
+        "wert": 15609,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -7116,18 +7128,18 @@
       "region": "Oceania",
       "subregion": "Melanesia",
       "waehrung": "VUV",
-      "bipUsd": 1354,
+      "bipUsd": 1344,
       "einwohner": 335169,
       "schuldenquote": {
-        "wert": 36.2,
-        "jahr": 2025
+        "wert": 36.6,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 4410,
+        "wert": 4400,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 4525,
+        "wert": 4552,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -7163,6 +7175,10 @@
         "wert": 5.3,
         "jahr": 2025
       },
+      "inflation": {
+        "wert": 252,
+        "jahr": 2025
+      },
       "geburtenziffer": {
         "wert": 2.08,
         "jahr": 2024
@@ -7177,8 +7193,8 @@
       "bipUsd": 514697,
       "einwohner": 101598527,
       "schuldenquote": {
-        "wert": 30.5,
-        "jahr": 2025
+        "wert": 28.3,
+        "jahr": 2026
       },
       "bneProKopf": {
         "wert": 4970,
@@ -7241,18 +7257,18 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "ZMW",
-      "bipUsd": 28880,
+      "bipUsd": 31278,
       "einwohner": 21913874,
       "schuldenquote": {
-        "wert": 100.6,
-        "jahr": 2025
+        "wert": 82.1,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 1200,
+        "wert": 1230,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 4379,
+        "wert": 4448,
         "jahr": 2025
       },
       "arbeitslosenquote": {
@@ -7274,18 +7290,18 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "waehrung": "ZWG",
-      "bipUsd": 51216,
+      "bipUsd": 48764,
       "einwohner": 16950795,
       "schuldenquote": {
-        "wert": 38,
-        "jahr": 2025
+        "wert": 33.5,
+        "jahr": 2026
       },
       "bneProKopf": {
-        "wert": 2660,
+        "wert": 2630,
         "jahr": 2025
       },
       "bipProKopfKKP": {
-        "wert": 6470,
+        "wert": 6485,
         "jahr": 2025
       },
       "arbeitslosenquote": {
