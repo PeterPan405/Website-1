@@ -3634,13 +3634,12 @@
     },
     {
       "stelle": 5,
-      "datei": "",
-      "titel": "Kurs: bitcoin",
-      "seite": "",
-      "lizenz": "Kursgrafik",
-      "urheber": "",
-      "suche": "von Hand: Kursverlauf",
-      "kurs": "bitcoin"
+      "datei": "2027-01-01-5-5a4b00d0.jpg",
+      "titel": "File:Bitcoin ATM Sign (48206534512).jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Bitcoin_ATM_Sign_(48206534512).jpg",
+      "lizenz": "CC BY 2.0",
+      "urheber": "Ajay Suresh from New York, NY, USA",
+      "suche": "von Hand gewählt"
     }
   ]
 }
