@@ -276,12 +276,26 @@ function muster<A extends Zahlenkarte['art']>(art: A) {
     Italien: 'ITA',
     Griechenland: 'GRC',
   }
-  for (const z of k.zeilen)
+  for (const z of k.zeilen) {
+    /*
+      Zum Jahreswechsel zieht der IWF-Bestand ein Jahr weiter (am 01.01.2027
+      auf 2026). Die Musterkarte zeigt 2025 und bleibt dabei richtig – wie
+      „ALT“ in `instagram-zahlenkarte.test.ts`. Ein fehlender Wert oder ein
+      abweichender für 2025 bleibt rot.
+    */
+    const q = laender[code[z.name]]?.schuldenquote
+    if (q && q.jahr > 2025) {
+      console.log(
+        `ALT  Ampel: ${z.name} ${z.wert} % – der Bestand zeigt inzwischen ${q.jahr}`
+      )
+      continue
+    }
     pruefe(
       `Ampel: ${z.name} ${z.wert} %`,
       laender[code[z.name]].schuldenquote.wert === z.wert &&
         laender[code[z.name]].schuldenquote.jahr === 2025
     )
+  }
   const rot = k.zeilen.filter((z) => ampelFarbe(k, z.wert) === 'rot').length
   pruefe(
     'Ampel: „Vier über 90 %“',

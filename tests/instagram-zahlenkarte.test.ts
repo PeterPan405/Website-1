@@ -109,7 +109,7 @@ const HEUTE = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Berlin' }).fo
   new Date()
 )
 const BESTANDSPRUEFUNG =
-  /wie im Bestand|Platz \d|Länder mit Wert|Spitzenreiter|Länderschnitt|Schlusslicht|seit Jahresbeginn/
+  /wie im Bestand|Platz \d|Länder mit Wert|Spitzenreiter|Länderschnitt|Schlusslicht|seit Jahresbeginn|höchste Wert für|der niedrigste$/
 let stand: string | null = null
 function karteVom(datum: string) {
   stand = datum
