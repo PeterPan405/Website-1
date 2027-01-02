@@ -3662,13 +3662,22 @@
       "suche": "press conference deepcat:\"Donald Trump\""
     },
     {
-      "stelle": 6,
-      "datei": "2027-01-02-6-859cc3e3.jpg",
-      "titel": "File:Tel Aviv Stock Exchange - New Building Lobby 2.jpg",
-      "seite": "https://commons.wikimedia.org/wiki/File:Tel_Aviv_Stock_Exchange_-_New_Building_Lobby_2.jpg",
+      "stelle": 2,
+      "datei": "2027-01-02-2-8d806c64.jpg",
+      "titel": "File:Tanjung Priok container terminal 2006.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Tanjung_Priok_container_terminal_2006.jpg",
       "lizenz": "CC BY-SA 4.0",
-      "urheber": "Yaniv Morozovsky",
-      "suche": "Tel Aviv Stock Exchange"
+      "urheber": "Niels Johannes",
+      "suche": "von Hand gewählt"
+    },
+    {
+      "stelle": 6,
+      "datei": "2027-01-02-6-6a4699ce.jpg",
+      "titel": "File:Aerial Closeup of the Pentagon, May 11, 2021.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Aerial_Closeup_of_the_Pentagon,_May_11,_2021.jpg",
+      "lizenz": "Public domain",
+      "urheber": "Air Force Staff Sgt. Brittany A. Chase, DOD",
+      "suche": "von Hand gewählt"
     }
   ]
 }
