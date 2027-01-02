@@ -101,6 +101,275 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    slug: 'eu-indonesien-handelsabkommen-2027',
+    title: 'EU und Indonesien heben gegenseitige Zölle auf',
+    teaser:
+      'Das Handels- und das Investitionsschutzabkommen zwischen der EU und Indonesien gelten seit dem 1. Januar vorläufig – mit niedrigeren Zöllen auf beiden Seiten.',
+    category: 'Märkte',
+    publishedAt: '2027-01-02T07:50:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Handel', 'EU', 'Indonesien', 'Zölle'],
+    relatedTopics: ['aktien-laender-branchen', 'wie-funktioniert-der-markt'],
+    relatedSymbols: ['euro-stoxx-50'],
+    sources: [
+      {
+        label: 'onvista, News-Ticker vom 01.01.2027, 15:22 Uhr',
+        url: 'https://www.onvista.de/news/2027/01-01-eu-und-indonesien-bauen-zoelle-ab-0-10-26598850',
+      },
+      {
+        label: 'ieu-monitoring.com, Meldung zur Ratsentscheidung vom 18. November 2026',
+        url: 'https://ieu-monitoring.com/editorial/indonesia-eu-council-authorises-signature-and-provisional-application-of-business-deals/1255076/',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Zum Jahreswechsel hat die Europäische Union mit Indonesien ein neues Kapitel im Welthandel aufgeschlagen. Seit dem 1. Januar gelten das Handelsabkommen (CEPA) und ein Investitionsschutzabkommen zwischen beiden Seiten vorläufig – auch wenn die parlamentarischen Verfahren auf EU-Seite noch nicht endgültig abgeschlossen sind.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was sich an den Zöllen ändert',
+      },
+      {
+        type: 'paragraph',
+        text: 'Langfristig sollen bis zu 98,5 Prozent aller Zolllinien wegfallen, 96 Prozent der indonesischen Zölle bereits innerhalb von fünf Jahren. Zölle auf EU-Autoexporte nach Indonesien von derzeit bis zu 50 Prozent sinken im selben Zeitraum auf null. Die EU wiederum baut ihre Zölle auf die meisten indonesischen Waren ab, hält sie aber für Reis, Zucker, Eier, frische Bananen und Ethanol zurück.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Für EU-Agrarexporteure, die jährlich Waren im Wert von rund einer Milliarde Euro nach Indonesien liefern, entfallen die meisten Zölle auf verarbeitete Lebensmittel, Milchprodukte und Fleisch. Zusätzlich sollen 221 geografische Herkunftsbezeichnungen aus der EU in Indonesien geschützt werden.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Warum der Zeitpunkt kein Zufall ist',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der Rat der EU hatte die Unterzeichnung und die vorläufige Anwendung am 18. November 2026 freigegeben, unterschrieben wurde das Abkommen drei Tage später in Brüssel. Indonesien verliert zum 1. Januar 2027 seine Zollvergünstigungen aus dem allgemeinen EU-Präferenzsystem – ein Grund für das Tempo. Die irische Außenministerin Helen McEntee nannte das Abkommen laut ieu-monitoring.com ein Signal, dass die EU offenen Märkten verpflichtet bleibe.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Das beidseitige Handelsvolumen lag 2025 bei rund 29 Milliarden Euro, nach Angaben von onvista ein Zuwachs von mehr als 24 Prozent innerhalb von zehn Jahren. Die EU-Kommission rechnet mittelfristig mit deutlich steigenden Exporten nach Indonesien, auch weil das Land wichtige Rohstoffe für Batterien wie Nickel liefert.',
+      },
+    ],
+  },
+  {
+    slug: 'el-nino-lieferketten-lebensmittelpreise-2027',
+    title: 'El Niño treibt Fracht- und Lebensmittelkosten in die Höhe',
+    teaser:
+      'Das stärkste El Niño seit Beginn der Aufzeichnungen 1950 verknappt Wasser im Panama-Kanal und könnte 2027 Lebensmittel und Fracht spürbar verteuern.',
+    category: 'Märkte',
+    publishedAt: '2027-01-02T07:45:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['El Niño', 'Lieferketten', 'Lebensmittelpreise', 'Rohstoffe'],
+    relatedTopics: ['rohstoffe', 'inflation'],
+    relatedSymbols: ['msci-world'],
+    sources: [
+      {
+        label: 'CNBC, Artikel vom 01.01.2027, 05:01 Uhr',
+        url: 'https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html',
+      },
+      {
+        label: 'World Bank Blogs, Commodity Markets Outlook vom Oktober 2026',
+        url: 'https://blogs.worldbank.org/en/developmenttalk/overlapping-shocks--risks-to-global-food-markets-in-2027',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die Weltorganisation für Meteorologie WMO meldet das nach ihren Messwerten stärkste El Niño seit Beginn der Aufzeichnungen 1950. Generalsekretärin Celeste Saulo sagte laut CNBC, der Organisation gingen für dieses Ereignis die Superlative aus. Zwischen Dezember und Februar lag die Wassertemperatur im tropischen Pazifik rund 3,6 Grad Celsius über dem langjährigen Mittel – der Schwellenwert für ein El Niño liegt bei 0,5 Grad.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Wo es zu trocken und wo zu nass wird',
+      },
+      {
+        type: 'paragraph',
+        text: 'Besonders betroffen von Trockenheit sind nach CNBC das südliche Afrika, Indonesien, Teile Südasiens und Australien. Umgekehrt drohen dem Süden der USA, Ostafrika und Teilen Südamerikas Überflutungen. In Ecuador ist die Zahl der Hochwassertoten nach CNBC-Angaben auf 19 gestiegen, in Brasilien ist die Zuckerproduktion beeinträchtigt. Indiens Inflationsrate liegt den 13. Monat in Folge erhöht.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Der Panama-Kanal als Nadelöhr',
+      },
+      {
+        type: 'paragraph',
+        text: 'Nach dem trockensten November seit Beginn der Aufzeichnungen senkte die Kanalbehörde am 27. Dezember die zulässige Schiffstiefe um einen Fuß. Ein Getreide- oder Düngerschiff muss dadurch laut Gabriel Fuentes von der Norwegian School of Economics bis zu 2.100 Tonnen Ladung vorab löschen, um durchzukommen. Während des El-Niño-Jahres 2023 sank die Zahl der täglichen Durchfahrten von 36 auf 22.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Manche Reedereien zahlen für Vorrang durch den Kanal deutlich mehr: Der Energiekonzern SK Gas bezahlte im August umgerechnet 5,3 Millionen Dollar, üblich sind nach CNBC 400.000 bis 600.000 Dollar. Hapag-Lloyd-Sprecher Nils Haupt rechnet bei Umwegen über das Kap der Guten Hoffnung mit bis zu drei Millionen Dollar Mehrkosten je Fahrt – Kosten, die laut Haupt an Kunden weitergegeben werden dürften.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was das für Lebensmittelpreise bedeutet',
+      },
+      {
+        type: 'paragraph',
+        text: 'JPMorgan-Expertin Sarah Kapnick verweist laut CNBC auf Untersuchungen der Europäischen Zentralbank, wonach ein starkes El Niño globale Lebensmittelpreise um bis zu 9 Prozent treiben kann, mit einem Höhepunkt rund 16 Monate nach Beginn. Die EZB rechnet demnach mit einer Lebensmittelinflation von 3,4 Prozent im dritten Quartal 2027 im Euroraum, nach rund 2,4 Prozent im Dezember. Die Weltbank hatte in ihrem Ausblick vom Oktober 2026 für 2026 einen Anstieg der Lebensmittelpreise um 10 Prozent erwartet, für 2027 um 7 Prozent – mit einem sehr starken El Niño als einem von mehreren Treibern. Andere Institute wie die Bank of England gehen von einem allmählicheren Effekt aus; eine einheitliche Prognose gibt es nicht.',
+      },
+    ],
+  },
+  {
+    slug: 'new-york-gesetz-kuenstliche-intelligenz-2027',
+    title: 'New Yorks Gesetz für Künstliche Intelligenz tritt in Kraft',
+    teaser:
+      'Seit dem 1. Januar müssen große Entwickler Künstlicher Intelligenz in New York Sicherheitsvorfälle binnen 72 Stunden an die Finanzaufsicht melden.',
+    category: 'Steuern & Recht',
+    publishedAt: '2027-01-02T07:40:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 4,
+    tags: ['Künstliche Intelligenz', 'Regulierung', 'New York', 'Technologie'],
+    relatedTopics: ['boerse'],
+    relatedSymbols: ['nasdaq-100'],
+    sources: [
+      {
+        label: 'CNBC, Artikel vom 01.01.2027',
+        url: 'https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html',
+      },
+      {
+        label:
+          'New York State Department of Financial Services, Pressemitteilung vom 21.09.2026',
+        url: 'https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20260921',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'In New York gilt seit dem 1. Januar der RAISE Act, das Responsible AI Safety and Education Act. Große Entwickler sogenannter Frontier-KI-Modelle müssen von nun an kritische Sicherheitsvorfälle melden und ihre Risikoeinschätzungen offenlegen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was das Gesetz verlangt',
+      },
+      {
+        type: 'paragraph',
+        text: 'Kritische Sicherheitsvorfälle müssen Unternehmen binnen 72 Stunden an die neue DIGIT-Stelle der New Yorker Finanzaufsicht DFS melden, bei unmittelbarer physischer Gefahr sogar binnen 24 Stunden. Kalifornien gewährt für vergleichbare Fälle 15 Tage. Zusätzlich müssen große Entwickler laut DFS vierteljährlich Einschätzungen katastrophaler Risiken einreichen und ab dem 1. Januar 2027 alle zwei Jahre eine Offenlegungserklärung veröffentlichen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Wer betroffen ist',
+      },
+      {
+        type: 'paragraph',
+        text: 'Nach CNBC-Angaben haben sich sechs Unternehmen als große Frontier-Entwickler registriert: Anthropic, Google, Meta, Microsoft, OpenAI und SpaceX Super Intelligence, vormals xAI. Gouverneurin Kathy Hochul bezeichnete das Gesetz als richtungsweisend für die Regulierung Künstlicher Intelligenz. OpenAI-Vertreter Chris Lehane äußerte sich laut CNBC unterstützend, ebenso inzwischen Anthropic – dessen Mitgründer Jack Clark frühere Entwürfe des Gesetzes noch kritisiert hatte.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Zeitgleich trat laut CNBC ein ähnliches Gesetz in Illinois in Kraft. Es soll bis 2028 schrittweise um verpflichtende Prüfungen durch unabhängige Dritte und veröffentlichte Risikopläne erweitert werden.',
+      },
+    ],
+  },
+  {
+    slug: 'bundesbank-basiszinssatz-2027',
+    title: 'Bundesbank hebt Basiszinssatz zum Jahresbeginn an',
+    teaser:
+      'Der Basiszinssatz steigt zum 1. Januar von 1,52 auf 2,02 Prozent. Das treibt auch die gesetzlichen Verzugszinsen nach oben.',
+    category: 'Geldpolitik',
+    publishedAt: '2027-01-02T07:35:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['Bundesbank', 'Basiszinssatz', 'Verzugszinsen', 'Leitzins'],
+    relatedTopics: ['notenbanken-geldpolitik', 'zinseszins'],
+    relatedSymbols: ['dax'],
+    sources: [
+      {
+        label: 'Deutsche Bundesbank, Pressemitteilung vom 22.12.2026',
+        url: 'https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710',
+      },
+      {
+        label: 'MTR Legal Rechtsanwälte, Meldung vom 24.12.2026',
+        url: 'https://www.mtrlegal.com/magazin/basiszinssatz-steigt-ab-januar-2027-auf-2-02-prozent/',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Die Bundesbank hat den Basiszinssatz zum 1. Januar 2027 angehoben – von 1,52 auf 2,02 Prozent. Es ist die erste Änderung seit Juli 2026.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Wie sich der Satz errechnet',
+      },
+      {
+        type: 'paragraph',
+        text: 'Nach Paragraf 247 des Bürgerlichen Gesetzbuchs wird der Basiszinssatz jeweils zum 1. Januar und 1. Juli an die Veränderung des EZB-Hauptrefinanzierungssatzes seit der letzten Anpassung angeglichen. Die EZB hatte am 17. Dezember 2026 alle drei Leitzinsen um 0,25 Prozentpunkte erhöht, wirksam seit dem 23. Dezember: Der Hauptrefinanzierungssatz liegt seither bei 2,90 Prozent, die Einlagefazilität bei 2,75 Prozent und die Spitzenrefinanzierungsfazilität bei 3,15 Prozent. Gegenüber 2,40 Prozent im Juni 2026 ergibt das ein Plus von 0,50 Prozentpunkten, das eins zu eins in den neuen Basiszinssatz einfließt.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was es für Verzugszinsen bedeutet',
+      },
+      {
+        type: 'paragraph',
+        text: 'Für Verbraucher steigt der gesetzliche Verzugszins nach Paragraf 288 Absatz 1 BGB auf 7,02 Prozent im Jahr, fünf Prozentpunkte über dem Basiszinssatz. Bei Geschäften ohne Verbraucherbeteiligung sind es nach Absatz 2 neun Prozentpunkte mehr, also 11,02 Prozent. Für Immobiliar-Verbraucherdarlehen gilt nach Paragraf 497 Absatz 4 BGB ein niedrigerer Aufschlag von 2,5 Prozentpunkten, macht 4,52 Prozent. Vertraglich vereinbarte Zinssätze und öffentlich-rechtliche Forderungen können davon abweichen.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Die nächste planmäßige Anpassung des Basiszinssatzes folgt zum 1. Juli 2027. Die EZB hatte ihre Zinserhöhung im Dezember mit einem Energiepreisschock begründet, der nach ihren Angaben im März 2026 begonnen habe.',
+      },
+    ],
+  },
+  {
+    slug: 'usa-israel-luftschlaege-iran',
+    title: 'USA und Israel greifen Ziele im Iran an',
+    teaser:
+      'Nur Stunden nachdem Trump neue Angriffe dementiert hatte, meldeten die USA gemeinsame Luftschläge mit Israel gegen den Iran.',
+    category: 'Märkte',
+    publishedAt: '2027-01-02T07:30:00+02:00',
+    author: 'Redaktion IM Invests',
+    readingMinutes: 3,
+    tags: ['Iran', 'USA', 'Israel', 'Geopolitik'],
+    relatedTopics: ['rohstoffe'],
+    relatedSymbols: ['brent'],
+    sources: [
+      {
+        label: 'CNBC, Artikel vom 02.01.2027, 00:07 Uhr GMT',
+        url: 'https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html',
+      },
+      {
+        label: 'wallstreet-online.de, dpa-AFX-Meldung vom 01.01.2027, 11:05 Uhr',
+        url: 'https://www.wallstreet-online.de/nachricht/21908970-trump-entkraeftet-spekulationen-kurz-bevorstehenden-iran-angriffen',
+      },
+    ],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Am Neujahrstag sagte Trump in Mar-a-Lago, neue Angriffe auf den Iran stünden „nichts unmittelbar Bevorstehendes“ bevor. Wenige Stunden später meldeten die USA gemeinsam mit Israel Luftschläge gegen Ziele im Iran.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Was Trump ankündigte',
+      },
+      {
+        type: 'paragraph',
+        text: 'Trump schrieb auf Truth Social von einem Angriff mit Raketen, Flugzeugen und Drohnen, wie man ihn „kaum je gesehen“ habe. Das israelische Militär erklärte laut CNBC, die gemeinsame Operation solle das iranische Atomprogramm zurückwerfen und die Führung in Teheran schwächen. Trump warnte zugleich vor schweren Schäden an der iranischen Infrastruktur, sollte der Iran regionale Energieanlagen angreifen.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Die Vorgeschichte',
+      },
+      {
+        type: 'paragraph',
+        text: 'Irans Außenminister Araghchi hatte laut wallstreet-online erklärt, sein Land sei „vollständig bereit zu reagieren“. Die Attacken auf Tanker in der Straße von Hormus, im Persischen Golf und im Golf von Oman hatten sich im Dezember deutlich verschärft. Israels Sicherheitskabinett war bereits am 31. Dezember zusammengekommen.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Der designierte Sprecher des US-Repräsentantenhauses, Hakeem Jeffries, kündigte laut CNBC an, die Demokraten würden auf ein bindendes Gesetz drängen, um den „unnötigen und teuren Krieg im Iran“ zu beenden.',
+      },
+    ],
+  },
+  {
     slug: 'spanien-inflation-dezember-ueberraschung',
     title: 'Spaniens Inflation fällt überraschend stark',
     teaser:

@@ -1,0 +1,26 @@
+{
+  "zusammenfassung": "EU und Indonesien öffnen ihre Märkte, ein Rekord-El-Niño verteuert Lieferketten, New York reguliert KI-Konzerne, die Bundesbank hebt den Basiszinssatz an, und die USA greifen gemeinsam mit Israel den Iran an.",
+  "kacheln": [
+    {
+      "titel": "EU-Indonesien-Deal startet",
+      "text": "Die EU und Indonesien senken ab heute viele Zölle und öffnen ihre Märkte für Handel und Investitionen gegenseitig."
+    },
+    {
+      "titel": "El Niño so stark wie nie",
+      "text": "Das stärkste El Niño seit 1950 lässt den Panama-Kanal Wasser verlieren und könnte Fracht- und Lebensmittelpreise 2027 deutlich steigen lassen."
+    },
+    {
+      "titel": "New York reguliert KI",
+      "text": "New York verpflichtet große KI-Entwickler wie Google, OpenAI und Anthropic, Sicherheitsvorfälle binnen 72 Stunden zu melden."
+    },
+    {
+      "titel": "Bundesbank hebt Zins an",
+      "text": "Der Basiszinssatz steigt zum Jahresbeginn von 1,52 auf 2,02 Prozent. Dadurch werden auch gesetzliche Verzugszinsen teurer."
+    },
+    {
+      "titel": "USA greifen Iran an",
+      "text": "Nur Stunden nach Trumps Dementi griffen die USA zusammen mit Israel Ziele im Iran an. Trump drohte mit weiterer Eskalation."
+    }
+  ],
+  "schlagworte": ["iran", "ki", "ezb", "börse", "wirtschaft"]
+}
