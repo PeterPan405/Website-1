@@ -3654,21 +3654,21 @@
   "2027-01-02": [
     {
       "stelle": 1,
-      "datei": "2027-01-02-1-91a5b944.jpg",
-      "titel": "File:President Trump Delivers a Speech on National Security Policy.jpg",
-      "seite": "https://commons.wikimedia.org/wiki/File:President_Trump_Delivers_a_Speech_on_National_Security_Policy.jpg",
+      "datei": "2027-01-02-1-041be665.jpg",
+      "titel": "File:Trump and Pompeo at the press conference in Hanoi.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Trump_and_Pompeo_at_the_press_conference_in_Hanoi.jpg",
       "lizenz": "Public domain",
-      "urheber": "Official White House Photo",
-      "suche": "speech deepcat:\"Donald Trump\""
+      "urheber": "Dan Scavino",
+      "suche": "press conference deepcat:\"Donald Trump\""
     },
     {
       "stelle": 6,
-      "datei": "2027-01-02-6-82223523.jpg",
-      "titel": "File:Tel Aviv Skyline 02.jpg",
-      "seite": "https://commons.wikimedia.org/wiki/File:Tel_Aviv_Skyline_02.jpg",
+      "datei": "2027-01-02-6-859cc3e3.jpg",
+      "titel": "File:Tel Aviv Stock Exchange - New Building Lobby 2.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Tel_Aviv_Stock_Exchange_-_New_Building_Lobby_2.jpg",
       "lizenz": "CC BY-SA 4.0",
-      "urheber": "Ynhockey",
-      "suche": "Tel Aviv skyline"
+      "urheber": "Yaniv Morozovsky",
+      "suche": "Tel Aviv Stock Exchange"
     }
   ]
 }
