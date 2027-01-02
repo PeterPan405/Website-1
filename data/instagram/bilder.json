@@ -3654,30 +3654,21 @@
   "2027-01-02": [
     {
       "stelle": 1,
-      "datei": "2027-01-02-1-91a5b944.jpg",
-      "titel": "File:President Trump Delivers a Speech on National Security Policy.jpg",
-      "seite": "https://commons.wikimedia.org/wiki/File:President_Trump_Delivers_a_Speech_on_National_Security_Policy.jpg",
-      "lizenz": "Public domain",
-      "urheber": "Official White House Photo",
-      "suche": "speech deepcat:\"Donald Trump\""
-    },
-    {
-      "stelle": 3,
-      "datei": "2027-01-02-3-2a47e29b.jpg",
-      "titel": "File:Abandoned shopping cart in Rotterdam.jpg",
-      "seite": "https://commons.wikimedia.org/wiki/File:Abandoned_shopping_cart_in_Rotterdam.jpg",
-      "lizenz": "CC BY 4.0",
-      "urheber": "trougnouf",
-      "suche": "shopping cart"
-    },
-    {
-      "stelle": 6,
-      "datei": "2027-01-02-6-859cc3e3.jpg",
-      "titel": "File:Tel Aviv Stock Exchange - New Building Lobby 2.jpg",
-      "seite": "https://commons.wikimedia.org/wiki/File:Tel_Aviv_Stock_Exchange_-_New_Building_Lobby_2.jpg",
+      "datei": "2027-01-02-1-762b30f2.jpg",
+      "titel": "File:Trump National Golf Club Colts Neck Clubhouse, Top-Down Aerial (August 2025).jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Trump_National_Golf_Club_Colts_Neck_Clubhouse,_Top-Down_Aerial_(August_2025).jpg",
       "lizenz": "CC BY-SA 4.0",
-      "urheber": "Yaniv Morozovsky",
-      "suche": "Tel Aviv Stock Exchange"
+      "urheber": "Szeremeta",
+      "suche": "deepcat:\"Donald Trump\""
+    },
+    {
+      "stelle": 5,
+      "datei": "2027-01-02-5-584938a8.jpg",
+      "titel": "File:Frankfurt Bankenviertel.20140219.jpg",
+      "seite": "https://commons.wikimedia.org/wiki/File:Frankfurt_Bankenviertel.20140219.jpg",
+      "lizenz": "CC BY-SA 3.0",
+      "urheber": "Epizentrum",
+      "suche": "Bankenviertel Frankfurt"
     }
   ]
 }
